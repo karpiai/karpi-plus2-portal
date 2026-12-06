@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Sale of Goods Act was passed in the year:",
+    "question_text_ta": "பொருட்கள் விற்பனைச் சட்டம் எந்த ஆண்டு இயற்றப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1930 (1930 ஆம் ஆண்டு)" },
+      { "key": "B", "text": "1940" },
+      { "key": "C", "text": "1950" },
+      { "key": "D", "text": "1972" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Sale of Goods Act, governing contracts for the sale of movable goods in India, was enacted in 1930 and came into force on July 1, 1930.",
+    "explanation_ta": "இந்தியாவில் அசையும் பொருட்களின் விற்பனை ஒப்பந்தங்களை முறைப்படுத்தும் பொருட்கள் விற்பனைச் சட்டம் 1930 ஆம் ஆண்டு இயற்றப்பட்டு, ஜூலை 1, 1930 முதல் நடைமுறைக்கு வந்தது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "A contract of sale under Section 4(1) of the Sale of Goods Act, 1930 includes:",
+    "question_text_ta": "பொருட்கள் விற்பனைச் சட்டம் 1930, பிரிவு 4(1)-ன் படி விற்பனை ஒப்பந்தம் எதனை உள்ளடக்கியது?",
+    "options": [
+      { "key": "A", "text": "Both Sale and Agreement to Sell (விற்பனை மற்றும் விற்பனை உடன்பாடு ஆகிய இரண்டும்)" },
+      { "key": "B", "text": "Only Sale" },
+      { "key": "C", "text": "Only Agreement to Sell" },
+      { "key": "D", "text": "Hire purchase agreement only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 4(1) defines a contract of sale as an agreement whereby the seller transfers or agrees to transfer the property in goods to the buyer for a price, encompassing both actual sale and agreement to sell.",
+    "explanation_ta": "பிரிவு 4(1)-ன் படி, விற்பனை ஒப்பந்தம் என்பது உடனடி விற்பனை (Sale) மற்றும் எதிர்காலத்தில் விற்க ஒப்புக்கொள்ளும் விற்பனை உடன்பாடு (Agreement to Sell) ஆகிய இரண்டையும் குறிக்கும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Under the Sale of Goods Act, 1930, 'Goods' means every kind of:",
+    "question_text_ta": "பொருட்கள் விற்பனைச் சட்டம் 1930-ன் கீழ், 'சரக்குகள் / பொருட்கள்' என்பது எவ்வகையான சொத்தைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Movable property other than actionable claims and money (நடவடிக்கைக்குரிய கோரிக்கைகள் மற்றும் பணம் நீங்கலான அசையும் சொத்து)" },
+      { "key": "B", "text": "Immovable property only" },
+      { "key": "C", "text": "Actionable claims only" },
+      { "key": "D", "text": "Legal tender currency only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(7) defines 'goods' as every kind of movable property other than actionable claims and money, and includes stocks, shares, growing crops, grass, and things attached to the land agreed to be severed before sale.",
+    "explanation_ta": "பிரிவு 2(7)-ன் படி, பணம் மற்றும் உரிமை கோரும் உரிமைகள் (Actionable claims) தவிர்த்து பிற அனைத்து வகையான அசையும் சொத்துக்களும் பொருட்கள் எனப்படும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "In a contract of sale, the monetary consideration for the transfer of goods is called:",
+    "question_text_ta": "விற்பனை ஒப்பந்தத்தில், பொருட்களை மாற்றுவதற்காக வழங்கப்படும் பண வடிவிலான மறுபயன் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Price (விலை)" },
+      { "key": "B", "text": "Barter" },
+      { "key": "C", "text": "Commission" },
+      { "key": "D", "text": "Dividend" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 2(10), 'price' means the money consideration for a sale of goods. If goods are exchanged solely for goods without money, it is a barter, not a sale.",
+    "explanation_ta": "பொருட்கள் விற்பனைச் சட்டத்தின் கீழ், பொருட்களின் உரிமை மாற்றத்திற்கு வழங்கப்படும் பண மறுபயன் 'விலை' (Price) எனப்படுகிறது; பணப் பரிமாற்றம் இல்லாவிடில் அது விற்பனையாகாது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "A contract where the transfer of ownership of goods takes place immediately from seller to buyer at the time of making the contract is called:",
+    "question_text_ta": "ஒப்பந்தம் செய்யப்படும் போதே பொருட்களின் உரிமை உடனடியாக விற்பனையாளரிடமிருந்து வாங்குபவருக்கு மாற்றப்படும் ஒப்பந்தம் எது?",
+    "options": [
+      { "key": "A", "text": "Sale / Executed Contract (விற்பனை / நிறைவேற்றப்பட்ட ஒப்பந்தம்)" },
+      { "key": "B", "text": "Agreement to Sell" },
+      { "key": "C", "text": "Bailment" },
+      { "key": "D", "text": "Pledge" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a 'Sale', the property (ownership) in the goods passes immediately from the seller to the buyer, making it an executed contract.",
+    "explanation_ta": "விற்பனையில் (Sale) பொருட்களின் உரிமையுடைமை உடனடியாக வாங்குபவருக்கு மாற்றப்பட்டுவிடுவதால், இது ஒரு நிறைவேற்றப்பட்ட ஒப்பந்தமாகும் (Executed contract)."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "A contract where the transfer of ownership in goods is to take place at a future date or subject to the fulfillment of some condition is called an:",
+    "question_text_ta": "பொருட்களின் உரிமை மாற்றம் எதிர்காலத்தில் அல்லது சில நிபந்தனைகள் நிறைவேற்றப்பட்ட பிறகு நிகழும் ஒப்பந்தம்:",
+    "options": [
+      { "key": "A", "text": "Agreement to Sell / Executory Contract (விற்பனை உடன்பாடு / நிறைவேற்றப்பட வேண்டிய ஒப்பந்தம்)" },
+      { "key": "B", "text": "Actual Sale" },
+      { "key": "C", "text": "Pledge" },
+      { "key": "D", "text": "Barter" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Agreement to Sell is an executory contract where ownership passes only at a future time or upon the satisfaction of specified conditions.",
+    "explanation_ta": "விற்பனை உடன்பாட்டில் உரிமையானது எதிர்காலத்திலோ அல்லது சில நிபந்தனைகள் பூர்த்தியான பின்னரோ மாற்றப்படுவதால் இது நிறைவேற்றப்பட வேண்டிய ஒப்பந்தமாகும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "According to the fundamental rule of sale, 'Risk follows ownership', which is expressed by the Latin legal maxim:",
+    "question_text_ta": "'இடர் உரிமையைப் பின்தொடர்கிறது' (Risk follows ownership) என்பதை உணர்த்தும் சட்டப் பழமொழி எது?",
+    "options": [
+      { "key": "A", "text": "Res perit domino (ரெஸ் பெரிட் டாமினோ)" },
+      { "key": "B", "text": "Caveat Emptor" },
+      { "key": "C", "text": "Nemo dat quod non habet" },
+      { "key": "D", "text": "Quid pro quo" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Latin maxim 'Res perit domino' means the risk of loss of property falls upon the owner. In a sale, risk passes to the buyer once ownership is transferred, even if delivery has not taken place.",
+    "explanation_ta": "'ரெஸ் பெரிட் டாமினோ' என்றால் பொருளின் இழப்பிற்கான இடர் அதன் உரிமையாளரையே சாரும்; உரிமை கைமாறியவுடன் இழப்பிற்கான பொறுப்பு வாங்குபவரைச் சேர்கிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Goods identified and agreed upon at the time a contract of sale is made are called:",
+    "question_text_ta": "விற்பனை ஒப்பந்தம் மேற்கொள்ளப்படும் போதே அடையாளம் காணப்பட்டு ஒப்புக்கொள்ளப்பட்ட சரக்குகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Specific Goods (குறிப்பிட்ட சரக்குகள்)" },
+      { "key": "B", "text": "Future Goods" },
+      { "key": "C", "text": "Contingent Goods" },
+      { "key": "D", "text": "Unascertained Goods" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 2(14), 'specific goods' are goods clearly identified and agreed upon at the time the contract of sale is entered into (e.g., buying a specific car by chassis number).",
+    "explanation_ta": "ஒப்பந்தம் செய்யப்படும் போதே வாங்குபவரால் பார்த்துத் தேர்ந்தெடுக்கப்பட்டு தெளிவாக அடையாளம் காணப்பட்ட சரக்குகள் குறிப்பிட்ட சரக்குகள் (Specific Goods) எனப்படும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Goods to be manufactured, produced, or acquired by the seller after making the contract of sale are classified as:",
+    "question_text_ta": "விற்பனை ஒப்பந்தம் செய்யப்பட்ட பிறகு விற்பனையாளரால் உற்பத்தி செய்யப்படவோ அல்லது பெறப்படவோ உள்ள சரக்குகள்:",
+    "options": [
+      { "key": "A", "text": "Future Goods (எதிர்காலச் சரக்குகள்)" },
+      { "key": "B", "text": "Specific Goods" },
+      { "key": "C", "text": "Existing Goods" },
+      { "key": "D", "text": "Ascertained Goods" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(6) defines 'future goods' as goods to be manufactured, produced, or acquired by the seller after making the contract of sale. A contract for future goods always operates as an agreement to sell.",
+    "explanation_ta": "ஒப்பந்தம் உருவான பிறகு தயாரிக்கப்படவோ அல்லது அறுவடை செய்யப்படவோ உள்ள சரக்குகள் எதிர்காலச் சரக்குகள் ஆகும்; இதற்கான ஒப்பந்தம் விற்பனை உடன்பாடாகவே கருதப்படும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Future goods whose acquisition by the seller depends upon an uncertain contingency that may or may not happen are called:",
+    "question_text_ta": "விற்பனையாளர் பெறுவது ஒரு நிச்சயமற்ற நிகழ்வைச் சார்ந்துள்ள எதிர்காலச் சரக்குகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Contingent Goods (நிகழ்வு சார்ந்த சரக்குகள்)" },
+      { "key": "B", "text": "Specific Goods" },
+      { "key": "C", "text": "Ascertained Goods" },
+      { "key": "D", "text": "Existing Goods" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Contingent goods are a type of future goods the acquisition of which by the seller depends upon an uncertain contingency (e.g., agreeing to sell imported goods only if the ship arrives safely).",
+    "explanation_ta": "நிகழலாம் அல்லது நிகழாமலும் போகலாம் என்ற நிச்சயமற்ற எதிர்கால நிகழ்வைச் சார்ந்துள்ள சரக்குகள் நிகழ்வு சார்ந்த சரக்குகள் (Contingent Goods) எனப்படும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "A stipulation essential to the main purpose of the contract, the breach of which gives the aggrieved party a right to repudiate the contract and claim damages, is a:",
+    "question_text_ta": "ஒப்பந்தத்தின் முக்கிய நோக்கத்திற்கு அடிப்படையான நிபந்தனை மீறப்பட்டால், ஒப்பந்தத்தை இரத்து செய்து இழப்பீடு கோர வழிவகுக்கும் கட்டுப்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Condition (நிபந்தனை)" },
+      { "key": "B", "text": "Warranty" },
+      { "key": "C", "text": "Guarantee" },
+      { "key": "D", "text": "Lien" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 12(2) defines a 'Condition' as a stipulation essential to the main purpose of the contract. Its breach goes to the root of the contract, allowing the buyer to cancel the contract and recover damages.",
+    "explanation_ta": "நிபந்தனை (Condition) என்பது ஒப்பந்தத்தின் அடிநாதமான முக்கியக் கட்டுப்பாடாகும்; இதை மீறினால் ஒப்பந்தத்தை இரத்து செய்து நட்டஈடு கோர வாங்குபவருக்கு உரிமையுண்டு."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "A stipulation collateral to the main purpose of the contract, the breach of which gives rise only to a claim for damages but NOT a right to reject the goods, is a:",
+    "question_text_ta": "ஒப்பந்தத்தின் முக்கிய நோக்கத்திற்குத் துணையாக உள்ள ஒரு கட்டுப்பாடு மீறப்படும் போது, நட்டஈடு மட்டுமே கோர முடியுமே தவிர சரக்குகளை நிராகரிக்க முடியாத கட்டுப்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Warranty (உத்தரவாதம்)" },
+      { "key": "B", "text": "Condition" },
+      { "key": "C", "text": "Lien" },
+      { "key": "D", "text": "Contingency" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 12(3) defines a 'Warranty' as a stipulation collateral to the main purpose of the contract. A breach of warranty entitles the buyer only to sue for damages, not to reject the goods.",
+    "explanation_ta": "உத்தரவாதம் (Warranty) என்பது ஒப்பந்தத்தின் துணை நிபந்தனையாகும்; இதை மீறினால் இழப்பீடு மட்டுமே பெற முடியுமே தவிர வாங்கிய சரக்குகளைத் திருப்பித் தர முடியாது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "In every contract of sale, unless circumstances show a different intention, there is an implied condition that:",
+    "question_text_ta": "ஒவ்வொரு விற்பனை ஒப்பந்தத்திலும் சூழ்நிலைகள் வேறொன்றைக் காட்டாத வரை, பின்வருவனவற்றுள் எது உட்கிடை நிபந்தனையாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "The seller has the legal right to sell the goods (விற்பனையாளருக்குப் பொருட்களை விற்பனை செய்யச் சட்டப்பூர்வ உரிமை உள்ளது)" },
+      { "key": "B", "text": "The buyer must pay double price" },
+      { "key": "C", "text": "The goods will last forever without damage" },
+      { "key": "D", "text": "The buyer can return goods after one year without reason" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 14(a) provides an implied condition as to title: in a sale, the seller has the legal right to sell the goods; in an agreement to sell, he will have such right when ownership is to pass.",
+    "explanation_ta": "விற்பனை செய்யும் போது விற்பனையாளருக்கு அந்தப் பொருளின் மீது முழு உரிமை இருக்க வேண்டும் என்பது சட்டத்தின் மிக முக்கியமான உட்கிடை நிபந்தனையாகும் (Implied condition as to title)."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "The legal doctrine of 'Caveat Emptor' shifts the burden of verifying quality onto the:",
+    "question_text_ta": "'கேவியட் எம்ப்டார்' (Caveat Emptor) என்ற சட்டக் கோட்பாடு பொருளின் தரத்தை உறுதி செய்யும் பொறுப்பை யார் மீது சுமத்துகிறது?",
+    "options": [
+      { "key": "A", "text": "Buyer (வாங்குபவர் மீது)" },
+      { "key": "B", "text": "Seller" },
+      { "key": "C", "text": "Manufacturer" },
+      { "key": "D", "text": "Government" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 16 embodies the doctrine of Caveat Emptor ('Let the buyer beware'), stating that the seller is not bound to disclose flaws; the buyer must exercise care and judgment regarding suitability.",
+    "explanation_ta": "'வாங்குபவரே விழித்திரு' (Caveat Emptor) கோட்பாட்டின்படி, ஒரு பொருளை வாங்கும் போது அதன் பயன்பாட்டையும் தரத்தையும் வாங்குபவரே எச்சரிக்கையுடன் பார்த்துத் தேர்ந்தெடுக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Which of the following is an EXCEPTION to the doctrine of Caveat Emptor (where the seller becomes liable)?",
+    "question_text_ta": "பின்வருவனவற்றுள் 'வாங்குபவரே விழித்திரு' கோட்பாட்டிற்குரிய விதிவிலக்கு எது (விற்பனையாளரே பொறுப்பாகும் நிலை)?",
+    "options": [
+      { "key": "A", "text": "When the buyer discloses the purpose and relies on the seller's skill or judgment (வாங்குபவர் தேவையைத் தெரிவித்து விற்பனையாளரின் திறனை நம்பி வாங்கும் போது)" },
+      { "key": "B", "text": "When the buyer selects goods solely by personal examination" },
+      { "key": "C", "text": "When goods are bought under a patent trade name without asking questions" },
+      { "key": "D", "text": "When the buyer inspects goods and ignores obvious visible defects" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Where the buyer expressly makes known the purpose of purchase and relies on the seller's skill and judgment, an implied condition arises that goods must be reasonably fit for that purpose.",
+    "explanation_ta": "வாங்குபவர் தனது தேவையைத் தெளிவாகக் கூறி விற்பனையாளரின் நிபுணத்துவத்தை நம்பி வாங்கும் போது, அப்பொருள் அத்தேவைக்குப் பொருந்தாவிட்டால் விற்பனையாளரே பொறுப்பாவார்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "The general rule of law 'Nemo Dat Quod Non Habet' literally means:",
+    "question_text_ta": "'நேமோ டேட் குவாட் நான் ஹேபெட்' (Nemo Dat Quod Non Habet) என்ற சட்ட விதியின் நேரடிப் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "No one can give a better title than he himself possesses (ஒருவரிடம் இல்லாத உரிமையை அவரால் பிறருக்கு மாற்ற முடியாது)" },
+      { "key": "B", "text": "Let the buyer beware" },
+      { "key": "C", "text": "Risk follows ownership" },
+      { "key": "D", "text": "An agreement without consideration is void" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 27, 'Nemo dat quod non habet' means that a seller cannot pass to the buyer a better title to the goods than he himself has. If goods are sold by a non-owner, the buyer acquires a defective title.",
+    "explanation_ta": "ஒருவருக்கு ஒரு பொருளின் மீது இல்லாத உரிமையை அவரால் அடுத்தவருக்கு மாற்ற இயலாது; திருடனிடமிருந்து வாங்குபவருக்கு அப்பொருளின் மீது சட்டப்பூர்வ உரிமை கிடைக்காது என்பதே இதன் பொருள்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Which of the following is a recognized EXCEPTION to the rule 'Nemo Dat Quod Non Habet' (where a non-owner can pass a valid title)?",
+    "question_text_ta": "உரிமையாளர் அல்லாத ஒருவராலும் சரியான உரிமையை மாற்ற முடியும் என்பதற்குரிய விதிவிலக்கு எது?",
+    "options": [
+      { "key": "A", "text": "Sale by a Mercantile Agent in the ordinary course of business (வணிக முகவரால் வழக்கமான முறையில் விற்கப்படும் போது)" },
+      { "key": "B", "text": "Sale of stolen jewelry by a thief" },
+      { "key": "C", "text": "Sale by a person who found lost goods on the road" },
+      { "key": "D", "text": "Sale by a warehouse guard without permission" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 27, a sale by a mercantile agent acting with the consent of the owner in the ordinary course of business passes a valid title to a bona fide buyer who acts in good faith without notice.",
+    "explanation_ta": "உரிமையாளரின் சம்மதத்துடன் பொருட்களை வசம் வைத்துள்ள வணிக முகவர் (Mercantile Agent), நல்லெண்ணத்துடன் வாங்கும் வாங்குபவருக்குச் சரியான உரிமையை வழங்க முடியும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Under Section 45 of the Act, a seller is deemed to be an 'Unpaid Seller' when:",
+    "question_text_ta": "பிரிவு 45-ன் படி, ஒரு விற்பனையாளர் 'விலை பெறா விற்பனையாளர்' (Unpaid Seller) எனக் கருதப்படுவது எப்போது?",
+    "options": [
+      { "key": "A", "text": "The whole of the price has not been paid or tendered (முழு விற்பனை விலையும் செலுத்தப்படாமல் அல்லது அளிக்கப்படாமல் இருக்கும் போது)" },
+      { "key": "B", "text": "Only 5% of the total price is pending" },
+      { "key": "C", "text": "A bill of exchange was received and honored by the bank" },
+      { "key": "D", "text": "Goods were delivered without fixing a price" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A seller is an unpaid seller when the whole of the price has not been paid or tendered, or when a conditional payment instrument (cheque or bill) has been dishonored.",
+    "explanation_ta": "பொருட்களுக்கான முழுத் தொகையும் பெறப்படாத போது அல்லது வாங்குபவர் கொடுத்த காசோலை வங்கியால் மறுக்கப்படும் போது அவர் விலை பெறா விற்பனையாளர் ஆகிறார்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "The right of an unpaid seller to retain physical possession of goods until the price is paid is known as the:",
+    "question_text_ta": "விலை செலுத்தப்படும் வரை சரக்குகளைத் தன் வசமே தொடர்ந்து வைத்திருக்கும் விலை பெறா விற்பனையாளரின் உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right of Lien (பற்றுகை உரிமை / தன்னகத்தே வைக்கும் உரிமை)" },
+      { "key": "B", "text": "Right of Stoppage in Transit" },
+      { "key": "C", "text": "Right of Resale" },
+      { "key": "D", "text": "Right of Repudiation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 47, an unpaid seller who is in possession of goods is entitled to retain possession until payment or tender of the price, which is termed the Right of Lien.",
+    "explanation_ta": "சரக்குகள் விற்பனையாளரின் வசம் இருக்கும் போது, அதற்கான பணம் வந்து சேரும் வரை அவற்றை வாங்குபவரிடம் ஒப்படைக்காமல் நிறுத்தி வைக்கும் உரிமை பற்றுகை உரிமை (Lien) ஆகும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "The unpaid seller can exercise the 'Right of Stoppage in Transit' ONLY when the goods are in transit and the buyer has:",
+    "question_text_ta": "சரக்குகள் பயண வழியில் இருக்கும் போது, வாங்குபவர் எந்நிலையை அடையும் போது மட்டுமே விற்பனையாளர் வழியிடை நிறுத்த உரிமையைப் பயன்படுத்த முடியும்?",
+    "options": [
+      { "key": "A", "text": "Become insolvent (நொடிப்பு நிலையை / திவாலான நிலையை அடையும் போது)" },
+      { "key": "B", "text": "Refused to talk over phone" },
+      { "key": "C", "text": "Demanded discount" },
+      { "key": "D", "text": "Changed company directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 50, when an unpaid seller has parted with possession of the goods and the buyer becomes insolvent, the seller has the right to stop the goods while they are in course of transit.",
+    "explanation_ta": "வாங்குபவர் நொடிப்பு நிலையை (Insolvent) அடைந்துவிட்டார் என்று தெரியவரும் போது மட்டுமே வழியில் செல்லும் சரக்குகளை வழியிலேயே நிறுத்தித் தன்வசப்படுத்தும் உரிமை விற்பனையாளருக்குக் கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "When does the 'transit' of goods come to an end for the purpose of the right of stoppage in transit?",
+    "question_text_ta": "வழியிடை நிறுத்த உரிமையின் நோக்கத்திற்காக, சரக்குகளின் 'பயணம்' எப்போது முடிவுக்கு வருகிறது?",
+    "options": [
+      { "key": "A", "text": "When the buyer or their authorized agent takes delivery of the goods from the carrier (வாங்குபவர் அல்லது அவரது முகவர் சரக்குகளைக் கேரியரிடமிருந்து பெற்றுக்கொள்ளும் போது)" },
+      { "key": "B", "text": "As soon as the goods are loaded onto a railway wagon" },
+      { "key": "C", "text": "When the lorry leaves the seller's factory gate" },
+      { "key": "D", "text": "When the transit permit is signed" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 51, transit ends when the buyer or their agent obtains delivery of the goods from the carrier. Once delivery is completed, the right of stoppage in transit is extinguished.",
+    "explanation_ta": "வாங்குபவர் அல்லது அவரது முகவர் சரக்குகளைப் போக்குவரத்து நிறுவனத்திடமிருந்து நேரில் பெற்றுக்கொண்டவுடன் வழியிடைப் பயணம் முடிவுக்கு வருகிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "If goods are of a perishable nature, can an unpaid seller resell them without giving notice of intention to resell to the defaulting buyer?",
+    "question_text_ta": "அழுகக்கூடிய பொருட்களாக இருக்கும் பட்சத்தில், விலை பெறா விற்பனையாளர் வாங்குபவருக்கு முன் அறிவிப்பு தராமலேயே மறுவிற்பனை செய்ய முடியுமா?",
+    "options": [
+      { "key": "A", "text": "Yes, perishable goods can be resold immediately without notice (ஆம், அழுகும் தன்மை கொண்ட பொருட்களை அறிவிப்பின்றி உடனடியாக மறுவிற்பனை செய்யலாம்)" },
+      { "key": "B", "text": "No, 30 days written notice is compulsory" },
+      { "key": "C", "text": "No, court permission is required" },
+      { "key": "D", "text": "Only with police supervision" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 54(2) provides that where goods are of a perishable nature (e.g., fruits, milk), the unpaid seller may resell them immediately without giving notice to the buyer.",
+    "explanation_ta": "பழங்கள், பால் போன்ற எளிதில் அழுகும் தன்மை கொண்ட பொருட்களுக்கு வாங்குபவருக்கு முன் அறிவிப்பு தராமலேயே மறுவிற்பனை செய்து நட்டத்தைத் தவிர்க்கும் உரிமை விற்பனையாளருக்கு உண்டு."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Which of the following is a personal remedy (Suit against the Buyer / Jus in personam) available to an unpaid seller?",
+    "question_text_ta": "வாங்குபவருக்கு எதிராகத் தனிப்பட்ட முறையில் விலை பெறா விற்பனையாளர் தொடரக்கூடிய வழக்கு (Jus in personam) எது?",
+    "options": [
+      { "key": "A", "text": "Suit for price, suit for damages for non-acceptance, and suit for interest (விலைக்கான வழக்கு, ஏற்க மறுத்ததற்கான நட்டஈட்டு வழக்கு, மற்றும் வட்டிக்கான வழக்கு)" },
+      { "key": "B", "text": "Right of lien on goods" },
+      { "key": "C", "text": "Right of stoppage in transit" },
+      { "key": "D", "text": "Right of withholding delivery" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rights against the buyer personally include: Suit for price (Section 55), Suit for damages for non-acceptance (Section 56), and Suit for interest (Section 61). Lien and stoppage are rights against the goods.",
+    "explanation_ta": "பொருட்கள் மீது நடவடிக்கை எடுப்பது அல்லாமல் வாங்குபவர் மீது நேரடியாகத் தொடுக்கும் வழக்குகள்: விலைக்கான வழக்கு, ஏற்க மறுத்த நட்டஈட்டு வழக்கு, மற்றும் வட்டிக்கான வழக்கு ஆகும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "Which classic Tamil couplet (Kural 512) introduces Chapter 21, underscoring the duty of careful scrutiny and investigation before committing actions?",
+    "question_text_ta": "'வாரி பெருக்கி வளம்படுத்து உற்றவை ஆராய்வான் செய்க வினை' (குறள் 512) உணர்த்தும் முக்கிய உண்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "One who enlarges resources, fosters wealth, and investigates obstacles should execute undertakings (வருவாயைப் பெருக்கி, வளங்களை வளர்த்து, தடைகளை ஆராய்ந்து நீக்குபவனே செயலைச் செய்ய வேண்டும்)" },
+      { "key": "B", "text": "Contracts should be made without verifying prices" },
+      { "key": "C", "text": "Goods should be sold without title ownership" },
+      { "key": "D", "text": "All agreements should be unwritten" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 512 advises that successful management requires expanding revenue channels, creating value, and examining all contractual and operational risks thoroughly before taking action.",
+    "explanation_ta": "பொருள் வரும் வழிகளைப் பெருக்கி, செல்வத்தை வளர்த்து, வரும் இடையூறுகளை ஆராய்ந்து நீக்குபவனே சிறந்த நிர்வாகி என்று இக்குறள் வணிக நடவடிக்கைகளின் நுணுக்கத்தை விளக்குகிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "question_text_en": "In a sale by sample as well as by description, the goods delivered must correspond with:",
+    "question_text_ta": "மாதிரி மற்றும் விவரக் குறிப்பு இரண்டின் மூலமும் விற்பனை செய்யப்படும் போது, வழங்கப்படும் பொருட்கள் எதற்கு ஒத்திருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Both the sample and the description (மாதிரி மற்றும் விவரக்குறிப்பு ஆகிய இரண்டுடனும் ஒத்திருக்க வேண்டும்)" },
+      { "key": "B", "text": "Only the sample" },
+      { "key": "C", "text": "Only the description" },
+      { "key": "D", "text": "Neither sample nor description" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 15, if the sale is by sample as well as by description, it is not sufficient that the bulk corresponds with the sample if the goods do not also correspond with the description.",
+    "explanation_ta": "பொருட்கள் மாதிரி மற்றும் விவரக்குறிப்பு இரண்டின் அடிப்படையிலும் விற்கப்பட்டால், அவை மாதிரிக்கு மட்டுமல்லாமல் கொடுக்கப்பட்ட விவரக்குறிப்பிற்கும் முழுமையாகப் பொருந்தி இருக்க வேண்டும்."
+  }
+]

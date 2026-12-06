@@ -1,0 +1,392 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Bauxite has which of the following chemical compositions?",
+    "question_text_ta": "பாக்சைட்டின் வேதி இயைபு பின்வருவனவற்றுள் எது?",
+    "options": [
+      { "key": "A", "text": "Al₂O₃" },
+      { "key": "B", "text": "Al₂O₃ · nH₂O (அலுமினியம் ஆக்சைடு நீரேற்று)" },
+      { "key": "C", "text": "Fe₂O₃ · 2H₂O" },
+      { "key": "D", "text": "Al₂Si₂O₅(OH)₄" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Bauxite is the primary ore of aluminium with the composition Al₂O₃ · nH₂O.",
+    "explanation_ta": "பாக்சைட் என்பது அலுமினியத்தின் முக்கியத் தாதுவாகும்; இதன் வேதி இயைபு Al₂O₃ · nH₂O ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Roasting of a sulphide ore produces gas (A). (A) is a colourless gas whose aqueous solution is acidic. The gas (A) is:",
+    "question_text_ta": "சல்பைடு தாதுவை வறுக்கும்போது வாயு (A) கிடைக்கிறது. (A) ஒரு நிறமற்ற வாயு மற்றும் அதன் நீர்க்கரைசல் அமிலத்தன்மை உடையது எனில் வாயு (A):",
+    "options": [
+      { "key": "A", "text": "CO₂" },
+      { "key": "B", "text": "SO₃" },
+      { "key": "C", "text": "SO₂ (சல்பர் டை ஆக்சைடு)" },
+      { "key": "D", "text": "H₂S" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Roasting sulphide ores in excess air produces sulphur dioxide (SO₂), which forms sulphurous acid (H₂SO₃) in water.",
+    "explanation_ta": "சல்பைடு தாதுக்களை காற்றில் வறுக்கும் போது சல்பர் டை ஆக்சைடு (SO₂) வெளியேறுகிறது; இது நீரில் கரைந்து அமிலத்தன்மையை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which one of the following chemical reactions represents a calcination process?",
+    "question_text_ta": "பின்வரும் வினைகளுள் எது காற்றில்லாச் சூழலில் வறுத்தல் (Calcination) முறையைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "2Zn + O₂ → 2ZnO" },
+      { "key": "B", "text": "2ZnS + 3O₂ → 2ZnO + 2SO₂" },
+      { "key": "C", "text": "MgCO₃ → MgO + CO₂" },
+      { "key": "D", "text": "PbS + 2O₂ → PbSO₄" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Calcination is heating carbonate or hydrated ores in the absence or limited supply of air to expel volatile gases: MgCO₃ → MgO + CO₂.",
+    "explanation_ta": "காற்றில்லாச் சூழலில் கார்பனேட் தாதுக்களை வெப்பப்படுத்தி ஆக்சைடுகளாக மாற்றும் முறையே காற்றில்லாச் சூழலில் வறுத்தல் ஆகும்: MgCO₃ → MgO + CO₂."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which metal oxide cannot be reduced to its elemental metal using carbon as a reducing agent?",
+    "question_text_ta": "கார்பனை ஒரு குறைப்பானாகப் பயன்படுத்தி பின்வரும் எந்த உலோக ஆக்சைடை உலோகமாக குறைக்க முடியாது?",
+    "options": [
+      { "key": "A", "text": "PbO" },
+      { "key": "B", "text": "Al₂O₃ (அலுமினா)" },
+      { "key": "C", "text": "ZnO" },
+      { "key": "D", "text": "FeO" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Aluminium has high affinity for oxygen; in the Ellingham diagram, the Al₂O₃ line lies below carbon oxidation lines, so Al is extracted electrolytically.",
+    "explanation_ta": "அலுமினியம் ஆக்ஸிஜனுடன் அதிக பிணைப்பு ஆற்றல் கொண்டது; எலிங்கம் வரைபடத்தில் Al₂O₃ கோடு கார்பனுக்குக் கீழே அமைவதால் கார்பனால் குறைக்க முடியாது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which metal is commercially extracted using the Hall-Héroult electrolytic reduction process?",
+    "question_text_ta": "ஹால்-ஹேரால்ட் மின்னாற்பகுப்பு ஒடுக்க முறையில் பிரித்தெடுக்கப்படும் உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Aluminium (Al / அலுமினியம்)" },
+      { "key": "B", "text": "Nickel (Ni)" },
+      { "key": "C", "text": "Copper (Cu)" },
+      { "key": "D", "text": "Zinc (Zn)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aluminium is extracted by electrolytic reduction of molten alumina dissolved in cryolite via the Hall-Héroult process.",
+    "explanation_ta": "உருகிய கிரையோலைட்டுடன் கலந்த அலுமினாவை மின்னாற்பகுப்பு செய்து அலுமினியம் பிரித்தெடுக்கும் முறை ஹால்-ஹேரால்ட் முறையாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which statement about the thermodynamic advantages of roasting sulphide ores to oxides is NOT true?",
+    "question_text_ta": "சல்பைடு தாதுக்களை ஆக்சைடுகளாக வறுப்பது குறித்த வெப்ப இயக்கவியல் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "ΔG_f° of sulphides is greater than those of CS₂ and H₂S" },
+      { "key": "B", "text": "ΔG_r° is negative for roasting sulphide ore to oxide" },
+      { "key": "C", "text": "Roasting sulphide to oxide is thermodynamically feasible" },
+      { "key": "D", "text": "Carbon and hydrogen are suitable reducing agents for metal sulphides directly (கார்பன் மற்றும் ஹைட்ரஜன் நேரடியாக சல்பைடுகளை ஒடுக்க ஏற்றவை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Carbon and hydrogen cannot directly reduce metal sulphides effectively because CS₂ and H₂S have low negative formation energies. Sulphides must first be converted into oxides.",
+    "explanation_ta": "கார்பன் மற்றும் ஹைட்ரஜன் நேரடியாக உலோக சல்பைடுகளை ஒடுக்க முடியாது; எனவே அவை முதலில் ஆக்சைடுகளாக மாற்றப்படுகின்றன."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Wolframite (FeWO₄) impurity is separated from tinstone (cassiterite, SnO₂) by which process?",
+    "question_text_ta": "டின்ஸ்டோன் (SnO₂) தாதுவிலிருந்து உல்ப்ரமைட் (FeWO₄) மாசானது எந்த முறையில் பிரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Smelting" },
+      { "key": "B", "text": "Calcination" },
+      { "key": "C", "text": "Roasting" },
+      { "key": "D", "text": "Electromagnetic separation (மின்காந்தப் பிரிப்பு முறை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Wolframite is magnetic while cassiterite is non-magnetic, allowing clean separation using an electromagnetic separator.",
+    "explanation_ta": "உல்ப்ரமைட் காந்தத் தன்மையுடையது மற்றும் டின்ஸ்டோன் காந்தத் தன்மையற்றது; எனவே மின்காந்தப் பிரிப்பு முறை மூலம் பிரிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Based on the electrochemical series, which of the following redox reactions is NOT feasible?",
+    "question_text_ta": "மின்வேதி வரிசையின்படி பின்வரும் வினைகளில் எது சாத்தியமற்றது?",
+    "options": [
+      { "key": "A", "text": "Zn(s) + Cu²⁺(aq) → Cu(s) + Zn²⁺(aq)" },
+      { "key": "B", "text": "Cu(s) + Zn²⁺(aq) → Zn(s) + Cu²⁺(aq)" },
+      { "key": "C", "text": "Cu(s) + 2Ag⁺(aq) → 2Ag(s) + Cu²⁺(aq)" },
+      { "key": "D", "text": "Fe(s) + Cu²⁺(aq) → Cu(s) + Fe²⁺(aq)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Zinc is more electropositive than copper (E°_Zn²⁺/Zn = -0.76 V; E°_Cu²⁺/Cu = +0.34 V). Copper cannot reduce Zn²⁺ ions spontaneously (E°_cell < 0).",
+    "explanation_ta": "செம்பை விட துத்தநாகம் அதிக நேர்மின் தன்மை கொண்டது; எனவே தாமிரத்தால் Zn²⁺ அயனிகளை துத்தநாகமாக ஒடுக்க முடியாது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which of the following highly reactive metals is extracted industrially by electrochemical reduction of its fused salt?",
+    "question_text_ta": "உருகிய உப்பை மின்வேதி ஒடுக்கம் செய்வதன் மூலம் பிரித்தெடுக்கப்படும் மிக அதிக வினைத்திறன் கொண்ட உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Iron" },
+      { "key": "B", "text": "Lead" },
+      { "key": "C", "text": "Sodium (Na / சோடியம்)" },
+      { "key": "D", "text": "Silver" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Highly reactive alkali metals like Sodium cannot be reduced by chemical agents and are extracted by electrolysis of fused NaCl (Down's process).",
+    "explanation_ta": "சோடியம் அதிக வினைத்திறன் கொண்ட கார உலோகம் என்பதால் உருகிய உப்பினை மின்னாற்பகுப்பு செய்வதன் மூலம் பிரித்தெடுக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "In metallurgy, a flux is a chemical substance added to:",
+    "question_text_ta": "உலோகவியலில் இலக்கி (Flux) என்பது எதற்காக சேர்க்கப்படும் வேதிப்பொருள்?",
+    "options": [
+      { "key": "A", "text": "Convert minerals into silicates" },
+      { "key": "B", "text": "Convert infusible gangue impurities into a fusible, removable slag (உருகாத மாசுகளை உருகும் கசடாக மாற்ற)" },
+      { "key": "C", "text": "Convert soluble impurities into insoluble precipitates" },
+      { "key": "D", "text": "Prevent oxidation of crude metal" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Flux combines with infusible gangue to form an easily fusible, low-density molten layer called slag (Gangue + Flux = Slag).",
+    "explanation_ta": "இலக்கி என்பது உருகாத கனிமக்கழிவுகளுடன் வினைபுரிந்து எளிதில் உருகும் கசடாக (Slag) மாற்றி நீக்க உதவுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which of the following ores is concentrated primarily by the froth flotation process?",
+    "question_text_ta": "பின்வரும் தாதுக்களில் எது நுரை மிதப்பு முறை மூலம் அடர்ப்பிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Magnetite (Fe₃O₄)" },
+      { "key": "B", "text": "Haematite (Fe₂O₃)" },
+      { "key": "C", "text": "Galena (PbS / கலீனா)" },
+      { "key": "D", "text": "Cassiterite (SnO₂)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Froth flotation concentrates sulphide ores like galena (PbS) and zinc blende (ZnS) based on differential wetting by oil.",
+    "explanation_ta": "கலீனா (PbS) போன்ற சல்பைடு தாதுக்கள் எண்ணெயால் எளிதில் நனைக்கப்படுவதால் நுரை மிதப்பு முறையில் அடர்ப்பிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "In the Hall-Héroult electrolytic extraction of aluminium from alumina, what is the purpose of adding cryolite (Na₃AlF₆) and fluorspar (CaF₂)?",
+    "question_text_ta": "அலுமினா மின்னாற்பகுப்பில் கிரையோலைட் (Na₃AlF₆) மற்றும் ஃபுளூர்ஸ்பார் சேர்ப்பதன் நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To lower the melting point of alumina and increase electrical conductivity (உருகுநிலையைக் குறைத்து மின்கடத்துத்திறனை அதிகரிக்க)" },
+      { "key": "B", "text": "To oxidize the carbon anode" },
+      { "key": "C", "text": "To prevent the formation of aluminium fluoride" },
+      { "key": "D", "text": "To precipitate iron impurities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Pure alumina melts at over 2000 °C and is a poor electrical conductor; cryolite lowers the melting temperature to ~950 °C and enhances conductivity.",
+    "explanation_ta": "கிரையோலைட் சேர்ப்பதால் அலுமினாவின் உருகுநிலை 2000 °C-லிருந்து 950 °C ஆகக் குறைவதுடன் மின்கடத்துத்திறனும் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "In the cyanide leaching of gold and silver ores, how is the native metal finally recovered from the soluble cyanide complex?",
+    "question_text_ta": "தங்கம் மற்றும் வெள்ளியின் சயனைடு கழுவுதல் முறையில் கரையக்கூடிய அணைவுக் கரைசலிலிருந்து உலோகம் எவ்வாறு மீட்டெடுக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Distillation" },
+      { "key": "B", "text": "Zone refining" },
+      { "key": "C", "text": "Displacement with Zinc powder (துத்தநாகப் பொடியுடன் உலோக இடப்பெயர்ச்சி வினை)" },
+      { "key": "D", "text": "Liquation" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Gold/silver is precipitated from its dicyanido complex [Au(CN)₂]⁻ by adding electropositive zinc powder: 2[Au(CN)₂]⁻ + Zn → [Zn(CN)₄]²⁻ + 2Au.",
+    "explanation_ta": "துத்தநாகப் பொடியைச் சேர்க்கும்போது துத்தநாகம் தங்கத்தை இடப்பெயர்ச்சி செய்து தூய தங்கத்தை வீழ்படிவாக்குகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "According to the Ellingham diagram, which metal can thermodynamically reduce alumina (Al₂O₃) at temperatures below 1600 K?",
+    "question_text_ta": "எலிங்கம் வரைபடத்தின்படி 1600 K-க்கு குறைவான வெப்பநிலையில் அலுமினாவை (Al₂O₃) ஒடுக்கப் பயன்படும் உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Iron (Fe)" },
+      { "key": "B", "text": "Copper (Cu)" },
+      { "key": "C", "text": "Magnesium (Mg / மெக்னீசியம்)" },
+      { "key": "D", "text": "Zinc (Zn)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Below 1600 K, the formation line for MgO lies below that of Al₂O₃, meaning ΔG° for the reduction of Al₂O₃ by Mg is negative and thermodynamically feasible.",
+    "explanation_ta": "1600 K வெப்பநிலைக்குக் கீழே மெக்னீசியத்தின் ஆக்சைடு கோடு அலுமினாவுக்குக் கீழே அமைவதால் மெக்னீசியத்தால் அலுமினாவை ஒடுக்க முடியும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Zirconium (Zr) and Titanium (Ti) are refined to an ultra-pure state using which vapor-phase refining process?",
+    "question_text_ta": "சிர்கோனியம் (Zr) மற்றும் டைட்டானியம் (Ti) ஆகியவற்றை மீத்தூய்மைப்படுத்தப் பயன்படும் ஆவிநிலை முறை எது?",
+    "options": [
+      { "key": "A", "text": "Liquation" },
+      { "key": "B", "text": "Van Arkel process (வான் ஆர்கல் முறை)" },
+      { "key": "C", "text": "Zone refining" },
+      { "key": "D", "text": "Mond's process" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In the Van Arkel process, impure Zr or Ti is heated with iodine to form volatile tetraiodide (ZrI₄), which is thermally decomposed on a tungsten filament at 1800 K to deposit pure metal.",
+    "explanation_ta": "வான் ஆர்கல் முறையில் உலோகம் அயோடினுடன் சேர்ந்து ஆவியாகும் ZrI₄ ஆக மாறி பின்னர் 1800 K டங்ஸ்டன் இழையில் தூய உலோகமாகப் படிகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Nickel is commercially purified to high purity by forming volatile nickel tetracarbonyl Ni(CO)₄ in which process?",
+    "question_text_ta": "நிக்கலை எளிதில் ஆவியாகும் நிக்கல் டெட்ராகார்பனைலாக [Ni(CO)₄] மாற்றித் தூய்மைப்படுத்தும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Mond's process (மாண்ட் முறை)" },
+      { "key": "B", "text": "Van Arkel process" },
+      { "key": "C", "text": "Bessemerization" },
+      { "key": "D", "text": "Zone refining" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Mond's process, impure nickel reacts with CO at 350 K to yield volatile Ni(CO)₄, which decomposes at 460 K to yield pure nickel.",
+    "explanation_ta": "மாண்ட் முறையில் அசுத்த நிக்கல் 350 K-இல் CO உடன் வினைபுரிந்து ஆவியாகும் Ni(CO)₄ ஆக மாறி பின்னர் 460 K-இல் தூய நிக்கலாகப் பிரிகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "In the electrolytic refining of crude blister copper, what materials are used as anode and cathode respectively?",
+    "question_text_ta": "கொப்புளக் காப்பரை மின்னாற்பகுப்பு முறையில் தூய்மையாக்கும் போது நேர்மின்வாய் மற்றும் எதிர்மின்வாயாகப் பயன்படுபவை எவை?",
+    "options": [
+      { "key": "A", "text": "Anode: Impure copper; Cathode: Pure copper strip (நேர்மின்வாய்: அசுத்த காப்பர், எதிர்மின்வாய்: தூய காப்பர்)" },
+      { "key": "B", "text": "Anode: Pure copper; Cathode: Impure copper" },
+      { "key": "C", "text": "Anode: Carbon rod; Cathode: Platinum" },
+      { "key": "D", "text": "Anode: Platinum; Cathode: Impure copper" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In electrolytic refining, the impure metal slab serves as the anode (dissolves) and a thin strip of pure copper acts as the cathode (deposits).",
+    "explanation_ta": "மின்னாற்பகுப்பு தூய்மையாக்கலில் அசுத்த உலோகம் நேர்மின்வாயாகவும், மெல்லிய தூய உலோகத் தகடு எதிர்மின்வாயாகவும் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "An Ellingham diagram is a graphical plot of which thermodynamic parameters?",
+    "question_text_ta": "எலிங்கம் வரைபடம் என்பது எந்த வெப்ப இயக்கவியல் கூறுகளுக்கு இடையே வரையப்படும் வரைபடமாகும்?",
+    "options": [
+      { "key": "A", "text": "ΔS° vs T" },
+      { "key": "B", "text": "ΔG° vs T (கட்டற்ற ஆற்றல் மாற்றம் மற்றும் வெப்பநிலை)" },
+      { "key": "C", "text": "ΔG° vs 1/T" },
+      { "key": "D", "text": "ΔH° vs T" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "An Ellingham diagram plots standard Gibbs free energy change of formation of oxides (ΔG° per mole of O₂) against absolute temperature T.",
+    "explanation_ta": "ஆக்சைடு உருவாவதற்கான திட்ட கிப்ஸ் கட்டற்ற ஆற்றல் மாற்றம் (ΔG°) மற்றும் தனி வெப்பநிலை (T) இடையே வரையப்படும் வரைபடமே எலிங்கம் வரைபடம்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "In the Ellingham diagram, what causes an abrupt change or sharp increase in the slope (dΔG°/dT) of a metal oxide line?",
+    "question_text_ta": "எலிங்கம் வரைபடத்தில் உலோக ஆக்சைடு கோட்டின் சாய்வில் திடீர் மாற்றம் அல்லது கூர்மையான வளைவு ஏற்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Phase change (Melting or Boiling of the metal / நிலை மாற்றம் - உருகுதல் அல்லது ஆவியாதல்)" },
+      { "key": "B", "text": "Change in atmospheric pressure" },
+      { "key": "C", "text": "Change in reducing agent" },
+      { "key": "D", "text": "Saturation of oxygen" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An abrupt slope increase indicates a phase transformation (solid to liquid or liquid to gas) where entropy increases sharply.",
+    "explanation_ta": "உலோகம் உருகுதல் அல்லது ஆவியாதல் போன்ற நிலை மாற்றங்களுக்கு (Phase transition) உள்ளாகும்போது என்ட்ரோபி மாறுபாட்டினால் சாய்வு திடீரென அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Why does the formation line for Carbon Monoxide (2C + O₂ → 2CO) have a negative slope in the Ellingham diagram?",
+    "question_text_ta": "எலிங்கம் வரைபடத்தில் கார்பன் மோனாக்சைடு உருவாவதற்கான (2C + O₂ → 2CO) கோடு எதிர்க்குறி சாய்வைக் கொண்டிருக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Entropy increases (ΔS > 0) due to production of 2 moles of gas from 1 mole of gas (என்ட்ரோபி அதிகரிப்பதால்)" },
+      { "key": "B", "text": "Enthalpy becomes positive" },
+      { "key": "C", "text": "Entropy decreases" },
+      { "key": "D", "text": "CO is unstable at high temperatures" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Reaction 2C(s) + O₂(g) → 2CO(g) produces two gas moles from one, increasing randomness (ΔS > 0). Since slope is -ΔS, the line slopes downward, meaning CO becomes more stable at higher temperatures.",
+    "explanation_ta": "1 மோல் வாயுவிலிருந்து 2 மோல் வாயு உருவாவதால் என்ட்ரோபி அதிகரிக்கிறது (ΔS > 0); சாய்வு -ΔS என்பதால் கோடு கீழ்நோக்கிச் சாய்ந்து உயர் வெப்பநிலையில் CO அதிக நிலைப்புத்தன்மை பெறுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Zone refining is an advanced purification technique based on which physical principle?",
+    "question_text_ta": "புலத் தூய்மையாக்கல் (Zone refining) முறை எந்த இயற்பியல் தத்துவத்தை அடிப்படையாகக் கொண்டது?",
+    "options": [
+      { "key": "A", "text": "Fractional crystallization: Impurities are more soluble in molten state than in solid state (உருகிய நிலையில் மாசுகள் அதிக கரையும் தன்மை கொண்டவை)" },
+      { "key": "B", "text": "Difference in magnetic properties" },
+      { "key": "C", "text": "Differential wetting by oil and water" },
+      { "key": "D", "text": "Thermal decomposition of volatile compounds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Zone refining exploits fractional crystallization: when an impure molten metal bar solidifies at one end, impurities preferentially partition into the liquid melt zone.",
+    "explanation_ta": "உலோகம் படிகமாகும் போது மாசுகள் திண்ம நிலையை விட உருகிய திரவ நிலையிலேயே அதிகம் கரையும் என்ற பின்ன படிகமாக்கல் தத்துவத்தில் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which of the following semiconductor elements is routinely purified to ultra-high semiconductor grade using zone refining?",
+    "question_text_ta": "புலத் தூய்மையாக்கல் மூலம் மீத்தூய்மைப்படுத்தப்படும் குறைக்கடத்தி தனிமம் எது?",
+    "options": [
+      { "key": "A", "text": "Germanium and Silicon (Ge மற்றும் Si / ஜெர்மானியம், சிலிக்கான்)" },
+      { "key": "B", "text": "Iron and Copper" },
+      { "key": "C", "text": "Zinc and Lead" },
+      { "key": "D", "text": "Aluminium and Gold" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Semiconductors like Germanium (Ge), Silicon (Si), and Gallium (Ga) require purity >99.999% and are purified by zone refining.",
+    "explanation_ta": "குறைக்கடத்திகளான ஜெர்மானியம் (Ge) மற்றும் சிலிக்கான் (Si) ஆகியவை மீத்தூய நிலையில் இருக்க புலத் தூய்மையாக்கல் முறை பயன்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Which depressing agent is added in the froth flotation of lead sulphide (Galena, PbS) to prevent zinc sulphide (ZnS) from entering the froth?",
+    "question_text_ta": "கலீனா (PbS) தாதுவை நுரை மிதப்பு முறையில் பிரிக்கும் போது ZnS நுரைக்கு வருவதைத் தடுக்கப் பயன்படும் குறைக்கும் காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Sodium Cyanide (NaCN / சோடியம் சயனைடு)" },
+      { "key": "B", "text": "Pine oil" },
+      { "key": "C", "text": "Sodium ethyl xanthate" },
+      { "key": "D", "text": "Copper sulphate" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "NaCN acts as a depressant by forming a water-soluble coordination complex Na₂[Zn(CN)₄] on ZnS surfaces, preventing ZnS from rising with the froth.",
+    "explanation_ta": "சோடியம் சயனைடு (NaCN) ZnS உடன் இணைந்து கரையக்கூடிய அணைவை உருவாக்கி அது நுரைக்கு வராமல் தடுக்கிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "During the extraction of copper from copper pyrites (CuFeS₂), silica (SiO₂) is added in the reverberatory furnace to act as:",
+    "question_text_ta": "காப்பர் பிரித்தெடுத்தலில் எதிரொளிப்பு உலையில் சிலிக்கா (SiO₂) சேர்க்கப்படுவதன் நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "An acidic flux to remove FeO as iron silicate slag (அமில இலக்கி)" },
+      { "key": "B", "text": "A reducing agent" },
+      { "key": "C", "text": "A basic flux" },
+      { "key": "D", "text": "An oxidizing agent" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Silica acts as an acidic flux combining with basic FeO gangue to form fusible iron silicate slag: FeO + SiO₂ → FeSiO₃ (slag).",
+    "explanation_ta": "சிலிக்கா அமில இலக்கியாகச் செயல்பட்டு FeO காரக் கழிவுடன் இணைந்து உருகும் இரும்பு சிலிகேட் கசடாக (FeSiO₃) மாறுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "Low-melting metals like Tin (Sn, m.p. 232 °C) and Lead (Pb, m.p. 327 °C) are separated from higher-melting impurities by which refining process?",
+    "question_text_ta": "குறைந்த உருகுநிலை கொண்ட வெள்ளீயம் (Sn) மற்றும் காரீயம் (Pb) ஆகியவற்றை அதிக உருகுநிலை மாசுகளிலிருந்து பிரித்தெடுக்கும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Liquation (உருக்குதல் முறை)" },
+      { "key": "B", "text": "Distillation" },
+      { "key": "C", "text": "Zone refining" },
+      { "key": "D", "text": "Electrolytic refining" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In liquation, the impure metal is placed on a sloping hearth furnace heated just above the metal's melting point; the molten metal drains down, leaving solid infusible impurities behind.",
+    "explanation_ta": "உருக்குதல் முறையில் சாய்வுதள உலையில் உலோகம் உருகி வழிகிறது; அதிக உருகுநிலை கொண்ட மாசுகள் உலையிலேயே தங்கிவிடுகின்றன."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "question_text_en": "The reduction of metal oxides using aluminium powder as a reducing agent (e.g., Cr₂O₃ + 2Al → Al₂O₃ + 2Cr) is known as:",
+    "question_text_ta": "அலுமினியப் பொடியைக் குறைப்பானாகப் பயன்படுத்தி உலோக ஆக்சைடுகளை ஒடுக்கும் முறை (எ.கா. Cr₂O₃ + 2Al → Al₂O₃ + 2Cr) எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Alumino-thermic process / Goldschmidt process (அலுமினோ வெப்ப ஒடுக்க முறை)" },
+      { "key": "B", "text": "Smelting" },
+      { "key": "C", "text": "Bessemerization" },
+      { "key": "D", "text": "Electrochemical reduction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The reduction of refractory oxides like Cr₂O₃ and Mn₃O₄ using aluminium powder is highly exothermic and termed the alumino-thermic (Goldschmidt) process.",
+    "explanation_ta": "அலுமினியப் பொடியைக் கொண்டு உலோக ஆக்சைடுகளை ஒடுக்கும் வெப்ப உமிழ் வினை அலுமினோ வெப்ப ஒடுக்க முறை (Alumino-thermic process) எனப்படுகிறது."
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Which of the following is considered the fundamental primary duty of every consumer while purchasing goods?",
+    "question_text_ta": "பொருட்களை வாங்கும் போது ஒவ்வொரு நுகர்வோரின் முதன்மையான அடிப்படைக் கடமையாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Insisting on a cash memo, receipt, and warranty card (ரசீது, பணப் பற்றுச்சீட்டு மற்றும் உத்தரவாத அட்டையைக் கேட்டுப் பெறுதல்)" },
+      { "key": "B", "text": "Purchasing goods without asking for a bill to get a discount" },
+      { "key": "C", "text": "Blindly believing all claims made in advertisements" },
+      { "key": "D", "text": "Bargaining without verifying product quality" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Obtaining a cash memo, invoice, or receipt with a warranty card is the primary duty of a consumer, as it serves as vital legal proof of purchase when seeking redressal in consumer forums[cite: 1.2].",
+    "explanation_ta": "நுகர்வோர் மன்றங்களில் இழப்பீடு அல்லது நிவாரணம் பெற முறையான கொள்முதல் சான்றாக விளங்கும் பண ரசீது மற்றும் உத்தரவாத அட்டையைக் கேட்டுப் பெறுவதே நுகர்வோரின் தலையாய கடமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to be protected against the marketing of goods and services that are hazardous to life and property is known as:",
+    "question_text_ta": "உயிருக்கும் உடைமைக்கும் தீங்கு விளைவிக்கும் அபாயகரமான பொருட்கள் மற்றும் சேவைகளுக்கு எதிராகப் பாதுகாப்புப் பெறும் உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to Safety (பாதுகாப்பிற்கான உரிமை)" },
+      { "key": "B", "text": "Right to Information" },
+      { "key": "C", "text": "Right to Consumer Education" },
+      { "key": "D", "text": "Right to Choose" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Safety guarantees protection against unsafe products, sub-standard electrical equipment, adulterated food, and health hazards[cite: 1.2].",
+    "explanation_ta": "தரமற்ற மின்சாதனங்கள், நச்சுப் பொருட்கள் மற்றும் கலப்பட உணவு போன்ற ஆபத்துகளில் இருந்து நுகர்வோரைப் பாதுகாக்கும் அடிப்படை உரிமை பாதுகாப்புக்கான உரிமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Mandating details like ingredients, date of manufacture, expiry date, batch number, and Maximum Retail Price (MRP) on package labels satisfies which consumer right?",
+    "question_text_ta": "உற்பத்தி தேதி, காலாவதி தேதி, எடை, கலவை மற்றும் அதிகபட்ச சில்லறை விலை (MRP) போன்ற விவரங்களைக் குறிப்பிடுவது எந்த நுகர்வோர் உரிமையை நிறைவு செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "Right to be Informed (தகவல் அறியும் உரிமை)" },
+      { "key": "B", "text": "Right to Safety" },
+      { "key": "C", "text": "Right to Healthy Environment" },
+      { "key": "D", "text": "Right to Representation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to be Informed obliges manufacturers to disclose all essential product information, enabling consumers to make rational and informed buying decisions[cite: 1.2].",
+    "explanation_ta": "பொருளின் தரம், அளவு, விலை மற்றும் தயாரிப்புத் தகவல்களை நுகர்வோர் தெளிவாக அறிந்து கொண்டு முடிவெடுக்க 'தகவல் அறியும் உரிமை' வழிவகுக்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to be assured access to a variety of goods and services at competitive prices without monopolistic pressure is the:",
+    "question_text_ta": "போட்டி விலையில் பலதரப்பட்ட பொருட்கள் மற்றும் சேவைகளை விருப்பப்படி தேர்ந்தெடுத்துப் பெற்றுக்கொள்ளும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Choose (தேர்ந்தெடுக்கும் உரிமை)" },
+      { "key": "B", "text": "Right to Seek Redressal" },
+      { "key": "C", "text": "Right to be Heard" },
+      { "key": "D", "text": "Right to Safety" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Choose ensures that buyers can select from a wide variety of competitive goods and services without seller coercion or monopolistic trade practices[cite: 1.2].",
+    "explanation_ta": "விற்பனையாளரின் வற்புறுத்தலோ அல்லது முற்றுரிமையோ இன்றி, நியாயமான விலையில் தனக்குத் திருப்தியான பொருளைத் தேர்ந்தெடுப்பது 'தேர்ந்தெடுக்கும் உரிமை' ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to voice grievances and receive due consideration in appropriate consumer forums and government policy bodies is the:",
+    "question_text_ta": "நுகர்வோர் தங்களின் குறைகளை முன்வைக்கவும் அரசு மற்றும் நுகர்வோர் அமைப்புகளில் உரிய பரிசீலனை பெறவும் வழிசெய்யும் உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to be Heard / Representation (கருத்துத் தெரிவிக்கும் / முறையிடும் உரிமை)" },
+      { "key": "B", "text": "Right to Basic Needs" },
+      { "key": "C", "text": "Right to Consumer Education" },
+      { "key": "D", "text": "Right to Safety" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to be Heard ensures that consumer interests and grievances receive due attention during policy formulation and in judicial/quasi-judicial forums[cite: 1.2].",
+    "explanation_ta": "நுகர்வோர் தங்கள் பாதிப்புகள் மற்றும் கருத்துக்களை முறையிட்டு, அரசு மற்றும் நுகர்வோர் குறைதீர்ப்பு மன்றங்களில் பரிகாரம் பெறக் கோரும் உரிமை இதுவாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to receive fair settlement, compensation, or replacement against defective goods or deficient services is the:",
+    "question_text_ta": "குறைபாடுள்ள பொருட்கள் அல்லது சேவைகளால் ஏற்படும் இழப்புகளுக்கு நிவாரணம், நட்டஈடு அல்லது மாற்றுப்பண்டம் கோரும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Seek Redressal (பரிகாரம் / நிவாரணம் தேடும் உரிமை)" },
+      { "key": "B", "text": "Right to be Informed" },
+      { "key": "C", "text": "Right to Choose" },
+      { "key": "D", "text": "Right to Healthy Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Seek Redressal entitles exploited consumers to demand compensation, product replacement, repair, or full refunds through Consumer Dispute Redressal Commissions[cite: 1.2].",
+    "explanation_ta": "ஏமாற்றப்பட்ட நுகர்வோர் இழப்பீடு பெறவும், குறைபாடுள்ள பொருளை மாற்றித் தர அல்லது பணத்தைத் திரும்பப் பெறக் கோரும் சட்டபூர்வ உரிமை நிவாரணம் தேடும் உரிமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to acquire the knowledge, awareness, and skills to act as an informed consumer throughout life is called:",
+    "question_text_ta": "வாழ்நாள் முழுவதும் விழிப்புணர்வுள்ள நுகர்வோராகத் திகழத் தேவையான அறிவு மற்றும் திறன்களைப் பெறுவதற்கான உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to Consumer Education (நுகர்வோர் கல்விக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Basic Needs" },
+      { "key": "C", "text": "Right to Bargaining" },
+      { "key": "D", "text": "Right to Representation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Consumer Education ensures that consumers are equipped with adequate knowledge regarding market practices, statutory rights, and legal protections[cite: 1.2].",
+    "explanation_ta": "சந்தை நடைமுறைகள், ஏமாற்று உத்திகள் மற்றும் சட்ட உரிமைகள் குறித்து அறிந்து கொள்வதற்கான அறிவையும் விழிப்புணர்வையும் பெறுவது நுகர்வோர் கல்விக்கான உரிமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right of every citizen to have assured access to essential food, clothing, shelter, healthcare, and drinking water is the:",
+    "question_text_ta": "உணவு, உடை, உறைவிடம், சுகாதாரம், மற்றும் குடிநீர் போன்ற உயிர்வாழத் தேவையான அடிப்படைத் தேவைகளைப் பெறும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Basic Needs (அடிப்படைத் தேவைகளுக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Healthy Environment" },
+      { "key": "C", "text": "Right to Safety" },
+      { "key": "D", "text": "Right to Information" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Internationally adopted by Consumers International, the Right to Basic Needs guarantees that no individual is denied basic essentials for human survival and dignity[cite: 1.2].",
+    "explanation_ta": "அனைத்து மனிதர்களுக்கும் கண்ணியமாக வாழ்வதற்குத் தேவையான உணவு, உடை, இருப்பிடம் போன்ற அடிப்படைத் தேவைகள் கிடைக்கப் பெறுவது அடிப்படைத் தேவைகளுக்கான உரிமை எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The right to live and work in an unpolluted, safe, and ecologically sustainable habitat that protects present and future generations is the:",
+    "question_text_ta": "மாசற்ற ஆரோக்கியமான சூழலில் வாழ்வதற்கும், எதிர்கால சந்ததியினரின் நலனைப் பாதுகாப்பதற்குமான உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to a Healthy Environment (ஆரோக்கியமான சூழலுக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Redressal" },
+      { "key": "C", "text": "Right to Choose" },
+      { "key": "D", "text": "Right to Safety" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to a Healthy Environment safeguards citizens against industrial pollution, toxic contamination, and unsustainable environmental destruction[cite: 1.2].",
+    "explanation_ta": "சுற்றுச்சூழல் சீர்கேடு, காற்று மற்றும் நீர் மாசுபாட்டிலிருந்து தற்காத்துக் கொண்டு சுகாதாரமான சூழலில் வாழும் உரிமை ஆரோக்கியமான சூழலுக்கான உரிமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Which of the following is an essential responsibility of a consumer before making a purchase?",
+    "question_text_ta": "பொருட்களை வாங்குவதற்கு முன் நுகர்வோர் கடைப்பிடிக்க வேண்டிய முக்கியப் பொறுப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Carefully reading instruction manuals, expiry dates, and product warnings (பயன்பாட்டு விதிமுறைகள், காலாவதி தேதி மற்றும் எச்சரிக்கைகளைக் கவனமாகப் படித்தல்)" },
+      { "key": "B", "text": "Relying entirely on oral assurances of sales agents" },
+      { "key": "C", "text": "Refusing to examine weight labels" },
+      { "key": "D", "text": "Buying uncertified duplicate goods" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumers have the responsibility to read labels, check manufacturing/expiry dates, inspect seals, and understand operating instructions before purchase[cite: 1.2].",
+    "explanation_ta": "பொருட்களை வாங்கும் முன் அதன் பயன்பாட்டு வழிமுறைகள், காலாவதி தேதிகள் மற்றும் எச்சரிக்கை வாசகங்களைக் கவனமாகப் படித்துப் புரிந்துகொள்வது நுகர்வோரின் பொறுப்பாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "When purchasing packaged commodities, consumers must look for standard quality certification marks like:",
+    "question_text_ta": "பொட்டலமிடப்பட்ட பொருட்களை வாங்கும் போது நுகர்வோர் கவனிக்க வேண்டிய நிலையான தரச் சான்றிதழ் முத்திரைகள் எவை?",
+    "options": [
+      { "key": "A", "text": "ISI, AGMARK, FPO, and Hallmark (ஐஎஸ்ஐ, அக்மார்க், எஃப்பிஓ, மற்றும் ஹால்மார்க்)" },
+      { "key": "B", "text": "Local retailer stamp only" },
+      { "key": "C", "text": "Shopkeeper signature" },
+      { "key": "D", "text": "Unverified decorative trade stickers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Verifying standard certification logos like ISI (industrial goods), AGMARK (agricultural products), and Hallmark (gold purity) ensures quality and legal compliance[cite: 1.2].",
+    "explanation_ta": "தொழில்நுட்பப் பொருட்களுக்கு ISI, விவசாயப் பொருட்களுக்கு AGMARK, மற்றும் தங்கத்திற்கு Hallmark போன்ற அதிகாரப்பூர்வ முத்திரைகளைச் சரிபார்த்து வாங்குவது நுகர்வோரின் கடமையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Which certification mark guarantees the purity and fineness of gold jewelry in India?",
+    "question_text_ta": "இந்தியாவில் தங்க நகைகளின் தூய்மை மற்றும் தரத்தை உறுதிப்படுத்தும் அதிகாரப்பூர்வ தர முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "BIS Hallmark (பிஐஎஸ் ஹால்மார்க் முத்திரை)" },
+      { "key": "B", "text": "AGMARK" },
+      { "key": "C", "text": "FPO Mark" },
+      { "key": "D", "text": "Silk Mark" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Bureau of Indian Standards (BIS) Hallmark certifies the purity and fineness of gold jewelry and precious metals in India[cite: 1.2].",
+    "explanation_ta": "இந்திய தர நிர்ணய அமைவனத்தால் (BIS) வழங்கப்படும் ஹால்மார்க் முத்திரையே தங்க நகைகளின் தூய்மையை உறுதி செய்யும் அதிகாரப்பூர்வ அடையாளமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Which quality mark is used in India specifically for fruit beverages, jams, and processed fruit products?",
+    "question_text_ta": "பழச்சாறுகள், ஜாம் மற்றும் பதப்படுத்தப்பட்ட பழப் பொருட்களின் தரத்தை உறுதிப்படுத்த இந்தியாவில் பயன்படும் முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "FPO Mark (Fruit Products Order / எஃப்பிஓ முத்திரை)" },
+      { "key": "B", "text": "AGMARK" },
+      { "key": "C", "text": "ISI Mark" },
+      { "key": "D", "text": "Eco Mark" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The FPO (Fruit Products Order) mark is mandatory on all processed fruit packages, certifying hygienic and safe manufacturing conditions[cite: 1.2].",
+    "explanation_ta": "பதப்படுத்தப்பட்ட பழவகைகள் மற்றும் பழச்சாறுகள் சுத்தமான முறையில் தயாரிக்கப்பட்டவை என்பதை FPO முத்திரை உறுதிப்படுத்துகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The 'Eco-Mark' issued by the Bureau of Indian Standards (represented by an earthen pot) certifies that a product is:",
+    "question_text_ta": "இந்திய தர நிர்ணய அமைவனம் மண் பானை உருவத்துடன் வழங்கும் 'ஈகோ-மார்க்' (Eco-Mark) எதனை உறுதி செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "Environmentally safe and eco-friendly (சுற்றுச்சூழலுக்குப் பாதுகாப்பானது மற்றும் சூழல்நேயமிக்கது)" },
+      { "key": "B", "text": "Pure gold" },
+      { "key": "C", "text": "Produced exclusively by hand" },
+      { "key": "D", "text": "Imported from foreign countries" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Eco-Mark (symbolized by an earthen pot) certifies that the manufacturing, consumption, and disposal of the product conform to stringent environmental preservation norms[cite: 1.2].",
+    "explanation_ta": "மண்பானை சின்னத்தைக் கொண்ட ஈகோ-மார்க், குறிப்பிட்ட தயாரிப்பு இயற்கையையும் சுற்றுச்சூழலையும் பாதிக்காத சூழல்நேய தயாரிப்பு என்பதைச் சான்றளிக்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "What is the primary responsibility of a consumer when subjected to defective goods or fraud by a trader?",
+    "question_text_ta": "ஒரு வணிகரால் குறைபாடுள்ள பொருட்கள் வழங்கப்பட்டு ஏமாற்றப்படும் போது நுகர்வோரின் முதன்மைப் பொறுப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Promptly lodge a formal complaint before the competent consumer forum (தகுந்த நுகர்வோர் குறைதீர்ப்பு மன்றத்தில் உடனடியாகப் புகார் அளித்தல்)" },
+      { "key": "B", "text": "Remain silent and accept the financial loss" },
+      { "key": "C", "text": "Destroy the seller's physical shop illegally" },
+      { "key": "D", "text": "Discard the defective item without seeking replacement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A vigilant consumer has the civic responsibility not to tolerate malpractices, but to lodge a formal complaint before consumer grievance redressal commissions[cite: 1.2].",
+    "explanation_ta": "பாதிக்கப்பட்ட நுகர்வோர் நஷ்டத்தை சகித்துக் கொள்ளாமல், நுகர்வோர் நீதிமன்றங்களை அணுகி முறைப்படி புகார் அளித்து நீதியைப் பெறுவது அவரது முக்கியப் பொறுப்பாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Why should consumers avoid buying from black markets or purchasing unbilled goods?",
+    "question_text_ta": "நுகர்வோர் கள்ளச்சந்தையில் பொருட்கள் வாங்குவதையோ அல்லது ரசீது இல்லாத பொருட்களை வாங்குவதையோ ஏன் தவிர்க்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Unbilled purchases lack legal validity, encourage tax evasion, and deprive buyers of consumer court remedies (ரசீது இல்லாத பொருட்கள் சட்டபூர்வ நுகர்வோர் பாதுகாப்பை இழக்கச் செய்கின்றன)" },
+      { "key": "B", "text": "Unbilled goods are always more expensive than retail goods" },
+      { "key": "C", "text": "Such purchases cancel the buyer's citizenship" },
+      { "key": "D", "text": "Black market goods carry lifetime warranties" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Buying without a receipt deprives the consumer of legal standing in consumer courts, encourages black marketing, and results in revenue loss to the nation[cite: 1.2].",
+    "explanation_ta": "ரசீது இல்லாமல் வாங்கப்படும் பொருட்களுக்கு நுகர்வோர் மன்றங்களில் எந்த நிவாரணமும் பெற முடியாது; மேலும் அது வரி ஏய்ப்பிற்கும் வழிவகுக்கும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Consumers have the responsibility to practice ethical consumption by:",
+    "question_text_ta": "நுகர்வோர் பின்வரும் எந்த வழியில் நெறிமுறை சார்ந்த நுகர்வை (Ethical Consumption) வெளிப்படுத்த வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Boycotting products made using child labour or animal cruelty and choosing sustainable packaging (குழந்தைத் தொழிலாளர்கள் மற்றும் விலங்கு வன்கொடுமையால் உருவான தயாரிப்புகளைப் புறக்கணித்தல்)" },
+      { "key": "B", "text": "Promoting plastic disposables everywhere" },
+      { "key": "C", "text": "Encouraging hoarding of essential goods during crises" },
+      { "key": "D", "text": "Purchasing banned wildlife products" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ethical consumerism involves making conscientious choices, such as rejecting goods produced through exploitation, pollution, or child labour[cite: 1.2].",
+    "explanation_ta": "குழந்தைத் தொழிலாளர் முறை, சுற்றுச்சூழல் சீரழிவு மற்றும் விலங்கு வன்கொடுமை மூலம் தயாரிக்கப்படும் பொருட்களைப் புறக்கணிப்பது பொறுப்புள்ள நுகர்வோரின் பண்பாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "The Maximum Retail Price (MRP) printed on packaged goods denotes:",
+    "question_text_ta": "பொட்டலமிடப்பட்ட பொருட்களின் மீது அச்சிடப்பட்டுள்ள அதிகபட்ச சில்லறை விலை (MRP) எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "The highest price inclusive of all taxes that a retailer can legally charge (அனைத்து வரிகளும் உள்ளடக்கிய விற்பனையாளர் வசூலிக்கக்கூடிய அதிகபட்ச விலை)" },
+      { "key": "B", "text": "The minimum base price excluding transport" },
+      { "key": "C", "text": "A tentative price that can be increased freely during holidays" },
+      { "key": "D", "text": "A wholesale price applicable only to traders" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Legal Metrology norms, no trader can legally charge a price exceeding the MRP printed on the package, which is inclusive of all taxes[cite: 1.2].",
+    "explanation_ta": "MRP என்பது அனைத்து வரிகளையும் உள்ளடக்கிய அதிகபட்ச விலையாகும்; எந்தவொரு வியாபாரியும் அச்சிடப்பட்ட MRP விலையை விடக் கூடுதலாக விற்கச் சட்டப்படி அனுமதியில்லை[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "What is the consumer's duty regarding weighing and measuring instruments used by retail merchants?",
+    "question_text_ta": "சில்லறை வணிகர்கள் பயன்படுத்தும் எடை மற்றும் அளவைக் கருவிகள் குறித்து நுகர்வோரின் கடமை என்ன?",
+    "options": [
+      { "key": "A", "text": "Ensuring the weighing balance carries the government inspection verification stamp and rests on a flat zero base (அரசு முத்திரை உள்ளதா என்பதையும், முள் பூஜ்ஜியத்தில் உள்ளதா என்பதையும் உறுதி செய்தல்)" },
+      { "key": "B", "text": "Accepting unverified stones as standard weights" },
+      { "key": "C", "text": "Allowing traders to weigh goods using magnetized trays" },
+      { "key": "D", "text": "Never observing the weighing pointer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumers must observe the weighing scale closely to verify the government verification stamp, ensure correct zero-point alignment, and avoid fraudulent weighing stones[cite: 1.2].",
+    "explanation_ta": "எடைக்கல்லில் அரசு முத்திரை இடப்பட்டுள்ளதா என்பதையும், மின்னணு தராசு பூஜ்ஜியத்தைக் காட்டுகிறதா என்பதையும் நுகர்வோர் விழிப்புடன் கவனிக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Why should consumers organize themselves into consumer protection groups and associations?",
+    "question_text_ta": "நுகர்வோர் தங்களை நுகர்வோர் பாதுகாப்பு அமைப்புகளாக ஒருங்கிணைத்துக் கொள்ள வேண்டியதன் அவசியம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To gain collective bargaining power and advocate for consumer protection before authorities (கூட்டு பேரம் பேசும் சக்தியைப் பெறவும், நுகர்வோர் நலன்களை வலுவாகப் பிரதிபலிக்கவும்)" },
+      { "key": "B", "text": "To bypass criminal court trials" },
+      { "key": "C", "text": "To print alternative currency notes" },
+      { "key": "D", "text": "To run competitive manufacturing factories" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Forming active consumer associations gives buyers solidarity and collective strength to counter unfair market practices, deceptive ads, and monopolistic exploitation[cite: 1.2].",
+    "explanation_ta": "நுகர்வோர் சங்கங்களாக ஒன்று திரளும் போது தான் வணிகச் சுரண்டல்களுக்கு எதிராக வலிமையாகக் குரல் கொடுத்து உரிமைகளை வென்றெடுக்க முடிகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Which Tamil classic couplet (Kural 509) introduces Chapter 17 on the risks of placing blind trust without prior investigation?",
+    "question_text_ta": "'தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும் தீரா இடும்பை தரும்' (குறள் 509) உணர்த்தும் முக்கிய கருத்து என்ன?",
+    "options": [
+      { "key": "A", "text": "Trusting without investigation, and doubting after choosing, both bring unending sorrow (ஆராய்ந்து பார்க்காமல் நம்புவதும், நம்பியபின் சந்தேகிப்பதும் தீராத துன்பத்தைத் தரும்)" },
+      { "key": "B", "text": "One should trust all advertisements blindly" },
+      { "key": "C", "text": "Defective goods should never be examined" },
+      { "key": "D", "text": "Trade credit should be given without records" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 509 warns that trusting anyone or any claim without prior investigation causes perpetual distress, underscoring the consumer's duty of verification[cite: 1.2].",
+    "explanation_ta": "ஒரு பொருளை அல்லது வணிகரை நன்கு ஆராயாமல் நம்புவது தீராத துன்பத்தை உண்டாக்கும் என்று இக்குறள் நுகர்வோர் விழிப்புணர்வையும் கடமையையும் வலியுறுத்துகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Silk products in India are tested and certified for pure natural silk authenticity using which certification mark?",
+    "question_text_ta": "இந்தியாவில் தூய இயற்கை பட்டு ஆடைகளின் நம்பகத்தன்மையை உறுதி செய்ய வழங்கப்படும் முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "Silk Mark (பட்டு முத்திரை)" },
+      { "key": "B", "text": "AGMARK" },
+      { "key": "C", "text": "FPO Mark" },
+      { "key": "D", "text": "BIS Hallmark" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Silk Mark, issued by the Silk Mark Organisation of India (SMOI), certifies that a fabric is made of 100% natural silk[cite: 1.2].",
+    "explanation_ta": "பட்டு ஆடைகள் தூய இயற்கை பட்டினால் நெய்யப்பட்டவை என்பதைச் சான்றளிக்கும் அதிகாரப்பூர்வ தர முத்திரை 'சில்க் மார்க்' (Silk Mark) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "Woollen textiles and winter garments in India are certified for pure virgin wool quality using which international trademark?",
+    "question_text_ta": "கம்பளி ஆடைகள் மற்றும் குளிர்கால உடைகளின் தூய கம்பளித் தரத்தை உறுதிப்படுத்தப் பயன்படும் முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "Woolmark (உல்மார்க் முத்திரை)" },
+      { "key": "B", "text": "AGMARK" },
+      { "key": "C", "text": "FPO Mark" },
+      { "key": "D", "text": "ISI Mark" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Woolmark certification symbol guarantees that the garment is made of 100% pure virgin wool[cite: 1.2].",
+    "explanation_ta": "உல்மார்க் (Woolmark) என்பது கம்பளி ஆடைகள் 100% தூய இயற்கை கம்பளியால் செய்யப்பட்டவை என்பதை உறுதி செய்யும் சர்வதேச தர முத்திரையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "A consumer who is alert, questions prices, verifies quality labels, and asserts legitimate rights is termed a:",
+    "question_text_ta": "விலை மற்றும் தரத்தை ஆராய்ந்து வினாக்களை எழுப்பி, தன் உரிமைகளைக் கோரும் விழிப்புணர்வுள்ள நுகர்வோர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Vigilant Consumer (விழிப்புணர்வுள்ள நுகர்வோர்)" },
+      { "key": "B", "text": "Passive Consumer" },
+      { "key": "C", "text": "Exploited Consumer" },
+      { "key": "D", "text": "Ignorant Consumer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A vigilant consumer actively inspects product labels, insists on cash memos, assesses value, and asserts legal rights to avoid exploitation[cite: 1.2].",
+    "explanation_ta": "பொருட்களின் தரம், முத்திரைகள், மற்றும் விலையைக் கூர்ந்து கவனித்து, உரிமைகளை நிலைநாட்டும் நுகர்வோரே விழிப்புணர்வுள்ள நுகர்வோர் (Vigilant Consumer) ஆவர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "question_text_en": "What is the critical relationship between Consumer Rights and Consumer Responsibilities?",
+    "question_text_ta": "நுகர்வோர் உரிமைகளுக்கும் நுகர்வோர் பொறுப்புகளுக்கும் இடையே உள்ள நேரடித் தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Rights and responsibilities are two sides of the same coin; rights can only be enjoyed when consumers fulfill their duties (உரிமைகளும் பொறுப்புகளும் ஒரு நாணயத்தின் இரு பக்கங்கள் போன்றவை; கடமையைச் செய்யும் போதே உரிமையைப் பெற முடியும்)" },
+      { "key": "B", "text": "Consumers have only rights and zero responsibilities" },
+      { "key": "C", "text": "Responsibilities apply only to sellers, while rights belong to manufacturers" },
+      { "key": "D", "text": "Fulfilling duties cancels consumer rights" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rights and responsibilities are inseparable: unless consumers exercise vigilance, ask for receipts, and inspect labels, statutory consumer rights cannot protect them[cite: 1.2].",
+    "explanation_ta": "நுகர்வோர் தங்களின் கடமைகளையும் பொறுப்புகளையும் சரிவரச் செய்தால் மட்டுமே சட்டப்பூர்வ உரிமைகளை முழுமையாகப் பயன்படுத்த முடியும்; இரண்டும் ஒன்றோடொன்று இணைந்தவை[cite: 1.2]."
+  }
+]

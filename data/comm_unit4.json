@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Financial market facilitates business firms to:",
+    "question_text_ta": "நிதிச் சந்தை வணிக நிறுவனங்களுக்கு எதற்கு உதவுகிறது?",
+    "options": [
+      { "key": "A", "text": "Raise funds (நிதியைத் திரட்டுவதற்கு)" },
+      { "key": "B", "text": "Recruit workers" },
+      { "key": "C", "text": "Make more sales" },
+      { "key": "D", "text": "Minimize fund requirement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Financial markets facilitate business firms and governments to raise the needed financial resources by issuing and selling different financial instruments[cite: 2.2].",
+    "explanation_ta": "நிதிச் சந்தைகள் வணிக நிறுவனங்களும் அரசும் தங்களுக்குத் தேவையான நிதியை பல்வேறு நிதி ஆவணங்கள் மூலம் திரட்டுவதற்கு உதவுகின்றன[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Capital market is a market for:",
+    "question_text_ta": "மூலதனச் சந்தை என்பது எதற்கான சந்தையாகும்?",
+    "options": [
+      { "key": "A", "text": "Long Term Finance (நீண்ட கால நிதி)" },
+      { "key": "B", "text": "Short Term Finance" },
+      { "key": "C", "text": "Medium Term Finance" },
+      { "key": "D", "text": "Both Short Term and Medium Term Finance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The capital market is the market for trading in long-term financial claims and securities with a maturity exceeding one year (e.g., shares and debentures)[cite: 2.2].",
+    "explanation_ta": "மூலதனச் சந்தை என்பது ஒரு வருடத்திற்கு மேற்பட்ட நீண்ட கால நிதி கோரிக்கைகள் மற்றும் பத்திரங்களை பரிவர்த்தனை செய்யும் சந்தையாகும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Primary market is also called as:",
+    "question_text_ta": "முதன்மைச் சந்தை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "New Issue Market (புதிய வெளியீடுகளின் சந்தை)" },
+      { "key": "B", "text": "Secondary market" },
+      { "key": "C", "text": "Money market" },
+      { "key": "D", "text": "Indirect Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The primary market is also known as the New Issue Market (NIM) because securities are issued and sold for the first time by companies directly to investors[cite: 2.2].",
+    "explanation_ta": "பத்திரங்கள் முதன்முறையாக நிறுவனங்களால் முதலீட்டாளர்களுக்கு நேரடியாக வெளியிடப்படுவதால் முதன்மைச் சந்தை 'புதிய வெளியீடுகளின் சந்தை' எனப்படுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Spot Market is a market where the delivery of the financial instrument and payment of cash occurs:",
+    "question_text_ta": "ரொக்கச் சந்தை (Spot Market) என்பது நிதி ஆவணங்களின் வழங்கலும் பணப் பட்டுவாடாவும் எவ்வாறு நடைபெறும் சந்தையாகும்?",
+    "options": [
+      { "key": "A", "text": "Immediately (உடனடியாக)" },
+      { "key": "B", "text": "In the future" },
+      { "key": "C", "text": "Uncertain" },
+      { "key": "D", "text": "After one month" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a cash or spot market, the delivery of the financial instrument and settlement/payment of cash takes place immediately on the spot[cite: 2.2].",
+    "explanation_ta": "ரொக்கச் சந்தையில் நிதி ஆவணங்களை ஒப்படைத்தலும் அதற்கான பணப் பட்டுவாடாவும் உடனடியாக நடைபெற்று தீர்வு செய்யப்படுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "How many times can a security be sold in a secondary market?",
+    "question_text_ta": "இரண்டாம் நிலைச் சந்தையில் ஒரு பத்திரம் எத்தனை முறை விற்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "Multiple times (பல முறை)" },
+      { "key": "B", "text": "Only one time" },
+      { "key": "C", "text": "Two times" },
+      { "key": "D", "text": "Three times" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the primary market, a security is sold only once by the issuing firm, whereas in the secondary market, it can be bought and sold multiple times among investors[cite: 2.2].",
+    "explanation_ta": "முதன்மைச் சந்தையில் ஒரு பத்திரம் ஒரு முறை மட்டுமே விற்கப்படும்; ஆனால் இரண்டாம் நிலைச் சந்தையில் முதலீட்டாளர்களிடையே அது பல முறை வாங்கப்பட்டு விற்கப்படலாம்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "The Indian financial system is broadly classified into which two sectors?",
+    "question_text_ta": "இந்திய நிதி அமைப்பு முறை பரவலாக எந்த இரு துறைகளாக வகைப்படுத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Organized sector and Unorganized sector (ஒழுங்கமைக்கப்பட்ட மற்றும் ஒழுங்கமைக்கப்படாத துறை)" },
+      { "key": "B", "text": "Public sector and Private sector" },
+      { "key": "C", "text": "Domestic sector and Foreign sector" },
+      { "key": "D", "text": "Commercial sector and Industrial sector" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Indian financial system consists of the organized sector (regulators, financial institutions, markets, and services) and the unorganized sector (money lenders, indigenous bankers)[cite: 2.2].",
+    "explanation_ta": "இந்திய நிதி முறைமை ஒழுங்கமைக்கப்பட்ட துறை (ஒழுங்குமுறை ஆணையங்கள், நிதி நிறுவனங்கள், சந்தைகள்) மற்றும் ஒழுங்கமைக்கப்படாத துறை (கடன் வழங்குவோர், நாட்டுப்புற வங்கியர்கள்) என இரு பிரிவுகளாகப் பிரிக்கப்படுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which of the following is an entity of the unorganized financial sector in India?",
+    "question_text_ta": "இந்தியாவின் ஒழுங்கமைக்கப்படாத நிதித்துறையில் இடம்பெறும் அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Money Lenders and Indigenous Bankers (வட்டிக்கு கடன் தருவோர் மற்றும் உள்நாட்டு வங்கியாளர்கள்)" },
+      { "key": "B", "text": "Reserve Bank of India" },
+      { "key": "C", "text": "Stock Exchanges" },
+      { "key": "D", "text": "Commercial Banks" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Money lenders, pawn brokers, and indigenous bankers form the unorganized sector, which operates outside formal regulatory oversight[cite: 2.2].",
+    "explanation_ta": "வட்டிக்கு கடன் கொடுப்போர் மற்றும் உள்நாட்டு வங்கியாளர்கள் அரசின் முறையான நேரடி ஒழுங்குமுறைக்கு அப்பாற்பட்ட ஒழுங்கமைக்கப்படாத துறையில் செயல்படுகின்றனர்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Who defined financial market as 'The place where people and organizations wanting to borrow money are brought together with those having surplus funds'?",
+    "question_text_ta": "'கடன் வாங்க விரும்பும் நபர்களையும் அமைப்புகளையும், உபரி நிதி வைத்துள்ளவர்களுடன் ஒன்றிணைக்கும் இடமே நிதிச் சந்தை' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Eugene F. Brigham (யூஜின் எஃப். பிரிகாம்)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "F.W. Taylor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Eugene F. Brigham defined financial markets as the place connecting deficit units wishing to borrow with surplus units seeking investment outlets[cite: 2.2].",
+    "explanation_ta": "யூஜின் எஃப். பிரிகாம் நிதிச் சந்தையை 'நிதி தேவைப்படுபவர்களையும் உபரி நிதி வைத்துள்ளவர்களையும் ஒன்றிணைக்கும் இடம்' என வரையறுத்தார்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "On the basis of the type of financial claim, financial markets are classified into:",
+    "question_text_ta": "நிதி கோரிக்கையின் வகையின் அடிப்படையில் நிதிச் சந்தைகள் எவ்வாறு வகைப்படுத்தப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Debt Market and Equity Market (கடன் சந்தை மற்றும் சமபங்குச் சந்தை)" },
+      { "key": "B", "text": "Money Market and Capital Market" },
+      { "key": "C", "text": "Primary Market and Secondary Market" },
+      { "key": "D", "text": "Spot Market and Forward Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Based on the type of financial claim, markets are divided into Debt Markets (bonds, debentures) and Equity Markets (equity shares)[cite: 2.2].",
+    "explanation_ta": "நிதி கோரிக்கையின் அடிப்படையில் சந்தைகள் கடன் பத்திரங்கள் பரிமாறப்படும் கடன் சந்தை மற்றும் பங்குகள் பரிமாறப்படும் சமபங்குச் சந்தை என வகைப்படுத்தப்படுகின்றன[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "The financial market for short-term financial claims having a maturity of one year or less is known as:",
+    "question_text_ta": "ஒரு வருடம் அல்லது அதற்கும் குறைவான முதிர்வுக் காலம் கொண்ட குறுகிய கால நிதிக் கோரிக்கைகளுக்கான சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Money Market (பணச் சந்தை)" },
+      { "key": "B", "text": "Capital Market" },
+      { "key": "C", "text": "Commodity Market" },
+      { "key": "D", "text": "Foreign Exchange Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The money market deals with short-term monetary instruments like Treasury Bills, Commercial Papers, and Certificates of Deposit maturing within a year[cite: 2.2].",
+    "explanation_ta": "பணச் சந்தை என்பது கருவூலப் பட்டியல், வணிகத்தாள் போன்ற ஒரு வருடத்திற்குள் முதிர்வடையும் குறுகிய கால நிதி ஆவணங்களை வர்த்தகம் செய்யும் சந்தையாகும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which of the following is a Money Market instrument?",
+    "question_text_ta": "பின்வருவனவற்றுள் பணச் சந்தை ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Treasury Bills (கருவூலப் பில்கள் / ரசீதுகள்)" },
+      { "key": "B", "text": "Equity Shares" },
+      { "key": "C", "text": "Preference Shares" },
+      { "key": "D", "text": "Corporate Debentures" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Treasury Bills, Commercial Papers, and Certificates of Deposit are money market instruments, whereas shares and debentures belong to the capital market[cite: 2.2].",
+    "explanation_ta": "கருவூலப் பட்டியல்கள் குறுகிய கால பணச் சந்தை ஆவணமாகும்; பங்குகள் மற்றும் கடன் பத்திரங்கள் மூலதனச் சந்தைக்குரியவை[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "A market where the delivery of assets and settlement of cash takes place at a pre-determined future date is called:",
+    "question_text_ta": "சொத்துக்களின் ஒப்படைப்பும் பணத் தீர்வும் எதிர்காலத்தில் ஒரு குறிப்பிட்ட தேதியில் நடைபெறும் சந்தை:",
+    "options": [
+      { "key": "A", "text": "Futures / Forward Market (எதிர்காலச் சந்தை / முனையச் சந்தை)" },
+      { "key": "B", "text": "Spot Market" },
+      { "key": "C", "text": "Cash Market" },
+      { "key": "D", "text": "Primary Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A forward or futures market is an arrangement where trade terms are committed today but physical delivery and cash settlement occur at a stipulated future date[cite: 2.2].",
+    "explanation_ta": "முனையச் சந்தை அல்லது எதிர்காலச் சந்தையில் ஒப்பந்தம் இன்றே முடிவு செய்யப்பட்டு, நிதி வழங்கலும் பணப்பரிமாற்றமும் எதிர்காலத் தேதியில் நிகழ்கிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "On the basis of organizational structure, a decentralized market operating outside the formal stock exchange is called:",
+    "question_text_ta": "அமைப்புக் கட்டமைப்பின் அடிப்படையில் பங்குச்சந்தைக்கு வெளியே செயல்படும் பரவலாக்கப்பட்ட சந்தை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Over-The-Counter Market (OTC Market / உடனடி வணிகச் சந்தை)" },
+      { "key": "B", "text": "Exchange Traded Market" },
+      { "key": "C", "text": "Primary Market" },
+      { "key": "D", "text": "Commodity Exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Over-The-Counter (OTC) market is a decentralized, customized trading network operating outside formal, centralized stock exchange floors[cite: 2.2].",
+    "explanation_ta": "முறைப்படுத்தப்பட்ட பங்குச்சந்தைக்கு வெளியே தனிப்பயனாக்கப்பட்ட நடைமுறைகளுடன் அமைந்த பரவலாக்கப்பட்ட சந்தை OTC சந்தை எனப்படும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "How are prices of securities determined in a Secondary Market?",
+    "question_text_ta": "இரண்டாம் நிலைச் சந்தையில் பத்திரங்களின் விலை எவ்வாறு தீர்மானிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "By forces of demand and supply (தேவை மற்றும் அளிப்பின் விசைகளால்)" },
+      { "key": "B", "text": "Fixed by the issuing company" },
+      { "key": "C", "text": "Fixed by the Government" },
+      { "key": "D", "text": "Fixed by underwriting banks" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the primary market, issue price is fixed by the company; in the secondary market, stock prices fluctuate continually based on market demand and supply[cite: 2.2].",
+    "explanation_ta": "முதன்மைச் சந்தையில் நிறுவனம் விலையை நிர்ணயிக்கிறது; ஆனால் இரண்டாம் நிலைச் சந்தையில் முதலீட்டாளர்களின் தேவை மற்றும் அளிப்பிற்கு ஏற்ப விலை மாறுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which intermediaries operate predominantly in the New Issue Market (Primary Market)?",
+    "question_text_ta": "புதிய வெளியீடுகளின் சந்தையில் (முதன்மைச் சந்தை) முதன்மையாகப் பணியாற்றும் இடைநிலையர்கள் யார்?",
+    "options": [
+      { "key": "A", "text": "Underwriters and Merchant Bankers (ஒப்பந்ததாரர்கள் மற்றும் வணிக வங்கியாளர்கள்)" },
+      { "key": "B", "text": "Stock Brokers only" },
+      { "key": "C", "text": "Sub-brokers" },
+      { "key": "D", "text": "Jobbers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Primary markets rely on underwriters and merchant bankers to market and guarantee public offerings, whereas secondary markets operate via registered stock brokers[cite: 2.2].",
+    "explanation_ta": "முதன்மைச் சந்தையில் புதிய பங்குகளை வெளியிட பொறுப்பேற்பாளர்கள் (Underwriters) செயல்படுகின்றனர்; இரண்டாம் நிலைச் சந்தையில் தரகர்கள் செயல்படுகின்றனர்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which of the following functions of financial markets refers to channeling household savings into productive corporate investments?",
+    "question_text_ta": "குடும்ப சேமிப்புகளை உற்பத்தி சார்ந்த தொழில் முதலீடுகளாக மாற்றுவதை விவரிக்கும் நிதிச் சந்தையின் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Savings Mobilization and Capital Formation (சேமிப்பைத் திரட்டுதல் மற்றும் மூலதன உருவாக்கம்)" },
+      { "key": "B", "text": "Price rigging" },
+      { "key": "C", "text": "Currency printing" },
+      { "key": "D", "text": "Tax assessment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Financial markets mobilize idle savings from surplus households and channel them toward productive industries, promoting capital formation[cite: 2.2].",
+    "explanation_ta": "நிதிச் சந்தைகள் வீடுகளில் முடங்கிக்கிடக்கும் சேமிப்பைத் திரட்டி, உற்பத்திப் பிரிவுகளுக்கு வழங்கி நாட்டின் மூலதன உருவாக்கத்திற்கு உதவுகின்றன[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "The mechanism through which continuous buying and selling signals establish the market price of assets is termed:",
+    "question_text_ta": "தொடர்ச்சியான வாங்குதல் மற்றும் விற்றல் மூலம் நிதிச் சொத்தின் சந்தை விலை கண்டறியப்படும் முறை:",
+    "options": [
+      { "key": "A", "text": "Price Discovery Process (விலை கண்டறியும் செயல்முறை)" },
+      { "key": "B", "text": "Price skimming" },
+      { "key": "C", "text": "Price pegging" },
+      { "key": "D", "text": "Price ceiling" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The interaction of buyers and sellers in financial markets determines prices via market demand and supply signals through price discovery[cite: 2.2].",
+    "explanation_ta": "வாங்குபவர் மற்றும் விற்போரின் தேவை-அளிப்பு அடிப்படையில் நிதி ஆவணங்களின் விலையைத் தீர்மானிப்பது விலை கண்டறியும் செயல்முறை எனப்படும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which of the following is classified as a Marketable Financial Asset?",
+    "question_text_ta": "பின்வருவனவற்றுள் சந்தையிடக்கூடிய நிதிச் சொத்து (Marketable Asset) எது?",
+    "options": [
+      { "key": "A", "text": "Shares of listed companies and Government Securities (பங்குச்சந்தை நிறுவனப் பங்குகள் மற்றும் அரசுப் பத்திரங்கள்)" },
+      { "key": "B", "text": "Bank Fixed Deposits" },
+      { "key": "C", "text": "Provident Fund balances" },
+      { "key": "D", "text": "National Savings Certificates (NSC)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Marketable assets (like listed shares and government bonds) can be transferred freely, while bank deposits, PF, and NSCs cannot be traded directly on open markets[cite: 2.2].",
+    "explanation_ta": "பங்குச்சந்தையில் பட்டியலிடப்பட்ட பங்குகள் மற்றும் அரசுப் பத்திரங்கள் எளிதில் பிறருக்கு மாற்றக்கூடிய சந்தையிடத்தக்க சொத்துக்களாகும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which of the following is classified as a Non-Marketable Financial Asset?",
+    "question_text_ta": "பின்வருவனவற்றுள் சந்தையிட இயலாத நிதிச் சொத்து எது?",
+    "options": [
+      { "key": "A", "text": "Provident Fund, Pension Fund, and Bank Deposits (வருங்கால வைப்பு நிதி மற்றும் வங்கி வைப்புகள்)" },
+      { "key": "B", "text": "Equity shares of Reliance Industries" },
+      { "key": "C", "text": "Treasury Bills" },
+      { "key": "D", "text": "PSU Bonds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Non-marketable assets cannot be transferred from one person to another freely without formal closure or procedural limitations (e.g., Bank deposits, PF, Insurance policies)[cite: 2.2].",
+    "explanation_ta": "வங்கி சேமிப்பு வைப்புகள், பி.எஃப் மற்றும் ஓய்வூதிய நிதிகள் சந்தையில் பிறருக்கு எளிதாக மாற்ற இயலாத சொத்துக்களாகும்[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "A residential building purchased solely for leasing out to earn rental income is classified as a:",
+    "question_text_ta": "வாடகை வருமானம் ஈட்டும் நோக்குடன் வாங்கப்படும் ஒரு குடியிருப்பு கட்டிடம் எவ்வகைச் சொத்தாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Financial Asset (நிதிச் சொத்து)" },
+      { "key": "B", "text": "Pure Physical Asset only" },
+      { "key": "C", "text": "Intangible Asset" },
+      { "key": "D", "text": "Fictitious Asset" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The investment objective dictates asset nature: a building for personal residence is a physical asset, but when purchased to generate rental returns, it functions as an income-earning financial asset[cite: 2.2].",
+    "explanation_ta": "சொந்தக் குடியிருப்புக்கு வாங்கினால் அது பொருள் சொத்து; ஆனால் வாடகை வருமானம் ஈட்டுவதற்காக முதலீடு செய்யப்பட்டால் அது நிதிச் சொத்தாகக் கருதப்படுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "What is the key difference regarding physical location between Primary Market and Secondary Market?",
+    "question_text_ta": "முதன்மைச் சந்தை மற்றும் இரண்டாம் நிலைச் சந்தைக்கு இடையே உள்ள அமைவிடம் சார்ந்த வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Secondary market has a specific physical location (stock exchange), while primary market has no specific geographical spot (இரண்டாம் நிலைச் சந்தைக்கு குறிப்பிட்ட இடமுண்டு, முதன்மைச் சந்தைக்கு குறிப்பிட்ட இடமில்லை)" },
+      { "key": "B", "text": "Primary market is situated only in Mumbai" },
+      { "key": "C", "text": "Secondary market has no physical existence anywhere" },
+      { "key": "D", "text": "Both operate strictly from commercial bank counters" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The secondary market has established physical stock exchanges, whereas the primary market is an administrative network of institutions with no fixed physical trading floor[cite: 2.2].",
+    "explanation_ta": "இரண்டாம் நிலைச் சந்தை பங்குச்சந்தை போன்ற நிலையான இடத்தைக் கொண்டுள்ளது; ஆனால் முதன்மைச் சந்தைக்கு புவியியல் ரீதியாக குறிப்பிட்ட அமைவிடம் இல்லை[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "In which market does the purchase price of securities go directly to the issuing company?",
+    "question_text_ta": "முதலீட்டாளர் செலுத்தும் தொகை நேரடியாக நிறுவனத்திற்குச் செல்லும் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Primary Market (முதன்மைச் சந்தை)" },
+      { "key": "B", "text": "Secondary Market" },
+      { "key": "C", "text": "Over-the-Counter Market" },
+      { "key": "D", "text": "Commodity Spot Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the primary market, transactions take place between company and investors, so proceeds directly fund the company[cite: 2.2]. In secondary markets, cash flows between investors[cite: 2.2].",
+    "explanation_ta": "முதன்மைச் சந்தையில் நிதி நேரடியாக நிறுவனத்திற்குச் செல்கிறது; இரண்டாம் நிலைச் சந்தையில் முதலீட்டாளர்களிடையே மட்டுமே கைமாறுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "How do financial markets help reduce the cost of transactions for corporate entities and investors?",
+    "question_text_ta": "நிறுவனங்கள் மற்றும் முதலீட்டாளர்களுக்கு பரிவர்த்தனைச் செலவை நிதிச் சந்தை எவ்வாறு குறைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "By providing transparent market information and a centralized trading platform (தகவல்களை வழங்கி மையப்படுத்தப்பட்ட வர்த்தக தளத்தை அமைத்து தருவதன் மூலம்)" },
+      { "key": "B", "text": "By waiving all company taxes" },
+      { "key": "C", "text": "By eliminating banks from the country" },
+      { "key": "D", "text": "By fixing maximum price limits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Financial markets generate and disseminate timely information to all participants, reducing search and transaction costs for buyers and sellers[cite: 2.2].",
+    "explanation_ta": "தகவல்களை வெளிப்படையாக வழங்கி எளிதாக வர்த்தகம் செய்ய உதவுவதால், தகவல்களைத் தேடுவதற்கான செலவும் பரிவர்த்தனைச் செலவும் பெருமளவு குறைகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "Which Tamil classic couplet (Kural 512) introduces the role of expanding economic revenue sources in Chapter 4?",
+    "question_text_ta": "'வாரி பெருக்கி வளம்படுத்து உற்றவை ஆராய்வான் செய்க வினை' (குறள் 512) உணர்த்தும் நிதி மேலாண்மை தத்துவம் எது?",
+    "options": [
+      { "key": "A", "text": "Enlarging revenue sources, creating wealth, and managing risks (வருமான வழிகளைப் பெருக்கி, வளங்களை வளர்த்து, இடர்களைக் களைதல்)" },
+      { "key": "B", "text": "Distributing wealth without production" },
+      { "key": "C", "text": "Borrowing funds without repayment" },
+      { "key": "D", "text": "Exporting all natural resources" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 512 states that a leader should expand sources of revenue, foster wealth creation, and manage risks carefully, which mirrors financial market functions[cite: 2.2].",
+    "explanation_ta": "பொருள் வரும் வழிகளைப் பெருக்கி, செல்வத்தை வளர்த்து, வரும் தடைகளை ஆராய்ந்து நீக்குபவனே சிறந்த நிர்வாகி என இக்குறள் கூறுகிறது[cite: 2.2]."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "question_text_en": "The function of a financial market that converts financial assets into immediate cash without substantial loss is called:",
+    "question_text_ta": "நிதி ஆவணங்களை பெரிய இழப்பின்றி உடனடியாக ரொக்கமாக மாற்ற உதவும் நிதிச் சந்தையின் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Providing Liquidity (நீர்மைத் தன்மையை வழங்குதல்)" },
+      { "key": "B", "text": "Inflation control" },
+      { "key": "C", "text": "Statutory reserve maintenance" },
+      { "key": "D", "text": "Currency demonetization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Financial markets provide liquidity by offering a ready platform where securities can be converted into liquid cash whenever investors require funds[cite: 2.2].",
+    "explanation_ta": "முதலீட்டாளர்களுக்குப் பணம் தேவைப்படும் போது பத்திரங்களை எளிதில் விற்று பணமாக்கிக் கொள்ள உதவும் வசதியே நீர்மைத் தன்மையாகும்[cite: 2.2]."
+  }
+]

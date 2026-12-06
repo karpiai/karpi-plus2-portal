@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Capital market is a market for:",
+    "question_text_ta": "மூலதனச் சந்தை என்பது எதற்கான சந்தையாகும்?",
+    "options": [
+      { "key": "A", "text": "Long Term Finance (நீண்ட கால நிதி)" },
+      { "key": "B", "text": "Short Term Finance" },
+      { "key": "C", "text": "Medium Term Finance" },
+      { "key": "D", "text": "Both Short Term and Medium Term Finance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Capital market refers to the institutional arrangements through which long-term funds, both debt and equity, are raised and invested.",
+    "explanation_ta": "மூலதனச் சந்தை என்பது வணிக நிறுவனங்களுக்குத் தேவையான நீண்ட காலக் கடன் மற்றும் பங்கு மூலதன நிதியைத் திரட்டி முதலீடு செய்யும் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Primary market is also called as:",
+    "question_text_ta": "முதன்மைச் சந்தை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "New Issue Market (புதிய வெளியீடுகளின் சந்தை)" },
+      { "key": "B", "text": "Secondary Market" },
+      { "key": "C", "text": "Money Market" },
+      { "key": "D", "text": "Indirect Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The primary market deals with securities that are issued to the public for the first time, which is why it is called the New Issue Market.",
+    "explanation_ta": "முதன்மைச் சந்தையில் புதிய பத்திரங்கள் முதன்முறையாகப் பொதுமக்களுக்கு வெளியிடப்படுவதால் இது புதிய வெளியீடுகளின் சந்தை எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "When an existing company offers securities to its existing shareholders on a pre-emptive basis, it is called:",
+    "question_text_ta": "ஏற்கனவே உள்ள ஒரு நிறுவனம் தனது தற்போதைய பங்குதாரர்களுக்கு முன்னுரிமை அடிப்படையில் புதிய பங்குகளை வழங்குவது:",
+    "options": [
+      { "key": "A", "text": "Rights Issue (உரிமை வெளியீடு)" },
+      { "key": "B", "text": "Public Issue" },
+      { "key": "C", "text": "Private Placement" },
+      { "key": "D", "text": "Bonus Issue" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When an existing corporate entity raises additional capital by offering new shares first to existing shareholders in proportion to their holdings, it is known as a Rights Issue.",
+    "explanation_ta": "நிறுவனத்தின் கூடுதல் மூலதனத்தை ஏற்கனவே உள்ள பங்குதாரர்களுக்கு அவர்களின் பங்கு விகிதத்திற்கு ஏற்ப வழங்குவது உரிமை வெளியீடு எனப்படும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "A method of selling securities privately to a select small group of investors without a public prospectus is called:",
+    "question_text_ta": "பொது அறிக்கையின்றி குறிப்பிட்ட சில முதலீட்டாளர்களுக்கு மட்டும் தனிப்பட்ட முறையில் பத்திரங்களை விற்பனை செய்யும் முறை:",
+    "options": [
+      { "key": "A", "text": "Private Placement (தனியார் ஒதுக்கீடு)" },
+      { "key": "B", "text": "Public Issue" },
+      { "key": "C", "text": "Rights Issue" },
+      { "key": "D", "text": "Initial Public Offer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Private placement is a method of raising capital by selling securities privately to a select group of institutional or wealthy investors rather than the public at large.",
+    "explanation_ta": "பொதுமக்களுக்கு வெளியிடாமல், தேர்ந்தெடுக்கப்பட்ட ஒரு சில முதலீட்டாளர்களுக்கு மட்டும் பத்திரங்களை விற்பது தனியார் ஒதுக்கீடு எனப்படும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Who defined capital market as 'a complex of institutions, investment and practices with established links between the demand for and supply of different types of capital gains'?",
+    "question_text_ta": "'மூலதனச் சந்தை என்பது பல்வேறு வகையான மூலதனங்களுக்கான தேவை மற்றும் அளிப்பிற்கு இடையே நிறுவப்பட்ட தொடர்புகளுடன் கூடிய நிறுவனங்கள், முதலீடுகள் மற்றும் நடைமுறைகளின் ஒரு கூட்டமைப்பாகும்' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Arun K. Datta (அருண் கே. தத்தா)" },
+      { "key": "B", "text": "Eugene F. Brigham" },
+      { "key": "C", "text": "Peter F. Drucker" },
+      { "key": "D", "text": "Henry Fayol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Arun K. Datta formulated this well-known definition highlighting the institutional links between the demanders and suppliers of capital.",
+    "explanation_ta": "அருண் கே. தத்தா மூலதனத் தேவை மற்றும் அளிப்பிற்கு இடையிலான நிறுவன தொடர்புகளை விளக்கி இந்த வரைவிலக்கணத்தை வழங்கினார்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "The period between 1947 and 1973 in the Indian capital market is known as the phase of:",
+    "question_text_ta": "இந்திய மூலதனச் சந்தையில் 1947 முதல் 1973 வரையிலான காலகட்டம் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Development of infrastructure for capital market (மூலதனச் சந்தைக்கான உள்கட்டமைப்பு மேம்பாட்டுக் காலம்)" },
+      { "key": "B", "text": "Complete liberalization phase" },
+      { "key": "C", "text": "Decline of stock exchanges" },
+      { "key": "D", "text": "Digital trading era" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The period 1947–1973 marked the establishment of specialized development financial institutions such as IFCI, ICICI, IDBI, UTI, and SFCs, laying the market infrastructure.",
+    "explanation_ta": "1947 முதல் 1973 வரையிலான காலகட்டத்தில் IFCI, ICICI, IDBI, UTI போன்ற நிதி நிறுவனங்கள் உருவாக்கப்பட்டு உள்கட்டமைப்பு பலப்படுத்தப்பட்டது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "During the period 1980 to 1992, which financial instrument emerged as a powerful medium for resource mobilization in the Indian primary market?",
+    "question_text_ta": "1980 முதல் 1992 வரையிலான காலகட்டத்தில் இந்திய முதன்மைச் சந்தையில் நிதி திரட்டுவதற்கான சக்திவாய்ந்த ஆவணமாக உருவெடுத்தது எது?",
+    "options": [
+      { "key": "A", "text": "Debentures (கடனீட்டுப் பத்திரங்கள்)" },
+      { "key": "B", "text": "Treasury Bills" },
+      { "key": "C", "text": "Commercial Papers" },
+      { "key": "D", "text": "Certificates of Deposit" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "During 1980–1992, debentures (convertible and non-convertible) emerged as a dominant instrument to mobilize household savings for industrial expansion.",
+    "explanation_ta": "1980–1992 காலகட்டத்தில் கடனீட்டுப் பத்திரங்கள் முதன்மைச் சந்தையில் வளங்களைத் திரட்டுவதற்கான சக்திவாய்ந்த கருவியாக உருவெடுத்தன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Venture capital financing is primarily designed for funding which type of enterprise?",
+    "question_text_ta": "துணிகர மூலதன நிதி (Venture Capital) முதன்மையாக எவ்வகையான திட்டங்களுக்கு நிதி வழங்க வடிவமைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "New, high-risk, and innovative technology-based projects (புதிய, அதிக இடர் கொண்ட மற்றும் புதுமையான தொழில்நுட்பத் திட்டங்கள்)" },
+      { "key": "B", "text": "Government railway departments" },
+      { "key": "C", "text": "Well-established traditional retail shops" },
+      { "key": "D", "text": "Low-risk agricultural farms" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Venture capital is equity-linked startup finance provided to early-stage, innovative, high-technology enterprises that possess strong growth potential along with high investment risk.",
+    "explanation_ta": "துணிகர மூலதனம் என்பது அதிக வளர்ச்சி வாய்ப்பும், அதே சமயம் அதிக இடரும் கொண்ட புதிய தொழில்நுட்பத் தொழில் முனைவோருக்கு வழங்கப்படும் தொடக்க நிதி ஆதரவாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which of the following is considered an ideal condition in a capital market?",
+    "question_text_ta": "ஒரு சிறந்த மூலதனச் சந்தைக்குரிய இலக்கணமாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Finance is available at a reasonable and fair cost (நியாயமான அடக்கச் செலவில் நிதி கிடைப்பது)" },
+      { "key": "B", "text": "Total absence of financial regulation" },
+      { "key": "C", "text": "Exorbitant and unregulated interest rates" },
+      { "key": "D", "text": "Transactions restricted to one single company" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An ideal capital market ensures that funds are mobilized efficiently and made accessible to productive businesses at a reasonable cost of capital.",
+    "explanation_ta": "தொழில் செய்வோருக்கு நியாயமான செலவில் தேவையான நிதி எளிதாகக் கிடைப்பதே ஒரு சிறந்த மூலதனச் சந்தையின் அடையாளமாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "How does the capital market resolve the conflicting interests of investors wanting liquidity and companies requiring permanent funds?",
+    "question_text_ta": "முதலீட்டாளரின் நீர்மை விருப்பத்தையும், நிறுவனங்களின் நிரந்தர மூலதனத் தேவையையும் மூலதனச் சந்தை எவ்வாறு சமரசம் செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "By allowing investors to sell their shares on the stock exchange without withdrawing capital from the company (பங்குச்சந்தையில் பங்குகளை விற்க அனுமதிப்பதன் மூலம் நிறுவனத்தின் மூலதனத்தைப் பாதிக்காமல் நீர்மையை வழங்குகிறது)" },
+      { "key": "B", "text": "By forcing companies to refund share money immediately upon demand" },
+      { "key": "C", "text": "By freezing share sales for 20 years" },
+      { "key": "D", "text": "By converting all shares into short-term bank loans" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Companies keep capital permanently for operations, while investors who need liquidity can sell their holdings to other buyers on the secondary market without demanding refunds from the company.",
+    "explanation_ta": "நிறுவனத்தின் மூலதனத்தை திரும்பப் பெறாமல், பிற முதலீட்டாளர்களுக்கு பங்குச்சந்தையில் பங்குகளை மாற்றிக் கொடுத்து பணமாக்கிக் கொள்ளும் வாய்ப்பை மூலதனச் சந்தை அளிக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which Tamil classic couplet (Kural 449) is cited in the textbook to highlight the indispensability of capital?",
+    "question_text_ta": "'முதலிலார்க் கூதிய மில்லை மதலையாஞ் சார்பிலார்க் கில்லை நிலை' (குறள் 449) உணர்த்தும் முக்கிய உண்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "There can be no profit to those who have no capital (முதலீடு இல்லாத வணிகருக்கு இலாபம் இல்லை)" },
+      { "key": "B", "text": "Capital can be raised without any efforts" },
+      { "key": "C", "text": "Debts are better than equity shares" },
+      { "key": "D", "text": "Foreign trade should be banned" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 449 asserts that without initial capital investment, no profit can be generated, illustrating the fundamental need for capital in economic development.",
+    "explanation_ta": "மூலதனம் இல்லாதவர்களுக்கு எந்த இலாபமும் இல்லை; ஆதரவு இல்லாதவர்களுக்கு நிலைபேறு இல்லை என்று இக்குறள் மூலதனத்தின் தேவையை விளக்குகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Foreign Direct Investment (FDI) liberalized by the Government assists the domestic economy by bringing in:",
+    "question_text_ta": "அரசால் தாராளமயமாக்கப்பட்ட அந்நிய நேரடி முதலீடு (FDI) நாட்டின் பொருளாதாரத்திற்கு எதனைத் தருகிறது?",
+    "options": [
+      { "key": "A", "text": "Foreign capital along with advanced foreign technology (அந்நிய மூலதனத்துடன் கூடிய நவீன தொழில்நுட்பம்)" },
+      { "key": "B", "text": "Unskilled labour" },
+      { "key": "C", "text": "Strict monetary bans" },
+      { "key": "D", "text": "Foreign national debt obligations" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "FDI liberalization facilitates the inflow of long-term international capital and modern technological innovations, boosting industrial efficiency.",
+    "explanation_ta": "FDI நாட்டின் தொழில் வளர்ச்சிக்குத் தேவையான வெளிநாட்டு மூலதனத்தைக் கொண்டுவருவதுடன் நவீன வெளிநாட்டுத் தொழில்நுட்பத்தையும் கொண்டு சேர்க்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "How does the capital market promote balanced regional development in a country?",
+    "question_text_ta": "மூலதனச் சந்தை ஒரு நாட்டின் சமச்சீரான பிராந்திய வளர்ச்சியை எவ்வாறு ஊக்குவிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "By providing long-term funds and concessions for projects situated in backward and rural areas (பின்தங்கிய மற்றும் கிராமப்புற திட்டங்களுக்கு நீண்டகால நிதியுதவி வழங்குவதன் மூலம்)" },
+      { "key": "B", "text": "By concentrating all investments exclusively in metropolitan cities" },
+      { "key": "C", "text": "By banning all rural manufacturing units" },
+      { "key": "D", "text": "By closing regional stock exchanges" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Development financial institutions in the capital market offer targeted long-term funds, lower interest rates, and underwriting support for industries located in backward areas.",
+    "explanation_ta": "பின்தங்கிய பகுதிகளில் அமைக்கப்படும் தொழில் திட்டங்களுக்கு நீண்டகாலக் கடன்களையும் சலுகைகளையும் வழங்கி சமச்சீரான வளர்ச்சியை மூலதனச் சந்தை ஏற்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "The regulatory body that was strengthened after 1992 to protect the interests of retail investors in the Indian capital market is:",
+    "question_text_ta": "1992-க்குப் பிறகு சிறு முதலீட்டாளர்களின் நலன்களைப் பாதுகாப்பதற்காக அதிகாரமளிக்கப்பட்ட ஒழுங்குமுறை அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "SEBI (Securities and Exchange Board of India / செபி)" },
+      { "key": "B", "text": "NABARD" },
+      { "key": "C", "text": "IRDAI" },
+      { "key": "D", "text": "TRAI" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Securities and Exchange Board of India (SEBI) was established as a statutory authority under the SEBI Act, 1992 to regulate stock markets and protect investor interests.",
+    "explanation_ta": "இந்தியப் பங்கு மற்றும் பரிவர்த்தனை வாரியம் (SEBI) முதலீட்டாளர்களின் உரிமைகளைப் பாதுகாக்கவும் மூலதனச் சந்தையை ஒழுங்குபடுத்தவும் 1992-ல் சட்டபூர்வ அமைப்பாக மாற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which of the following is a prominent Credit Rating Agency operating in India?",
+    "question_text_ta": "இந்தியாவில் செயல்படும் முன்னணி கடன் தர நிர்ணய நிறுவனம் (Credit Rating Agency) எது?",
+    "options": [
+      { "key": "A", "text": "CRISIL, ICRA, and CARE (கிரிசில், இக்ரா மற்றும் கேர்)" },
+      { "key": "B", "text": "RBI and SBI" },
+      { "key": "C", "text": "LIC and GIC" },
+      { "key": "D", "text": "UTI and SIDBI" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Credit rating agencies like CRISIL (Credit Rating Information Services of India Ltd), ICRA, and CARE evaluate the creditworthiness and investment risk of debt instruments.",
+    "explanation_ta": "CRISIL, ICRA, மற்றும் CARE ஆகியவை நிறுவனங்களின் கடனீட்டுப் பத்திரங்களின் இடர் மற்றும் திருப்பிச் செலுத்தும் திறனைத் தரமதிப்பீடு செய்யும் நிறுவனங்களாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "An investment vehicle that pools money from many small investors to purchase a diversified portfolio of stocks and bonds is called a:",
+    "question_text_ta": "பல்வேறு சிறு முதலீட்டாளர்களிடமிருந்து சேமிப்புகளைத் திரட்டி, பல்வகைப்பட்ட பங்குகள் மற்றும் கடன் பத்திரங்களில் முதலீடு செய்யும் நிதி அமைப்பு:",
+    "options": [
+      { "key": "A", "text": "Mutual Fund (பரஸ்பர நிதி)" },
+      { "key": "B", "text": "Factoring company" },
+      { "key": "C", "text": "Commercial bank branch" },
+      { "key": "D", "text": "Pawn shop" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mutual funds pool savings from numerous individual investors to build professionally managed, diversified portfolios of corporate securities.",
+    "explanation_ta": "பரஸ்பர நிதிகள் (Mutual Funds) பல சிறு முதலீட்டாளர்களின் நிதியைத் திரட்டி துறைசார் வல்லுநர்களின் உதவியுடன் பங்குகள் மற்றும் பத்திரங்களில் முதலீடு செய்கின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "What is the primary function of Factoring Institutions in commercial financing?",
+    "question_text_ta": "வணிக நிதியியலில் காரணி நிறுவனங்களின் (Factoring Institutions) முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Collection and financing of book debts / receivables (நிறுவனங்களின் விற்பனைக் கடன்கள் மற்றும் கடனாளிகளை வசூலித்து முன்தொகை தருதல்)" },
+      { "key": "B", "text": "Printing foreign currency" },
+      { "key": "C", "text": "Constructing commercial highways" },
+      { "key": "D", "text": "Conducting statutory company audits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Factoring is a financial arrangement where an institution (factor) purchases book debts and receivables of a business, providing immediate cash and managing debt recovery.",
+    "explanation_ta": "காரணி அமைப்புகள் ஒரு வணிக நிறுவனத்தின் விற்பனை ஏட்டுக் கடன்களைப் பெற்றுக்கொண்டு, உடனடியாகப் பணமளித்து கடன் வசூலிக்கும் பணியை மேற்கொள்கின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "OTCEI stands for:",
+    "question_text_ta": "OTCEI என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Over The Counter Exchange of India (ஓவர் தி கவுண்டர் எக்ஸ்சேஞ்ச் ஆஃப் இந்தியா)" },
+      { "key": "B", "text": "Overseas Trade Corporation of Educational Institutes" },
+      { "key": "C", "text": "Online Term Clearance Exchange of India" },
+      { "key": "D", "text": "Open Trading Center of Equity Investors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Over The Counter Exchange of India (OTCEI) was established to help small and medium companies raise capital through a transparent, screen-based, nationwide market.",
+    "explanation_ta": "OTCEI என்பது சிறு மற்றும் நடுத்தர நிறுவனங்கள் மூலதனத்தைத் திரட்டுவதற்காக அமைக்கப்பட்ட 'ஓவர் தி கவுண்டர் எக்ஸ்சேஞ்ச் ஆஃப் இந்தியா' ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "The National Stock Exchange of India (NSE) was incorporated in which year to introduce electronic screen-based trading across India?",
+    "question_text_ta": "இந்தியா முழுவதும் கணினித் திரை வழி பங்கு வர்த்தகத்தை அறிமுகப்படுத்த இந்திய தேசிய பங்குச் சந்தை (NSE) எந்த ஆண்டு தொடங்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1992" },
+      { "key": "B", "text": "1982" },
+      { "key": "C", "text": "1975" },
+      { "key": "D", "text": "2001" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Stock Exchange of India (NSE) was incorporated in November 1992 and commenced operations in 1994, modernizing the secondary trading architecture in India.",
+    "explanation_ta": "தேசிய பங்குச் சந்தை (NSE) 1992-ல் உருவாக்கப்பட்டு, இந்திய பங்குச் சந்தைகளில் கணினி வழி நவீன வர்த்தகத்திற்கு வித்திட்டது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which of the following is NOT a participant in the Capital Market?",
+    "question_text_ta": "பின்வருவனவற்றுள் மூலதனச் சந்தையின் பங்கேற்பாளர் அல்லாதவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Unregistered street vendors who neither invest nor raise corporate funds (பதிவு செய்யப்படாத தெருவோர வியாபாரிகள்)" },
+      { "key": "B", "text": "Corporate businesses" },
+      { "key": "C", "text": "Development and Commercial Banks" },
+      { "key": "D", "text": "Mutual Funds and Insurance Companies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Participants in the capital market include corporate entities, institutional investors, banks, mutual funds, and individual investors who buy or sell long-term securities.",
+    "explanation_ta": "வணிக நிறுவனங்கள், வங்கிகள், நிதி நிறுவனங்கள் மற்றும் முதலீட்டாளர்களே மூலதனச் சந்தையின் முக்கியப் பங்கேற்பாளர்கள் ஆவர்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "How does the prevailing market price and yield of a security guide investors in the capital market?",
+    "question_text_ta": "ஒரு பத்திரத்தின் நிலவும் சந்தை விலையும் அதன் வருவாயும் மூலதனச் சந்தையில் முதலீட்டாளர்களுக்கு எவ்வாறு வழிகாட்டுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Directs funds to the most efficient and profitable enterprises (திறமையான மற்றும் அதிக இலாபகரமான நிறுவனங்களை நோக்கி நிதியை வழிநடத்துகிறது)" },
+      { "key": "B", "text": "Guarantees zero business failure" },
+      { "key": "C", "text": "Forces uniform dividend distribution" },
+      { "key": "D", "text": "Eliminates all government taxes" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Market prices and yields act as barometers of corporate efficiency, channelizing societal savings toward high-performing firms and away from unproductive ones.",
+    "explanation_ta": "பங்கின் விலையும் வருவாயும் நிறுவனங்களின் திறனைப் பிரதிபலித்து, பயனுள்ள மற்றும் உற்பத்தித்திறன் மிக்க நிறுவனங்களுக்கு நிதியைத் திருப்பிவிட உதவுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which specialized financial institution was set up in 1948 as India's first development bank for industrial finance?",
+    "question_text_ta": "தொழில்துறைக்கு நிதி வழங்குவதற்காக இந்தியாவின் முதல் மேம்பாட்டு வங்கியாக 1948-ல் தொடங்கப்பட்ட நிறுவனம் எது?",
+    "options": [
+      { "key": "A", "text": "IFCI (Industrial Finance Corporation of India / இந்திய தொழில்சார் நிதிக் கழகம்)" },
+      { "key": "B", "text": "IDBI" },
+      { "key": "C", "text": "ICICI" },
+      { "key": "D", "text": "SIDBI" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "IFCI (Industrial Finance Corporation of India) was established immediately after independence in 1948 to provide medium and long-term finance to industrial enterprises.",
+    "explanation_ta": "சுதந்திரத்திற்குப் பிறகு இந்தியாவின் முதல் மேம்பாட்டு வங்கியாக நடுத்தர மற்றும் நீண்டகாலத் தொழில் நிதியை வழங்க 1948-ல் IFCI தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "What role does underwriting play when a company launches a public issue in the capital market?",
+    "question_text_ta": "நிறுவனங்கள் முதன்மைச் சந்தையில் புதிய பங்குகளை வெளியிடும் போது பொறுப்பேற்பு (Underwriting) செய்யும் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Guarantees subscription by agreeing to purchase any unsubscribed portion of shares (பொதுமக்கள் வாங்காத எஞ்சிய பங்குகளைத் தாமே வாங்கிக்கொள்வதாக உறுதியளித்தல்)" },
+      { "key": "B", "text": "Fixes employee retirement benefits" },
+      { "key": "C", "text": "Provides free legal defense in criminal trials" },
+      { "key": "D", "text": "Prints currency notes for the public issue" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Underwriters (banks and financial institutions) guarantee that if the public does not fully subscribe to an issue, the underwriters will purchase the balance, ensuring required capital is raised.",
+    "explanation_ta": "பொதுமக்கள் பங்குகளுக்கு முழுமையாக விண்ணப்பிக்காத பட்சத்தில், விற்காத பங்குகளைத் தாமே வாங்கிக் கொள்வதாக உறுதியளிப்பதே பொறுப்பேற்பாளர்களின் பணியாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Which of the following describes the secondary capital market?",
+    "question_text_ta": "இரண்டாம் நிலை மூலதனச் சந்தையை மிகச் சரியாக விவரிப்பது எது?",
+    "options": [
+      { "key": "A", "text": "A market where existing and previously issued securities are traded among investors (ஏற்கனவே வெளியிடப்பட்ட பழைய பத்திரங்கள் முதலீட்டாளர்களிடையே வர்த்தகம் செய்யப்படும் சந்தை)" },
+      { "key": "B", "text": "A market where newly created shares are sold directly by a company" },
+      { "key": "C", "text": "A market for wholesale agricultural commodities" },
+      { "key": "D", "text": "A short-term loan counter for day-to-day retail shopping" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The secondary market provides an organized trading facility for investors to buy and sell existing securities that have already been floated in the primary market.",
+    "explanation_ta": "முதன்மைச் சந்தையில் வெளியிடப்பட்டு தற்போது புழக்கத்திலுள்ள பழைய பத்திரங்களை முதலீட்டாளர்கள் தங்களுக்குள் வாங்கவும் விற்கவும் இரண்டாம் நிலைச் சந்தை உதவுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "question_text_en": "Capital market is called a 'Securities Market' because:",
+    "question_text_ta": "மூலதனச் சந்தை 'பத்திரங்களின் சந்தை' என அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Dealings are conducted through financial securities like shares, bonds, and debentures (பங்குகள், கடனீட்டுப் பத்திரங்கள் போன்ற ஆவணங்கள் மூலம் வர்த்தகம் நடைபெறுவதால்)" },
+      { "key": "B", "text": "It sells physical security equipment like locks and CCTV cameras" },
+      { "key": "C", "text": "It guarantees that investors will never face any loss" },
+      { "key": "D", "text": "Transactions are conducted exclusively by police officers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The capital market is termed a securities market because the transfer of long-term capital between suppliers and users occurs through financial instruments (securities) like equities and debentures.",
+    "explanation_ta": "பங்குகள், அரசுப் பத்திரங்கள் மற்றும் கடனீட்டுப் பத்திரங்கள் மூலமாகவே அனைத்து நிதி நடவடிக்கைகளும் நடப்பதால் மூலதனச் சந்தை பத்திரச் சந்தை என்றும் அழைக்கப்படுகிறது."
+  }
+]

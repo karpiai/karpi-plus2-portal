@@ -1,0 +1,434 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested $A^T A^{-1}$ symmetry, 2021 & 2024 tested matrix inversion reversal properties, 2022 & 2025 tested $|A^{-1}|$ and $\\lambda A^{-1} = A$, and 2026 tested $BB^T = I_3$ and Rouché-Capelli consistency. Next prime target is adj(adj A) determinant or rank of a matrix.",
+    "question_text_en": "If $A$ is a non-singular square matrix of order $3$ such that $|\text{adj}\\, A| = 64$, then the determinant $|A|$ is equal to:",
+    "question_text_ta": "$A$ என்பது வரிசை $3$ உடைய பூச்சியமற்றக் கோவை அணி மற்றும் $|\text{adj}\\, A| = 64$ எனில், அணியின் அணிக்கோவை மதிப்பு $|A|$ ஆனது :",
+    "options": [
+      { "key": "A", "text": "$±8$" },
+      { "key": "B", "text": "$8$" },
+      { "key": "C", "text": "$±4$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a square matrix of order $n$, $|\text{adj}\\, A| = |A|^{n-1}$. Here $n = 3$, so $|\text{adj}\\, A| = |A|^2 = 64 ⇒ |A| = ±\\sqrt{64} = ±8$.",
+    "explanation_ta": "$n$ வரிசையுடைய சதுர அணிக்கு $|\text{adj}\\, A| = |A|^{n-1}$. இங்கு $n = 3$ என்பதால் $|A|^2 = 64 ⇒ |A| = ±8$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested $\\rho(A) = n$ for inverse, and 2026 tested Rouché-Capelli consistency. Expect a homogeneous system non-trivial solution ($|A| = 0$) question.",
+    "question_text_en": "If the system of linear equations $kx + y + z = 0$, $x + ky + z = 0$, $x + y + kz = 0$ has a non-trivial solution, then the value of $k$ can be:",
+    "question_text_ta": "$kx + y + z = 0$, $x + ky + z = 0$, $x + y + kz = 0$ என்ற ஒருங்கமைவற்ற/நேரியச் சமன்பாட்டுத் தொகுப்பிற்கு வெளிப்படையற்ற தீர்வு உண்டு எனில், $k$-ன் மதிப்பு இருக்க இயலாதது / இருக்கக்கூடியது :",
+    "options": [
+      { "key": "A", "text": "$1$ or $-2$" },
+      { "key": "B", "text": "$-1$ or $2$" },
+      { "key": "C", "text": "$1$ or $2$" },
+      { "key": "D", "text": "$-1$ or $-2$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a homogeneous system to have non-trivial solutions, the determinant of the coefficient matrix must be zero: $|A| = 0 ⇒ (k - 1)^2(k + 2) = 0 ⇒ k = 1$ or $k = -2$.",
+    "explanation_ta": "வெளிப்படையற்ற தீர்வு அமையக் குணக அணியின் அணிக்கோவை மதிப்பு பூச்சியமாக இருக்க வேண்டும்: $|A| = 0 ⇒ (k - 1)^2(k + 2) = 0 ⇒ k = 1$ அல்லது $k = -2$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested $2iz^2 = \\bar{z}$, 2021 tested $i^{25}$ and $|z|=1$, 2022 tested $∑ i^n$ and product formula, 2024 tested $|z_1 z_2 z_3|$, 2025 tested square roots of $i$, and 2026 tested $z + 1/z ∈ ℝ$. Next prime target is cube roots of unity ($1, ω, ω^2$) or locus of $z$ representing a circle/straight line.",
+    "question_text_en": "If $ω ≠ 1$ is a cube root of unity, then the value of $(1 - ω + ω^2)^6 + (1 + ω - ω^2)^6$ is:",
+    "question_text_ta": "$ω ≠ 1$ என்பது ஒன்றின் முப்படி மூலம் எனில், $(1 - ω + ω^2)^6 + (1 + ω - ω^2)^6$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$128$" },
+      { "key": "B", "text": "$64$" },
+      { "key": "C", "text": "$32$" },
+      { "key": "D", "text": "$256$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since $1 + ω + ω^2 = 0$, we have $1 + ω^2 = -ω$, so $1 - ω + ω^2 = -ω - ω = -2ω$. Similarly, $1 + ω - ω^2 = -2ω^2$. Thus $(-2ω)^6 + (-2ω^2)^6 = 64(ω^6 + ω^{12}) = 64(1 + 1) = 128$.",
+    "explanation_ta": "$1 + ω + ω^2 = 0$ என்பதால் $1 - ω + ω^2 = -2ω$ மற்றும் $1 + ω - ω^2 = -2ω^2$. எனவே $(-2ω)^6 + (-2ω^2)^6 = 64(1 + 1) = 128$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a De Moivre's theorem simplification or argument property question ($\\arg(z_1 z_2) = \\arg z_1 + \\arg z_2$).",
+    "question_text_en": "The value of $\\left(\\frac{1 + i}{1 - i}\\right)^3$ is equal to:",
+    "question_text_ta": "$\\left(\\frac{1 + i}{1 - i}\\right)^3$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$-i$" },
+      { "key": "C", "text": "$i$" },
+      { "key": "D", "text": "$-1$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Since $\\frac{1 + i}{1 - i} = \\frac{(1 + i)^2}{1^2 - 1^2} = \\frac{2i}{2} = i$, raising to the third power gives $(i)^3 = -i$.",
+    "explanation_ta": "$\\frac{1 + i}{1 - i} = i$ என்பதால் $\\left(\\frac{1 + i}{1 - i}\\right)^3 = i^3 = -i$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested $x^3 - kx^2 + 9x$ real zeros, 2022 & 2024 tested $∑ 1/α$, 2023 tested positive zeros of binomial expansion, and 2026 tested polynomial composition degree. Next prime target is condition for roots in AP/GP or reciprocal equations.",
+    "question_text_en": "If the roots of the equation $x^3 - 12x^2 + 39x - 28 = 0$ are in arithmetic progression (AP), then the roots are:",
+    "question_text_ta": "$x^3 - 12x^2 + 39x - 28 = 0$ என்ற சமன்பாட்டின் மூலங்கள் கூட்டுத் தொடர் முறையில் (AP) அமைந்தால், அவ்மூலங்கள் :",
+    "options": [
+      { "key": "A", "text": "$1, 4, 7$" },
+      { "key": "B", "text": "$2, 4, 6$" },
+      { "key": "C", "text": "$1, 3, 5$" },
+      { "key": "D", "text": "$-1, 4, 9$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let the roots in AP be $a - d, a, a + d$. Their sum is $3a = 12 ⇒ a = 4$. Product of roots is $(4 - d)(4)(4 + d) = 28 ⇒ 16 - d^2 = 7 ⇒ d^2 = 9 ⇒ d = ±3$. Thus the roots are $1, 4, 7$.",
+    "explanation_ta": "மூலங்கள் $a - d, a, a + d$ என்க. கூடுதல் $3a = 12 ⇒ a = 4$. பெருக்கற்பலன் $4(16 - d^2) = 28 ⇒ d = ±3$; மூலங்கள் $1, 4, 7$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a monic equation formation given roots or sum of squares of roots.",
+    "question_text_en": "If $α, β, γ$ are the roots of $x^3 + p x^2 + q x + r = 0$, then the value of $∑ α^2$ is:",
+    "question_text_ta": "$x^3 + p x^2 + q x + r = 0$-ன் மூலங்கள் $α, β, γ$ எனில் $∑ α^2$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$p^2 - 2q$" },
+      { "key": "B", "text": "$p^2 + 2q$" },
+      { "key": "C", "text": "$q^2 - 2pr$" },
+      { "key": "D", "text": "$p^2 - q^2$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using the identity $(α + β + γ)^2 = α^2 + β^2 + γ^2 + 2(αβ + βγ + γα)$, we have $p^2 = ∑ α^2 + 2q ⇒ ∑ α^2 = p^2 - 2q$.",
+    "explanation_ta": "$(α + β + γ)^2 = ∑ α^2 + 2(∑ αβ)$ என்பதால் $p^2 = ∑ α^2 + 2q ⇒ ∑ α^2 = p^2 - 2q$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested $\\cot^{-1} x$ and $\\sin^{-1}(\\cos x)$, 2021 & 2023 tested $\\sin^{-1}(1/2) + \\cos^{-1}(1/2)$ and principal values, 2024 tested $\\sin^{-1} x + \\cot^{-1}(1/2)$, 2025 tested domain of $\\sin^{-1}\\sqrt{x-1}$, and 2026 tested $\\tan^{-1}(1/x)$ for $x < 0$. Next prime target is $\\tan^{-1} x + \\tan^{-1} y$ summation formula.",
+    "question_text_en": "The value of $\\tan^{-1}(1) + \\tan^{-1}(2) + \\tan^{-1}(3)$ is equal to:",
+    "question_text_ta": "$\\tan^{-1}(1) + \\tan^{-1}(2) + \\tan^{-1}(3)$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$π$" },
+      { "key": "B", "text": "$\\frac{π}{2}$" },
+      { "key": "C", "text": "$\\frac{3π}{4}$" },
+      { "key": "D", "text": "$0$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$\\tan^{-1}(1) = \\frac{π}{4}$. For $\\tan^{-1}(2) + \\tan^{-1}(3)$, since $2 × 3 = 6 > 1$, the formula is $\\pi + \\tan^{-1}\\left(\\frac{2 + 3}{1 - 6}\\right) = π + \\tan^{-1}(-1) = π - \\frac{π}{4} = \\frac{3π}{4}$. Adding $\\frac{π}{4} + \\frac{3π}{4} = π$.",
+    "explanation_ta": "$\\tan^{-1}(1) = \\frac{π}{4}$. $\\tan^{-1}(2) + \\tan^{-1}(3) = π + \\tan^{-1}(\\frac{5}{-5}) = \\frac{3π}{4}$. கூடுதல் $\\frac{π}{4} + \\frac{3π}{4} = π$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a simple trigonometric identity or $\\sin(\\sin^{-1} x)$ domain/range question.",
+    "question_text_en": "If $\\sin(\\sin^{-1} \\frac{1}{5} + \\cos^{-1} x) = 1$, then the value of $x$ is:",
+    "question_text_ta": "$\\sin(\\sin^{-1} \\frac{1}{5} + \\cos^{-1} x) = 1$ எனில் $x$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{5}$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$-\\frac{1}{5}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since $\\sin\\left(\\frac{π}{2}\\right) = 1$, we must have $\\sin^{-1}\\left(\\frac{1}{5}\\right) + \\cos^{-1} x = \\frac{π}{2}$. Using $\\sin^{-1} θ + \\cos^{-1} θ = \\frac{π}{2}$, it follows directly that $x = \\frac{1}{5}$.",
+    "explanation_ta": "$\\sin\\left(\\frac{π}{2}\\right) = 1$ என்பதால் $\\sin^{-1}\\left(\\frac{1}{5}\\right) + \\cos^{-1} x = \\frac{π}{2} ⇒ x = \\frac{1}{5}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested parabola latus rectum and circle diameter, 2021 & 2024 tested ellipse focal property $PF_1 + PF_2$, 2022 tested hyperbola centre, 2023 tested parabola normals, 2025 tested ellipse eccentricity with right-angled triangle, and 2026 tested circle eccentricity ($e = 0$). Next prime target is ellipse/hyperbola directrix or asymptotic angle.",
+    "question_text_en": "The eccentricity of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ is:",
+    "question_text_ta": "$\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ என்ற நீள்வட்டத்தின் மையத்தொலைத்தகவு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{3}{5}$" },
+      { "key": "B", "text": "$\\frac{4}{5}$" },
+      { "key": "C", "text": "$\\frac{2}{5}$" },
+      { "key": "D", "text": "$\\frac{\\sqrt{34}}{5}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Here $a^2 = 25$ and $b^2 = 9$. Eccentricity $e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$.",
+    "explanation_ta": "$a^2 = 25, b^2 = 9$ எனில் மையத்தொலைத்தகவு $e = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a hyperbola conjugate eccentricity relation ($1/e_1^2 + 1/e_2^2 = 1$).",
+    "question_text_en": "If $e_1$ and $e_2$ are the eccentricities of a hyperbola and its conjugate hyperbola, then $\\frac{1}{e_1^2} + \\frac{1}{e_2^2}$ is equal to:",
+    "question_text_ta": "ஒரு அதிபரவளையம் மற்றும் அதன் இணை அதிபரவளையத்தின் மையத்தொலைத்தகவுகள் முறையே $e_1$ மற்றும் $e_2$ எனில் $\\frac{1}{e_1^2} + \\frac{1}{e_2^2}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$1$" },
+      { "key": "D", "text": "$-1$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "For a hyperbola and its conjugate, $\\frac{1}{e_1^2} + \\frac{1}{e_2^2} = \\frac{a^2}{a^2 + b^2} + \\frac{b^2}{a^2 + b^2} = \\frac{a^2 + b^2}{a^2 + b^2} = 1$.",
+    "explanation_ta": "அதிபரவளையம் மற்றும் அதன் இணை அதிபரவளையத்தின் மையத்தொலைத்தகவுகளின் தலைகீழிகளின் வர்க்கங்களின் கூடுதல் எப்போதும் $1$ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested vector triple product & line-plane intersection, 2021 & 2026 tested coplanar vectors & image point, 2022 & 2023 tested line angle & scalar triple product, and 2024 tested coplanar plane condition. Next prime target is Lagrange's identity or vector cross product magnitude.",
+    "question_text_en": "If $|a⃗| = 3$, $|b⃗| = 4$ and $|a⃗ × b⃗| = 6$, then the angle between $a⃗$ and $b⃗$ is:",
+    "question_text_ta": "$|a⃗| = 3$, $|b⃗| = 4$ மற்றும் $|a⃗ × b⃗| = 6$ எனில் $a⃗$ மற்றும் $b⃗$-க்கு இடைப்பட்ட கோணம் :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{6}$" },
+      { "key": "B", "text": "$\\frac{π}{4}$" },
+      { "key": "C", "text": "$\\frac{π}{3}$" },
+      { "key": "D", "text": "$\\frac{π}{2}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$|a⃗ × b⃗| = |a⃗||b⃗|\\sin θ ⇒ 6 = (3)(4)\\sin θ ⇒ 12\\sin θ = 6 ⇒ \\sin θ = \\frac{1}{2} ⇒ θ = \\frac{π}{6}$.",
+    "explanation_ta": "$|a⃗ × b⃗| = |a⃗||b⃗|\\sin θ ⇒ 6 = 12\\sin θ ⇒ \\sin θ = \\frac{1}{2} ⇒ θ = \\frac{π}{6}$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a dot product projection formula question.",
+    "question_text_en": "The projection of the vector $î + 3ĵ + 7k̂$ on the vector $7î - ĵ + 8k̂$ is:",
+    "question_text_ta": "$î + 3ĵ + 7k̂$ என்ற வெக்டரின் மீது $7î - ĵ + 8k̂$ என்ற வெக்டரின் வீச்சு (projection) :",
+    "options": [
+      { "key": "A", "text": "$\\frac{60}{\\sqrt{114}}$" },
+      { "key": "B", "text": "$\\frac{60}{\\sqrt{66}}$" },
+      { "key": "C", "text": "$\\frac{40}{\\sqrt{114}}$" },
+      { "key": "D", "text": "$\\sqrt{114}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let $a⃗ = î + 3ĵ + 7k̂$ and $b⃗ = 7î - ĵ + 8k̂$. Projection of $a⃗$ on $b⃗$ is $\\frac{a⃗ · b⃗}{|b⃗|} = \\frac{1(7) + 3(-1) + 7(8)}{\\sqrt{7^2 + (-1)^2 + 8^2}} = \\frac{7 - 3 + 56}{\\sqrt{49 + 1 + 64}} = \\frac{60}{\\sqrt{114}}$.",
+    "explanation_ta": "$a⃗$-ன் மீது $b⃗$-ன் வீச்சு $\\frac{a⃗ · b⃗}{|b⃗|} = \\frac{7 - 3 + 56}{\\sqrt{49 + 1 + 64}} = \\frac{60}{\\sqrt{114}}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2026 tested $y^2=x$ & $x^2=y$ angle and Rolle's theorem, 2021 tested increasing function, 2022 & 2023 tested function minimum and curve tangent abscissa, 2024 tested horizontal asymptote, and 2025 tested stone maximum height. Next prime target is Mean Value Theorem or L'Hopital's rule limit evaluation.",
+    "question_text_en": "The value of $\\lim_{x → 0} \\frac{\\tan x - x}{x^3}$ is equal to:",
+    "question_text_ta": "$\\lim_{x → 0} \\frac{\\tan x - x}{x^3}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{3}$" },
+      { "key": "B", "text": "$\\frac{1}{2}$" },
+      { "key": "C", "text": "$1$" },
+      { "key": "D", "text": "$0$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using L'Hopital's rule three times or standard series expansion $\\tan x = x + \\frac{x^3}{3} + \\frac{2x^5}{15} + ···$, we get $\\frac{\\tan x - x}{x^3} = \\frac{x^3/3 + ···}{x^3} = \\frac{1}{3}$.",
+    "explanation_ta": "லாபிடல் விதியை மூன்று முறை பயன்படுத்த அல்லது விரிவுபடுத்த $\\lim_{x → 0} \\frac{\\tan x - x}{x^3} = \\frac{1}{3}$ கிடைக்கும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a critical numbers / local extrema problem.",
+    "question_text_en": "The function $f(x) = x^3 - 3x + 3$ has a local minimum at $x =$:",
+    "question_text_ta": "$f(x) = x^3 - 3x + 3$ என்ற சார்பிற்கு இடஞ்சார்ந்த சிறும மதிப்பு கிடைக்கும் புள்ளி $x =$:",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$-1$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$f'(x) = 3x^2 - 3 = 3(x^2 - 1) = 0 ⇒ x = 1$ or $x = -1$. Second derivative $f''(x) = 6x$. Since $f''(1) = 6 > 0$, $f(x)$ has a local minimum at $x = 1$.",
+    "explanation_ta": "$f'(x) = 3x^2 - 3 = 0 ⇒ x = ±1$. இரண்டாம் வகைக்கெழு $f''(1) = 6 > 0$ என்பதால் $x = 1$-இல் இடஞ்சார்ந்த சிறுமம் அமைகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested $\\partial W/\\partial x$, 2021 & 2026 tested cube error and harmonic function, 2022 tested differential $df$, 2024 tested quotient differential, and 2025 tested partial derivative $\\partial u/\\partial x$. Next prime target is Euler's theorem for homogeneous functions.",
+    "question_text_en": "If $u(x, y) = x^3 + y^3 + 3xy^2$, then by Euler's theorem, $x \\frac{∂u}{∂x} + y \\frac{∂u}{∂y}$ is equal to:",
+    "question_text_ta": "$u(x, y) = x^3 + y^3 + 3xy^2$ எனில் ஆய்லரின் தேற்றத்தின்படி $x \\frac{∂u}{∂x} + y \\frac{∂u}{∂y}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$3u$" },
+      { "key": "B", "text": "$u$" },
+      { "key": "C", "text": "$2u$" },
+      { "key": "D", "text": "$4u$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The function $u(x, y)$ is a homogeneous polynomial of degree $n = 3$. By Euler's theorem for homogeneous functions, $x \\frac{∂u}{∂x} + y \\frac{∂u}{∂y} = n u = 3u$.",
+    "explanation_ta": "$u(x, y)$ என்பது படி $n = 3$ உடைய சமபடித்தான சார்பு என்பதால் ஆய்லரின் தேற்றப்படி $x \\frac{∂u}{∂x} + y \\frac{∂u}{∂y} = 3u$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a small error / linear approximation calculation question.",
+    "question_text_en": "If $f(x) = x^2 - 3x$, and $x$ changes from $3$ to $3.02$, then the approximate change $Δy$ (or $df$) is:",
+    "question_text_ta": "$f(x) = x^2 - 3x$ மற்றும் $x$-ன் மதிப்பு $3$-லிருந்து $3.02$-ஆக மாறும்போது ஏற்படும் தோராய மாற்றம் $df$ :",
+    "options": [
+      { "key": "A", "text": "$0.06$" },
+      { "key": "B", "text": "$0.12$" },
+      { "key": "C", "text": "$0.60$" },
+      { "key": "D", "text": "$0.03$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$f'(x) = 2x - 3$. At $x = 3$, $f'(3) = 2(3) - 3 = 3$. Given $dx = Δx = 3.02 - 3 = 0.02$, the approximate change is $df = f'(3)dx = 3(0.02) = 0.06$.",
+    "explanation_ta": "$f'(x) = 2x - 3$. $x = 3, dx = 0.02$ எனில் தோராய மாற்றம் $df = 3(0.02) = 0.06$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested odd function integral & fundamental theorem, 2021 tested $\\sin^7 x$, 2022 tested gamma integral, 2023 tested $\\tan x$ integral, 2024 tested $\\sqrt{a^2-x^2}^3$ and latus rectum area, 2025 tested $\\sin^{-1}$ integral and solid volume, and 2026 tested fundamental theorem and variable limit integral. Next prime target is reduction formula for $\\sin^n x$ or definite integral properties.",
+    "question_text_en": "The value of $∫_{0}^{π/2} \\cos^6 x\\, dx$ is:",
+    "question_text_ta": "$∫_{0}^{π/2} \\cos^6 x\\, dx$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{5π}{32}$" },
+      { "key": "B", "text": "$\\frac{π}{16}$" },
+      { "key": "C", "text": "$\\frac{3π}{16}$" },
+      { "key": "D", "text": "$\\frac{5π}{16}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using Wallis's formula for $∫_{0}^{π/2} \\cos^n x\\, dx$ when $n = 6$ (even): $\\frac{5}{6} × \\frac{3}{4} × \\frac{1}{2} × \\frac{π}{2} = \\frac{15}{48} × \\frac{π}{2} = \\frac{5}{16} × \\frac{π}{2} = \\frac{5π}{32}$.",
+    "explanation_ta": "வாலிஸின் சூத்திரப்படி $∫_{0}^{π/2} \\cos^6 x\\, dx = \\frac{5}{6} × \\frac{3}{4} × \\frac{1}{2} × \\frac{π}{2} = \\frac{5π}{32}$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a simple definite integral using property $∫_{a}^{b} f(x)\\,dx = ∫_{a}^{b} f(a+b-x)\\,dx$.",
+    "question_text_en": "The value of $∫_{0}^{π/2} \\frac{\\sin x}{\\sin x + \\cos x}\\, dx$ is:",
+    "question_text_ta": "$∫_{0}^{π/2} \\frac{\\sin x}{\\sin x + \\cos x}\\, dx$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{4}$" },
+      { "key": "B", "text": "$\\frac{π}{2}$" },
+      { "key": "C", "text": "$π$" },
+      { "key": "D", "text": "$0$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using the standard property $∫_{0}^{a} f(x)\\,dx = ∫_{0}^{a} f(a-x)\\,dx$, $I = ∫_{0}^{π/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$. Adding both equations gives $2I = ∫_{0}^{π/2} 1\\,dx = \\frac{π}{2} ⇒ I = \\frac{π}{4}$.",
+    "explanation_ta": "வரையறுத்த தொகையிடல் பண்பின்படி $2I = ∫_{0}^{π/2} 1\\,dx = \\frac{π}{2} ⇒ I = \\frac{π}{4}$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested integrating factor & homogeneous substitution, 2021 tested $\\frac{dy}{dx} + Py = 0$ solution, 2022 tested integrating factor $\\sin x$, 2023 tested $\\frac{dy}{dx} = \\frac{y}{x}$, 2025 tested differential equation order/degree & slope integration, and 2026 tested linear DE representing parabola & exponential radioactive decay. Next prime target is integrating factor of a linear differential equation.",
+    "question_text_en": "The integrating factor of the linear differential equation $\\frac{dy}{dx} + y\\tan x = \\sec x$ is:",
+    "question_text_ta": "$\\frac{dy}{dx} + y\\tan x = \\sec x$ என்ற நேரியல் வகைக்கெழுச் சமன்பாட்டின் தொகைக் காரணி :",
+    "options": [
+      { "key": "A", "text": "$\\sec x$" },
+      { "key": "B", "text": "$\\cos x$" },
+      { "key": "C", "text": "$\\tan x$" },
+      { "key": "D", "text": "$e^x$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here $P = \\tan x$. Integrating factor $\\text{I.F.} = e^{∫ \\tan x\\,dx} = e^{\\log(\\sec x)} = \\sec x$.",
+    "explanation_ta": "இங்கு $P = \\tan x$. தொகைக் காரணி $\\text{I.F.} = e^{∫ \\tan x\\,dx} = e^{\\log(\\sec x)} = \\sec x$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a separable differential equation or general solution identification.",
+    "question_text_en": "The general solution of $\\frac{dy}{dx} = e^{x - y}$ is:",
+    "question_text_ta": "$\\frac{dy}{dx} = e^{x - y}$ என்ற வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு :",
+    "options": [
+      { "key": "A", "text": "$e^y = e^x + c$" },
+      { "key": "B", "text": "$e^{-y} = e^x + c$" },
+      { "key": "C", "text": "$y = e^x + c$" },
+      { "key": "D", "text": "$e^y = -e^x + c$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Separating variables: $e^y\\,dy = e^x\\,dx$. Integrating both sides gives $e^y = e^x + c$.",
+    "explanation_ta": "மாறிகளைப் பிரிக்க $e^y\\,dy = e^x\\,dx$. தொகையிட $e^y = e^x + c$ கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested binomial variance ($npq = 4$), 2021 tested PDF domain condition, 2022 & 2026 tested shorter rod uniform distribution mean/variance, 2023 tested constant $k$ in probability mass function, 2024 tested variance of a constant ($\\text{Var}(3)=0$) & binomial SD, and 2025 tested constant $k$ & binomial probability relation. Next prime target is mean/variance relation in binomial distribution ($μ = np$, $σ^2 = npq$).",
+    "question_text_en": "For a binomial distribution with mean $4$ and variance $3$, the number of trials $n$ is equal to:",
+    "question_text_ta": "சராசரி $4$ மற்றும் பரவற்படி $3$ கொண்ட ஈருறுப்புப் பரவலின் முயற்சிகளின் எண்ணிக்கை $n$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$12$" },
+      { "key": "B", "text": "$16$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Given Mean $np = 4$ and Variance $npq = 3$. Then $q = \\frac{\\text{Variance}}{\\text{Mean}} = \\frac{3}{4}$, so $p = 1 - \\frac{3}{4} = \\frac{1}{4}$. Thus $n\\left(\\frac{1}{4}\\right) = 4 ⇒ n = 16$.",
+    "explanation_ta": "சராசரி $np = 4$, பரவற்படி $npq = 3$. எனவே $q = \\frac{3}{4}, p = \\frac{1}{4}$ மற்றும் $n = \\frac{4}{1/4} = 16$."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a Poisson distribution probability or mean property question.",
+    "question_text_en": "In a Poisson distribution, if the mean is $λ = 3$, then the variance is:",
+    "question_text_ta": "பாய்சான் பரவலில் சராசரி $λ = 3$ எனில், அதன் பரவற்படி :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$9$" },
+      { "key": "C", "text": "$\\sqrt{3}$" },
+      { "key": "D", "text": "$0$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a Poisson distribution, mean equals variance, which is both equal to the parameter $λ$. Hence variance $= 3$.",
+    "explanation_ta": "பாய்சான் பரவலில் சராசரியும் பரவற்படியும் சமம் என்பதால் பரவற்படி $3$ ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested binary operation on $\\mathbb{Z}$, 2021 tested non-binary operation on $\\mathbb{R}$ ($a*b=a^b$), 2022 & 2023 tested binary operation on $\\mathbb{N}$ and $\\mathbb{Z}$, 2024 tested truth table rows ($2^3=8$), 2025 tested subtraction on $\\mathbb{N}$, and 2026 tested logical dual. Next prime target is identity element / inverse element in a binary operation table.",
+    "question_text_en": "If a binary operation $*$ on the set of integers $\\mathbb{Z}$ is defined by $a * b = a + b - 3$, then the identity element of $*$ is:",
+    "question_text_ta": "முழுக்களின் கணம் $\\mathbb{Z}$-ன் மீது $*$ என்ற ஈருறுப்புச் செயலி $a * b = a + b - 3$ என வரையறுக்கப்பட்டால், அதன் சமனி உறுப்பு :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$1$" },
+      { "key": "D", "text": "$-3$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let $e$ be the identity element such that $a * e = a ⇒ a + e - 3 = a ⇒ e = 3$. (Checking: $3 * a = 3 + a - 3 = a$).",
+    "explanation_ta": "சமனி உறுப்பு $e$-க்கு $a * e = a ⇒ a + e - 3 = a ⇒ e = 3$ ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a logical equivalence or tautology/contradiction question.",
+    "question_text_en": "The proposition $p ∧ ¬p$ is a:",
+    "question_text_ta": "$p ∧ ¬p$ என்ற கூற்று ஒரு :",
+    "options": [
+      { "key": "A", "text": "Contradiction (முரண்பாடு)" },
+      { "key": "B", "text": "Tautology (மறுதலிப்பு / நிகழ்கூற்று)" },
+      { "key": "C", "text": "Contingency (மாறுகூற்று)" },
+      { "key": "D", "text": "Equivalence (சமானம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A proposition that is always false regardless of the truth values of its component propositions is called a Contradiction. $p ∧ ¬p$ is always false.",
+    "explanation_ta": "எப்போதும் பொய்யாக அமையும் கூற்று 'முரண்பாடு' (Contradiction) எனப்படும்; எனவே $p ∧ ¬p$ ஒரு முரண்பாடாகும்."
+  }
+]

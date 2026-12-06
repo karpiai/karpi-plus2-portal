@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Recruitment is the process of identifying ______.",
+    "question_text_ta": "ஆள்திரட்டல் என்பது எதனை அடையாளம் காணும் செயல்முறையாகும்?",
+    "options": [
+      { "key": "A", "text": "Right man for right job (சரியான பணிக்கு சரியான நபரை)" },
+      { "key": "B", "text": "Good performer" },
+      { "key": "C", "text": "Right job" },
+      { "key": "D", "text": "All of the above" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recruitment is defined as the process of searching for and identifying the right candidates with suitable qualifications and competencies for specific organizational positions[cite: 1.2].",
+    "explanation_ta": "ஆள்திரட்டல் என்பது ஒரு நிறுவனத்தின் பல்வேறு பணியிடங்களுக்கு பொருத்தமான சரியான நபரைத் தேர்ந்தெடுத்து அடையாளம் காணும் பணியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Recruitment bridges the gap between ______ and ______.",
+    "question_text_ta": "ஆள்திரட்டல் யாருக்கு இடையே உள்ள இடைவெளியைக் குறைக்கும் பாலமாக அமைகிறது?",
+    "options": [
+      { "key": "A", "text": "Job seeker and job provider (வேலை தேடுபவர் மற்றும் வேலை வழங்குபவர்)" },
+      { "key": "B", "text": "Job seeker and agent" },
+      { "key": "C", "text": "Job provider and owner" },
+      { "key": "D", "text": "Owner and servant" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recruitment acts as a vital link bringing together prospective employees seeking employment and employers offering jobs[cite: 1.2].",
+    "explanation_ta": "ஆள்திரட்டல் பணி வேலை தேடும் தகுதியான நபர்களுக்கும், வேலை வழங்கும் நிறுவனங்களுக்கும் இடையே பாலமாகச் செயல்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Advertisement is an ______ source of recruitment.",
+    "question_text_ta": "விளம்பரங்கள் மூலம் ஆள்திரட்டுவது எவ்வகை மூலமாகும்?",
+    "options": [
+      { "key": "A", "text": "External source (புற வளம்)" },
+      { "key": "B", "text": "Internal source" },
+      { "key": "C", "text": "Agent" },
+      { "key": "D", "text": "Outsourcing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Advertising in print media, newspapers, journals, or television attracts candidates outside the enterprise, making it an external direct source[cite: 1.2].",
+    "explanation_ta": "நாளிதழ்கள் மற்றும் இதழ்களில் விளம்பரம் செய்து வெளியில் உள்ள நபர்களிடமிருந்து விண்ணப்பங்களைப் பெறுவது புற ஆள்திரட்டல் மூலமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Transfer is an ______ source of recruitment.",
+    "question_text_ta": "இடமாற்றம் (Transfer) என்பது எவ்வகை ஆள்திரட்டல் மூலமாகும்?",
+    "options": [
+      { "key": "A", "text": "Internal source (அக வளம்)" },
+      { "key": "B", "text": "External source" },
+      { "key": "C", "text": "Outsourcing" },
+      { "key": "D", "text": "None of the above" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Transferring an existing employee from a surplus department to a deficit department utilizes existing personnel, which is an internal source[cite: 1.2].",
+    "explanation_ta": "நிறுவனத்திற்குள்ளேயே உபரியாக உள்ள துறையிலிருந்து ஆட்கள் தேவைப்படும் துறைக்கு ஊழியர்களை மாற்றுவது அக ஆள்திரட்டல் மூலமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "E-recruitment is possible only through which facility?",
+    "question_text_ta": "மின்னணு ஆள்திரட்டல் (E-recruitment) எந்த வசதியின் மூலம் மட்டுமே சாத்தியமாகும்?",
+    "options": [
+      { "key": "A", "text": "Internet (இணையம்)" },
+      { "key": "B", "text": "Computer" },
+      { "key": "C", "text": "Broadband" },
+      { "key": "D", "text": "4G" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-recruitment utilizes web applications, online job boards, and company career portals, relying fundamentally on internet connectivity[cite: 1.2].",
+    "explanation_ta": "இணையதள வசதியைப் பயன்படுத்தி உலகளாவிய அளவில் விண்ணப்பதாரர்களை ஈர்ப்பதே மின்னணு ஆள்திரட்டல் (E-recruitment) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Who defined recruitment as 'the process of searching for prospective employees and stimulating and encouraging them to apply for jobs in an organisation'?",
+    "question_text_ta": "'சாத்தியமான பணியாளர்களைத் தேடி, அவர்களை நிறுவனத்தின் பணிகளுக்கு விண்ணப்பிக்கத் தூண்டி ஊக்குவிக்கும் செயல்முறையே ஆள்திரட்டல்' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Edwin B. Flippo (எட்வின் பி. ஃபிளிப்போ)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "F.W. Taylor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Edwin B. Flippo framed this standard definition emphasizing the stimulus and encouragement provided to job seekers[cite: 1.2].",
+    "explanation_ta": "எட்வின் பி. ஃபிளிப்போ ஆள்திரட்டலை விண்ணப்பதாரர்களைத் தேடிக் கண்டறிந்து அவர்களைப் பணிக்கு விண்ணப்பிக்க ஊக்குவிக்கும் செயல்முறையாக வரையறுத்துள்ளார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which of the following is an internal source of recruitment?",
+    "question_text_ta": "பின்வருவனவற்றுள் அக ஆள்திரட்டல் மூலம் எது?",
+    "options": [
+      { "key": "A", "text": "Job rotation and Promotion (பணி சுழற்சி மற்றும் பதவி உயர்வு)" },
+      { "key": "B", "text": "Campus recruitment" },
+      { "key": "C", "text": "Employment exchanges" },
+      { "key": "D", "text": "Consultancies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Job rotation and promotions draw from personnel currently working inside the enterprise[cite: 1.2].",
+    "explanation_ta": "பணி சுழற்சி மற்றும் பதவி உயர்வு ஆகியவை நிறுவனத்தின் தற்போதைய ஊழியர்களைக் கொண்டே காலியிடங்களை நிரப்பும் அக மூலங்களாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "The movement of an employee from a higher position to a lower position due to continuous poor performance is termed:",
+    "question_text_ta": "தொடர்ச்சியான மோசமான செயல்பாட்டின் காரணமாக ஒரு பணியாளரை உயர் பதவியிலிருந்து கீழ் பதவிக்கு மாற்றுவது எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Demotion (பதவி இறக்கம்)" },
+      { "key": "B", "text": "Promotion" },
+      { "key": "C", "text": "Upgrading" },
+      { "key": "D", "text": "Transfer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Demotion moves an underperforming worker downward in the organizational hierarchy to encourage performance improvement[cite: 1.2].",
+    "explanation_ta": "திறமையின்மை மற்றும் போதிய செயல்திறன் இன்மையால் ஒரு ஊழியரை கீழ் நிலைக்கு மாற்றுவது பதவி இறக்கம் எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Movement of an employee to a higher post with greater responsibilities, status, and pay based on merit and seniority is called:",
+    "question_text_ta": "தகுதி மற்றும் பணிமூப்பின் அடிப்படையில் அதிக ஊதியம் மற்றும் பொறுப்பு கொண்ட உயர் நிலைக்கு ஊழியரை உயர்த்துவது:",
+    "options": [
+      { "key": "A", "text": "Promotion (பதவி உயர்வு)" },
+      { "key": "B", "text": "Demotion" },
+      { "key": "C", "text": "Job rotation" },
+      { "key": "D", "text": "Deputation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Promotion advances an employee to a higher tier in the corporate structure accompanied by increased pay, status, and authority[cite: 1.2].",
+    "explanation_ta": "பணிமூப்பு மற்றும் திறமையின் அடிப்படையில் ஊழியருக்கு அதிக ஊதியம் மற்றும் அதிகாரத்துடன் வழங்கப்படும் உயர்வே பதவி உயர்வு ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Shifting an employee across multiple desks or jobs to familiarize them with diverse functions of the organization is termed:",
+    "question_text_ta": "பணியாளர் பல வேலைகளையும் கற்றுக்கொள்ளும் நோக்கில் சுழற்சி முறையில் வெவ்வேறு பணிகளுக்கு மாற்றுவது:",
+    "options": [
+      { "key": "A", "text": "Job Rotation (பணி சுழற்சி)" },
+      { "key": "B", "text": "Demotion" },
+      { "key": "C", "text": "Deputation" },
+      { "key": "D", "text": "Retirement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Job rotation trains a single employee across different operational roles, building multifunctional versatility[cite: 1.2].",
+    "explanation_ta": "ஒரு ஊழியருக்கு நிறுவனத்தின் பல்வேறு பணிகளையும் கற்றுக்கொடுத்து திறனை வளர்க்க உதவும் முறையே பணி சுழற்சி ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Hiring the legal heir or family member of a deceased employee on compassionate grounds is recruitment through:",
+    "question_text_ta": "பணியின் போது உயிரிழந்த ஊழியரின் வாரிசு அல்லது குடும்ப உறுப்பினருக்கு கருணை அடிப்படையில் வேலை வழங்குவது:",
+    "options": [
+      { "key": "A", "text": "Dependants (சார்ந்திருப்பவர்கள் மூலம் திரட்டல்)" },
+      { "key": "B", "text": "Poaching" },
+      { "key": "C", "text": "Campus placement" },
+      { "key": "D", "text": "Labour contractor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recruitment of dependants grants employment to the legal heir or dependents of deceased or permanently incapacitated staff[cite: 1.2].",
+    "explanation_ta": "உயிரிழந்த அல்லது உடல் ஊனமுற்ற ஊழியரின் குடும்பத்தினருக்கு ஆதரவளிக்கும் வகையில் வாரிசுகளுக்கு வேலை வழங்குவது சார்ந்திருப்போர் மூலமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which of the following is considered a direct external source of recruitment?",
+    "question_text_ta": "பின்வருவனவற்றுள் நேரடி புற ஆள்திரட்டல் மூலம் எது?",
+    "options": [
+      { "key": "A", "text": "Campus Recruitment and Walk-ins (வளாக ஆள்திரட்டல் மற்றும் நேர்காணல்)" },
+      { "key": "B", "text": "Employment Consultancies" },
+      { "key": "C", "text": "Employee referrals" },
+      { "key": "D", "text": "Labour contractors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Campus recruitment and walk-ins involve direct interaction between the candidate and the hiring firm without third-party recruitment agencies[cite: 1.2].",
+    "explanation_ta": "கல்வி நிலையங்களுக்கு நேரடியாகச் சென்று பணியாளர்களைத் தேர்ந்தெடுப்பதும், நேர்முகத் தேர்வுக்கு நேரடியாக வரவழைப்பதும் நேரடி புற மூலங்களாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Casual, temporary, or unskilled manual workers are predominantly recruited through which direct method?",
+    "question_text_ta": "தற்காலிக மற்றும் திறனற்ற தினக்கூலித் தொழிலாளர்கள் முதன்மையாக எந்த நேரடி முறையில் திரட்டப்படுகிறார்கள்?",
+    "options": [
+      { "key": "A", "text": "Recruitment at Factory Gate (தொழிற்சாலை வாயில் ஆள்திரட்டல்)" },
+      { "key": "B", "text": "Campus recruitment" },
+      { "key": "C", "text": "Management consultant" },
+      { "key": "D", "text": "Professional association" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unskilled, casual workers are hired at the factory gate on a daily or hourly wage basis to handle sudden surges in workload[cite: 1.2].",
+    "explanation_ta": "தொழிற்சாலை வாயிலில் அறிவிப்புப் பலகை வைத்து தினக்கூலி மற்றும் தற்காலிகத் தொழிலாளர்களை உடனடியாகத் தேர்வு செய்வது தொழிற்சாலை வாயில் ஆள்திரட்டலாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "What are unsolicited applicants in recruitment?",
+    "question_text_ta": "ஆள்திரட்டலில் 'கேட்கப்படாத விண்ணப்பதாரர்கள்' (Unsolicited applicants) என்பவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Job seekers who voluntarily send applications without any notification or advertisement by the firm (விளம்பரம் செய்யாத போதும் தாமாகவே முன்வந்து வேலைக்கு விண்ணப்பிப்பவர்கள்)" },
+      { "key": "B", "text": "Applicants referred by ministers" },
+      { "key": "C", "text": "Workers disqualified in interviews" },
+      { "key": "D", "text": "Employees hired through campus visits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unsolicited applicants send resumes voluntarily on their own initiative even when no job openings have been advertised by the organization[cite: 1.2].",
+    "explanation_ta": "நிறுவனம் எந்த விளம்பரமும் செய்யாத நிலையிலும் தாமாகவே விரும்பி வேலை வேண்டி விண்ணப்பிக்கும் நபர்கள் கேட்கப்படாத விண்ணப்பதாரர்கள் ஆவர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Luring and hiring talented employees from competitor companies by offering lucrative salaries and perks is termed:",
+    "question_text_ta": "போட்டி நிறுவனங்களின் திறமையான ஊழியர்களை அதிக ஊதியம் மற்றும் சலுகைகள் வழங்கி ஈர்த்து தங்கள் நிறுவனத்திற்குப் பணியமர்த்துவது:",
+    "options": [
+      { "key": "A", "text": "Poaching / Raiding (ஆட்களைக் கவர்தல் / ரெய்டிங்)" },
+      { "key": "B", "text": "Deputation" },
+      { "key": "C", "text": "Campus placement" },
+      { "key": "D", "text": "Outsourcing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Poaching (or raiding) bypasses internal training by hiring experienced talent away from rival firms through superior compensation packages[cite: 1.2].",
+    "explanation_ta": "போட்டி நிறுவனங்களின் முக்கிய ஊழியர்களுக்குக் கூடுதல் பணப் பலன்களை ஆசை காட்டி தங்கள் நிறுவனத்திற்கு இழுப்பது ஆட்களைக் கவர்தல் (Poaching) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Sending an existing employee to another organisation or subsidiary on a temporary assignment for a specified period is called:",
+    "question_text_ta": "ஒரு நிறுவனத்தின் ஊழியரை மற்றொரு அமைப்புக்கு குறிப்பிட்ட காலத்திற்கு தற்காலிகப் பணிக்காக அனுப்பி வைப்பது:",
+    "options": [
+      { "key": "A", "text": "Deputation (அயல்பணி)" },
+      { "key": "B", "text": "Demotion" },
+      { "key": "C", "text": "Poaching" },
+      { "key": "D", "text": "Promotion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Deputation places an employee on loan with another organization or department for a designated period to solve short-term skill needs[cite: 1.2].",
+    "explanation_ta": "ஒரு குறிப்பிட்ட பணிக்காகவோ திட்டத்திற்காகவோ ஒரு ஊழியரை தற்காலிகமாக வேறொரு துறைக்கோ நிறுவனத்திற்கோ மாற்றுவது அயல்பணி (Deputation) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which organizations are approached to recruit high-calibre certified professionals like Chartered Accountants and Engineers?",
+    "question_text_ta": "பட்டயக் கணக்காளர்கள் மற்றும் பொறியாளர்கள் போன்ற உயர் தொழில்முறை நிபுணர்களைத் திரட்ட அணுகப்படும் அமைப்புகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Professional Associations (தொழில்முறை சங்கங்கள் - ICAI, AIMA, IEI)" },
+      { "key": "B", "text": "Labour contractors" },
+      { "key": "C", "text": "Factory gate notices" },
+      { "key": "D", "text": "Trade unions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Professional bodies like the Institute of Chartered Accountants of India (ICAI) and All India Management Association (AIMA) maintain registers of qualified experts[cite: 1.2].",
+    "explanation_ta": "ICAI மற்றும் AIMA போன்ற தொழில்முறை சங்கங்கள் உயர் தகுதி வாய்ந்த வல்லுநர்களைத் தேர்வு செய்ய உதவுகின்றன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Employment exchanges established and operated by state and central governments are an example of which source?",
+    "question_text_ta": "அரசால் அமைக்கப்பட்டு நடத்தப்படும் வேலைவாய்ப்பு அலுவலகங்கள் எவ்வகை ஆள்திரட்டல் மூலமாகும்?",
+    "options": [
+      { "key": "A", "text": "Indirect External Source (மறைமுக புற வளம்)" },
+      { "key": "B", "text": "Direct Internal Source" },
+      { "key": "C", "text": "Direct External Source" },
+      { "key": "D", "text": "Deputation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Government employment exchanges act as third-party intermediaries linking employers with job seekers, classifying them as indirect external sources[cite: 1.2].",
+    "explanation_ta": "அரசு வேலைவாய்ப்பு அலுவலகங்கள் பதிவு செய்யப்பட்ட விண்ணப்பதாரர்களின் விவரங்களை நிறுவனங்களுக்கு வழங்கும் மறைமுக புற ஆள்திரட்டல் அமைப்புகளாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "What does RPO stand for in modern human resource recruitment?",
+    "question_text_ta": "நவீன மனித வள மேலாண்மையில் RPO என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Recruitment Process Outsourcing (ஆள்திரட்டும் செயல்முறை வெளிப்பணி கொணர்தல்)" },
+      { "key": "B", "text": "Regional Placement Office" },
+      { "key": "C", "text": "Role Performance Orientation" },
+      { "key": "D", "text": "Resource Promotion Organization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recruitment Process Outsourcing (RPO) transfers all or parts of an enterprise's recruitment process to an external specialized service provider[cite: 1.2].",
+    "explanation_ta": "RPO என்பது நிறுவனத்தின் ஆள்திரட்டல் பணிகளை ஒரு பிரத்யேக வெளி நிறுவனத்திடம் ஒப்படைத்து முடிப்பதாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Websites such as Naukri, Monster, and LinkedIn that allow candidate matching and screening online are called:",
+    "question_text_ta": "விண்ணப்பதாரர்களின் விவரங்களை இணையத்தில் பதிவு செய்து பொருத்தமான வேலைகளைத் தேர்ந்தெடுக்க உதவும் இணையதளங்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Job Portals (வேலைவாய்ப்பு இணைய முகப்புகள் / இணைய தளங்கள்)" },
+      { "key": "B", "text": "Factory gates" },
+      { "key": "C", "text": "Clearing houses" },
+      { "key": "D", "text": "Stock depositories" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Job portals are internet platforms where organizations post openings and prospective candidates submit resumes for online screening[cite: 1.2].",
+    "explanation_ta": "இணையதள வேலைவாய்ப்பு முகப்புகள் (Job Portals) நிறுவனங்களின் வேலைவாய்ப்புகளையும் திறமையாளர்களின் விண்ணப்பங்களையும் இணைக்கின்றன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which of the following is an advantage of recruiting through internal sources?",
+    "question_text_ta": "அக ஆள்திரட்டல் மூலத்தின் முக்கிய நன்மை எது?",
+    "options": [
+      { "key": "A", "text": "It boosts employee morale, reduces training time, and is economical (பணியாளர்களின் மன உறுதியை உயர்த்துகிறது, செலவும் பயிற்சியும் குறைகிறது)" },
+      { "key": "B", "text": "It brings completely fresh, innovative outside talent" },
+      { "key": "C", "text": "It guarantees zero internal trade union rivalry" },
+      { "key": "D", "text": "It offers an unlimited choice of outside candidates" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Internal recruitment is cost-effective, motivates current workers with promotion avenues, and shortens orientation time since employees are already familiar with policies[cite: 1.2].",
+    "explanation_ta": "உள் ஊழியர்களைப் பயன்படுத்துவதால் செலவு மிச்சமாகிறது; பணியாளர்களுக்கு ஊக்கம் பிறக்கிறது; நிறுவனச் சூழல் ஏற்கனவே அவர்களுக்குப் பரிச்சயமாக இருக்கும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "What is the primary drawback of relying solely on internal sources for all vacancies?",
+    "question_text_ta": "அனைத்து பணியிடங்களுக்கும் அக மூலங்களை மட்டுமே முழுமையாகச் சார்ந்திருப்பதால் ஏற்படும் குறைபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Prevents entry of fresh ideas, leads to inbreeding, and limits candidate choice (புதிய சிந்தனைகளும் வெளித் திறமைகளும் நிறுவனத்திற்குள் வருவது தடுக்கப்படுகிறது)" },
+      { "key": "B", "text": "It requires huge advertising expenditure" },
+      { "key": "C", "text": "It is banned by the Ministry of Corporate Affairs" },
+      { "key": "D", "text": "Workers refuse to accept higher salaries" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Exclusively internal recruitment causes organizational inbreeding, stifling fresh ideas, modern technology, and innovative perspectives from external talent[cite: 1.2].",
+    "explanation_ta": "வெளியிலிருந்து புதிய இரத்தம் பாய்வது தடுக்கப்பட்டு, புதிய சிந்தனைகளும் நவீன தொழில் அறிவும் நிறுவனத்திற்குள் நுழைவது குறைகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which of the following is the first operational step in the recruitment process?",
+    "question_text_ta": "ஆள்திரட்டல் செயல்முறையின் முதல் படி எது?",
+    "options": [
+      { "key": "A", "text": "Recruitment Planning (ஆள்திரட்டலைத் திட்டமிடுதல்)" },
+      { "key": "B", "text": "Conducting interviews" },
+      { "key": "C", "text": "Issuing appointment orders" },
+      { "key": "D", "text": "Paying consultant fees" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The recruitment sequence begins with recruitment planning (analyzing job vacancies, defining required skill sets, and scheduling recruitment campaigns)[cite: 1.2].",
+    "explanation_ta": "எத்தனை காலியிடங்கள் உள்ளன, என்ன தகுதிகள் தேவை என்பதை முன்கூட்டியே திட்டமிடுதலே ஆள்திரட்டல் செயல்முறையின் முதல் படியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "Which Thirukkural couplet (Kural 517) is highlighted in Chapter 10 regarding assigning responsibility based on competency?",
+    "question_text_ta": "பணியாளரின் தகுதியை அறிந்து பணி ஒப்படைப்பு செய்வதை உணர்த்தும் குறள் (குறள் 517) எது?",
+    "options": [
+      { "key": "A", "text": "'இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து அதனை அவன்கண் விடல்'" },
+      { "key": "B", "text": "'முதலிலார்க் கூதிய மில்லை மதலையாஞ் சார்பிலார்க் கில்லை நிலை'" },
+      { "key": "C", "text": "'பொருளென்னும் பொய்யா விளக்கம் இருளறுக்கும் எண்ணிய தேயத்துச் சென்று'" },
+      { "key": "D", "text": "'கருமம் சிதையாமல் கண்ணோட வல்லார்க்கு உரிமை உடைத்திவ் வுலகு'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chapter 10 quotes Thirukkural 517: 'After having considered, this man can accomplish this, by these means, let the leader leave with him the discharge of that duty'[cite: 1.2].",
+    "explanation_ta": "இப்பணியை இன்னாரால் முடிக்க முடியும் என்று ஆராய்ந்து அவரிடம் அப்பொறுப்பை ஒப்படைக்க வேண்டும் என்று இக்குறள் ஆள்திரட்டலை வலியுறுத்துகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "question_text_en": "How does corporate recruitment benefit from employee referrals?",
+    "question_text_ta": "தற்போது பணிபுரியும் ஊழியர்களின் பரிந்துரைகள் (Employee referrals) மூலம் நிறுவனம் பெறும் நன்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "Existing employees pre-screen trustworthy and suitable candidates, reducing hiring risk and costs (நம்பகமான மற்றும் தகுதியான நபர்கள் பரிந்துரைக்கப்படுவதால் நிறுவனத்தின் செலவும் இடரும் குறைகிறது)" },
+      { "key": "B", "text": "It completely replaces the need for an HR department" },
+      { "key": "C", "text": "Recommended candidates work without claiming any salary" },
+      { "key": "D", "text": "It avoids paying provident funds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Current employees stake their credibility when referring friends or relatives, ensuring pre-vetted, reliable candidates at lower sourcing costs[cite: 1.2].",
+    "explanation_ta": "ஊழியர்கள் தங்களுக்குத் தெரிந்த நம்பகமான திறமையாளர்களைப் பரிந்துரைப்பதால் தேர்வுச் செலவு குறைந்து நம்பகத்தன்மை அதிகரிக்கிறது[cite: 1.2]."
+  }
+]

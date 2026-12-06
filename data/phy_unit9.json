@@ -1,0 +1,452 @@
+[
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the specific charge (e / m) of an electron as determined by J.J. Thomson's experiment?",
+    "question_text_ta": "ஜே.ஜே. தாம்சன் சோதனையின் மூலம் கண்டறியப்பட்ட எலக்ட்ரானின் தன் மின்னூட்டம் (e / m) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1.76 × 10¹¹ C kg⁻¹" },
+      { "key": "B", "text": "1.602 × 10⁻¹⁹ C kg⁻¹" },
+      { "key": "C", "text": "9.11 × 10⁻³¹ C kg⁻¹" },
+      { "key": "D", "text": "1.76 × 10¹⁹ C kg⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "J.J. Thomson measured the specific charge of an electron as e / m = 1.7588 × 10¹¹ C kg⁻¹ ≈ 1.76 × 10¹¹ C kg⁻¹.",
+    "explanation_ta": "எலக்ட்ரானின் தன் மின்னூட்ட மதிப்பு e / m = 1.76 × 10¹¹ C kg⁻¹ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Millikan's oil drop experiment was designed to determine which fundamental physical constant?",
+    "question_text_ta": "மில்லிகனின் எண்ணெய் துளி சோதனை எந்த அடிப்படை இயற்பியல் மாறிலியைக் கண்டறிய வடிவமைக்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Mass of electron" },
+      { "key": "B", "text": "Charge of an electron (எலக்ட்ரானின் மின்னூட்ட மதிப்பு e)" },
+      { "key": "C", "text": "Planck's constant" },
+      { "key": "D", "text": "Specific charge (e / m)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "R.A. Millikan determined the elementary electric charge of an electron: e = 1.602 × 10⁻¹⁹ C, establishing charge quantization.",
+    "explanation_ta": "மில்லிகன் சோதனையானது எலக்ட்ரானின் அடிப்படை மின்னூட்டத்தை (e = 1.602 × 10⁻¹⁹ C) அளவிட்டு, மின்னூட்டம் குவாண்டமாக்கல் பண்பைப் பெற்றுள்ளது என்பதை நிறுவியது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "In Rutherford's alpha particle scattering experiment, the number of alpha particles scattered at an angle θ varies inversely as:",
+    "question_text_ta": "ரூதர்போர்டின் ஆல்ஃபா துகள் சிதறல் சோதனையில் θ கோணத்தில் சிதறலடையும் ஆல்ஃபா துகள்களின் எண்ணிக்கை எதற்கு எதிர்த்தகவில் அமையும்?",
+    "options": [
+      { "key": "A", "text": "sin⁴(θ / 2)" },
+      { "key": "B", "text": "sin²(θ / 2)" },
+      { "key": "C", "text": "cos⁴(θ / 2)" },
+      { "key": "D", "text": "sin(θ / 2)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to Rutherford scattering formula, N(θ) ∝ 1 / sin⁴(θ / 2).",
+    "explanation_ta": "ரூதர்போர்டின் சிதறல் சமன்பாட்டின்படி சிதறலடையும் துகள்களின் எண்ணிக்கை N(θ) ∝ 1 / sin⁴(θ / 2) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "The distance of closest approach (r₀) of an alpha particle of kinetic energy K approaching a nucleus of atomic number Z head-on is:",
+    "question_text_ta": "K இயக்க ஆற்றல் கொண்ட ஆல்ஃபா துகள் Z அணு எண் கொண்ட அணுக்கருவை நேருக்கு நேர் நெருங்கும் மீச்சிறு அணுகு தொலைவு r₀:",
+    "options": [
+      { "key": "A", "text": "r₀ = (1 / 4πε₀) · (2 Z e² / K)" },
+      { "key": "B", "text": "r₀ = (1 / 4πε₀) · (Z e² / 2K)" },
+      { "key": "C", "text": "r₀ = (1 / 4πε₀) · (Z e² / K²)" },
+      { "key": "D", "text": "r₀ = (4πε₀) · (2 Z e² / K)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Equating initial kinetic energy to electrostatic potential energy at the turning point: K = (1 / 4πε₀)(2e · Ze / r₀) gives r₀ = (1 / 4πε₀)(2Ze² / K).",
+    "explanation_ta": "இயக்க ஆற்றல் நிலைமின்னழுத்த ஆற்றலுக்குச் சமமாகும் புள்ளியில் r₀ = (1 / 4πε₀) (2 Z e² / K) எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "According to Bohr's quantization condition, the orbital angular momentum L of an electron in a stable orbit is:",
+    "question_text_ta": "போரின் குவாண்டமாக்கல் நிபந்தனையின்படி நிலைப்புத்தன்மை கொண்ட சுற்றுப்பாதையில் எலக்ட்ரானின் கோண உந்தம் L:",
+    "options": [
+      { "key": "A", "text": "L = n h / (2π) (where n = 1, 2, 3...)" },
+      { "key": "B", "text": "L = 2π n / h" },
+      { "key": "C", "text": "L = n h / π" },
+      { "key": "D", "text": "L = n² h / (2π)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bohr postulated that angular momentum is an integral multiple of h / (2π), i.e., L = m v r = n h / (2π).",
+    "explanation_ta": "போரின் கொள்கைப்படி எலக்ட்ரானின் கோண உந்தம் h / (2π) என்பதன் முழு எண் மடங்காக மட்டுமே இருக்க முடியும்: L = m v r = n h / (2π)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "In Bohr's model of the hydrogen atom, the radius of the n-th stationary orbit (r_n) is proportional to:",
+    "question_text_ta": "ஹைட்ரஜன் அணுவிற்கான போர் மாதிரியில் n-ஆவது நிலையான சுற்றுப்பாதையின் ஆரம் r_n எதற்கு நேர்த்தகவில் அமையும்?",
+    "options": [
+      { "key": "A", "text": "n" },
+      { "key": "B", "text": "n² (முதன்மைக் குவாண்டம் எண்ணின் இருமடிக்கு நேர்த்தகவு)" },
+      { "key": "C", "text": "1 / n" },
+      { "key": "D", "text": "1 / n²" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Bohr orbit radius is given by r_n = (ε₀ n² h²) / (π m Z e²) = a₀ n² / Z, which is directly proportional to n².",
+    "explanation_ta": "சுற்றுப்பாதையின் ஆரம் r_n ∝ n² ஆகும்; முதன்மை குவாண்டம் எண் n அதிகரிக்கும் போது ஆரம் இருமடியாக அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the value of the first Bohr radius (a₀) of the hydrogen atom in ground state (n = 1)?",
+    "question_text_ta": "ஹைட்ரஜன் அணுவின் அடிநிலைக்கான (n = 1) முதல் போர் ஆரம் (a₀) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0.529 Å (0.0529 nm)" },
+      { "key": "B", "text": "5.29 Å" },
+      { "key": "C", "text": "1.06 Å" },
+      { "key": "D", "text": "0.0529 Å" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The first Bohr radius is a₀ = (ε₀ h²) / (π m e²) = 0.529 × 10⁻¹⁰ m = 0.529 Å.",
+    "explanation_ta": "முதல் போர் ஆரம் a₀ = 0.529 Å (0.0529 nm) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the total energy of an electron in the ground state (n = 1) of the hydrogen atom?",
+    "question_text_ta": "ஹைட்ரஜன் அணுவின் அடிநிலையில் (n = 1) எலக்ட்ரானின் மொத்த ஆற்றல் என்ன?",
+    "options": [
+      { "key": "A", "text": "-13.6 eV" },
+      { "key": "B", "text": "+13.6 eV" },
+      { "key": "C", "text": "-3.4 eV" },
+      { "key": "D", "text": "-1.51 eV" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E_n = -13.6 / n² eV. For the ground state n = 1, E₁ = -13.6 eV. The negative sign signifies that the electron is bound to the nucleus.",
+    "explanation_ta": "E_n = -13.6 / n² eV சமன்பாட்டின்படி, n = 1 நிலையில் மொத்த ஆற்றல் -13.6 eV ஆகும் (எதிர்க்குறி அணுக்கருவின் பிணைப்பைக் குறிக்கிறது)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "In the hydrogen atom spectrum, the Lyman series spectral lines lie entirely within which region of the electromagnetic spectrum?",
+    "question_text_ta": "ஹைட்ரஜன் நிறமாலையில் லைமன் தொடர் வரிகள் மின்காந்த அலைவரிசையின் எந்தப் பகுதியில் அமைகின்றன?",
+    "options": [
+      { "key": "A", "text": "Infrared region" },
+      { "key": "B", "text": "Ultraviolet region (புறஊதா பகுதி)" },
+      { "key": "C", "text": "Visible region" },
+      { "key": "D", "text": "X-ray region" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Transitions ending on ground state n₁ = 1 (Lyman series) release large photon energies falling in the ultraviolet (UV) region.",
+    "explanation_ta": "உயர் ஆற்றல் மட்டங்களிலிருந்து n₁ = 1 மட்டத்திற்கு எலக்ட்ரான் தாவும்போது உருவாகும் லைமன் தொடர் வரிகள் புறஊதாப் (UV) பகுதியில் அமைகின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Which spectral series of the hydrogen atom falls within the visible region?",
+    "question_text_ta": "ஹைட்ரஜன் அணுவின் எந்த நிறமாலைத் தொடர் கட்புலனாகும் ஒளிப் பகுதியில் அமைகிறது?",
+    "options": [
+      { "key": "A", "text": "Lyman series" },
+      { "key": "B", "text": "Balmer series (பாமர் தொடர்)" },
+      { "key": "C", "text": "Paschen series" },
+      { "key": "D", "text": "Brackett series" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Balmer series transitions terminate on n₁ = 2, producing wavelengths between 400 nm and 700 nm in the visible spectrum.",
+    "explanation_ta": "n₁ = 2 நிலைக்குத் தாவும்போது தோன்றும் பாமர் தொடர் (Balmer series) கட்புலனாகும் ஒளியின் பகுதியில் அமைகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the numerical value of Rydberg's constant (R) for hydrogen?",
+    "question_text_ta": "ஹைட்ரஜனுக்கான ரிட்பெர்க் மாறிலியின் (R) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1.097 × 10⁷ m⁻¹" },
+      { "key": "B", "text": "1.097 × 10⁻⁷ m⁻¹" },
+      { "key": "C", "text": "6.626 × 10⁻³⁴ m⁻¹" },
+      { "key": "D", "text": "3.29 × 10¹⁵ m⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rydberg's constant is R = (m e⁴) / (8 ε₀² c h³) ≈ 1.09737 × 10⁷ m⁻¹.",
+    "explanation_ta": "ரிட்பெர்க் மாறிலியின் SI மதிப்பு R = 1.097 × 10⁷ m⁻¹ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Moseley's law relates the frequency (ν) of characteristic X-ray lines to the atomic number (Z) of the target by which relation?",
+    "question_text_ta": "சிறப்பியல்பு எக்ஸ்-கதிர் வரிகளின் அதிர்வெண் ν-ஐ அணு எண் Z உடன் தொடர்புபடுத்தும் மோஸ்லே விதி:",
+    "options": [
+      { "key": "A", "text": "√ν = a (Z - b)" },
+      { "key": "B", "text": "ν = a (Z - b)²" },
+      { "key": "C", "text": "√ν = a Z²" },
+      { "key": "D", "text": "ν² = a (Z - b)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Moseley's law states that the square root of frequency is linearly related to atomic number: √ν = a(Z - b), proving atomic number is fundamental.",
+    "explanation_ta": "மோஸ்லே விதிப்படி எக்ஸ்-கதிர் அதிர்வெண்ணின் வர்க்கமூலம் அணு எண்ணிற்கு நேர்த்தகவில் அமையும்: √ν = a (Z - b)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "The nuclear radius R of an atom with mass number A is given by:",
+    "question_text_ta": "நிறை எண் A கொண்ட ஓர் அணுக்கருவின் ஆரம் R சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "R = R₀ A^(1/3) (where R₀ ≈ 1.2 × 10⁻¹⁵ m)" },
+      { "key": "B", "text": "R = R₀ A³" },
+      { "key": "C", "text": "R = R₀ A^(1/2)" },
+      { "key": "D", "text": "R = R₀ / A^(1/3)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nuclear volume is directly proportional to mass number A (4/3 π R³ ∝ A), hence R = R₀ A^(1/3), where R₀ ≈ 1.2 to 1.3 fm.",
+    "explanation_ta": "அணுக்கருவின் பருமன் நிறை எண்ணிற்கு நேர்த்தகவில் அமைவதால் ஆரம் R = R₀ A^(1/3) ஆகும் (இங்கு R₀ ≈ 1.2 ஃபர்மி)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Nuclear density is approximately independent of mass number A and has a constant value of about:",
+    "question_text_ta": "அனைத்து அணுக்கருக்களின் அடர்த்தியும் நிறை எண் A-ஐச் சாராமல் நிலையானதாக இருக்கும்; அதன் தோராய மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "2.3 × 10¹⁷ kg m⁻³" },
+      { "key": "B", "text": "1.0 × 10³ kg m⁻³" },
+      { "key": "C", "text": "2.3 × 10¹⁰ kg m⁻³" },
+      { "key": "D", "text": "9.1 × 10⁻³¹ kg m⁻³" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since nuclear mass and volume are both proportional to A, nuclear density ρ = Mass / Volume ≈ 2.3 × 10¹⁷ kg m⁻³, independent of A.",
+    "explanation_ta": "நிறையும் பருமனமும் A-க்கு நேர்த்தகவில் அமைவதால் அணுக்கரு அடர்த்தி மாறிலியாகும்; அதன் மதிப்பு சுமார் 2.3 × 10¹⁷ kg m⁻³."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the energy equivalent of 1 atomic mass unit (1 amu or 1 u)?",
+    "question_text_ta": "1 அணு நிறை அலகு (1 amu அல்லது 1 u) என்பதற்கு இணையான ஆற்றல் என்ன?",
+    "options": [
+      { "key": "A", "text": "931.5 MeV" },
+      { "key": "B", "text": "0.511 MeV" },
+      { "key": "C", "text": "1.602 × 10⁻¹⁹ J" },
+      { "key": "D", "text": "93.15 MeV" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E = Δm c² = (1.6605 × 10⁻²⁷ kg) × (3 × 10⁸ m s⁻¹)² ≈ 931.5 MeV.",
+    "explanation_ta": "ஐன்ஸ்டீனின் நிறை-ஆற்றல் சமன்பாட்டின்படி 1 u நிறையானது 931.5 MeV ஆற்றலுக்குச் சமமாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "On the binding energy per nucleon curve, which element has the maximum binding energy per nucleon (~8.8 MeV / nucleon), making it the most stable?",
+    "question_text_ta": "ஒரு நியூக்ளியானுக்கான பிணைப்பாற்றல் வளைகோட்டில் எந்த தனிமத்தின் அணுக்கரு அதிகபட்ச பிணைப்பாற்றலைப் (~8.8 MeV) பெற்று மிக நிலைப்புத்தன்மை கொண்டதாக உள்ளது?",
+    "options": [
+      { "key": "A", "text": "Iron-56 (⁵⁶₂₆Fe / இரும்பு-56)" },
+      { "key": "B", "text": "Uranium-238 (²³⁸₉₂U)" },
+      { "key": "C", "text": "Helium-4 (⁴₂He)" },
+      { "key": "D", "text": "Carbon-12 (¹²₆C)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Iron (⁵⁶₂₆Fe) has the highest binding energy per nucleon of approximately 8.8 MeV per nucleon, making it the most stable nucleus.",
+    "explanation_ta": "இரும்பு (⁵⁶₂₆Fe) அணுக்கரு ஒரு நியூக்ளியானுக்கு சுமார் 8.8 MeV பிணைப்பாற்றலைக் கொண்டுள்ளதால் அதிக நிலைப்புத்தன்மை உடையது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Which of the following is a key characteristic of the strong nuclear force?",
+    "question_text_ta": "வலிமைமிக்க அணுக்கரு விசையின் முதன்மையான பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "Short-range and charge-independent (குறுகிய நெடுக்கை கொண்டது மற்றும் மின்னூட்டத்தைச் சாராதது)" },
+      { "key": "B", "text": "Long-range and follows inverse square law" },
+      { "key": "C", "text": "Acts only between charged protons" },
+      { "key": "D", "text": "Weaker than gravitational force" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The strong nuclear force is the strongest force in nature, acts only over short distances (~1-2 fm), and is charge-independent (acts equally between p-p, p-n, and n-n).",
+    "explanation_ta": "அணுக்கரு விசை மிகக் குறுகிய எல்லைக்குள் (~1-2 fm) மட்டுமே செயல்படும் மற்றும் மின்னூட்டத்தைச் சாராமல் p-p, p-n, n-n இடையே சமமாகச் செயல்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "According to Rutherford and Soddy's law of radioactive decay, the number of undecayed nuclei N at time t is:",
+    "question_text_ta": "ரூதர்போர்டு-சாடி கதிரியக்கச் சிதைவு விதிப்படி t காலத்தில் சிதையாமல் உள்ள அணுக்கருக்களின் எண்ணிக்கை N சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "N = N₀ e^(-λ t)" },
+      { "key": "B", "text": "N = N₀ e^(λ t)" },
+      { "key": "C", "text": "N = N₀ (1 - e^(-λ t))" },
+      { "key": "D", "text": "N = N₀ / (λ t)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The exponential decay law is N(t) = N₀ e^(-λ t), where N₀ is the initial number of nuclei and λ is the decay constant.",
+    "explanation_ta": "கதிரியக்கச் சிதைவு அடுக்குக்குறி விதியைப் பின்பற்றுகிறது: N = N₀ e^(-λ t)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the relation between half-life (T_1/2) and decay constant (λ) of a radioactive substance?",
+    "question_text_ta": "கதிரியக்கப் பொருளின் அரை ஆயுட்காலம் (T_1/2) மற்றும் சிதைவு மாறிலி (λ) இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "T_1/2 = 0.6931 / λ" },
+      { "key": "B", "text": "T_1/2 = λ / 0.6931" },
+      { "key": "C", "text": "T_1/2 = 1 / λ" },
+      { "key": "D", "text": "T_1/2 = 0.6931 · λ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "T_1/2 = ln(2) / λ ≈ 0.6931 / λ.",
+    "explanation_ta": "அரை ஆயுட்காலம் T_1/2 = ln(2) / λ = 0.6931 / λ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "The mean life (τ) of a radioactive substance is related to its decay constant (λ) by:",
+    "question_text_ta": "கதிரியக்கத் தனிமத்தின் சராசரி ஆயுட்காலம் (τ) சிதைவு மாறிலியுடன் எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "τ = 1 / λ" },
+      { "key": "B", "text": "τ = 0.6931 λ" },
+      { "key": "C", "text": "τ = λ / 2" },
+      { "key": "D", "text": "τ = λ²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mean life is the reciprocal of decay constant: τ = 1 / λ. Also, T_1/2 = 0.693 τ.",
+    "explanation_ta": "சராசரி ஆயுட்காலம் என்பது சிதைவு மாறிலியின் தலைகீழ் மதிப்பாகும்: τ = 1 / λ."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What is the SI unit of radioactivity?",
+    "question_text_ta": "கதிரியக்கத்தின் SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "Becquerel (Bq / பெக்கரல் = 1 சிதைவு/வினாடி)" },
+      { "key": "B", "text": "Curie (Ci)" },
+      { "key": "C", "text": "Rutherford (Rd)" },
+      { "key": "D", "text": "Roentgen" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The SI unit of activity is the Becquerel (Bq), defined as 1 disintegration per second. (1 Curie = 3.7 × 10¹⁰ Bq).",
+    "explanation_ta": "கதிரியக்கத்தின் SI அலகு பெக்கரல் (Bq) ஆகும்; இது ஒரு வினாடியில் நிகழும் ஒரு சிதைவைக் குறிக்கும் (1 Ci = 3.7 × 10¹⁰ Bq)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "When a radioactive nucleus undergoes an alpha (α) decay, how do its mass number A and atomic number Z change?",
+    "question_text_ta": "ஓர் அணுக்கரு ஆல்ஃபா (α) சிதைவடையும் போது அதன் நிறை எண் A மற்றும் அணு எண் Z எவ்வாறு மாறும்?",
+    "options": [
+      { "key": "A", "text": "A decreases by 4, Z decreases by 2 (A நான்கு குறையும், Z இரண்டு குறையும்)" },
+      { "key": "B", "text": "A remains unchanged, Z increases by 1" },
+      { "key": "C", "text": "A decreases by 2, Z decreases by 4" },
+      { "key": "D", "text": "Both A and Z decrease by 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An alpha particle is a helium nucleus (⁴₂He). Emission reduces mass number A by 4 and atomic number Z by 2.",
+    "explanation_ta": "ஆல்ஃபா துகள் என்பது ஹீலியம் கரு (⁴₂He) என்பதால், ஆல்ஃபா சிதைவில் அணு எண் 2-ம் நிறை எண் 4-ம் குறையும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "In negative beta (β⁻) decay, what fundamental particle conversion occurs inside the nucleus?",
+    "question_text_ta": "பீட்டா மைனஸ் (β⁻) சிதைவின் போது அணுக்கருவின் உள்ளே நிகழும் மாற்றம் என்ன?",
+    "options": [
+      { "key": "A", "text": "A neutron converts into a proton, an electron, and an antineutrino (நியூட்ரானானது புரோட்டான், எலக்ட்ரான் மற்றும் ஆண்டிநியூட்ரானாக மாறுகிறது)" },
+      { "key": "B", "text": "A proton converts into a neutron and positron" },
+      { "key": "C", "text": "Two protons fuse together" },
+      { "key": "D", "text": "An electron is captured by a neutron" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In β⁻ decay: n → p + e⁻ + ν̅_e. Atomic number Z increases by 1 while mass number A remains constant.",
+    "explanation_ta": "β⁻ சிதைவில் n → p + e⁻ + ν̅_e என்ற மாற்றத்தால் அணு எண் Z ஒன்று அதிகரிக்கிறது, நிறை எண் மாறாது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Which radioactive isotope is commonly used for dating ancient archaeological artifacts, fossils, and wood specimens?",
+    "question_text_ta": "தொல்பொருட்கள், புதைபடிவங்கள் மற்றும் மர மாதிரிகளின் வயதைக் கணிக்கப் பயன்படும் கதிரியக்க ஐசோடோப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Carbon-14 (¹⁴₆C / கார்பன்-14)" },
+      { "key": "B", "text": "Uranium-235" },
+      { "key": "C", "text": "Cobalt-60" },
+      { "key": "D", "text": "Iodine-131" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Radiocarbon dating uses the radioactive decay of Carbon-14 (half-life ≈ 5730 years) to estimate the age of carbonaceous organic materials.",
+    "explanation_ta": "கார்பன் கணிப்பு (Carbon dating) முறையில் 5730 ஆண்டுகள் அரை ஆயுள் கொண்ட ¹⁴C ஐசோடோப்பு தொல்பொருட்களின் வயதைக் கணிக்கப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "On average, how much energy is released during the fission of a single Uranium-235 (²³⁵₉₂U) nucleus by a thermal neutron?",
+    "question_text_ta": "ஒரு யுரேனியம்-235 (²³⁵₉₂U) அணுக்கரு மெதுவான நியூட்ரானால் பிளக்கப்படும் போது வெளிப்படும் சராசரி ஆற்றல் எவ்வளவு?",
+    "options": [
+      { "key": "A", "text": "200 MeV" },
+      { "key": "B", "text": "13.6 eV" },
+      { "key": "C", "text": "20 MeV" },
+      { "key": "D", "text": "1000 MeV" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Each fission event of a ²³⁵U nucleus releases approximately 200 MeV of energy, primarily carried away as kinetic energy of fission fragments.",
+    "explanation_ta": "ஒவ்வொரு ²³⁵U அணுக்கருப் பிளவிலும் சுமார் 200 MeV ஆற்றல் வெளிப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "What material is commonly used as a 'moderator' in a thermal nuclear reactor to slow down fast neutrons?",
+    "question_text_ta": "அணுக்கரு உலையில் வேகமான நியூட்ரான்களின் வேகத்தைக் குறைக்கப் பயன்படும் தணிப்பான் (Moderator) எது?",
+    "options": [
+      { "key": "A", "text": "Heavy water (D₂O) or Graphite (கனநீர் அல்லது கிராஃபைட்)" },
+      { "key": "B", "text": "Cadmium rods" },
+      { "key": "C", "text": "Boron steel" },
+      { "key": "D", "text": "Lead shielding" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Moderators like Heavy water (D₂O) and Graphite contain light nuclei that undergo elastic collisions with fast neutrons, slowing them down to thermal velocities.",
+    "explanation_ta": "நியூட்ரான்களை உறிஞ்சாமல் அவற்றின் இயக்க வேகத்தைக் குறைக்க கனநீர் (D₂O) மற்றும் கிராஃபைட் தணிப்பானாகப் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Which materials are commonly used as 'control rods' in a nuclear reactor to absorb excess neutrons and regulate the chain reaction?",
+    "question_text_ta": "அணுக்கரு உலையில் தொடர்வினையைக் கட்டுப்படுத்த நியூட்ரான்களை உறிஞ்சும் கட்டுப்பாட்டுக் தண்டுகளாகப் பயன்படுபவை எவை?",
+    "options": [
+      { "key": "A", "text": "Cadmium or Boron (காட்மியம் அல்லது போரான் தண்டுகள்)" },
+      { "key": "B", "text": "Graphite" },
+      { "key": "C", "text": "Heavy water" },
+      { "key": "D", "text": "Pure iron" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cadmium and Boron have very high neutron capture cross-sections, allowing them to absorb surplus neutrons and sustain a critical neutron multiplication factor k = 1.",
+    "explanation_ta": "காட்மியம் மற்றும் போரான் ஆகியவை நியூட்ரான்களைத் தீவிரமாக உறிஞ்சும் தன்மை கொண்டதால் கட்டுப்பாட்டுக் தண்டுகளாகப் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "The source of continuous solar energy and the energy radiated by stars is explained by:",
+    "question_text_ta": "சூரியன் மற்றும் விண்மீன்களில் ஆற்றல் தொடர்ந்து உருவாவதற்கான அடிப்படைக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Nuclear fusion (Proton-Proton cycle / அணுக்கரு இணைவு)" },
+      { "key": "B", "text": "Nuclear fission of Uranium" },
+      { "key": "C", "text": "Gravitational contraction only" },
+      { "key": "D", "text": "Chemical combustion of hydrogen" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "High temperatures and pressures in the solar interior sustain thermonuclear fusion (Proton-Proton cycle), where hydrogen nuclei fuse into helium, releasing huge amounts of energy.",
+    "explanation_ta": "சூரியனின் அதிக வெப்பநிலையில் ஹைட்ரஜன் அணுக்கருக்கள் இணைந்து ஹீலியமாக மாறும் அணுக்கரு இணைவு (புரோட்டான்-புரோட்டான் சுழற்சி) மூலமே சூரிய ஆற்றல் உற்பத்தியாகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "Which radioactive isotope is widely used in medical therapy for the treatment of localized cancer tumors?",
+    "question_text_ta": "புற்றுநோய் சிகிச்சைக்குப் பயன்படும் கதிரியக்க ஐசோடோப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Cobalt-60 (⁶⁰Co / கோபால்ட்-60)" },
+      { "key": "B", "text": "Sodium-24" },
+      { "key": "C", "text": "Phosphorus-32" },
+      { "key": "D", "text": "Iron-59" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Gamma rays emitted by Cobalt-60 (⁶⁰Co) are used in radiotherapy to destroy cancerous cells.",
+    "explanation_ta": "கோபால்ட்-60 உமிழும் காமா கதிர்கள் புற்றுநோய் செல்களை அழிக்க கதிரியக்க சிகிச்சையில் (Radiotherapy) பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "question_text_en": "The half-life of a radioactive element is 10 days. What fraction of the original sample remains undecayed after 40 days?",
+    "question_text_ta": "ஒரு கதிரியக்கத் தனிமத்தின் அரை ஆயுட்காலம் 10 நாட்கள். 40 நாட்களுக்குப் பிறகு சிதையாமல் எஞ்சியிருக்கும் பகுதியின் பின்னம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 16 (or 6.25%)" },
+      { "key": "B", "text": "1 / 8" },
+      { "key": "C", "text": "1 / 4" },
+      { "key": "D", "text": "1 / 32" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Number of half-lives n = t / T_1/2 = 40 / 10 = 4. Fraction remaining N / N₀ = (1/2)⁴ = 1 / 16.",
+    "explanation_ta": "அரை ஆயுட்காலங்களின் எண்ணிக்கை n = 40 / 10 = 4; எஞ்சியிருக்கும் பின்னம் (1/2)⁴ = 1 / 16 (6.25%) ஆகும்."
+  }
+]

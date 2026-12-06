@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Crystalline solids are anisotropic in nature because:",
+    "question_text_ta": "படிக வடிவத் திண்மங்கள் திசையொவ்வாப் பண்பினைப் (Anisotropic) பெற்றுள்ளன; ஏனெனில்:",
+    "options": [
+      { "key": "A", "text": "They have different arrangements of constituent particles in different directions (வெவ்வேறு திசைகளில் துகள்களின் கட்டமைப்பு வெவ்வேறாக அமைந்திருப்பது)" },
+      { "key": "B", "text": "They have short-range order only" },
+      { "key": "C", "text": "Their physical properties are identical along all crystallographic directions" },
+      { "key": "D", "text": "They lack definite geometrical external shapes" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Anisotropy means physical properties (electrical conductivity, refractive index) have different values along different crystallographic directions due to direction-dependent particle arrangements.",
+    "explanation_ta": "படிக திண்மங்களில் வெவ்வேறு திசைகளில் உட்கூறு துகள்களின் ஒழுங்கமைப்பு வெவ்வேறாக அமைவதால் ஒளிவிலகல் எண், மின்கடத்துத்திறன் போன்ற பண்புகள் திசைக்கு திசை மாறுபடுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Which of the following is classified as an amorphous solid exhibiting pseudo-solid or supercooled liquid behavior?",
+    "question_text_ta": "பின்வருவனவற்றுள் படிகவடிவமற்ற திண்மமாகவும் (Amorphous) மற்றும் அதிவேகமாகக் குளிரூட்டப்பட்ட நீர்மமாகவும் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Glass / Quartz glass (கண்ணாடி / குவார்ட்ஸ் கண்ணாடி)" },
+      { "key": "B", "text": "Rock salt (NaCl)" },
+      { "key": "C", "text": "Diamond" },
+      { "key": "D", "text": "Silicon carbide (SiC)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Glass lacks long-range atomic order, softens gradually over a temperature range, and tends to flow very slowly over time like a supercooled liquid.",
+    "explanation_ta": "கண்ணாடி என்பது குறுகிய எல்லை வரிசை ஒழுங்கமைப்பைக் கொண்ட படிகவடிவமற்ற திண்மமாகும்; இது அதிவேகமாகக் குளிரூட்டப்பட்ட நீர்மமாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Graphite and diamond are typical examples of which type of crystalline solid?",
+    "question_text_ta": "கிராஃபைட் மற்றும் வைரம் ஆகியவை எந்த வகை படிகத் திண்மங்களுக்கு சிறந்த எடுத்துக்காட்டுகளாகும்?",
+    "options": [
+      { "key": "A", "text": "Covalent network solids (சகப்பிணைப்பு வலைப்பின்னல் திண்மங்கள்)" },
+      { "key": "B", "text": "Ionic solids" },
+      { "key": "C", "text": "Molecular solids" },
+      { "key": "D", "text": "Metallic solids" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diamond and graphite consist of carbon atoms linked continuously in three-dimensional or layered frameworks by strong covalent bonds.",
+    "explanation_ta": "வைரம் மற்றும் கிராஃபைட் ஆகியவற்றில் அணுக்கள் வலிமையான சகப்பிணைப்புகளால் வலைப்பின்னல் அமைப்பில் பிணைக்கப்பட்டுள்ளன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Why is graphite a good conductor of electricity, whereas diamond is an electrical insulator?",
+    "question_text_ta": "கிராஃபைட் மின்சாரத்தைக் கடத்துகிறது, ஆனால் வைரம் மின்சாரத்தைக் கடத்துவதில்லை; ஏனெனில்:",
+    "options": [
+      { "key": "A", "text": "Graphite possesses delocalized mobile π-electrons due to sp² hybridization (கிராஃபைட்டில் sp² இனக்கலப்பினால் கட்டுறா π-எலக்ட்ரான்கள் உள்ளன)" },
+      { "key": "B", "text": "Graphite contains free mobile ions" },
+      { "key": "C", "text": "Diamond has larger atomic mass" },
+      { "key": "D", "text": "Diamond has an ionic crystal lattice" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In graphite, each carbon is sp² hybridized, leaving one unhybridized p-electron per atom delocalized between planar hexagonal sheets, permitting electrical conduction.",
+    "explanation_ta": "கிராஃபைட்டில் உள்ள sp² இனக்கலப்பினால் நான்காவது எலக்ட்ரான் தளங்களுக்கு இடையே எளிதாக நகரும் வகையில் (delocalized) உள்ளதால் அது சிறந்த மின்கடத்தியாக விளங்குகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "How many total Bravais crystal lattices exist among the 7 primitive crystal systems?",
+    "question_text_ta": "7 படிக அமைப்புகளின் கீழ் காணப்படும் பிராவே (Bravais) படிக அமைப்புகளின் மொத்த எண்ணிக்கை:",
+    "options": [
+      { "key": "A", "text": "14 (14 பிராவே படிக அமைப்புகள்)" },
+      { "key": "B", "text": "7" },
+      { "key": "C", "text": "28" },
+      { "key": "D", "text": "32" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Auguste Bravais demonstrated mathematically that there are exactly 14 possible three-dimensional space lattices distributed across the 7 crystal systems.",
+    "explanation_ta": "அகஸ்டே பிராவே நிறுவியபடி, 7 படிக அமைப்புகளுக்குள் சாத்தியமான முப்பரிமாண படிக அமைப்புகளின் எண்ணிக்கை 14 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "For an Orthorhombic crystal system, which axial length and interaxial angle relationship holds true?",
+    "question_text_ta": "சாய்சதுர படிக அமைப்பில் (Orthorhombic system) அச்சுகளின் நீளங்கள் மற்றும் அச்சுக்கோணங்களுக்கிடையேயான தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "a ≠ b ≠ c and α = β = γ = 90°" },
+      { "key": "B", "text": "a = b = c and α = β = γ = 90°" },
+      { "key": "C", "text": "a = b ≠ c and α = β = γ = 90°" },
+      { "key": "D", "text": "a ≠ b ≠ c and α ≠ β ≠ γ ≠ 90°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In an orthorhombic crystal, all three edge lengths are unequal (a ≠ b ≠ c), but all three interaxial angles are equal to 90° (α = β = γ = 90°).",
+    "explanation_ta": "சாய்சதுர அமைப்பில் விளிம்பு நீளங்கள் சமமற்றவை (a ≠ b ≠ c), ஆனால் அனைத்துக் கோணங்களும் 90° ஆகும் (α = β = γ = 90°)."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Bragg's equation for constructive X-ray diffraction from parallel crystal lattice planes is:",
+    "question_text_ta": "படிகத் தளங்களில் எக்ஸ்-கதிர் விளிம்பு விளைவிற்கான பிராக் (Bragg's) சமன்பாட்டின் சரியான வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "2d sin θ = n λ" },
+      { "key": "B", "text": "d sin θ = 2n λ" },
+      { "key": "C", "text": "2d cos θ = n λ" },
+      { "key": "D", "text": "d = 2n λ sin θ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bragg's law states that constructive interference occurs when path difference between reflected waves from adjacent planes spaced d apart equals an integral number of wavelengths: 2d sin θ = nλ.",
+    "explanation_ta": "படிகத் தளங்களுக்கு இடையேயான பாதை வேறுபாடு அலைநீளத்தின் முழு மடங்காக அமையும் போது ஆக்க விளிம்பு விளைவு தோன்றும்: 2d sin θ = n λ."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the total number of constituent atoms per unit cell in a Simple Cubic (sc) lattice?",
+    "question_text_ta": "எளிய கனசதுர (Simple cubic) அலகுக்கூட்டில் உள்ள மொத்த அணுக்களின் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "1 (8 × 1/8 = 1 atom)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "8" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A simple cubic unit cell has atoms only at its 8 corners. Each corner atom is shared among 8 adjacent unit cells: 8 × (1/8) = 1 atom.",
+    "explanation_ta": "எளிய கனசதுர அலகுக்கூட்டின் 8 மூலைகளில் மட்டுமே அணுக்கள் உள்ளன; ஒவ்வொரு மூலை அணுவும் 8 அலகுக்கூடுகளால் பங்கிடப்படுவதால்: 8 × (1/8) = 1 அணு."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the effective number of constituent atoms per unit cell in a Body-Centered Cubic (bcc) lattice?",
+    "question_text_ta": "பொருள் மையக் கனசதுர (bcc) அலகுக்கூட்டில் உள்ள நிகர அணுக்களின் எண்ணிக்கை:",
+    "options": [
+      { "key": "A", "text": "2 (8 × 1/8 + 1 = 2 atoms)" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A bcc unit cell contains 8 corner atoms contributing 8 × (1/8) = 1 atom, plus 1 whole atom located entirely inside the body center: 1 + 1 = 2 atoms.",
+    "explanation_ta": "8 மூலைகளில் 8 × (1/8) = 1 அணு மற்றும் அலகுக்கூட்டின் மையத்தில் 1 முழு அணு என மொத்தம் 2 அணுக்கள் உள்ளன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the total number of constituent atoms per unit cell in a Face-Centered Cubic (fcc) lattice?",
+    "question_text_ta": "முகமையக் கனசதுர (fcc) அலகுக்கூட்டிற்குரிய மொத்த அணுக்களின் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "4 (8 × 1/8 + 6 × 1/2 = 4 atoms)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "1" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An fcc unit cell has 8 corner atoms [8 × (1/8) = 1] and 6 face-centered atoms each shared between 2 adjacent cells [6 × (1/2) = 3], giving 1 + 3 = 4 atoms.",
+    "explanation_ta": "8 மூலைகளில் 8 × (1/8) = 1 அணு மற்றும் 6 முகப்புகளின் மையத்தில் 6 × (1/2) = 3 அணுக்கள் என fcc-யில் மொத்தம் 4 அணுக்கள் உள்ளன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the packing efficiency (percentage of space occupied) of a Simple Cubic (sc) lattice?",
+    "question_text_ta": "எளிய கனசதுர (Simple cubic) அமைப்பின் பொதிவுத்திறன் (Packing efficiency) சதவீதம் என்ன?",
+    "options": [
+      { "key": "A", "text": "52.36% (தோராயமாக 52.4%)" },
+      { "key": "B", "text": "68%" },
+      { "key": "C", "text": "74%" },
+      { "key": "D", "text": "47.6%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Packing efficiency of sc = [Volume of 1 sphere / Volume of cube] × 100 = [(4/3 π r³) / (2r)³] × 100 = (π / 6) × 100 ≈ 52.36%.",
+    "explanation_ta": "எளிய கனசதுர அமைப்பில் அணுக்களால் நிரப்பப்படும் இடத்தின் சதவீதம் π/6 × 100 = 52.36% ஆகும்; எஞ்சிய 47.64% வெற்றிடமாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the packing efficiency and percentage of vacant void space in a Body-Centered Cubic (bcc) crystal lattice?",
+    "question_text_ta": "பொருள் மையக் கனசதுர (bcc) படிக அமைப்பின் பொதிவுத்திறன் மற்றும் வெற்றிட சதவீதம் முறையே:",
+    "options": [
+      { "key": "A", "text": "68% packing efficiency, 32% vacant space (68% பொதிவுத்திறன், 32% வெற்றிடம்)" },
+      { "key": "B", "text": "74% packing efficiency, 26% vacant space" },
+      { "key": "C", "text": "52.4% packing efficiency, 47.6% vacant space" },
+      { "key": "D", "text": "60% packing efficiency, 40% vacant space" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a bcc lattice, packing efficiency = (√3 π / 8) × 100 ≈ 68.04%. The unoccupied void fraction is 100 - 68 = 32%.",
+    "explanation_ta": "bcc அமைப்பில் பொதிவுத்திறன் 68% ஆகும்; நிரப்பப்படாத வெற்றிடத்தின் அளவு 32% ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the packing efficiency of metals crystallizing in Face-Centered Cubic (fcc) or Hexagonal Close-Packed (hcp) structures?",
+    "question_text_ta": "முகமையக் கனசதுர (fcc) அல்லது அருங்கோண நெருங்கிப் பொதிந்த (hcp) அமைப்பின் பொதிவுத்திறன் என்ன?",
+    "options": [
+      { "key": "A", "text": "74% (அதிகபட்ச பொதிவுத்திறன் 74%)" },
+      { "key": "B", "text": "68%" },
+      { "key": "C", "text": "52.4%" },
+      { "key": "D", "text": "90%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Both ccp (fcc) and hcp packing maximize space utilization, having the highest packing fraction of π / (3√2) ≈ 74.05% (with 26% voids).",
+    "explanation_ta": "fcc மற்றும் hcp அமைப்புகள் அதிகபட்சமாக நெருங்கிப் பொதிந்த அமைப்புகளாகும்; இவற்றின் பொதிவுத்திறன் 74% ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the relationship between atomic radius (r) and unit cell edge length (a) in a Face-Centered Cubic (fcc) crystal?",
+    "question_text_ta": "முகமையக் கனசதுர (fcc) படிகத்தில் அணு ஆரம் r மற்றும் விளிம்பு நீளம் a இடையே உள்ள தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "r = a / (2√2) (or 4r = a√2)" },
+      { "key": "B", "text": "r = a / 2" },
+      { "key": "C", "text": "r = a√3 / 4" },
+      { "key": "D", "text": "r = a√2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Across the face diagonal of length a√2, three spheres touch: 4r = a√2 => r = a√2 / 4 = a / (2√2).",
+    "explanation_ta": "முகப்பு மூலைவிட்டத்தில் 4r = a√2 என்பதால், fcc படிகத்தின் ஆரம் r = a / (2√2) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "In a Body-Centered Cubic (bcc) unit cell, the relationship between atomic radius (r) and edge length (a) is:",
+    "question_text_ta": "பொருள் மையக் கனசதுர (bcc) அலகுக்கூட்டில் அணு ஆரம் r மற்றும் விளிம்பு நீளம் a இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "r = a√3 / 4 (or 4r = a√3)" },
+      { "key": "B", "text": "r = a / (2√2)" },
+      { "key": "C", "text": "r = a / 2" },
+      { "key": "D", "text": "r = 4a / √3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Across the body diagonal of length a√3, spheres touch continuously: 4r = a√3 => r = a√3 / 4.",
+    "explanation_ta": "பொருள் மைய மூலைவிட்டத்தின் வழியே 4r = a√3 என அமைவதால் r = a√3 / 4 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the coordination number of a constituent atom in a Face-Centered Cubic (fcc / ccp) or Hexagonal Close-Packed (hcp) crystal lattice?",
+    "question_text_ta": "முகமையக் கனசதுர (fcc/ccp) அல்லது அருங்கோண நெருங்கிப் பொதிந்த (hcp) அமைப்பில் ஓர் அணுவின் அணைவு எண் (Coordination number) என்ன?",
+    "options": [
+      { "key": "A", "text": "12 (அணைவு எண் 12)" },
+      { "key": "B", "text": "8" },
+      { "key": "C", "text": "6" },
+      { "key": "D", "text": "4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In both hcp and ccp (fcc), each sphere touches 6 spheres in its own plane, 3 in the layer above, and 3 in the layer below, yielding a coordination number of 12.",
+    "explanation_ta": "fcc மற்றும் hcp அமைப்புகளில் ஒவ்வொரு கோளமும் தனது சொந்த தளத்தில் 6, மேலே 3, கீழே 3 என மொத்தம் 12 கோளங்களைத் தொட்டுக்கொண்டிருப்பதால் அணைவு எண் 12 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "What is the coordination number of an atom in a Body-Centered Cubic (bcc) crystal lattice?",
+    "question_text_ta": "பொருள் மையக் கனசதுர (bcc) அமைப்பில் ஓர் அணுவின் அணைவு எண் என்ன?",
+    "options": [
+      { "key": "A", "text": "8 (அணைவு எண் 8)" },
+      { "key": "B", "text": "6" },
+      { "key": "C", "text": "12" },
+      { "key": "D", "text": "4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a bcc lattice, the central atom directly touches the 8 corner atoms surrounding it, giving a coordination number of 8.",
+    "explanation_ta": "bcc அமைப்பில் மையத்தில் உள்ள அணுவைச் சுற்றி 8 மூலை அணுக்கள் நேரடியாகத் தொட்டுக்கொண்டிருப்பதால் அணைவு எண் 8 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "If a crystal lattice has N close-packed constituent spheres, how many octahedral and tetrahedral interstitial voids are present respectively?",
+    "question_text_ta": "N எண்ணிக்கையிலான கோளங்கள் நெருங்கிப் பொதிந்த ஒரு படிகத்தில் உள்ள எண்முகி மற்றும் நான்முகி வெற்றிடங்களின் எண்ணிக்கை முறையே:",
+    "options": [
+      { "key": "A", "text": "N octahedral voids and 2N tetrahedral voids (N எண்முகி மற்றும் 2N நான்முகி வெற்றிடங்கள்)" },
+      { "key": "B", "text": "2N octahedral and N tetrahedral" },
+      { "key": "C", "text": "N octahedral and N tetrahedral" },
+      { "key": "D", "text": "2N octahedral and 4N tetrahedral" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In any close-packed arrangement of N spheres, the number of octahedral voids equals N and the number of tetrahedral voids equals 2N.",
+    "explanation_ta": "N கோளங்கள் கொண்ட நெருங்கிப் பொதிந்த அமைப்பில் எண்முகி வெற்றிடங்களின் எண்ணிக்கை N ஆகவும், நான்முகி வெற்றிடங்களின் எண்ணிக்கை 2N ஆகவும் அமையும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "The theoretical density (ρ) of a cubic crystalline unit cell with edge length a, molar mass M, and n effective atoms per unit cell is given by:",
+    "question_text_ta": "கனசதுர அலகுக்கூட்டின் அடர்த்தியைக் (ρ) கணக்கிடுவதற்கான சரியான சமன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "ρ = (n · M) / (a³ · N_A)" },
+      { "key": "B", "text": "ρ = (a³ · N_A) / (n · M)" },
+      { "key": "C", "text": "ρ = (n · N_A) / (a³ · M)" },
+      { "key": "D", "text": "ρ = (M · N_A) / (n · a³)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Density = Mass of unit cell / Volume of unit cell = (n × M / N_A) / a³ = (n · M) / (a³ · N_A).",
+    "explanation_ta": "அலகுக்கூட்டின் அடர்த்தி சமன்பாடு ρ = (n · M) / (a³ · N_A) ஆகும்; இதில் N_A அவகாட்ரோ எண்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Which of the following stoichiometric crystal defects causes a measurable decrease in the density of an ionic solid?",
+    "question_text_ta": "அயனிப் படிகத்தின் அடர்த்தியைக் குறைக்கும் வேதிவினை விகிதக் குறைபாடு (Stoichiometric defect) எது?",
+    "options": [
+      { "key": "A", "text": "Schottky defect (ஷாட்கி குறைபாடு)" },
+      { "key": "B", "text": "Frenkel defect" },
+      { "key": "C", "text": "Metal excess defect due to F-centers" },
+      { "key": "D", "text": "Interstitial defect" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Schottky defect arises when equal numbers of cations and anions are missing completely from their lattice sites, lowering crystal density.",
+    "explanation_ta": "ஷாட்கி குறைபாட்டில் சம எண்ணிக்கையிலான நேரயனிகளும் எதிரயனிகளும் படிகத்திலிருந்து வெளியேறுவதால் படிகத்தின் அடர்த்தி குறைகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "In Frenkel defect, what structural event occurs inside the crystal lattice?",
+    "question_text_ta": "பிரான்கல் குறைபாட்டில் (Frenkel defect) படிக அணிக்கோவையில் என்ன நிகழ்கிறது?",
+    "options": [
+      { "key": "A", "text": "An ion (usually smaller cation) leaves its normal lattice site and occupies an interstitial position (அயனி தன் இடத்தை விட்டு இடைச்செருகல் நிலையை அடைதல்)" },
+      { "key": "B", "text": "Equal numbers of cations and anions are missing from the crystal" },
+      { "key": "C", "text": "Density of the crystal decreases significantly" },
+      { "key": "D", "text": "Electrons are trapped in anion vacancies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Frenkel defect is a dislocation defect where smaller cations (like Ag⁺ in AgBr or Zn²⁺ in ZnS) occupy interstitial voids. Density remains unchanged.",
+    "explanation_ta": "சிறிய நேரயனி தன் வழக்கமான அணிக்கோவை இடத்தை விட்டு இடைச்செருகல் வெற்றிடத்திற்கு நகர்வதால் பிரான்கல் குறைபாடு ஏற்படுகிறது; இதனால் அடர்த்தி மாறுவதில்லை."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Which of the following silver halide compounds exhibits BOTH Schottky defect and Frenkel defect?",
+    "question_text_ta": "ஷாட்கி குறைபாடு மற்றும் பிரான்கல் குறைபாடு ஆகிய இரண்டு குறைபாடுகளையும் வெளிப்படுத்தும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Silver bromide (AgBr / சில்வர் புரோமைடு)" },
+      { "key": "B", "text": "Silver chloride (AgCl)" },
+      { "key": "C", "text": "Silver iodide (AgI)" },
+      { "key": "D", "text": "Sodium chloride (NaCl)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "AgBr has intermediate radius ratio, allowing it to display both Schottky defect (pair vacancies) and Frenkel defect (Ag⁺ interstitials).",
+    "explanation_ta": "சில்வர் புரோமைடு (AgBr) படிகமானது ஷாட்கி மற்றும் பிரான்கல் ஆகிய இருவகை குறைபாடுகளையும் வெளிப்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "When sodium chloride (NaCl) crystal is heated in sodium vapour, it develops a yellow colour due to:",
+    "question_text_ta": "சோடியம் குளோரைடு படிகத்தை சோடியம் ஆவி முன்னிலையில் வெப்பப்படுத்தும்போது மஞ்சள் நிறமாக மாறுவதற்குக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Electrons trapped in anion vacancies forming F-centers (எதிரயனி வெற்றிடங்களில் எலக்ட்ரான்கள் சிக்குண்டு F-மையங்கள் உருவாதல்)" },
+      { "key": "B", "text": "Frenkel defects formed by Na⁺" },
+      { "key": "C", "text": "Formation of sodium oxide" },
+      { "key": "D", "text": "Sublimation of chloride ions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cl⁻ ions diffuse to the surface to combine with Na, leaving anion vacancies where electrons released from Na ionization become trapped; these are called F-centers (Farbe centers) that impart color.",
+    "explanation_ta": "எதிரயனி வெற்றிடங்களில் சிறைபடுத்தப்படும் எலக்ட்ரான்கள் F-மையங்கள் (Farbe centers) எனப்படுகின்றன; இவை ஒளியை உறிஞ்சி மஞ்சள் நிறத்தை உண்டாக்குகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "Why does Zinc Oxide (ZnO), which is white at room temperature, turn yellow when heated?",
+    "question_text_ta": "அறை வெப்பநிலையில் வெண்மையான துத்தநாக ஆக்சைடு (ZnO) வெப்பப்படுத்தும்போது மஞ்சள் நிறமாக மாறுவதற்குக் காரணம்:",
+    "options": [
+      { "key": "A", "text": "Loss of oxygen creating metal excess defect with trapped interstitial electrons (உலோக அதிகப்படியான குறைபாடு)" },
+      { "key": "B", "text": "Frenkel defect formation" },
+      { "key": "C", "text": "Schottky defect formation" },
+      { "key": "D", "text": "Transition into amorphous state" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On heating, ZnO loses oxygen: ZnO → Zn²⁺ + (1/2) O₂ + 2e⁻. Excess Zn²⁺ and electrons occupy interstitial sites, forming non-stoichiometric metal excess defects that absorb light.",
+    "explanation_ta": "வெப்பப்படுத்தும்போது ஆக்ஸிஜன் வெளியேறி Zn²⁺ மற்றும் எலக்ட்ரான்கள் இடைச்செருகல் நிலைகளில் தங்குவதால் உலோக அதிகப்படியான குறைபாடு ஏற்பட்டு மஞ்சள் நிறம் தோன்றுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "question_text_en": "In a face-centered cubic lattice, an atom at the center of the face of the unit cell is shared by how many unit cells?",
+    "question_text_ta": "முகமையக் கனசதுர அலகுக்கூட்டில் ஒரு முகப்பின் மையத்தில் உள்ள அணு எத்தனை அலகுக்கூடுகளால் சமமாகப் பங்கிடப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "2 unit cells (2 அலகுக்கூடுகள் / பங்களிப்பு 1/2)" },
+      { "key": "B", "text": "4 unit cells" },
+      { "key": "C", "text": "8 unit cells" },
+      { "key": "D", "text": "6 unit cells" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Each face in a cubic lattice is shared between 2 adjacent unit cells, so a face-centered atom contributes 1/2 of its volume to each unit cell.",
+    "explanation_ta": "கனசதுரத்தின் ஒரு முகப்பு இரண்டு அடுத்தடுத்த அலகுக்கூடுகளுக்குப் பொதுவானது என்பதால், முகப்பு மைய அணுவின் பங்களிப்பு 1/2 ஆகும்."
+  }
+]

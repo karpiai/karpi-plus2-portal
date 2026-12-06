@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the SI unit of magnetic flux (Φ_B)?",
+    "question_text_ta": "காந்தப்பாயத்தின் (Φ_B) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "Tesla (T)" },
+      { "key": "B", "text": "Weber (Wb / வெபர்)" },
+      { "key": "C", "text": "Henry (H)" },
+      { "key": "D", "text": "Volt (V)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Magnetic flux is given by Φ_B = B · A cos θ. Its SI unit is the Weber (Wb), which is equivalent to Tesla-square meter (T m²).",
+    "explanation_ta": "காந்தப்பாயம் Φ_B = B · A cos θ ஆகும். இதன் SI அலகு வெபர் (Weber அல்லது T m²) ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "Lenz's law of electromagnetic induction is a direct consequence of which conservation law?",
+    "question_text_ta": "மின்காந்தத் தூண்டலில் லென்ஸ் விதி எந்த மாறா விதியின் நேரடி விளைவாகும்?",
+    "options": [
+      { "key": "A", "text": "Conservation of charge" },
+      { "key": "B", "text": "Conservation of energy (ஆற்றல் அழிவின்மை விதி)" },
+      { "key": "C", "text": "Conservation of linear momentum" },
+      { "key": "D", "text": "Conservation of angular momentum" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Lenz's law states that induced current opposes the change in flux producing it. Mechanical work done against this opposing force is converted into electrical energy, satisfying conservation of energy.",
+    "explanation_ta": "தூண்டப்பட்ட மின்னோட்டம் அதை உருவாக்கும் காந்தப்பாய மாற்றத்தை எதிர்க்கிறது; இந்த எதிர் விசைக்கு எதிராக செய்யப்படும் இயந்திர வேலையே மின்னாற்றலாக மாறுவதால் இது ஆற்றல் அழிவின்மை விதியாகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "A straight conducting rod of length l moves with velocity v perpendicular to a uniform magnetic field B. The motional EMF induced across its ends is:",
+    "question_text_ta": "l நீளமுடைய ஒரு கடத்துத் தண்டு B சீரான காந்தப்புலத்திற்குச் செங்குத்தாக v திசைவேகத்தில் நகரும்போது அதன் முனைகளில் தூண்டப்படும் இயக்க மின்னியக்கு விசை:",
+    "options": [
+      { "key": "A", "text": "ε = B l v" },
+      { "key": "B", "text": "ε = (1/2) B l v" },
+      { "key": "C", "text": "ε = B l² v" },
+      { "key": "D", "text": "ε = B² l v" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The motional EMF induced in a conductor cutting magnetic flux lines perpendicularly is ε = B l v.",
+    "explanation_ta": "செங்குத்தாக காந்தப்பாயக் கோடுகளை வெட்டிச் செல்லும் கடத்தியில் தூண்டப்படும் மின்னியக்கு விசை ε = B l v ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "Which of the following is also known as Foucault currents?",
+    "question_text_ta": "ஃபூக்கோ மின்னோட்டங்கள் (Foucault currents) என அழைக்கப்படுபவை எவை?",
+    "options": [
+      { "key": "A", "text": "Alternating currents" },
+      { "key": "B", "text": "Displacement currents" },
+      { "key": "C", "text": "Eddy currents (சுழல் மின்னோட்டங்கள்)" },
+      { "key": "D", "text": "Direct currents" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Eddy currents are circulating currents induced in bulk conductors when exposed to changing magnetic flux; they were discovered by Léon Foucault in 1851.",
+    "explanation_ta": "பருமக் கடத்திகளில் காந்தப்பாய மாற்றத்தினால் உருவாகும் வட்ட வடிவ சுழல் மின்னோட்டங்கள் ஃபூக்கோ மின்னோட்டங்கள் என அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "Which rule is specifically used to determine the direction of induced current in an electric generator?",
+    "question_text_ta": "மின்னியற்றியில் தூண்டப்பட்ட மின்னோட்டத்தின் திசையைக் கண்டறியப் பயன்படும் விதி எது?",
+    "options": [
+      { "key": "A", "text": "Fleming's Left Hand Rule" },
+      { "key": "B", "text": "Fleming's Right Hand Rule (ஃபிளெமிங்கின் வலக்கை விதி)" },
+      { "key": "C", "text": "Ampère's Swimming Rule" },
+      { "key": "D", "text": "Maxwell's Corkscrew Rule" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Fleming's Right Hand Rule (Generator rule) specifies the direction of induced current where thumb represents motion, forefinger indicates field, and middle finger shows induced current.",
+    "explanation_ta": "ஃபிளெமிங்கின் வலக்கை விதி (மின்னியற்றி விதி) கடத்தியின் இயக்கம், காந்தப்புலம் மற்றும் தூண்டப்பட்ட மின்னோட்டத்தின் திசையைத் தீர்மானிக்கிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the SI unit of self-inductance (L) and mutual inductance (M)?",
+    "question_text_ta": "தன் மின்தூண்டல் எண் (L) மற்றும் பரிமாற்று மின்தூண்டல் எண் (M) ஆகியவற்றின் SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "Weber (Wb)" },
+      { "key": "B", "text": "Henry (H / ஹென்றி)" },
+      { "key": "C", "text": "Tesla (T)" },
+      { "key": "D", "text": "Ohm (Ω)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Self and mutual inductance are measured in Henries (H), where 1 H = 1 Wb A⁻¹ = 1 V s A⁻¹.",
+    "explanation_ta": "மின்தூண்டல் எண்களின் (L மற்றும் M) SI அலகு ஹென்றி (H) ஆகும் (1 H = 1 V s A⁻¹)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "The self-inductance of a long solenoid of length l, area of cross-section A, and total turns N is given by:",
+    "question_text_ta": "l நீளமும், A குறுக்குவெட்டுப் பரப்பும், N மொத்த சுற்றுகளும் கொண்ட நீண்ட வரிச்சுருளின் தன் மின்தூண்டல் எண்:",
+    "options": [
+      { "key": "A", "text": "L = μ₀ N² A / l" },
+      { "key": "B", "text": "L = μ₀ N A / l" },
+      { "key": "C", "text": "L = μ₀ N² A l" },
+      { "key": "D", "text": "L = μ₀ N A l²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Self-inductance of a solenoid is L = μ₀ n² A l = μ₀ (N / l)² A l = μ₀ N² A / l.",
+    "explanation_ta": "வரிச்சுருளின் தன் மின்தூண்டல் எண் L = μ₀ N² A / l ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "The magnetic energy stored inside an inductor of self-inductance L carrying steady current I is:",
+    "question_text_ta": "L தன் மின்தூண்டல் கொண்ட சுருளில் I மின்னோட்டம் பாயும்போது அதில் சேமிக்கப்படும் காந்த ஆற்றல்:",
+    "options": [
+      { "key": "A", "text": "U_B = L I" },
+      { "key": "B", "text": "U_B = (1/2) L I²" },
+      { "key": "C", "text": "U_B = (1/2) L² I" },
+      { "key": "D", "text": "U_B = 2 L I²" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Work done against self-induced EMF is stored in the magnetic field as U_B = (1/2) L I².",
+    "explanation_ta": "மின்தூண்டியில் காந்தப்புல வடிவில் சேமிக்கப்படும் ஆற்றல் U_B = (1/2) L I² ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "If two coils of self-inductance L₁ and L₂ are perfectly coupled (coupling coefficient k = 1), their mutual inductance M is:",
+    "question_text_ta": "L₁ மற்றும் L₂ தன்மின்தூண்டல் கொண்ட இரு சுருள்கள் முழுமையான பிணைப்பில் (k = 1) இருந்தால் அவற்றின் பரிமாற்று மின்தூண்டல் எண் M:",
+    "options": [
+      { "key": "A", "text": "M = L₁ L₂" },
+      { "key": "B", "text": "M = √(L₁ L₂)" },
+      { "key": "C", "text": "M = (L₁ + L₂) / 2" },
+      { "key": "D", "text": "M = L₁ / L₂" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Mutual inductance is related to self-inductances by M = k √(L₁ L₂). For perfect coupling k = 1, giving M = √(L₁ L₂).",
+    "explanation_ta": "முழுமையான காந்தப் பிணைப்பில் (k = 1) பரிமாற்று மின்தூண்டல் M = √(L₁ L₂) சமன்பாட்டால் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the relation between the root-mean-square (RMS) value and the peak value (I_m) of a sinusoidal alternating current?",
+    "question_text_ta": "மாறுதிசை மின்னோட்டத்தின் RMS மதிப்பிற்கும் பெரும மதிப்பிற்கும் (I_m) இடையே உள்ள தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "I_rms = I_m / √2 = 0.707 I_m" },
+      { "key": "B", "text": "I_rms = √2 I_m = 1.414 I_m" },
+      { "key": "C", "text": "I_rms = 2 I_m / π" },
+      { "key": "D", "text": "I_rms = I_m / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a sinusoidal AC waveform, I_rms = I_m / √2 ≈ 0.707 I_m.",
+    "explanation_ta": "சைன் வடிவ மாறுதிசை மின்னோட்டத்தின் பயனுறு மதிப்பு I_rms = I_m / √2 = 0.707 I_m ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "In India, standard domestic alternating current (AC) is supplied at which frequency?",
+    "question_text_ta": "இந்தியாவில் வீடுகளுக்கு வழங்கப்படும் வழக்கமான மாறுதிசை மின்னோட்டத்தின் (AC) அதிர்வெண் என்ன?",
+    "options": [
+      { "key": "A", "text": "60 Hz" },
+      { "key": "B", "text": "50 Hz" },
+      { "key": "C", "text": "100 Hz" },
+      { "key": "D", "text": "220 Hz" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Standard household AC supply in India operates at a nominal frequency of 50 Hz and RMS voltage of 220 V–230 V.",
+    "explanation_ta": "இந்தியாவில் வீட்டு உபயோக AC மின்சாரம் 50 Hz அதிர்வெண்ணிலும் 220 V மின்னழுத்தத்திலும் வழங்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "In a purely inductive AC circuit, what is the phase relationship between voltage (v) and current (i)?",
+    "question_text_ta": "தூய மின்தூண்டி கொண்ட AC சுற்றில் மின்னழுத்தம் (v) மற்றும் மின்னோட்டம் (i) இடையே உள்ள கட்ட வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Voltage and current are in phase" },
+      { "key": "B", "text": "Voltage leads current by π/2 (90° / மின்னழுத்தம் மின்னோட்டத்தை விட 90° முந்துகிறது)" },
+      { "key": "C", "text": "Current leads voltage by π/2 (90°)" },
+      { "key": "D", "text": "Voltage leads current by π (180°)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In a pure inductor, back-EMF opposes current growth, causing voltage to lead alternating current by a phase angle of π/2 radians (90°).",
+    "explanation_ta": "தூய மின்தூண்டியில் தூண்டப்படும் எதிர் மின்னியக்கு விசையினால் மின்னழுத்தமானது மின்னோட்டத்தை விட 90° (π/2) கட்டம் முந்தி இருக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "In a purely capacitive AC circuit, what is the phase relationship between voltage and current?",
+    "question_text_ta": "தூய மின்தேக்கி கொண்ட AC சுற்றில் மின்னழுத்தத்திற்கும் மின்னோட்டத்திற்கும் இடையே உள்ள கட்டத் தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Current leads voltage by π/2 (90° / மின்னோட்டம் மின்னழுத்தத்தை விட 90° முந்துகிறது)" },
+      { "key": "B", "text": "Voltage leads current by π/2 (90°)" },
+      { "key": "C", "text": "Current lags voltage by π/2" },
+      { "key": "D", "text": "Both are in phase" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a pure capacitor, alternating current leads the alternating voltage across it by π/2 radians (90°).",
+    "explanation_ta": "தூய மின்தேக்கி உள்ள சுற்றில் மின்னோட்டமானது மின்னழுத்தத்தை விட 90° (π/2) கட்டம் முந்திச் செல்லும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the inductive reactance (X_L) of an inductor of inductance L connected to an AC source of angular frequency ω?",
+    "question_text_ta": "ω கோண அதிர்வெண் கொண்ட AC மூலத்துடன் இணைக்கப்பட்ட L மின்தூண்டியின் தூண்டல் மின்மறுப்பு (X_L) என்ன?",
+    "options": [
+      { "key": "A", "text": "X_L = ω L (or 2π f L)" },
+      { "key": "B", "text": "X_L = 1 / (ω L)" },
+      { "key": "C", "text": "X_L = ω / L" },
+      { "key": "D", "text": "X_L = √(ω L)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Inductive reactance represents opposition to AC by an inductor, given by X_L = ω L = 2π f L. It is measured in Ohms (Ω).",
+    "explanation_ta": "தூண்டல் மின்மறுப்பு X_L = ω L = 2π f L ஆகும்; இதன் அலகு ஓம் (Ω)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the capacitive reactance (X_C) of a capacitor of capacitance C connected to a direct current (DC) source (frequency f = 0)?",
+    "question_text_ta": "நேர்திசை மின்னோட்ட (DC) சுற்றில் (f = 0) ஒரு மின்தேக்கியின் தேக்க மின்மறுப்பு (X_C) என்ன?",
+    "options": [
+      { "key": "A", "text": "Zero" },
+      { "key": "B", "text": "1 Ohm" },
+      { "key": "C", "text": "Infinite (முடிவிலி / DC-ஐ தடுக்கும்)" },
+      { "key": "D", "text": "Finite positive value" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "X_C = 1 / (2π f C). For DC, f = 0, so X_C = ∞. A capacitor completely blocks steady direct current after charging.",
+    "explanation_ta": "X_C = 1 / (2π f C) என்பதில் DC-க்கு f = 0 ஆவதால் X_C = முடிவிலி (Infinity); எனவே மின்தேக்கி நேர்திசை மின்னோட்டத்தைத் தடுக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "In a series RLC AC circuit, what is the total impedance (Z)?",
+    "question_text_ta": "தொடர் RLC சுற்றில் மொத்த மின்மின்னெதிர்ப்பு (Impedance Z) என்ன?",
+    "options": [
+      { "key": "A", "text": "Z = √[R² + (X_L - X_C)²]" },
+      { "key": "B", "text": "Z = R + X_L + X_C" },
+      { "key": "C", "text": "Z = √[R² + X_L² + X_C²]" },
+      { "key": "D", "text": "Z = R + √(X_L · X_C)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Impedance of a series RLC circuit combines ohmic resistance and net reactance in quadrature: Z = √[R² + (X_L - X_C)²].",
+    "explanation_ta": "RLC சுற்றின் மொத்த மின்மின்னெதிர்ப்பு சமன்பாடு Z = √[R² + (X_L - X_C)²] ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the resonant angular frequency (ω_r) of a series RLC circuit?",
+    "question_text_ta": "தொடர் RLC சுற்றின் ஒத்ததிர்வு கோண அதிர்வெண் (ω_r) என்ன?",
+    "options": [
+      { "key": "A", "text": "ω_r = √(L C)" },
+      { "key": "B", "text": "ω_r = 1 / √(L C)" },
+      { "key": "C", "text": "ω_r = 1 / (L C)" },
+      { "key": "D", "text": "ω_r = L / C" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "At resonance, X_L = X_C => ω L = 1 / (ω C) => ω_r = 1 / √(L C).",
+    "explanation_ta": "ஒத்ததிர்வில் X_L = X_C ஆவதால் ஒத்ததிர்வு அதிர்வெண் ω_r = 1 / √(L C) ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "At electrical resonance in a series RLC circuit, which of the following statements is TRUE?",
+    "question_text_ta": "தொடர் RLC சுற்றில் ஒத்ததிர்வு ஏற்படும் போது பின்வருவனவற்றில் எது சரியானது?",
+    "options": [
+      { "key": "A", "text": "Impedance is minimum (Z = R) and current is maximum (மின்மின்னெதிர்ப்பு சிறுமமாகவும் மின்னோட்டம் பெருமமாகவும் இருக்கும்)" },
+      { "key": "B", "text": "Impedance is maximum and current is minimum" },
+      { "key": "C", "text": "Power factor is zero" },
+      { "key": "D", "text": "Circuit behaves purely capacitively" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At resonance, net reactance vanishes (X_L - X_C = 0), making impedance purely resistive and minimum (Z = R). Current reaches its peak value I = V / R.",
+    "explanation_ta": "ஒத்ததிர்வின் போது மின்மறுப்புகள் ரத்தாகி மின்மின்னெதிர்ப்பு சிறுமமாகவும் (Z = R), மின்னோட்டம் அதன் பெரும மதிப்பையும் அடைகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "What is the quality factor (Q-factor) of a series resonant RLC circuit?",
+    "question_text_ta": "தொடர் RLC ஒத்ததிர்வுச் சுற்றின் தரக்காரணி (Q-factor) என்ன?",
+    "options": [
+      { "key": "A", "text": "Q = (1 / R) √(L / C)" },
+      { "key": "B", "text": "Q = R √(C / L)" },
+      { "key": "C", "text": "Q = (1 / R) √(C / L)" },
+      { "key": "D", "text": "Q = R √(L / C)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Q-factor measures the sharpness of resonance: Q = ω_r L / R = (1 / R) √(L / C).",
+    "explanation_ta": "ஒத்ததிர்வின் கூர்மையை அளவிடும் தரக்காரணி Q = (1 / R) √(L / C) சமன்பாட்டால் தரப்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "In an AC circuit, what is the power factor defined as?",
+    "question_text_ta": "ஒரு AC சுற்றில் திறன் காரணி (Power factor) எவ்வாறு வரையறுக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "cos Φ = R / Z" },
+      { "key": "B", "text": "sin Φ = X / Z" },
+      { "key": "C", "text": "tan Φ = X / R" },
+      { "key": "D", "text": "cos Φ = Z / R" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The power factor is the cosine of the phase angle between voltage and current: power factor = cos Φ = R / Z = True Power / Apparent Power.",
+    "explanation_ta": "திறன் காரணி என்பது மின்னழுத்தம் மற்றும் மின்னோட்டத்திற்கு இடையேயான கட்டக் கோணத்தின் கொசைன் மதிப்பு cos Φ = R / Z ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "An alternating current that consumes zero net average power in an AC circuit is called:",
+    "question_text_ta": "AC சுற்றில் எந்த சராசரி மின்திறனையும் நுகராமல் பாயும் மின்னோட்டம் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Peak current" },
+      { "key": "B", "text": "Wattless current (திறனற்ற மின்னோட்டம்)" },
+      { "key": "C", "text": "RMS current" },
+      { "key": "D", "text": "Eddy current" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Wattless current is the component of AC current (I_rms sin Φ) that is out of phase by 90° with voltage, resulting in zero average power consumption.",
+    "explanation_ta": "மின்னழுத்தத்துடன் 90° கட்ட வேறுபாடு கொண்டு சுற்றில் எந்தவித சராசரி மின்னாற்றலையும் வீணடிக்காத மின்னோட்டம் திறனற்ற மின்னோட்டம் (Wattless current) எனப்படும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "On what fundamental physical principle does a transformer operate?",
+    "question_text_ta": "மின்மாற்றி (Transformer) எந்த அடிப்படை இயற்பியல் தத்துவத்தின் கீழ் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Self-induction" },
+      { "key": "B", "text": "Mutual induction between two coils (பரிமாற்று மின்தூண்டல்)" },
+      { "key": "C", "text": "Eddy current damping" },
+      { "key": "D", "text": "Joule heating" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A transformer transfers electrical energy between two isolated windings via mutual electromagnetic induction through a shared magnetic core.",
+    "explanation_ta": "மின்மாற்றி என்பது முதன்மை மற்றும் துணைச் சுருள்களுக்கு இடையே உள்ள பரிமாற்று மின்தூண்டல் (Mutual induction) தத்துவத்தில் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "For a step-up transformer, which relationship between secondary and primary parameters is TRUE?",
+    "question_text_ta": "ஒரு ஏற்று மின்மாற்றியில் (Step-up transformer) முதன்மை மற்றும் துணைச் சுற்றுகளுக்கு இடையே எது சரியானது?",
+    "options": [
+      { "key": "A", "text": "N_s > N_p, V_s > V_p, but I_s < I_p" },
+      { "key": "B", "text": "N_s < N_p, V_s < V_p, but I_s > I_p" },
+      { "key": "C", "text": "N_s > N_p, V_s > V_p, and I_s > I_p" },
+      { "key": "D", "text": "N_s = N_p and V_s = V_p" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A step-up transformer increases voltage (V_s > V_p) because N_s > N_p, which in turn reduces output current (I_s < I_p) to conserve power.",
+    "explanation_ta": "ஏற்று மின்மாற்றியில் N_s > N_p என்பதால் மின்னழுத்தம் உயரும் (V_s > V_p), ஆனால் ஆற்றல் மாறா விதிப்படி மின்னோட்டம் குறையும் (I_s < I_p)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "Why is the core of a transformer laminated into thin sheets insulated from one another?",
+    "question_text_ta": "மின்மாற்றியின் உள்ளகம் மெல்லிய தகடுகளாக அடுக்கப்பட்டு ஏன் காப்பிடப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "To reduce hysteresis loss" },
+      { "key": "B", "text": "To minimize eddy current energy loss (சுழல் மின்னோட்ட இழப்பைக் குறைக்க)" },
+      { "key": "C", "text": "To reduce copper resistance loss" },
+      { "key": "D", "text": "To avoid magnetic flux leakage" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Laminating the core breaks the closed conductive loop pathways, drastically decreasing eddy currents and their associated thermal power dissipation.",
+    "explanation_ta": "மெல்லிய தகடுகளாக்கப்படும் போது சுழல் மின்னோட்டம் பாயும் பாதையின் மின்தடை அதிகரித்து சுழல் மின்னோட்டத்தினால் ஏற்படும் வெப்ப ஆற்றல் இழப்பு குறைகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "question_text_en": "Why is high-voltage electric power transmission preferred over long distances from generating stations?",
+    "question_text_ta": "மின் நிலையங்களிலிருந்து தொலைதூரங்களுக்கு மிக உயர் மின்னழுத்தத்தில் மின்சாரத்தை கடத்துவது ஏன் சிறந்தது?",
+    "options": [
+      { "key": "A", "text": "It minimizes I²R line power dissipation (I²R மின்கடத்துப் பாதை வெப்ப இழப்பைக் குறைக்க)" },
+      { "key": "B", "text": "It increases the frequency of the power line" },
+      { "key": "C", "text": "It reduces the speed of transmission" },
+      { "key": "D", "text": "High voltage requires thicker copper cables" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Stepping up voltage lowers transmission current (I = P / V). Since Joule heat loss along transmission cables is P_loss = I² R, reduced current dramatically cuts wasted electrical power.",
+    "explanation_ta": "மின்னழுத்தத்தை உயர்த்தும்போது கம்பியில் பாயும் மின்னோட்டம் குறைகிறது (I = P/V); இதனால் பாதையில் ஏற்படும் ஜூல் வெப்ப ஆற்றல் இழப்பு (I² R) பெருமளவில் குறைகிறது."
+  }
+]

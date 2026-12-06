@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The one which does not include in the Internal Sources of recruitment process is:",
+    "question_text_ta": "ஆட்சேர்ப்பு வழிமுறைகளில் அகவளங்களில் இடம் பெறாத ஒன்று :",
+    "options": [
+      { "key": "A", "text": "Walkins (நேர்முகத் தேர்வு)" },
+      { "key": "B", "text": "Promotion (பதவி உயர்வு)" },
+      { "key": "C", "text": "Demotion (பதவி இறக்கம்)" },
+      { "key": "D", "text": "Job rotation (வேலைச் சுழற்சி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Promotion, Demotion, and Job Rotation are Internal Sources of recruitment (within the existing workforce), whereas Walk-ins (direct applicants from outside) are an External Source of recruitment.",
+    "explanation_ta": "பதவி உயர்வு, பதவி இறக்கம் மற்றும் வேலைச் சுழற்சி ஆகியவை நிறுவனத்திற்கு உள்ளேயே நடைபெறும் அகவள ஆட்சேர்ப்பு முறைகள்; நேரடி நேர்முகத் தேர்வு (Walk-ins) புறவள ஆட்சேர்ப்பு முறையாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Capital market is a market for:",
+    "question_text_ta": "மூலதனச் சந்தை என்பது ________ க்கான ஒரு சந்தை ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Long term finance (நீண்ட கால நிதி)" },
+      { "key": "B", "text": "Short term finance (குறுகிய கால நிதி)" },
+      { "key": "C", "text": "Both Short term and Medium term finance (குறுகிய கால நிதி மற்றும் நடுத்தர கால நிதி ஆகிய இரண்டும்)" },
+      { "key": "D", "text": "Medium term finance (நடுத்தர கால நிதி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Capital Market deals in long-term financial instruments (with maturity periods exceeding one year) such as equity shares, preference shares, and debentures.",
+    "explanation_ta": "மூலதனச் சந்தை என்பது ஒரு வருடத்திற்கு மேற்பட்ட நீண்ட கால நிதியைப் (Long-term finance) பரிமாற்றம் செய்யும் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The International Organisation of Consumer Union (IOCU) was first established in the year:",
+    "question_text_ta": "நுகர்வோர் சங்கங்களின் சர்வதேச அமைப்பு (IOCU) முதன் முதலில் நிறுவப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1967" },
+      { "key": "B", "text": "1960" },
+      { "key": "C", "text": "1987" },
+      { "key": "D", "text": "1965" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The International Organisation of Consumers Unions (IOCU), now known as Consumers International, was first established on 1st April 1960.",
+    "explanation_ta": "நுகர்வோர் சங்கங்களின் சர்வதேச அமைப்பு (IOCU) முதன்முதலில் 1960-ஆம் ஆண்டு நிறுவப்பட்டது."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Directors are ________ of the company's money.",
+    "question_text_ta": "இயக்குநர்கள் நிறுமத்தின் பணத்திற்கு ________ ஆகிறார்கள்.",
+    "options": [
+      { "key": "A", "text": "Agent (முகவர்)" },
+      { "key": "B", "text": "Banker (வங்கியாளர்)" },
+      { "key": "C", "text": "Trustees (பொறுப்பாண்மையாளர்கள்)" },
+      { "key": "D", "text": "Holder (பங்குதாரர்கள்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Directors stand in a fiduciary position toward the company and act as Trustees of the company's money and assets, which they must safeguard and apply strictly for company purposes.",
+    "explanation_ta": "இயக்குநர்கள் நிறுமத்தின் பணம் மற்றும் சொத்துக்களுக்குப் பொறுப்பாண்மையாளர்களாக (Trustees) செயல்படுகிறார்கள்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "________ is the King of Modern Marketing.",
+    "question_text_ta": "________ என்பவர் நவீன சந்தையியலின் மன்னர் ஆவார்.",
+    "options": [
+      { "key": "A", "text": "Producer (உற்பத்தியாளர்)" },
+      { "key": "B", "text": "Consumer (நுகர்வோர்)" },
+      { "key": "C", "text": "Retailer (சில்லறை வியாபாரி)" },
+      { "key": "D", "text": "Wholesaler (மொத்த வியாபாரி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In modern customer-centric marketing, the Consumer (Customer) is regarded as the King because all business decisions revolve around consumer needs and satisfaction.",
+    "explanation_ta": "நவீன சந்தையியலில் 'நுகர்வோரே மன்னர்' (Consumer is the King) ஆவார்; அனைத்து வணிக நடவடிக்கைகளும் நுகர்வோரின் தேவைகளை மையமாகக் கொண்டே செயல்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The initial stage of Marketing System is ________.",
+    "question_text_ta": "சந்தையிடுகை முறையின் ஆரம்பநிலை ________.",
+    "options": [
+      { "key": "A", "text": "Barter System (பண்டமாற்று முறை)" },
+      { "key": "B", "text": "Monopoly System (முற்றுரிமை முறை)" },
+      { "key": "C", "text": "Self Producing (தற்சார்பு உற்பத்தி)" },
+      { "key": "D", "text": "Exchange to Money (பணத்திற்கு மாற்றுதல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Barter System (direct exchange of goods for goods without using money) was the earliest stage in the evolution of marketing.",
+    "explanation_ta": "பண்டத்திற்குப் பண்டம் மாற்றிக்கொள்ளும் பண்டமாற்று முறை (Barter System) சந்தையிடுகை முறையின் ஆரம்ப நிலையாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Job first, man next is one of the principles of ________.",
+    "question_text_ta": "முதலில் வேலை, அடுத்தது மனிதர் என்பது ஒரு ________ கோட்பாடு ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Training (பயிற்சி)" },
+      { "key": "B", "text": "Test (சோதனை)" },
+      { "key": "C", "text": "Placement (பணியமர்த்தல்)" },
+      { "key": "D", "text": "Interview (நேர்காணல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "'Job first, man next' is a core principle of Placement—meaning the job requirements should be analyzed first and the candidate should be placed strictly according to job demands, rather than tailoring the job to fit a person.",
+    "explanation_ta": "'முதலில் வேலை, அடுத்தது மனிதர்' என்பது பணியமர்த்தலின் (Placement) முக்கிய கோட்பாடாகும்; அதாவது பணியின் தேவைக்கேற்ப தகுதியான நபரை அமர்த்த வேண்டும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Sale of Goods Act was passed in the year:",
+    "question_text_ta": "சரக்கு விற்பனைச் சட்டம் இயற்றப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1930" },
+      { "key": "B", "text": "1940" },
+      { "key": "C", "text": "1960" },
+      { "key": "D", "text": "1997" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Indian Sale of Goods Act was enacted in 1930 (and came into force on 1st July 1930).",
+    "explanation_ta": "இந்திய சரக்கு விற்பனைச் சட்டம் 1930-ஆம் ஆண்டு இயற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "When trainees are trained by Supervisor or trainer or Senior worker, it is called:",
+    "question_text_ta": "பயிற்சி பெறுபவர் உயர் அதிகாரி அல்லது மூத்த தொழிலாளர்கள் மூலம் பயிற்சியை பெறும் முறை :",
+    "options": [
+      { "key": "A", "text": "Role play (பங்கேற்று நடித்தல் முறை)" },
+      { "key": "B", "text": "Vestibule training (தொழிற்சாலைக்குள் பயிற்சி முறை)" },
+      { "key": "C", "text": "Apprenticeship training (தொழில் பழகுநர் பயிற்சி முறை)" },
+      { "key": "D", "text": "Refresher training (புதுப்பிக்கும் பயிற்சி முறை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Apprenticeship Training, the trainee (apprentice) works directly under the guidance and supervision of a skilled senior worker, master craftsman, or supervisor to learn practical trade skills.",
+    "explanation_ta": "தொழில் பழகுநர் பயிற்சி முறையில் (Apprenticeship training), பயிற்சி பெறுபவர் உயர் அதிகாரி அல்லது மூத்த தொழிலாளரின் நேரடி வழிகாட்டுதலின் கீழ் பயிற்சி பெறுகிறார்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "From the date of its incorporation the First Annual General Meeting is to be conducted within ________ months.",
+    "question_text_ta": "நிறுமம் பதிவு செய்யப்பட்ட நாளிலிருந்து ________ மாதத்திற்குள் முதல் ஆண்டு பொதுக் கூட்டத்தைக் கூட்ட வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "Eighteen (18)" },
+      { "key": "B", "text": "Twelve (12)" },
+      { "key": "C", "text": "Twenty one (21)" },
+      { "key": "D", "text": "Fifteen (15)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 28, Book Back Q4), the first Annual General Meeting (AGM) must be held within 18 months from the date of incorporation of the company.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 28), நிறுமம் பதிவு செய்யப்பட்ட நாளிலிருந்து 18 மாதத்திற்குள் முதல் ஆண்டு பொதுக் கூட்டத்தைக் கூட்ட வேண்டும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The shares which are offered to the existing shareholder at free of cost is known as ________.",
+    "question_text_ta": "முந்தைய பங்குதாரர்களுக்கு எவ்வித கட்டணமும் இல்லாமல் வெளியிடும் பங்குகள் :",
+    "options": [
+      { "key": "A", "text": "Right Shares (உரிமைப் பங்குகள்)" },
+      { "key": "B", "text": "Bonus Shares (ஊக்கப் பங்குகள்)" },
+      { "key": "C", "text": "Preference Shares (முன்னுரிமைப் பங்குகள்)" },
+      { "key": "D", "text": "Equity Shares (சாதாரணப் பங்குகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Bonus Shares are additional shares issued free of cost to existing shareholders out of accumulated profits and reserves.",
+    "explanation_ta": "நிறுமத்தின் திரண்ட இலாபத்திலிருந்து தற்போதைய பங்குதாரர்களுக்கு எவ்வித கட்டணமும் இன்றி வழங்கப்படும் பங்குகள் 'ஊக்கப் பங்குகள்' (Bonus Shares) எனப்படும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management By Objectives (MBO) and Management By Exception (MBE)",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which is the first step in the process of Management By Objectives?",
+    "question_text_ta": "குறியிலக்கு மேலாண்மைச் செயல்முறையின் முதல் நிலை எது?",
+    "options": [
+      { "key": "A", "text": "Matching resources with objectives (குறிக்கோள்களுடன் வளங்களைப் பொருத்துவது)" },
+      { "key": "B", "text": "Fixing key result area (முக்கிய முடிவுப் பகுதியை நிர்ணயிப்பது)" },
+      { "key": "C", "text": "Defining organisational objectives (அமைப்பின் குறிக்கோள்களை வரையறுப்பது)" },
+      { "key": "D", "text": "Appraisal of activities (நடவடிக்கைகளை மதிப்பீடு செய்வது)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The MBO process begins with Defining Organisational Objectives clearly at the top management level before setting departmental and individual goals.",
+    "explanation_ta": "குறியிலக்கு மேலாண்மைச் செயல்முறையின் முதல் நிலை 'அமைப்பின் குறிக்கோள்களை வரையறுப்பது' (Defining organisational objectives) ஆகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The marketer initially wants to know ________ in the marketing is:",
+    "question_text_ta": "சந்தையிடுகையில் சந்தையிடுகையாளர் முதலில் தெரிந்து கொள்ள விரும்புவது :",
+    "options": [
+      { "key": "A", "text": "Background of the customers (வாடிக்கையாளரின் பின்புலம்)" },
+      { "key": "B", "text": "Qualification of the customers (வாடிக்கையாளரின் தகுதி)" },
+      { "key": "C", "text": "Needs of the customers (வாடிக்கையாளரின் தேவைகள்)" },
+      { "key": "D", "text": "Quality of the product (பொருளின் தரம்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Understanding the needs and wants of customers is the starting point of marketing so that suitable products and services can be created to satisfy them.",
+    "explanation_ta": "சந்தையிடுகையில் வாடிக்கையாளரின் தேவைகளை (Needs of the customers) அறிந்து கொள்வதே சந்தையிடுகையாளரின் முதல் பணியாகும்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "A Cheque will become stale after ________ months.",
+    "question_text_ta": "எத்தனை மாதங்களுக்குப்பின் காசோலை காலாவதியாகிறது?",
+    "options": [
+      { "key": "A", "text": "5" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "7" },
+      { "key": "D", "text": "4" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "As per Reserve Bank of India (RBI) guidelines, a cheque is valid for 3 months from the date of issue, after which it becomes a stale cheque.",
+    "explanation_ta": "இந்திய ரிசர்வ் வங்கியின் விதிகளின்படி, காசோலை எழுதப்பட்ட தேதியிலிருந்து 3 மாதங்களுக்குப் பிறகு காலாவதியாகிறது (Stale cheque)."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "________ is included in every managerial function.",
+    "question_text_ta": "________ ல் நிர்வாக செயல்பாடுகளும் உள்ளடங்கியுள்ளது.",
+    "options": [
+      { "key": "A", "text": "Staffing (பணியமர்த்துதல்)" },
+      { "key": "B", "text": "Co-ordinating (ஒருங்கிணைத்தல்)" },
+      { "key": "C", "text": "Organising (ஒழுங்கமைத்தல்)" },
+      { "key": "D", "text": "Controlling (கட்டுப்படுத்துதல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Co-ordinating is the essence of management and is present in every managerial function to harmonize individual efforts toward organizational goals.",
+    "explanation_ta": "ஒருங்கிணைத்தல் (Co-ordinating) என்பது மேலாண்மையின் சாராம்சமாகும்; இது அனைத்து நிர்வாகச் செயல்பாடுகளிலும் உள்ளடங்கியுள்ளது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Find out the one which is not relevant to register the complaint in Consumer Court.",
+    "question_text_ta": "நுகர்வோர் நீதிமன்றத்தில் புகார் பதிவு செய்வதில் பொருந்தாத ஒன்றைக் கண்டறிக.",
+    "options": [
+      { "key": "A", "text": "Complaint can be registered, in person by the complainant or by post or by his authorised agent. (புகார் அளிப்பவர் தனிப்பட்ட முறையிலோ அல்லது முகவர் மூலமாகவோ அல்லது அஞ்சல் வழியாகவோ புகார் அளிக்கலாம்.)" },
+      { "key": "B", "text": "Complaint must be registered within 6 months from the date of defect in goods or service. (பொருள் அல்லது சேவையில் குறைபாடு ஏற்பட்ட தேதியிலிருந்து 6 மாதங்களுக்குள் புகார் பதிவு செய்யப்பட வேண்டும்.)" },
+      { "key": "C", "text": "It is not necessary to involve the advocates in lodging the complaint. (புகார் அளிக்க வழக்கறிஞர்களை ஈடுபடுத்த வேண்டிய அவசியமில்லை.)" },
+      { "key": "D", "text": "Stamp paper is not required for declaration. (முத்திரைத்தாளில் புகார் மனு அளிக்க வேண்டிய அவசியமில்லை.)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under the Consumer Protection Act, a complaint can be filed within 2 years (not 6 months) from the date on which the cause of action arises. Hence, statement (B) is incorrect/not relevant.",
+    "explanation_ta": "நுகர்வோர் பாதுகாப்புச் சட்டத்தின்படி, குறைபாடு ஏற்பட்ட தேதியிலிருந்து 2 ஆண்டுகளுக்குள் புகார் பதிவு செய்யலாம் (6 மாதங்களுக்குள் அல்ல). எனவே (ஆ) பொருந்தாத கூற்றாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "________ is designed to transform India to a Global design and manufacturing hub.",
+    "question_text_ta": "________ இந்தியாவை உலகளாவிய வடிவமைப்பு மற்றும் உற்பத்தி மையமாக மாற்றுவதற்காக வடிவமைக்கப்பட்டுள்ளது.",
+    "options": [
+      { "key": "A", "text": "Startup India (ஸ்டார்ட் அப் இந்தியா)" },
+      { "key": "B", "text": "Digital India (டிஜிட்டல் இந்தியா)" },
+      { "key": "C", "text": "Design India (வடிவமைப்பு இந்தியா)" },
+      { "key": "D", "text": "Make in India (இந்தியாவில் தயாரிப்பு திட்டம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "'Make in India' was launched by the Government of India in September 2014 to encourage domestic and international companies to manufacture in India and transform the nation into a global design and manufacturing hub.",
+    "explanation_ta": "'இந்தியாவில் தயாரிப்பு திட்டம்' (Make in India) இந்தியாவை உலகளாவிய வடிவமைப்பு மற்றும் உற்பத்தி மையமாக மாற்றுவதற்காக உருவாக்கப்பட்டது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The two types of business environment are ________.",
+    "question_text_ta": "இரண்டு முக்கிய வாணிபச் சூழல்கள் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Good and Bad (நல்லது மற்றும் கெட்டது)" },
+      { "key": "B", "text": "Positive and Negative (நேர்மறை மற்றும் எதிர்மறை)" },
+      { "key": "C", "text": "Allowable and Unallowable (அனுமதிக்கத்தக்கது மற்றும் அனுமதிக்க முடியாதது)" },
+      { "key": "D", "text": "Internal and External (உட்புறச் சூழல் மற்றும் வெளிப்புறச் சூழல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Business environment is broadly classified into two main categories: Internal Environment (factors within the organization) and External Environment (micro and macro factors outside the organization).",
+    "explanation_ta": "வாணிபச் சூழல் உட்புறச் சூழல் (Internal) மற்றும் வெளிப்புறச் சூழல் (External) என இரண்டு முக்கிய வகைகளாகப் பிரிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which one of the following is not classified into Managerial functions?",
+    "question_text_ta": "கீழ்க்குறிப்பிடப்பட்டவைகளில் எது மேலாண்மைப் பணி அல்ல?",
+    "options": [
+      { "key": "A", "text": "Organising (அமைப்பாற்றல்)" },
+      { "key": "B", "text": "Planning (திட்டமிடல்)" },
+      { "key": "C", "text": "Controlling (கட்டுப்பாடு காத்தல்)" },
+      { "key": "D", "text": "Marketing (சந்தையிடல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Planning, Organising, Staffing, Directing, and Controlling are Managerial functions, whereas Marketing, Production, Finance, and HR are Operative/Functional areas of business.",
+    "explanation_ta": "திட்டமிடல், அமைப்பாற்றல் மற்றும் கட்டுப்படுத்துதல் ஆகியவை மேலாண்மைப் பணிகள்; சந்தையிடல் (Marketing) என்பது வணிகத்தின் செயல்பாட்டுப் பிரிவாகும்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which one of the following is not a characteristic of a Fabian Entrepreneur?",
+    "question_text_ta": "கீழே குறிப்பிடப்பட்டுள்ள எது காலம் தாழ்த்தும் பழமை விரும்பி தொழில் முனைவோருக்குப் பொருந்தாது?",
+    "options": [
+      { "key": "A", "text": "Sceptical (ஐயப்படுவது)" },
+      { "key": "B", "text": "Conservative (பழமை பேணுவது)" },
+      { "key": "C", "text": "Adaptive (மாற்றிக் கொள்வது)" },
+      { "key": "D", "text": "Risk averse (இடர் வெறுப்பது)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Fabian entrepreneurs are conservative, sceptical, and risk-averse—they avoid adopting innovations until failure to do so would result in complete loss. Being 'Adaptive' is a trait of Imitative/Adoptive entrepreneurs, not Fabian entrepreneurs.",
+    "explanation_ta": "காலம் தாழ்த்தும் பழமை விரும்பி (Fabian) தொழில் முனைவோர் பழமை பேணுபவர்களாகவும், ஐயப்படுபவர்களாகவும், இடரை வெறுப்பவர்களாகவும் இருப்பர்; உடனடியாக 'மாற்றிக் கொள்வது' (Adaptive) அவர்களுக்குப் பொருந்தாது."
+  }
+]

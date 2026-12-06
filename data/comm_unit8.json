@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Securities and Exchange Board of India (SEBI) was first established in the year:",
+    "question_text_ta": "இந்தியப் பங்கு மற்றும் பரிவர்த்தனை வாரியம் (SEBI) முதன்முதலில் எந்த ஆண்டு நிறுவப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1988 (1988 ஆம் ஆண்டு)" },
+      { "key": "B", "text": "1992" },
+      { "key": "C", "text": "1995" },
+      { "key": "D", "text": "1998" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI was initially constituted as a non-statutory body on April 12, 1988, by an administrative resolution of the Government of India, and later received statutory powers in 1992.",
+    "explanation_ta": "செபி (SEBI) 1988 ஆம் ஆண்டு இந்திய அரசால் ஒரு சட்டப்பூர்வமற்ற அமைப்பாக முதன்முதலில் அமைக்கப்பட்டு, பின்னர் 1992-ல் சட்டப்பூர்வ அதிகாரங்களைப் பெற்றது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Where is the permanent headquarters of SEBI situated?",
+    "question_text_ta": "செபியின் (SEBI) தலைமை அலுவலகம் எங்கு அமைந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "Mumbai / Bombay (மும்பை)" },
+      { "key": "B", "text": "Calcutta" },
+      { "key": "C", "text": "Chennai" },
+      { "key": "D", "text": "New Delhi" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The permanent headquarters of SEBI is situated in the Bandra-Kurla Complex in Mumbai, Maharashtra.",
+    "explanation_ta": "செபியின் தலைமை அலுவலகம் மகாராஷ்டிர மாநிலம் மும்பையில் உள்ள பாந்த்ரா-குர்லா வளாகத்தில் அமைந்துள்ளது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Registering and controlling the functioning of collective investment schemes applies to which of the following?",
+    "question_text_ta": "கூட்டு முதலீட்டுத் திட்டங்களைப் பதிவு செய்து அவற்றின் செயல்பாடுகளை ஒழுங்குபடுத்துவது பின்வருவனவற்றுள் எதற்குப் பொருந்தும்?",
+    "options": [
+      { "key": "A", "text": "Mutual Funds (பரஸ்பர நிதிகள்)" },
+      { "key": "B", "text": "Listing" },
+      { "key": "C", "text": "Rematerialisation" },
+      { "key": "D", "text": "Dematerialization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under SEBI regulations, collective investment schemes like Mutual Funds must obtain registration and comply with strict operational and disclosure guidelines.",
+    "explanation_ta": "பரஸ்பர நிதிகள் (Mutual Funds) போன்ற கூட்டு முதலீட்டுத் திட்டங்களைப் பதிவு செய்வதும் அவற்றின் செயல்பாடுகளை நெறிப்படுத்துவதும் செபியின் முக்கியப் பணியாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "SEBI is empowered by the Finance Ministry to nominate how many members on the Governing Body of every stock exchange?",
+    "question_text_ta": "ஒவ்வொரு பங்குச் சந்தையின் ஆளும் குழுவிலும் எத்தனை உறுப்பினர்களை நியமிக்க நிதி அமைச்சகத்தால் செபிக்கு அதிகாரம் அளிக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "3 (3 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "5" },
+      { "key": "C", "text": "6" },
+      { "key": "D", "text": "7" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI is empowered by the Ministry of Finance to nominate up to three members on the governing board of every recognized stock exchange in India.",
+    "explanation_ta": "இந்திய நிதி அமைச்சகத்தின் அதிகாரப் பகிர்வின்படி, ஒவ்வொரு பங்குச் சந்தையின் ஆளும் குழுவிலும் 3 உறுப்பினர்களை நியமிக்கும் அதிகாரம் செபிக்கு வழங்கப்பட்டுள்ளது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Trading in dematerialized shares commenced on the National Stock Exchange (NSE) in which year and month?",
+    "question_text_ta": "தேசிய பங்குச் சந்தையில் (NSE) காகிதமில்லா மின்னணுப் பங்குகளின் (Demat) வர்த்தகம் எந்த ஆண்டு மற்றும் மாதத்தில் தொடங்கியது?",
+    "options": [
+      { "key": "A", "text": "December 1996 (டிசம்பர் 1996)" },
+      { "key": "B", "text": "January 1996" },
+      { "key": "C", "text": "June 1998" },
+      { "key": "D", "text": "December 1998" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Trading in dematerialized electronic shares commenced on the National Stock Exchange (NSE) in December 1996.",
+    "explanation_ta": "தேசிய பங்குச் சந்தையில் (NSE) மின்னணு வடிவிலான டீமேட் பங்குகளின் வர்த்தகம் டிசம்பர் 1996-ல் தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "In which year was SEBI given statutory status under an Act of Parliament (SEBI Act)?",
+    "question_text_ta": "பாராளுமன்ற சட்டத்தின் (செபி சட்டம்) மூலம் செபிக்கு எந்த ஆண்டு சட்டப்பூர்வ அந்தஸ்து வழங்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1992 (1992 ஆம் ஆண்டு)" },
+      { "key": "B", "text": "1988" },
+      { "key": "C", "text": "1990" },
+      { "key": "D", "text": "2000" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI became an autonomous statutory regulatory body on January 30, 1992, through the Securities and Exchange Board of India Act, 1992.",
+    "explanation_ta": "செபி சட்டம் 1992-ன் மூலம், ஜனவரி 30, 1992 அன்று செபிக்கு முழுமையான சட்டப்பூர்வ சுயாட்சி அதிகாரம் வழங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "SEBI performs which three key constitutional and regulatory functions?",
+    "question_text_ta": "செபி ஆற்றும் மூன்று முக்கிய நிர்வாகப் பணிகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Quasi-legislative, Quasi-judicial, and Quasi-executive (சட்டமியற்றும், நீதித்துறை மற்றும் செயலாக்கப் பணிகள்)" },
+      { "key": "B", "text": "Legislative, Military, and Diplomatic" },
+      { "key": "C", "text": "Accounting, Auditing, and Taxation" },
+      { "key": "D", "text": "Direct, Indirect, and Local governance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI combines quasi-legislative functions (drafting regulations), quasi-executive functions (conducting inspections and enforcement), and quasi-judicial functions (passing rulings and penalties).",
+    "explanation_ta": "செபி விதிகளை உருவாக்கும் சட்டமியற்றும் பணி, விசாரணை நடத்தும் செயலாக்கப் பணி, மற்றும் தண்டனை வழங்கும் நீதித்துறை பணி ஆகிய மூன்றையும் மேற்கொள்கிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "The illegal buying and selling of company securities by directors or promoters using non-public confidential price-sensitive information is known as:",
+    "question_text_ta": "நிறுவனத்தின் இரகசியத் தகவல்களைப் பயன்படுத்தி இயக்குநர்கள் அல்லது முக்கிய நிர்வாகிகள் சட்டவிரோதமாகப் பங்குகளை வாங்கி விற்கும் செயல் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Insider Trading (உள்ளக வர்த்தகம்)" },
+      { "key": "B", "text": "Stag trading" },
+      { "key": "C", "text": "Cornering" },
+      { "key": "D", "text": "Wash sales" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Insider trading is the practice of trading securities based on unpublished price-sensitive information by company insiders, which is strictly prohibited by SEBI.",
+    "explanation_ta": "வெளியிடப்படாத இரகசிய தகவல்களை வைத்து ஆதாயம் தேடும் நோக்கில் நிறுவனத்தின் முக்கிய பொறுப்பில் உள்ளவர்கள் வர்த்தகம் செய்வது உள்ளக வர்த்தகம் (Insider Trading) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "The process by which physical share certificates are surrendered by an investor, cancelled, and converted into electronic credit balances is called:",
+    "question_text_ta": "முதலீட்டாளரின் காகிதப் பங்குச் சான்றிதழ்கள் திரும்பப் பெறப்பட்டு அழிக்கப்பட்டு, மின்னணுப் பங்குகளாக மாற்றப்படும் செயல்முறை:",
+    "options": [
+      { "key": "A", "text": "Dematerialization / DEMAT (பத்திரங்களை மின்னணுவாக்குதல்)" },
+      { "key": "B", "text": "Rematerialization" },
+      { "key": "C", "text": "Underwriting" },
+      { "key": "D", "text": "Factoring" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dematerialization (Demat) is the process whereby physical paper share certificates are defaced and destroyed, and equivalent electronic securities are credited to the investor's depository account.",
+    "explanation_ta": "காகித வடிவிலான பங்குச் சான்றிதழ்களை இரத்து செய்துவிட்டு, அதற்கு இணையான பங்குகளை மின்னணு வடிவில் முதலீட்டாளரின் கணக்கில் வரவு வைப்பது டீமேட் எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "The reverse process of converting electronic depository balances back into physical paper share certificates is called:",
+    "question_text_ta": "மின்னணு வடிவில் உள்ள பங்குகளை மீண்டும் காகிதப் பங்குச் சான்றிதழ்களாக மாற்றும் தலைகீழ் செயல்முறை:",
+    "options": [
+      { "key": "A", "text": "Rematerialization / REMAT (பத்திரங்களை மறுபொருளாக்குதல்)" },
+      { "key": "B", "text": "Dematerialization" },
+      { "key": "C", "text": "Securitization" },
+      { "key": "D", "text": "Listing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rematerialization is the process of reconverting electronic holdings held in a depository participant account back into physical paper share certificates.",
+    "explanation_ta": "மின்னணு வடிவில் உள்ள பத்திரங்களை மீண்டும் காகிதச் சான்றிதழ்களாக மாற்றிக் கொள்வது மறுபொருளாக்குதல் (REMAT) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Securities held in dematerialized form have no distinctive serial numbers and are interchangeable, which means they are:",
+    "question_text_ta": "டீமேட் வடிவில் உள்ள பத்திரங்களுக்கு தனித்துவமான வரிசை எண்கள் கிடையாது மற்றும் அவை ஒன்றுக்கொன்று மாற்றத்தக்கவை; இதன் பொருள் அவை:",
+    "options": [
+      { "key": "A", "text": "Fungible (பதிலீடு செய்யத்தக்கவை / மாற்றத்தக்கவை)" },
+      { "key": "B", "text": "Non-transferable" },
+      { "key": "C", "text": "Fixed" },
+      { "key": "D", "text": "Inflexible" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dematerialized securities are fungible, meaning each share of a company is identical to every other share of the same class without distinctive folio numbers.",
+    "explanation_ta": "மின்னணுப் பங்குகள் ஒன்றுக்கொன்று எந்த வேறுபாடும் அற்றவை; எனவே அவை பதிலீடு செய்யத்தக்கவை (Fungible) எனப்படுகின்றன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "To open a Demat account and trade on Indian stock exchanges, which 10-digit alphanumeric document is legally mandatory?",
+    "question_text_ta": "டீமேட் கணக்கு தொடங்கி பங்கு வர்த்தகம் செய்ய சட்டப்படி கட்டாயமாகத் தேவைப்படும் 10 இலக்க எழுத்து-எண் கொண்ட ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "PAN Card (Permanent Account Number / பான் அட்டை)" },
+      { "key": "B", "text": "Ration Card" },
+      { "key": "C", "text": "Voter ID" },
+      { "key": "D", "text": "Driving License" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Permanent Account Number (PAN) issued by the Income Tax Department is a mandatory prerequisite for opening a demat account and executing stock market transactions in India.",
+    "explanation_ta": "இந்திய வருமான வரித் துறையால் வழங்கப்படும் 10 இலக்க நிரந்தர கணக்கு எண் (PAN) டீமேட் கணக்கு தொடங்குவதற்கும் பங்குச் சந்தை வர்த்தகத்திற்கும் கட்டாயமாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "An intermediary through whom an investor opens a Demat account and interacts with the central depository is known as a:",
+    "question_text_ta": "முதலீட்டாளர் டீமேட் கணக்கைத் தொடங்கி மைய வைப்பகத்துடன் தொடர்புகொள்ள உதவும் இடைநிலையாளர் யார்?",
+    "options": [
+      { "key": "A", "text": "Depository Participant / DP (வைப்பகப் பங்கேற்பாளர்)" },
+      { "key": "B", "text": "Jobber" },
+      { "key": "C", "text": "Remisier" },
+      { "key": "D", "text": "Underwriter" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Depository Participant (DP) acts as an agent of the depository (NSDL/CDSL) and serves as the bridge between the investor and the depository.",
+    "explanation_ta": "வைப்பகப் பங்கேற்பாளர் (DP) என்பவர் வைப்பகத்தின் முகவராகச் செயல்பட்டு, முதலீட்டாளருக்கும் வைப்பகத்திற்கும் இடையே பாலமாக அமைகிறார்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "In addition to its Mumbai headquarters, SEBI has regional offices located in which four metropolitan cities?",
+    "question_text_ta": "மும்பைத் தலைமையகத்தைத் தவிர, செபி பின்வரும் எந்த நான்கு பெருநகரங்களில் தனது மண்டல அலுவலகங்களைக் கொண்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "New Delhi, Chennai, Kolkata, and Ahmedabad (புதுடெல்லி, சென்னை, கொல்கத்தா மற்றும் அகமதாபாத்)" },
+      { "key": "B", "text": "Bengaluru, Hyderabad, Pune, and Jaipur" },
+      { "key": "C", "text": "Madurai, Coimbatore, Trichy, and Salem" },
+      { "key": "D", "text": "Kochi, Goa, Patna, and Lucknow" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI operates four regional offices situated in New Delhi (North), Chennai (South), Kolkata (East), and Ahmedabad (West).",
+    "explanation_ta": "செபி புதுடெல்லி, சென்னை, கொல்கத்தா, மற்றும் அகமதாபாத் ஆகிய நான்கு நகரங்களில் தனது மண்டல அலுவலகங்களைக் கொண்டுள்ளது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "What is the primary objective of SEBI's regulations on company takeovers and mergers?",
+    "question_text_ta": "நிறுவனங்களின் இணைப்புகள் மற்றும் கையகப்படுத்துதல்கள் குறித்த செபியின் விதிமுறைகளின் முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To ensure that takeovers do not take place at the expense of small retail investors (நிறுவனக் கைப்பற்றுதல்கள் சிறு முதலீட்டாளர்களின் நலனைப் பாதிக்காமல் இருப்பதை உறுதி செய்தல்)" },
+      { "key": "B", "text": "To ban all mergers completely" },
+      { "key": "C", "text": "To force all companies to dissolve" },
+      { "key": "D", "text": "To double the tax rates on acquisitions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI's Substantial Acquisition of Shares and Takeovers regulations are formulated to ensure fairness, transparency, and protect minority shareholders during corporate acquisitions.",
+    "explanation_ta": "பெருநிறுவனங்களின் கையகப்படுத்துதல் மற்றும் இணைப்பு நடவடிக்கைகளில் சிறு முதலீட்டாளர்களின் உரிமைகளும் முதலீடுகளும் பாதுகாக்கப்படுவதை செபி உறுதி செய்கிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Which dedicated web-based centralized grievance redressal system was launched by SEBI for online investor complaints?",
+    "question_text_ta": "முதலீட்டாளர்களின் புகார்களை இணைய வழியில் தீர்த்து வைக்க செபியால் தொடங்கப்பட்ட குறைதீர்க்கும் தளம் எது?",
+    "options": [
+      { "key": "A", "text": "SCORES (SEBI Complaints Redress System)" },
+      { "key": "B", "text": "SWIFT" },
+      { "key": "C", "text": "NEFT" },
+      { "key": "D", "text": "SPARK" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SCORES (SEBI Complaints Redress System) is a centralized web portal where aggrieved investors can lodge complaints directly against listed companies and registered intermediaries.",
+    "explanation_ta": "SCORES என்பது பங்குச் சந்தை முதலீட்டாளர்கள் நிறுவனங்கள் மற்றும் தரகர்களுக்கு எதிராகத் தங்கள் புகார்களைப் பதிவு செய்து தீர்வு காண செபி அமைத்த இணையதள அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Which of the following is considered a valid Proof of Identity (POI) for opening a Demat account?",
+    "question_text_ta": "டீமேட் கணக்கு தொடங்குவதற்கு செல்லுபடியாகும் அடையாளச் சான்றாகக் (POI) கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Passport, Voter ID, Aadhaar, or Driving License (கடவுச்சீட்டு, வாக்காளர் அட்டை, ஆதார் அல்லது ஓட்டுநர் உரிமம்)" },
+      { "key": "B", "text": "Local bus travel ticket" },
+      { "key": "C", "text": "Movie theater admission ticket" },
+      { "key": "D", "text": "Unverified handwritten notebook" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Government-issued identity cards such as Passport, Voter Identity Card, Driving License, or Aadhaar Card serve as valid Proof of Identity for KYC compliance.",
+    "explanation_ta": "அரசால் வழங்கப்பட்ட கடவுச்சீட்டு, வாக்காளர் அடையாள அட்டை, ஓட்டுநர் உரிமம் அல்லது ஆதார் அட்டை ஆகியவை செல்லுபடியாகும் அடையாளச் சான்றுகளாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "What punitive power can SEBI exercise when an intermediary violates market regulations?",
+    "question_text_ta": "சந்தை விதிமுறைகளை மீறும் இடைநிலையாளர்கள் மீது செபி எடுக்கக்கூடிய தண்டனை நடவடிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "Impose monetary penalties and suspend or cancel registration (அபராதம் விதித்தல் மற்றும் பதிவை இடைநீக்கம் அல்லது இரத்து செய்தல்)" },
+      { "key": "B", "text": "Order life imprisonment without court trial" },
+      { "key": "C", "text": "Confiscate personal family property permanently" },
+      { "key": "D", "text": "Abolish the Indian Stock Exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI is empowered to conduct audits, levy monetary fines, and suspend or cancel the registration of defaulting stock brokers, merchant bankers, and market intermediaries.",
+    "explanation_ta": "விதிமீறலில் ஈடுபடும் தரகர்கள் மற்றும் நிதி நிறுவனங்களுக்கு பண அபராதம் விதிக்கவும், அவர்களின் உரிமத்தை இடைநீக்கம் அல்லது இரத்து செய்யவும் செபிக்கு அதிகாரம் உண்டு."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Under SEBI guidelines, all listed companies and market intermediaries must maintain which facility to handle complaints?",
+    "question_text_ta": "செபி வழிகாட்டுதலின்படி, முதலீட்டாளர்களின் புகார்களைக் கையாள அனைத்துப் பட்டியலிடப்பட்ட நிறுவனங்களும் எதனைப் பராமரிக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Dedicated Investor Grievance Cell with a designated Compliance Officer (பிரத்யேக குறைதீர்ப்புப் பிரிவு மற்றும் இணக்க அதிகாரி)" },
+      { "key": "B", "text": "Police station inside office premises" },
+      { "key": "C", "text": "Compulsory free stock distribution counter" },
+      { "key": "D", "text": "Cash settlement counter" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Listed firms and intermediaries are required to appoint a designated Compliance Officer and provide a dedicated investor grievance email ID for prompt complaint resolution.",
+    "explanation_ta": "நிறுவனங்கள் தங்கள் முதலீட்டாளர்களின் புகார்களை உடனுக்குடன் தீர்க்க பிரத்யேக மின்னஞ்சல் முகவரியையும் இணக்க அதிகாரியையும் (Compliance Officer) நியமிக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Why is Self-Regulatory Organization (SRO) promotion preferred by SEBI for financial intermediaries?",
+    "question_text_ta": "நிதி இடைநிலையாளர்களிடையே சுய ஒழுங்குமுறை அமைப்புகளை (SRO) உருவாக்குவதை செபி ஏன் விரும்புகிறது?",
+    "options": [
+      { "key": "A", "text": "Self-regulation fosters voluntary ethical standards and peer discipline along with official statutory regulation (சுய கட்டுப்பாடு மற்றும் நெறிமுறைகளை இடைநிலையாளர்களே கடைப்பிடிக்க ஊக்குவிப்பதால்)" },
+      { "key": "B", "text": "It completely abolishes the need for SEBI" },
+      { "key": "C", "text": "It allows intermediaries to fix any brokerage fee freely" },
+      { "key": "D", "text": "It eliminates taxes on stock trades" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI encourages intermediaries to form professional self-regulatory organizations to enforce codes of conduct, ethical practices, and fair business norms internally.",
+    "explanation_ta": "இடைநிலையாளர்கள் சங்கங்களை அமைத்து தங்களுக்குள் நெறிமுறைகளையும் தொழில் தர்மத்தையும் தாமாகவே கடைப்பிடிப்பது ஆரோக்கியமான சந்தைக்கு நல்லது என்பதால் செபி இதனை ஆதரிக்கிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Which of the following is considered an unfair trade practice prohibited by SEBI?",
+    "question_text_ta": "செபியால் தடைசெய்யப்பட்ட நியாயமற்ற வர்த்தக நடைமுறை எது?",
+    "options": [
+      { "key": "A", "text": "Price rigging, circular trading, and spreading false rumors (செயற்கை விலை ஏற்ற இறக்கம் மற்றும் தவறான வதந்திகளைப் பரப்புதல்)" },
+      { "key": "B", "text": "Timely publishing of audited balance sheets" },
+      { "key": "C", "text": "Crediting dividends directly to bank accounts" },
+      { "key": "D", "text": "Issuing rights shares to existing members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SEBI strictly prohibits manipulative and deceptive practices such as price rigging, wash sales, circular trading, and misleading market rumors designed to induce trading.",
+    "explanation_ta": "பங்குகளின் விலையைச் செயற்கையாக உயர்த்துதல், கூட்டு சேர்ந்து போலியாக வர்த்தகம் செய்தல், மற்றும் தவறான வதந்திகளைப் பரப்புதல் போன்றவற்றை செபி தடை செய்துள்ளது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "Under the notification issued by the Ministry of Finance on September 13, 1994, several powers under which Act were delegated to SEBI?",
+    "question_text_ta": "செப்டம்பர் 13, 1994 அன்று நிதி அமைச்சகம் வெளியிட்ட அறிவிப்பின்படி எந்தச் சட்டத்தின் கீழான பல அதிகாரங்கள் செபிக்கு மாற்றப்பட்டன?",
+    "options": [
+      { "key": "A", "text": "Securities Contracts (Regulation) Act, 1956 (பத்திர ஒப்பந்தங்கள் முறைப்படுத்துதல் சட்டம், 1956)" },
+      { "key": "B", "text": "Companies Act, 1913" },
+      { "key": "C", "text": "Banking Regulation Act, 1949" },
+      { "key": "D", "text": "Factories Act, 1948" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On September 13, 1994, the Ministry of Finance delegated significant regulatory powers under the Securities Contracts (Regulation) Act, 1956 to SEBI to manage stock exchanges effectively.",
+    "explanation_ta": "பங்குச் சந்தைகளை முழுமையாகக் கட்டுப்படுத்த ஏதுவாக 1956-ஆம் ஆண்டின் பத்திர ஒப்பந்தங்கள் முறைப்படுத்துதல் சட்டத்தின் கீழான அதிகாரங்களை நிதி அமைச்சகம் செபிக்கு மாற்றியது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "An investor whose physical certificates are lost, stolen, or destroyed avoids risk when converting to Demat because:",
+    "question_text_ta": "பங்குகளை டீமேட் வடிவில் வைத்திருக்கும் ஒரு முதலீட்டாளர் எந்த வகையான இழப்பிலிருந்து பாதுகாக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Electronic shares cannot be lost, stolen, mutilated, or forged (மின்னணு பங்குகள் திருடப்படவோ, சேதமடையவோ அல்லது போலியாக உருவாக்கப்படவோ முடியாது)" },
+      { "key": "B", "text": "Share prices will never fall in market value" },
+      { "key": "C", "text": "The company pays a guaranteed 100% annual bonus" },
+      { "key": "D", "text": "Shares can be sold without paying any money" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dematerialization eliminates physical certificate risks such as theft, mutilation, paper loss in postal transit, bad deliveries, and counterfeit certificates.",
+    "explanation_ta": "டீமேட் முறை மூலம் காகிதச் சான்றிதழ்கள் தொலைந்து போதல், கிழிந்து போதல், அஞ்சலில் காணாமல் போதல் மற்றும் போலிச் சான்றிதழ் ஆபத்துகள் முற்றிலுமாகத் தவிர்க்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "What is the official investor grievance email address provided by SEBI for lodging public complaints?",
+    "question_text_ta": "பொதுமக்கள் புகார்களைப் பதிவு செய்ய செபி வழங்கியுள்ள அதிகாரப்பூர்வ மின்னஞ்சல் முகவரி எது?",
+    "options": [
+      { "key": "A", "text": "investorcomplaints@sebi.gov.in" },
+      { "key": "B", "text": "complaints@rbi.org.in" },
+      { "key": "C", "text": "help@bseindia.com" },
+      { "key": "D", "text": "support@nse.co.in" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to the textbook, investors can lodge their formal grievances directly with SEBI via the designated email address investorcomplaints@sebi.gov.in.",
+    "explanation_ta": "பாடநூலில் குறிப்பிட்டுள்ளபடி, முதலீட்டாளர்கள் தங்கள் புகார்களை investorcomplaints@sebi.gov.in என்ற மின்னஞ்சல் முகவரிக்கு அனுப்பலாம்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "question_text_en": "In the case study where Thangam Bank's chairman leaked takeover news to a friend to make speculative personal profits, what violation was penalised by SEBI?",
+    "question_text_ta": "தங்கம் வங்கியின் தலைவர் வங்கியின் கையகப்படுத்துதல் செய்தியை தனது நண்பருக்கு முன்கூட்டியே கசியவிட்டு இலாபம் பார்த்ததற்காக செபி தண்டித்த குற்றத்தின் பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "Insider Trading (உள்ளக வர்த்தக விதிமீறல்)" },
+      { "key": "B", "text": "Cheque bouncing" },
+      { "key": "C", "text": "Tax avoidance" },
+      { "key": "D", "text": "Over-the-counter transaction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Leaking confidential takeover news before official public announcement for speculative trading gains is illegal insider trading, for which SEBI conducts inquiries and levies heavy penalties.",
+    "explanation_ta": "வெளியிடப்படாத வங்கி கையகப்படுத்துதல் இரகசியத் தகவலைப் பயன்படுத்தி பங்கு வாங்கி இலாபம் ஈட்டியது உள்ளக வர்த்தகக் குற்றமாகும்; இதற்காக செபி அபராதம் விதித்தது."
+  }
+]

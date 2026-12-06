@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The incorrect statement among the following is:",
+    "question_text_ta": "பின்வருவனவற்றுள் சரியில்லாத கூற்று எது?",
+    "options": [
+      { "key": "A", "text": "Nickel is refined by Mond's process (நிக்கல் மான்ட் முறையில் தூய்மையாக்கப்படுகிறது.)" },
+      { "key": "B", "text": "Titanium is refined by Van-Arkel's process (டைட்டேனியம் வான் ஆர்கல் முறைப்படி தூய்மையாக்கப்படுகிறது.)" },
+      { "key": "C", "text": "Zinc blende ($\\text{ZnS}$) is concentrated by froth floatation process (ஜிங்க் பிளன்ட் ($\\text{ZnS}$) நுரைமிதப்பு முறையில் அடர்ப்பிக்கப்படுகிறது.)" },
+      { "key": "D", "text": "In the metallurgy of gold, the metal is leached with dilute Sodium Chloride solution. (தங்கத்தைப் பிரித்தெடுக்கும் உலோகவியலில், உலோகமானது நீர்த்த சோடியம் குளோரைடு கரைசலைக் கொண்டு வேதிக் கழுவப்படுகிறது.)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In the metallurgy of gold, the crushed ore is leached with a dilute aerated solution of Sodium Cyanide ($\\text{NaCN}$) or Potassium Cyanide ($\\text{KCN}$)—not Sodium Chloride ($\\text{NaCl}$). Hence statement (D) is incorrect.",
+    "explanation_ta": "தங்கத்தைப் பிரித்தெடுக்கும் உலோகவியலில் தாதுவானது நீர்த்த சோடியம் சயனைடு ($\\text{NaCN}$) கரைசலைக் கொண்டு வேதிக் கழுவப்படுகிறது (சோடியம் குளோரைடு அல்ல). எனவே (D) தவறான கூற்றாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The metal which is used in packing material for food items:",
+    "question_text_ta": "உணவுப் பொருட்களை எடுத்துச் செல்ல கட்டும் பொருளாக பயன்படும் உலோகம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{Zn}$" },
+      { "key": "B", "text": "$\\text{Zr}$" },
+      { "key": "C", "text": "$\\text{Al}$" },
+      { "key": "D", "text": "$\\text{Au}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Aluminium ($\\text{Al}$) is malleable, non-toxic, lightweight, and corrosion-resistant, making thin aluminium foils widely used for packing food items.",
+    "explanation_ta": "அலுமினியம் ($\\text{Al}$) எளிதில் தகடாக அடிக்கக்கூடியதாகவும், நச்சுத்தன்மையற்றதாகவும் உள்ளதால் உணவுப் பொருட்களைக் கட்டும் தாள்களாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Sodium Salt of tetraboric acid is known as:",
+    "question_text_ta": "டெட்ராபோரிக் அமிலத்தின் சோடியம் உப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\text{B}_2\\text{H}_6$" },
+      { "key": "B", "text": "$\\text{Na}_2\\text{BO}_3$" },
+      { "key": "C", "text": "$\\text{H}_3\\text{BO}_3$" },
+      { "key": "D", "text": "$\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Borax is the sodium salt of tetraboric acid ($\\text{H}_2\\text{B}_4\\text{O}_7$) and has the molecular formula $\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$.",
+    "explanation_ta": "டெட்ராபோரிக் அமிலத்தின் சோடியம் உப்பு 'போராக்ஸ்' (வெண்காரம்) எனப்படும்; இதன் மூலக்கூறு வாய்ப்பாடு $\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$ ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "________ is used for producing smoke screen as it gives large smoke.",
+    "question_text_ta": "அதிக அளவில் புகையை உருவாக்குவதால் புகைத்திரையை உருவாக்கப் பயன்படுவது :",
+    "options": [
+      { "key": "A", "text": "Borax (போராக்ஸ்)" },
+      { "key": "B", "text": "Diborane (டைபோரேன்)" },
+      { "key": "C", "text": "Potash Alum (பொட்டாஷ் படிகாரம்)" },
+      { "key": "D", "text": "Phosphine (பாஸ்பீன்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Phosphine ($\\text{PH}_3$) burns in air to produce dense white clouds of phosphorus pentoxide ($\\text{P}_4\\text{O}_{10}$) and metaphosphoric acid, making it useful for creating smoke screens.",
+    "explanation_ta": "பாஸ்பீன் ($\\text{PH}_3$) காற்றில் எரிந்து அடர்த்தியான வெண்ணிறப் புகையை உருவாக்குவதால் புகைத்திரை (Smoke screen) உருவாக்கப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The actual position of Lanthanoids in the periodic table is at:",
+    "question_text_ta": "தனிமவரிசை அட்டவணையில் லாந்தனாய்டுகளின் சரியான இடம் :",
+    "options": [
+      { "key": "A", "text": "Group number 3 and Period number 4 (தொகுதி எண் 3 மற்றும் வரிசை எண் 4)" },
+      { "key": "B", "text": "Group number 6 and Period number 3 (தொகுதி எண் 6 மற்றும் வரிசை எண் 3)" },
+      { "key": "C", "text": "Group number 4 and Period number 4 (தொகுதி எண் 4 மற்றும் வரிசை எண் 4)" },
+      { "key": "D", "text": "Group number 3 and Period number 6 (தொகுதி எண் 3 மற்றும் வரிசை எண் 6)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Lanthanoids (atomic numbers 58 to 71, following Lanthanum $Z=57$) belong to Group 3 and Period 6 of the modern periodic table (while Actinoids belong to Group 3 and Period 7).",
+    "explanation_ta": "தனிமவரிசை அட்டவணையில் லாந்தனாய்டுகள் தொகுதி எண் 3 மற்றும் வரிசை எண் 6-இல் (Group 3, Period 6) அமைந்துள்ளன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Fac-mer isomerism is shown by:",
+    "question_text_ta": "முகப்பு மற்றும் நெடுவரை (fac-mer) மாற்றியங்களைப் பெற்றிருப்பது எது?",
+    "options": [
+      { "key": "A", "text": "$[\\text{Co}(\\text{en})_3]^{3+}$" },
+      { "key": "B", "text": "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$" },
+      { "key": "C", "text": "$[\\text{Co}(\\text{NH}_3)_3\\text{Cl}_3]$" },
+      { "key": "D", "text": "$[\\text{Co}(\\text{NH}_3)_5\\text{Cl}]\\text{SO}_4$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Octahedral coordination complexes of the type $[\\text{MA}_3\\text{B}_3]$, such as $[\\text{Co}(\\text{NH}_3)_3\\text{Cl}_3]$, exhibit facial (fac) and meridional (mer) geometrical isomerism.",
+    "explanation_ta": "$[\\text{MA}_3\\text{B}_3]$ வகை எண்முகி அணைவுச் சேர்மமான $[\\text{Co}(\\text{NH}_3)_3\\text{Cl}_3]$ முகப்பு (fac) மற்றும் நெடுவரை (mer) வடிவ மாற்றியங்களைக் காட்டுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Packing efficiency of Body Centred Cube (BCC):",
+    "question_text_ta": "பொருள்மைய கனச்சதுர (BCC) அமைப்பின் பொதிவுத் திறன் :",
+    "options": [
+      { "key": "A", "text": "$52.31\\%$" },
+      { "key": "B", "text": "$68\\%$" },
+      { "key": "C", "text": "$86\\%$" },
+      { "key": "D", "text": "$52.13\\%$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The packing efficiency is $52.31\\%$ for Simple Cubic (SC), $68\\%$ for Body Centred Cubic (BCC), and $74\\%$ for Face Centred Cubic (FCC).",
+    "explanation_ta": "பொருள்மைய கனச்சதுர (BCC) படிக அமைப்பின் பொதிவுத் திறன் $68\\%$ ஆகும் (எளிய கனச்சதுரத்திற்கு $52.31\\%$, முகப்புமைய கனச்சதுரத்திற்கு $74\\%$)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The rate constant of a reaction is $5.8 \\times 10^{-2}\\text{ s}^{-1}$. The order of reaction is:",
+    "question_text_ta": "ஒரு வினையின் வினைவேக மாறிலியின் மதிப்பு $5.8 \\times 10^{-2}\\text{ s}^{-1}$. அவ்வினையின் வினைவகை :",
+    "options": [
+      { "key": "A", "text": "First order (முதல் வகை)" },
+      { "key": "B", "text": "Zero order (பூஜ்ய வகை)" },
+      { "key": "C", "text": "Second order (இரண்டாம் வகை)" },
+      { "key": "D", "text": "Third order (மூன்றாம் வகை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an $n^{\\text{th}}$-order reaction, the unit of rate constant is $\\text{mol}^{1-n}\\text{ L}^{n-1}\\text{ s}^{-1}$. When the unit is $\\text{s}^{-1}$, $1 - n = 0 \\Rightarrow n = 1$ (First order reaction).",
+    "explanation_ta": "வினைவேக மாறிலியின் அலகு $\\text{s}^{-1}$ என உள்ளதால் இது முதல் வகை வினையாகும் (First order reaction)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Conjugate base for Bronsted acids $\\text{H}_2\\text{O}$ and $\\text{HF}$ are:",
+    "question_text_ta": "$\\text{H}_2\\text{O}$ மற்றும் $\\text{HF}$ ஆகிய ப்ரான்ஸ்டட் அமிலங்களின் இணைகாரங்கள் :",
+    "options": [
+      { "key": "A", "text": "$\\text{OH}^-$ and $\\text{H}_2\\text{FH}^+$ respectively (முறையே $\\text{OH}^-$ மற்றும் $\\text{H}_2\\text{FH}^+$ ஆகியன)" },
+      { "key": "B", "text": "$\\text{H}_3\\text{O}^+$ and $\\text{F}^-$ respectively (முறையே $\\text{H}_3\\text{O}^+$ மற்றும் $\\text{F}^-$ ஆகியன)" },
+      { "key": "C", "text": "$\\text{OH}^-$ and $\\text{F}^-$ respectively (முறையே $\\text{OH}^-$ மற்றும் $\\text{F}^-$ ஆகியன)" },
+      { "key": "D", "text": "$\\text{H}_3\\text{O}^+$ and $\\text{H}_2\\text{F}^+$ respectively (முறையே $\\text{H}_3\\text{O}^+$ மற்றும் $\\text{H}_2\\text{F}^+$ ஆகியன)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Removing a proton ($\\text{H}^+$) from a Bronsted acid gives its conjugate base: $\\text{H}_2\\text{O} - \\text{H}^+ \\rightarrow \\text{OH}^-$ and $\\text{HF} - \\text{H}^+ \\rightarrow \\text{F}^-$.",
+    "explanation_ta": "ஒரு ப்ரான்ஸ்டட் அமிலம் புரோட்டானை ($\\text{H}^+$) இழந்து உருவாகும் அயனி அதன் இணைகாரமாகும்: $\\text{H}_2\\text{O} \\rightarrow \\text{OH}^-$ மற்றும் $\\text{HF} \\rightarrow \\text{F}^-$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "When $\\Delta S < 0$ and $T\\Delta S$ is negative:",
+    "question_text_ta": "$\\Delta S < 0$ மற்றும் $T\\Delta S$ எதிர்குறி மதிப்பைப் பெறும் போது :",
+    "options": [
+      { "key": "A", "text": "adsorption is exothermic (பரப்பு கவர்தல் ஒரு வெப்ப உமிழ் செயல் முறையாகும்.)" },
+      { "key": "B", "text": "absorption is exothermic (உறிஞ்சுதல் ஒரு வெப்ப உமிழ் செயல் முறையாகும்.)" },
+      { "key": "C", "text": "adsorption is endothermic (பரப்பு கவர்தல் ஒரு வெப்ப கொள் செயல் முறையாகும்.)" },
+      { "key": "D", "text": "absorption is endothermic (உறிஞ்சுதல் ஒரு வெப்ப கொள் செயல் முறையாகும்.)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "During adsorption, freedom of movement of adsorbate molecules decreases, so $\\Delta S < 0$. For adsorption to be spontaneous ($\\Delta G = \\Delta H - T\\Delta S < 0$) when $-T\\Delta S$ is positive, $\\Delta H$ must be sufficiently negative—hence adsorption is an exothermic process.",
+    "explanation_ta": "பரப்பு கவர்தலில் வாயு மூலக்கூறுகளின் ஒழுங்கற்ற தன்மை குறைவதால் $\\Delta S < 0$. தன்னிச்சையான நிகழ்விற்கு ($\\Delta G = \\Delta H - T\\Delta S < 0$), $\\Delta H$ எதிர்குறி மதிப்பைப் பெற்றிருக்க வேண்டும்; எனவே பரப்பு கவர்தல் ஒரு வெப்ப உமிழ் செயல்முறையாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "In the preparation of ether by Williamson's synthesis using primary alkyl halide involves:",
+    "question_text_ta": "வில்லியம்சன் தொகுப்பு முறையில் ஈதர்கள் தயாரிக்கப்படும் போது ஓரிணைய அல்கைல் ஹாலைடு ஈடுபடுவது :",
+    "options": [
+      { "key": "A", "text": "$\\text{E}_1$ mechanism ($\\text{E}_1$ வினை வழிமுறை)" },
+      { "key": "B", "text": "$\\text{S}_{\\text{N}}2$ mechanism ($\\text{S}_{\\text{N}}2$ வினை வழிமுறை)" },
+      { "key": "C", "text": "$\\text{S}_{\\text{N}}1$ mechanism ($\\text{S}_{\\text{N}}1$ வினை வழிமுறை)" },
+      { "key": "D", "text": "$\\text{E}_2$ mechanism ($\\text{E}_2$ வினை வழிமுறை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Williamson ether synthesis involves a bimolecular nucleophilic substitution ($\\text{S}_{\\text{N}}2$) attack by an alkoxide ion ($\\text{RO}^-$) on an unhindered primary alkyl halide.",
+    "explanation_ta": "வில்லியம்சன் ஈதர் தொகுப்பு முறையில் அல்காக்சைடு அயனி ஓரிணைய அல்கைல் ஹாலைடைத் தாக்குவது $\\text{S}_{\\text{N}}2$ வினை வழிமுறையில் நடைபெறுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Predict the product $Z$ in the following series of reactions:\n$$\\text{Ethanoic acid} \\xrightarrow{\\text{PCl}_5} X \\xrightarrow{\\text{C}_6\\text{H}_6 / \\text{Anhydrous AlCl}_3} Y \\xrightarrow{\\text{(i) } \\text{CH}_3\\text{MgBr},\\; \\text{(ii) } \\text{H}_3\\text{O}^+} Z$$",
+    "question_text_ta": "பின்வரும் வினைவரிசையில் விளைபொருள் $Z$-ஐக் கண்டறிக :\n$$\\text{எத்தனாயிக் அமிலம்} \\xrightarrow{\\text{PCl}_5} X \\xrightarrow{\\text{C}_6\\text{H}_6 / \\text{நீரற்ற AlCl}_3} Y \\xrightarrow{\\text{(i) } \\text{CH}_3\\text{MgBr},\\; \\text{(ii) } \\text{H}_3\\text{O}^+} Z$$",
+    "options": [
+      { "key": "A", "text": "$(\\text{CH}_3)_2\\text{C(OH)C}_6\\text{H}_5$" },
+      { "key": "B", "text": "$\\text{CH}_3\\text{CH(OH)C}_6\\text{H}_5$" },
+      { "key": "C", "text": "$\\text{CH}_3\\text{CH(OH)CH}_2\\text{CH}_3$" },
+      { "key": "D", "text": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Step 1: $\\text{CH}_3\\text{COOH} + \\text{PCl}_5 \\rightarrow \\text{CH}_3\\text{COCl}$ ($X$, acetyl chloride). Step 2: Friedel-Crafts acylation with $\\text{C}_6\\text{H}_6$ gives acetophenone $\\text{C}_6\\text{H}_5\\text{COCH}_3$ ($Y$). Step 3: Reaction with $\\text{CH}_3\\text{MgBr}$ followed by hydrolysis yields the tertiary alcohol 2-phenylpropan-2-ol, $(\\text{CH}_3)_2\\text{C(OH)C}_6\\text{H}_5$ ($Z$).",
+    "explanation_ta": "$\\text{CH}_3\\text{COOH}$ உடன் $\\text{PCl}_5$ வினைபுரிந்து $\\text{CH}_3\\text{COCl}$ ($X$)-ஐத் தருகிறது. இது பென்சீனுடன் பிரீடல்-கிராப்ட் அசைலேற்றம் அடைந்து அசிட்டோபீனோன் ($Y$) உருவாகிறது. இதனுடன் $\\text{CH}_3\\text{MgBr}$ சேர்த்து நீராற்பகுக்க மூவிணைய ஆல்கஹால் $(\\text{CH}_3)_2\\text{C(OH)C}_6\\text{H}_5$ ($Z$) கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The reaction $\\text{CH}_3\\text{CH}_2\\text{-C}\\equiv\\text{N} + \\text{CH}_3\\text{-CN} \\xrightarrow{\\text{Na / ether}} \\text{CH}_3\\text{CH}_2\\text{-C(=NH)-CH}_2\\text{-CN}$ is:",
+    "question_text_ta": "$\\text{CH}_3\\text{CH}_2\\text{-C}\\equiv\\text{N} + \\text{CH}_3\\text{-CN} \\xrightarrow{\\text{Na / ஈதர்}} \\text{CH}_3\\text{CH}_2\\text{-C(=NH)-CH}_2\\text{-CN}$ மேற்கண்ட வினையானது ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Thorpe nitrile condensation (தோர்ப் நைட்ரைல் குறுக்கவினை)" },
+      { "key": "B", "text": "Levine and Hauser acetylation (லெவைன் மற்றும் ஹௌசர் அசிட்டைலேற்ற வினை)" },
+      { "key": "C", "text": "Lederer-Manasse reaction (லெடரர்-மானசே வினை)" },
+      { "key": "D", "text": "Aldol condensation (ஆல்டால் குறுக்க வினை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Self-condensation of two molecules of alkyl cyanides (nitriles) containing $\\alpha$-hydrogen in the presence of sodium in ether to form an enamine/iminonitrile is called Thorpe nitrile condensation.",
+    "explanation_ta": "$\\alpha$-ஹைட்ரஜன் கொண்ட இரு அல்கைல் சயனைடு (நைட்ரைல்) மூலக்கூறுகள் ஈதரில் உள்ள சோடியம் முன்னிலையில் குறுக்கமடையும் வினை 'தோர்ப் நைட்ரைல் குறுக்கவினை' (Thorpe nitrile condensation) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Cheilosis is a Vitamin deficiency disease caused by:",
+    "question_text_ta": "கைலோஸிஸ் என்ற வைட்டமின் குறைபாட்டு நோய் ஏற்படக் காரணம் :",
+    "options": [
+      { "key": "A", "text": "Vitamin $\\text{B}_6$ (வைட்டமின் $\\text{B}_6$)" },
+      { "key": "B", "text": "Vitamin $\\text{B}_9$ (வைட்டமின் $\\text{B}_9$)" },
+      { "key": "C", "text": "Vitamin $\\text{B}_7$ (வைட்டமின் $\\text{B}_7$)" },
+      { "key": "D", "text": "Vitamin $\\text{B}_2$ (வைட்டமின் $\\text{B}_2$)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Deficiency of Vitamin $\\text{B}_2$ (Riboflavin) causes Cheilosis (fissuring and cracking at the corners of the mouth and lips).",
+    "explanation_ta": "வைட்டமின் $\\text{B}_2$ (ரிபோஃபிளேவின்) குறைபாட்டினால் உதட்டின் ஓரங்களில் வெடிப்பு ஏற்படும் 'கைலோஸிஸ்' (Cheilosis) நோய் ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Match the following:\n(1) Major tranquilizers — (i) Non steroidal anti-inflammatory drug\n(2) Analgesics — (ii) Propofol\n(3) NSAIDs — (iii) Clozapine\n(4) Intravenous general anaesthetics — (iv) Aspirin",
+    "question_text_ta": "கீழ்க்கண்டவற்றைப் பொருத்துக :\n(1) முக்கிய மன அமைதிப்படுத்திகள் — (i) ஸ்டீராய்டு அல்லாத அழற்சி எதிர்ப்பு மருந்துகள்\n(2) வலி நிவாரணிகள் — (ii) ப்ரொபோஃபால்\n(3) NSAIDs — (iii) குளோசாபைன்\n(4) சிரைவழி பொது உணர்விழப்பு ஊக்கிகள் — (iv) ஆஸ்பிரின்",
+    "options": [
+      { "key": "A", "text": "(1) - (iii), (2) - (iv), (3) - (i), (4) - (ii)" },
+      { "key": "B", "text": "(1) - (i), (2) - (ii), (3) - (iii), (4) - (iv)" },
+      { "key": "C", "text": "(1) - (ii), (2) - (i), (3) - (iv), (4) - (iii)" },
+      { "key": "D", "text": "(1) - (iv), (2) - (iii), (3) - (ii), (4) - (i)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Clozapine is a major tranquilizer (1-iii), Aspirin is an analgesic (2-iv), NSAIDs stand for Non-steroidal anti-inflammatory drugs (3-i), and Propofol is an intravenous general anaesthetic (4-ii).",
+    "explanation_ta": "குளோசாபைன் — முக்கிய மன அமைதிப்படுத்தி (1-iii), ஆஸ்பிரின் — வலி நிவாரணி (2-iv), NSAIDs — ஸ்டீராய்டு அல்லாத அழற்சி எதிர்ப்பு மருந்துகள் (3-i), ப்ரொபோஃபால் — சிரைவழி பொது உணர்விழப்பு ஊக்கி (4-ii)."
+  }
+]

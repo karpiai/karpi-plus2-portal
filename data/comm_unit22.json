@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "The Negotiable Instruments Act was enacted in the year:",
+    "question_text_ta": "மாற்றுமுறை ஆவணச் சட்டம் எந்த ஆண்டு இயற்றப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1881 (1881 ஆம் ஆண்டு)" },
+      { "key": "B", "text": "1872" },
+      { "key": "C", "text": "1930" },
+      { "key": "D", "text": "1956" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Negotiable Instruments Act was enacted in 1881 and came into force on March 1, 1882, governing promissory notes, bills of exchange, and cheques in India[cite: 1.2].",
+    "explanation_ta": "இந்தியாவில் கடன் உறுதிச்சீட்டு, மாற்றுச்சீட்டு மற்றும் காசோலைகளை முறைப்படுத்தும் மாற்றுமுறை ஆவணச் சட்டம் 1881-ல் இயற்றப்பட்டு மார்ச் 1, 1882 முதல் நடைமுறைக்கு வந்தது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "Under Section 13 of the Negotiable Instruments Act, 1881, which of the following is recognized as a Negotiable Instrument?",
+    "question_text_ta": "மாற்றுமுறை ஆவணச் சட்டம் 1881, பிரிவு 13-ன் படி பின்வருவனவற்றுள் எது மாற்றுமுறை ஆவணமாக அங்கீகரிக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "Promissory Note, Bill of Exchange, and Cheque (கடனுறுதிச் சீட்டு, மாற்றுச் சீட்டு மற்றும் காசோலை)" },
+      { "key": "B", "text": "Share Certificate and Fixed Deposit Receipt" },
+      { "key": "C", "text": "Postal Money Order and Dividend Warrant" },
+      { "key": "D", "text": "Bill of Lading and Railway Receipt" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 13 defines a negotiable instrument as a promissory note, bill of exchange, or cheque payable either to order or to bearer[cite: 1.2].",
+    "explanation_ta": "பிரிவு 13-ன் படி கடனுறுதிச் சீட்டு, மாற்றுச் சீட்டு, மற்றும் காசோலை ஆகிய மூன்று மட்டுமே சட்டப்படியான மாற்றுமுறை ஆவணங்களாகக் குறிப்பிடப்படுகின்றன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "An unconditional written undertaking signed by the maker to pay a certain sum of money only to, or to the order of, a certain person, or to the bearer is a:",
+    "question_text_ta": "எழுதியவரால் கையொப்பமிடப்பட்டு, நிபந்தனையற்ற வகையில் ஒரு குறிப்பிட்ட தொகையைக் குறிப்பிட்ட நபருக்கோ அல்லது அவர் ஆணை பெற்றவருக்கோ தருவதாக உறுதியளிக்கும் ஆவணம்:",
+    "options": [
+      { "key": "A", "text": "Promissory Note (கடனுறுதிச் சீட்டு)" },
+      { "key": "B", "text": "Bill of Exchange" },
+      { "key": "C", "text": "Cheque" },
+      { "key": "D", "text": "Bank Draft" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 4 defines a Promissory Note as an instrument in writing containing an unconditional undertaking signed by the maker to pay a certain sum of money only to, or to the order of, a certain person or to bearer[cite: 1.2].",
+    "explanation_ta": "பிரிவு 4-ன் படி, ஒரு குறிப்பிட்ட தொகையைத் தருவதாக நிபந்தனையின்றி எழுதி கையொப்பமிட்டுத் தரப்படும் உறுதிமொழி ஆவணம் கடனுறுதிச் சீட்டு (Promissory Note) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "An unconditional written order signed by the maker directing a certain person to pay a certain sum of money only to, or to the order of, a certain person, or to the bearer is a:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட நபருக்கு குறிப்பிட்ட பணத்தைச் செலுத்துமாறு பிறிதொருவருக்கு நிபந்தனையற்ற கட்டளையிட்டு கையொப்பமிட்டு வழங்கப்படும் ஆவணம்:",
+    "options": [
+      { "key": "A", "text": "Bill of Exchange (மாற்றுச் சீட்டு)" },
+      { "key": "B", "text": "Promissory Note" },
+      { "key": "C", "text": "Fixed Deposit Receipt" },
+      { "key": "D", "text": "Share Warrant" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 5 defines a Bill of Exchange as an instrument in writing containing an unconditional order, signed by the maker, directing a person to pay a sum of money to a specified person or to bearer[cite: 1.2].",
+    "explanation_ta": "பிரிவு 5-ன் படி, பணத்தைச் செலுத்துமாறு மற்றொரு நபருக்கு விடுக்கப்படும் நிபந்தனையற்ற எழுத்துப்பூர்வ கட்டளையே மாற்றுச் சீட்டு (Bill of Exchange) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand is a:",
+    "question_text_ta": "குறிப்பிட்ட வங்கியின் மீது மட்டுமே எழுதப்பட்டு, கேட்கப்படும் போது மட்டுமே செலுத்தத்தக்க ஒரு மாற்றுச் சீட்டு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Cheque (காசோலை)" },
+      { "key": "B", "text": "Promissory Note" },
+      { "key": "C", "text": "Treasury Bill" },
+      { "key": "D", "text": "Hundi" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 6 defines a Cheque as a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand, including electronic and truncated cheques[cite: 1.2].",
+    "explanation_ta": "பிரிவு 6-ன் படி, குறிப்பிட்ட வங்கியின் மீது மட்டுமே வரையப்பட்டு, கேட்கப்படும் போது உடனே மாற்றத்தக்க ஒரு மாற்றுச் சீட்டே காசோலை (Cheque) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "How many primary parties are there in a Bill of Exchange?",
+    "question_text_ta": "மாற்றுச் சீட்டில் உள்ள முதன்மைத் தரப்பினரின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "Three parties: Drawer, Drawee, and Payee (மூன்று நபர்கள்: வரைபவர், ஏற்பவர் / செலுத்த வேண்டியவர், பெறுபவர்)" },
+      { "key": "B", "text": "Two parties only" },
+      { "key": "C", "text": "Four parties" },
+      { "key": "D", "text": "Only one party" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A bill of exchange involves three parties: the Drawer (who makes the bill), the Drawee (who is directed to pay and accepts it), and the Payee (who receives the money)[cite: 1.2].",
+    "explanation_ta": "மாற்றுச் சீட்டில் வரைபவர் (Drawer), ஏற்பவர்/செலுத்துபவர் (Drawee), மற்றும் பணத்தைப் பெறுபவர் (Payee) என மூன்று தரப்பினர் உள்ளனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "How many primary parties are there in a Promissory Note?",
+    "question_text_ta": "கடனுறுதிச் சீட்டில் இடம்பெறும் முதன்மைத் தரப்பினரின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "Two parties: Maker and Payee (இரு நபர்கள்: எழுதுபவர் / கடனாளி மற்றும் பெறுபவர்)" },
+      { "key": "B", "text": "Three parties" },
+      { "key": "C", "text": "Four parties" },
+      { "key": "D", "text": "Five parties" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A promissory note involves only two parties: the Maker (the debtor who promises to pay) and the Payee (the creditor to whom payment is promised)[cite: 1.2].",
+    "explanation_ta": "கடனுறுதிச் சீட்டில் தொகையைத் தருவதாக எழுதும் கடனாளி (Maker) மற்றும் தொகையைப் பெறும் கடன் கொடுத்தவர் (Payee) என இருவர் மட்டுமே உள்ளனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A holder who acquires a negotiable instrument for valuable consideration, in good faith, before maturity, and without notice of any defect in title is called a:",
+    "question_text_ta": "மதிப்புமிக்க மறுபயனுக்காக, நல்லெண்ணத்துடன், முதிர்வு தேதிக்கு முன், உரிமை குறைபாடு ஏதுமின்றி ஆவணத்தைப் பெறும் நபர் யார்?",
+    "options": [
+      { "key": "A", "text": "Holder in Due Course (தகுதிகாண் உடைமையாளர்)" },
+      { "key": "B", "text": "Simple Holder" },
+      { "key": "C", "text": "Drawee in case of need" },
+      { "key": "D", "text": "Accommodation party" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 9 defines a 'Holder in Due Course' as a person who takes an instrument for consideration, before maturity, in good faith, and without defect in the transferor's title[cite: 1.2].",
+    "explanation_ta": "பிரிவு 9-ன் படி, மறுபயனுக்காக, முதிர்வுக்கு முன், நல்லெண்ணத்துடன் மாற்றுமுறை ஆவணத்தைப் பெறும் நபர் 'தகுதிகாண் உடைமையாளர்' (Holder in Due Course) எனப்படுகிறார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "How many days of grace are legally allowed on bills of exchange and promissory notes not expressed to be payable on demand?",
+    "question_text_ta": "கேட்கப்படும் போது தவிர்த்து தவணைக் காலம் கொண்ட மாற்றுச் சீட்டு மற்றும் கடனுறுதிச் சீட்டுகளுக்கு சட்டப்படி வழங்கப்படும் சலுகை நாட்கள் எத்தனை?",
+    "options": [
+      { "key": "A", "text": "3 days (3 சலுகை நாட்கள்)" },
+      { "key": "B", "text": "5 days" },
+      { "key": "C", "text": "7 days" },
+      { "key": "D", "text": "No grace days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 22 provides that every promissory note or bill of exchange not payable on demand is at maturity on the third day after the day on which it is expressed to be payable[cite: 1.2].",
+    "explanation_ta": "பிரிவு 22-ன் படி தவணை மாற்றுச் சீட்டுகள் மற்றும் கடனுறுதிச் சீட்டுகளுக்கு முதிர்வு தேதியுடன் 3 சலுகை நாட்கள் கூடுதலாக வழங்கப்படுகின்றன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "Do cheques enjoy days of grace under the Negotiable Instruments Act?",
+    "question_text_ta": "காசோலைகளுக்கு மாற்றுமுறை ஆவணச் சட்டத்தின் கீழ் சலுகை நாட்கள் வழங்கப்படுமா?",
+    "options": [
+      { "key": "A", "text": "No, cheques are payable immediately on demand and get no days of grace (இல்லை, காசோலை கேட்கப்படும் போதே மாற்றத்தக்கது என்பதால் சலுகை நாட்கள் கிடையாது)" },
+      { "key": "B", "text": "Yes, 3 days of grace" },
+      { "key": "C", "text": "Yes, 7 days of grace" },
+      { "key": "D", "text": "Yes, 14 days of grace" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cheques are always payable on demand, so no days of grace are allowed on cheques[cite: 1.2].",
+    "explanation_ta": "காசோலைகள் எப்போதும் வங்கியில் கேட்கப்படும் போதே உடனடியாகச் செலுத்தப்பட வேண்டியவை என்பதால் அவற்றுக்குச் சலுகை நாட்கள் வழங்கப்படுவதில்லை[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "What is the standard validity period of a bank cheque in India from the date of its issue?",
+    "question_text_ta": "இந்தியாவில் ஒரு காசோலை வழங்கப்பட்ட நாளிலிருந்து எத்தனை மாதங்கள் வரை மட்டுமே செல்லுபடியாகும்?",
+    "options": [
+      { "key": "A", "text": "3 months (3 மாதங்கள்)" },
+      { "key": "B", "text": "6 months" },
+      { "key": "C", "text": "1 year" },
+      { "key": "D", "text": "30 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Pursuant to Reserve Bank of India regulations, a cheque remains valid for payment for 3 months from the date appearing on its face[cite: 1.2].",
+    "explanation_ta": "இந்திய ரிசர்வ் வங்கியின் விதிமுறைகளின்படி, காசோலையில் குறிப்பிடப்பட்ட தேதியிலிருந்து 3 மாதங்கள் வரை மட்டுமே அது செல்லுபடியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A cheque presented for payment after its 3-month statutory validity period has elapsed is called a:",
+    "question_text_ta": "3 மாத செல்லுபடியாகும் காலம் முடிந்த பிறகு வங்கியில் செலுத்தப்படும் காசோலை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Stale Cheque (காலாவதியான காசோலை)" },
+      { "key": "B", "text": "Post-dated Cheque" },
+      { "key": "C", "text": "Ante-dated Cheque" },
+      { "key": "D", "text": "Mutilated Cheque" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A cheque that has not been presented for payment within three months of its date is termed a Stale Cheque and will not be honored by banks without revalidation[cite: 1.2].",
+    "explanation_ta": "3 மாத காலக்கெடு முடிந்த பிறகு வங்கியில் சமர்ப்பிக்கப்படும் காசோலை காலாவதியான காசோலை (Stale Cheque) எனப்படும்; வங்கி இதற்குப் பணம் தராது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A cheque bearing a future date that cannot be cashed or cleared before that specified future date is a:",
+    "question_text_ta": "எதிர்காலத் தேதியிடப்பட்டு, அந்தத் தேதி வரும் வரை வங்கியில் மாற்ற முடியாத காசோலை எது?",
+    "options": [
+      { "key": "A", "text": "Post-dated Cheque (பின்தேதியிட்ட காசோலை)" },
+      { "key": "B", "text": "Ante-dated Cheque" },
+      { "key": "C", "text": "Stale Cheque" },
+      { "key": "D", "text": "Open Cheque" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Post-dated Cheque bears a date later than the date on which it is issued, and the paying banker cannot clear it prior to the date written on it[cite: 1.2].",
+    "explanation_ta": "வழங்கப்படும் நாளை விட எதிர்காலத் தேதியிட்டுத் தரப்படும் காசோலை பின்தேதியிட்ட காசோலை எனப்படும்; அத்தேதி வரும் வரை வங்கி பணம் தராது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A cheque that is not crossed and can be presented directly at the bank counter for immediate cash payment is an:",
+    "question_text_ta": "கீரிடப்படாத மற்றும் வங்கிக் கவுண்டரில் நேரடியாகக் கொடுத்து உடனடியாகப் பணம் பெறக்கூடிய காசோலை எது?",
+    "options": [
+      { "key": "A", "text": "Open / Bearer Cheque (திறந்த / கொணர்பவர் காசோலை)" },
+      { "key": "B", "text": "Crossed Cheque" },
+      { "key": "C", "text": "Account Payee Cheque" },
+      { "key": "D", "text": "Special Crossed Cheque" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An open or uncrossed cheque can be cashed across the bank counter by the payee or bearer without requiring a bank account[cite: 1.2].",
+    "explanation_ta": "கீரிடப்படாத திறந்த காசோலையைக் கொண்டு வங்கிக் கவுண்டரில் நேரடியாகவே ரொக்கப் பணத்தைப் பெற்றுக்கொள்ள முடியும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "Drawing two parallel transverse lines across the face of a cheque, with or without words, is known as:",
+    "question_text_ta": "காசோலையின் முகப்பில் குறுக்காக இரு இணையான கோடுகளை வரைவது எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "General Crossing (பொதுக் கீரிடல்)" },
+      { "key": "B", "text": "Special Crossing" },
+      { "key": "C", "text": "Endorsement" },
+      { "key": "D", "text": "Acceptance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 123 defines General Crossing as drawing two parallel transverse lines across the face of the cheque, mandating payment only through a collecting bank[cite: 1.2].",
+    "explanation_ta": "பிரிவு 123-ன் படி காசோலையின் முகப்பில் குறுக்காக இரு இணைக்கோடுகளை வரைவது பொதுக் கீரிடல் (General Crossing) எனப்படும்; இதற்கு வங்கி கணக்கு மூலமே பணம் பெற முடியும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "When the name of a specific collecting banker is written between the parallel lines or across the face of a cheque, it is a:",
+    "question_text_ta": "காசோலையின் முகப்பில் ஒரு குறிப்பிட்ட வங்கியின் பெயர் எழுதப்பட்டு கீரிடப்படுவது எவ்வகைக் கீரிடலாகும்?",
+    "options": [
+      { "key": "A", "text": "Special Crossing (சிறப்புக் கீரிடல்)" },
+      { "key": "B", "text": "General Crossing" },
+      { "key": "C", "text": "Blank Endorsement" },
+      { "key": "D", "text": "Restrictive Endorsement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 124 defines Special Crossing as writing the name of a specific bank across the cheque, restricting payment exclusively through that specified banker[cite: 1.2].",
+    "explanation_ta": "பிரிவு 124-ன் படி ஒரு குறிப்பிட்ட வங்கியின் பெயர் குறிப்பிடப்பட்டுக் கீரிடப்பட்டால், அக்குறிப்பிட்ட வங்கி மூலமாக மட்டுமே பணம் பெற முடியும்; இது சிறப்புக் கீரிடல் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "What is the legal effect of writing the words 'Not Negotiable' inside a crossing on a cheque?",
+    "question_text_ta": "காசோலையின் கீரிடலுக்குள் 'Not Negotiable' (மாற்றுமுறைக்குரியதல்ல) என்று எழுதுவதன் சட்ட விளைவு என்ன?",
+    "options": [
+      { "key": "A", "text": "The cheque remains transferable, but the transferee cannot get a better title than that of the transferor (மாற்றத்தக்கது, ஆனால் மாற்றுபவரை விட சிறந்த உரிமை பெறுபவருக்குக் கிடைக்காது)" },
+      { "key": "B", "text": "The cheque cannot be transferred to anyone under any circumstances" },
+      { "key": "C", "text": "The cheque becomes null and void immediately" },
+      { "key": "D", "text": "The bank cannot clear the cheque" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 130 states that a person taking a cheque crossed 'Not Negotiable' shall not have, and cannot give, a better title than that which the person from whom he took it had[cite: 1.2].",
+    "explanation_ta": "பிரிவு 130-ன் படி 'Not Negotiable' எனக் கீரிடப்பட்டால் காசோலையை மாற்றலாம்; ஆனால் மாற்றுபவருக்கு நல்ல உரிமை இல்லையெனில் பெறுபவருக்கும் நல்ல உரிமை கிடைக்காது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "The signing of the maker's or holder's name on the face or back of an instrument or on a paper slip attached thereto for the purpose of negotiation is an:",
+    "question_text_ta": "மாற்றுமுறை செய்யும் நோக்குடன் ஆவணத்தின் முன்பக்கத்திலோ அல்லது பின்பக்கத்திலோ கையொப்பமிடும் செயல் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Endorsement (மேலெழுதுதல்)" },
+      { "key": "B", "text": "Crossing" },
+      { "key": "C", "text": "Acceptance" },
+      { "key": "D", "text": "Presentment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 15 defines Endorsement as the signing of a negotiable instrument on its back or face, or on an attached slip of paper, to transfer rights therein[cite: 1.2].",
+    "explanation_ta": "பிரிவு 15-ன் படி, மாற்றுமுறை ஆவணத்தின் உரிமையை மற்றொருவருக்கு மாற்றும் நோக்குடன் அதன் பின்புறத்தில் கையொப்பமிடுவது மேலெழுதுதல் (Endorsement) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "The small slip of paper attached to a negotiable instrument for making further endorsements when space on the instrument is exhausted is called an:",
+    "question_text_ta": "ஆவணத்தில் இடமில்லாத போது மேலெழுதுவதற்காக அதனுடன் இணைக்கப்படும் கூடுதல் தாள் துண்டு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Allonge (அலோஞ்ச்)" },
+      { "key": "B", "text": "Chit" },
+      { "key": "C", "text": "Voucher" },
+      { "key": "D", "text": "Slip" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Allonge is a slip of paper attached to a negotiable instrument to provide additional space for endorsements when the original instrument is filled[cite: 1.2].",
+    "explanation_ta": "ஆவணத்தின் பின்பக்கத்தில் மேலெழுதுவதற்கு இடமில்லாத போது அதனுடன் இணைக்கப்படும் கூடுதல் காகிதத் துண்டு 'அலோஞ்ச்' (Allonge) எனப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "An endorsement where the endorser signs their name only without mentioning the name of any endorsee is called a:",
+    "question_text_ta": "பெறுபவரின் பெயரைக் குறிப்பிடாமல் மேலெழுதுபவர் தனது கையொப்பத்தை மட்டுமே இடும் மேலெழுதுதல் எது?",
+    "options": [
+      { "key": "A", "text": "Blank / General Endorsement (வெற்று / பொது மேலெழுதுதல்)" },
+      { "key": "B", "text": "Full Endorsement" },
+      { "key": "C", "text": "Restrictive Endorsement" },
+      { "key": "D", "text": "Conditional Endorsement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 16(1), if the endorser signs their name only, the endorsement is in blank, converting the instrument into a bearer instrument transferable by delivery alone[cite: 1.2].",
+    "explanation_ta": "பிரிவு 16(1)-ன் படி மேலெழுதுபவர் தனது பெயரை மட்டும் எழுதி வேறு யாருடைய பெயரையும் குறிப்பிடாத போது அது வெற்று மேலெழுதுதல் (Blank Endorsement) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "An endorsement where the endorser signs and also adds a direction to pay the amount to, or to the order of, a specified person is a:",
+    "question_text_ta": "கையொப்பமிடுவதுடன், இன்னாருக்குத் தொகையைச் செலுத்துமாறு ஒரு குறிப்பிட்ட நபரின் பெயரையும் குறிப்பிட்டு எழுதும் மேலெழுதுதல்:",
+    "options": [
+      { "key": "A", "text": "Full / Special Endorsement (முழு / சிறப்பு மேலெழுதுதல்)" },
+      { "key": "B", "text": "Blank Endorsement" },
+      { "key": "C", "text": "Sans Recourse Endorsement" },
+      { "key": "D", "text": "Facultative Endorsement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 16(1), if the endorser adds a direction to pay the amount to, or to the order of, a specified person, it is an endorsement in full[cite: 1.2].",
+    "explanation_ta": "மேலெழுதுபவர் கையொப்பத்துடன் குறிப்பிட்ட நபரின் பெயரையும் சேர்த்து தொகையைச் செலுத்த உத்தரவிட்டால் அது முழு மேலெழுதுதல் (Full Endorsement) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "An endorsement in which the endorser excludes personal liability in the event of dishonor of the instrument by writing 'Sans Recourse' is a:",
+    "question_text_ta": "'சான்ஸ் ரீகோர்ஸ்' (Sans Recourse - என் மீது பொறுப்பில்லை) என்று எழுதி மேலெழுதுபவர் தன் பொறுப்பை விலக்கிக்கொள்ளும் முறை:",
+    "options": [
+      { "key": "A", "text": "Sans Recourse Endorsement (பொறுப்பற்ற மேலெழுதுதல்)" },
+      { "key": "B", "text": "Facultative Endorsement" },
+      { "key": "C", "text": "Restrictive Endorsement" },
+      { "key": "D", "text": "Conditional Endorsement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 52 allows an endorser to exclude personal liability on the instrument by using words like 'Sans Recourse' (without recourse to me)[cite: 1.2].",
+    "explanation_ta": "ஆவணம் மறுக்கப்பட்டால் தான் பொறுப்பல்ல என்பதைத் தெரிவிக்கும் வகையில் 'Sans Recourse' என்று எழுதி மேலெழுதுவது பொறுப்பற்ற மேலெழுதுதல் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "Which section of the Negotiable Instruments Act, 1881, makes the dishonor of a cheque for insufficiency of funds a criminal offence?",
+    "question_text_ta": "வங்கிக் கணக்கில் போதிய நிதியின்றி காசோலை திரும்புவதைக் (Dishonour) குற்றவியல் குற்றமாக அறிவிக்கும் மாற்றுமுறை ஆவணச் சட்டப் பிரிவு எது?",
+    "options": [
+      { "key": "A", "text": "Section 138 (பிரிவு 138)" },
+      { "key": "B", "text": "Section 4" },
+      { "key": "C", "text": "Section 6" },
+      { "key": "D", "text": "Section 22" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 138 provides that dishonor of a cheque for insufficiency of funds in the account is a punishable criminal offence with imprisonment up to 2 years, or a fine up to twice the cheque amount, or both[cite: 1.2].",
+    "explanation_ta": "பிரிவு 138-ன் படி கணக்கில் பணம் இல்லாமல் காசோலை அவமதிக்கப்படுவது குற்றவியல் குற்றமாகும்; இதற்கு 2 ஆண்டுகள் வரை சிறை அல்லது காசோலைத் தொகையைப் போல இருமடங்கு அபராதம் விதிக்கப்படலாம்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "Which classic Tamil couplet (Kural 479) introduces Chapter 22, emphasizing that expenditure must never outstrip economic means?",
+    "question_text_ta": "'அளவறிந்து வாழாதான் வாழ்க்கை உளபோல இல்லாகித் தோன்றாக் கெடும்' (குறள் 479) உணர்த்தும் நிதி மேலாண்மை உண்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "The wealth of one who lives without knowing their economic measure will vanish without trace (வருமானத்தின் அளவை அறியாமல் வரம்பின்றி செலவு செய்வோரின் வாழ்க்கை சுவடின்றி அழியும்)" },
+      { "key": "B", "text": "Cheques should be signed without looking at the amount" },
+      { "key": "C", "text": "Promissory notes need no date" },
+      { "key": "D", "text": "All bank loans are non-repayable" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 479 warns that failure to calibrate liabilities and financial commitments within one's economic capacity results in sudden financial ruin[cite: 1.2].",
+    "explanation_ta": "தனது நிதி வரம்பை உணர்ந்து கடன்களை உருவாக்காமல் வரம்பு மீறுபவரின் வாழ்க்கை அழிந்துவிடும் என்று இக்குறள் நிதி ஒழுக்கத்தை எச்சரிக்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "question_text_en": "A Cheque Truncation System (CTS) is the electronic process of:",
+    "question_text_ta": "காசோலை துண்டிப்பு முறை (CTS) என்பது எதற்கான மின்னணு செயல்முறையாகும்?",
+    "options": [
+      { "key": "A", "text": "Clearing cheques using electronic digital images instead of moving physical paper cheques (காகிதக் காசோலைகளைக் கொண்டு செல்லாமல் மின்னணு நிழற்பட வடிவில் தீர்வு செய்தல்)" },
+      { "key": "B", "text": "Tearing invalid cheques into pieces" },
+      { "key": "C", "text": "Printing duplicate physical cheques" },
+      { "key": "D", "text": "Cancelling bank licences" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cheque Truncation System (CTS) replaces physical movement of paper cheques between banks with digital images and MICR data, speeding up clearing and reducing operational risks[cite: 1.2].",
+    "explanation_ta": "காசோலை துண்டிப்பு முறையில் (CTS) காகிதக் காசோலையை வங்கிகளுக்கு இடையே எடுத்துச் செல்லாமல், அதன் டிஜிட்டல் படத்தை அனுப்பி விரைவாகப் பணத்தீர்வு செய்யப்படுகிறது[cite: 1.2]."
+  }
+]

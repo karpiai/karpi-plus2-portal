@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Two identical conducting balls having positive charges $q_1$ and $q_2$ are separated by a centre to centre distance $r$. If they are made to touch each other and then separated to the same distance, the force between them will be:",
+    "question_text_ta": "$q_1$ மற்றும் $q_2$ ஆகிய நேர் மின்னூட்ட அளவு கொண்ட இரு ஒரே மாதிரியான மின்கடத்துப் பந்துகளின் மையங்கள் $r$ இடைவெளியில் பிரிக்கப்பட்டு உள்ளன. அவற்றை ஒன்றோடொன்று தொடச் செய்துவிட்டு பின்னர் அதே இடைவெளியில் பிரித்து வைக்கப்படுகின்றன எனில், அவற்றிற்கு இடையேயான விசை :",
+    "options": [
+      { "key": "A", "text": "zero (சுழி)" },
+      { "key": "B", "text": "less than before (முன்பை விடக் குறைவாக இருக்கும்)" },
+      { "key": "C", "text": "more than before (முன்பை விட அதிகமாக இருக்கும்)" },
+      { "key": "D", "text": "same as before (அதேயளவு இருக்கும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Initially $F_1 \\propto q_1 q_2$. After touching, each ball shares the total charge equally: $q = \\frac{q_1 + q_2}{2}$, so $F_2 \\propto \\left(\\frac{q_1 + q_2}{2}\\right)^2$. Since $\\left(\\frac{q_1 + q_2}{2}\\right)^2 > q_1 q_2$ for unequal positive charges, the force is more than before. (Repeated in 2020, 2024, and 2026).",
+    "explanation_ta": "தொடக்கத்தில் விசை $F_1 \\propto q_1 q_2$. ஒன்றையொன்று தொட்டபின் ஒவ்வொரு பந்திலும் உள்ள மின்னூட்டம் $\\frac{q_1+q_2}{2}$. கணிதச் சராசரியின் இருமடி பெருக்கல் சராசரியை விட அதிகம் என்பதால், விசை முன்பை விட அதிகமாக இருக்கும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Two wires of $A$ and $B$ with circular cross section are made up of the same material with equal lengths. Suppose $R_A = 3R_B$, then what is the ratio of radius of wire $A$ to that of $B$?",
+    "question_text_ta": "ஒரே நீளமும் மற்றும் ஒரே பொருளால் செய்யப்பட்ட $A$ மற்றும் $B$ என்ற இரு கம்பிகள் வட்ட வடிவ குறுக்கு பரப்பை கொண்டுள்ளன. $R_A = 3R_B$ எனில், $A$ கம்பியின் ஆரத்திற்கும் $B$ கம்பியின் ஆரத்திற்கும் இடைப்பட்ட தகவு என்ன?",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{\\sqrt{3}}$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$\\frac{1}{3}$" },
+      { "key": "D", "text": "$\\sqrt{3}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Resistance $R = \\rho \\frac{l}{\\pi r^2}$. For same material ($\\rho$) and equal length ($l$), $R \\propto \\frac{1}{r^2} \\Rightarrow \\frac{r_A}{r_B} = \\sqrt{\\frac{R_B}{R_A}} = \\sqrt{\\frac{R_B}{3R_B}} = \\frac{1}{\\sqrt{3}}$.",
+    "explanation_ta": "மின்தடை $R = \\rho \\frac{l}{\\pi r^2}$. ஒரே பொருள் மற்றும் சம நீளம் என்பதால் $R \\propto \\frac{1}{r^2}$. எனவே $\\frac{r_A}{r_B} = \\sqrt{\\frac{R_B}{R_A}} = \\sqrt{\\frac{1}{3}} = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "A non-conducting charged ring carrying a charge of $q$, mass $m$ and radius $r$ is rotated about its axis with constant angular speed $\\omega$. The ratio of its magnetic moment with angular momentum is:",
+    "question_text_ta": "$q$ மின்னூட்டமும், $m$ நிறையும் மற்றும் $r$ ஆரமும் கொண்ட மின்கடத்தா வளையம் ஒன்று $\\omega$ என்ற சீரான கோண வேகத்தில் சுழற்றப்படுகிறது எனில், காந்தத் திருப்புத்திறனுக்கும் கோண உந்தத்திற்கும் உள்ள விகிதம் என்ன?",
+    "options": [
+      { "key": "A", "text": "$\\frac{2q}{m}$" },
+      { "key": "B", "text": "$\\frac{q}{2m}$" },
+      { "key": "C", "text": "$\\frac{q}{4m}$" },
+      { "key": "D", "text": "$\\frac{q}{m}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Equivalent current $I = \\frac{q}{T} = \\frac{q\\omega}{2\\pi}$, so magnetic moment $p_m = I A = \\left(\\frac{q\\omega}{2\\pi}\\right)(\\pi r^2) = \\frac{1}{2}q\\omega r^2$. Angular momentum $L = I_{\\text{ring}}\\omega = mr^2\\omega$. Therefore, the gyromagnetic ratio $\\frac{p_m}{L} = \\frac{\\frac{1}{2}q\\omega r^2}{mr^2\\omega} = \\frac{q}{2m}$.",
+    "explanation_ta": "காந்தத் திருப்புத்திறன் $p_m = I A = \\left(\\frac{q\\omega}{2\\pi}\\right)(\\pi r^2) = \\frac{1}{2}q\\omega r^2$ மற்றும் கோண உந்தம் $L = mr^2\\omega$. எனவே விகிதம் $\\frac{p_m}{L} = \\frac{q}{2m}$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "When the current changes from $+2\\text{ A}$ to $-2\\text{ A}$ in $0.05\\text{ s}$, an emf of $8\\text{ V}$ is induced in a coil. The coefficient of self induction of the coil is:",
+    "question_text_ta": "மின்னோட்டமானது $0.05\\text{ s}$ நேரத்தில் $+2\\text{ A}$-லிருந்து $-2\\text{ A}$ ஆக மாறினால், சுருளில் $8\\text{ V}$ மின்னியக்கு விசை தூண்டப்படுகிறது. சுருளின் தன் மின் தூண்டல் எண் :",
+    "options": [
+      { "key": "A", "text": "$0.4\\text{ H}$" },
+      { "key": "B", "text": "$0.2\\text{ H}$" },
+      { "key": "C", "text": "$0.8\\text{ H}$" },
+      { "key": "D", "text": "$0.1\\text{ H}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using $|e| = L \\frac{|\\Delta I|}{\\Delta t}$, we have $|\\Delta I| = |-2 - 2| = 4\\text{ A}$, $\\Delta t = 0.05\\text{ s}$, and $|e| = 8\\text{ V}$. Thus, $L = \\frac{8 \\times 0.05}{4} = 0.1\\text{ H}$. (Repeated from September 2020).",
+    "explanation_ta": "தூண்டப்பட்ட மின்னியக்கு விசை $|e| = L \\frac{|\\Delta I|}{\\Delta t}$. இங்கு $|\\Delta I| = 4\\text{ A}$, $\\Delta t = 0.05\\text{ s}$, $|e| = 8\\text{ V}$. எனவே $L = \\frac{8 \\times 0.05}{4} = 0.1\\text{ H}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which one of them is used to produce a propagating electromagnetic wave?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மின்காந்த அலையை உருவாக்கப் பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "a charge moving with constant velocity (சீரான திசைவேகத்தில் இயங்கும் மின்துகள்)" },
+      { "key": "B", "text": "an accelerating charge (முடுக்குவிக்கப்பட்ட மின்துகள்)" },
+      { "key": "C", "text": "a stationary charge particle (ஓய்வு நிலையிலுள்ள மின்துகள்)" },
+      { "key": "D", "text": "an uncharged particle (மின்னூட்டமற்ற ஒரு துகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A stationary charge produces only an electric field, and a charge moving with uniform velocity produces steady electric and magnetic fields without radiating. Only an accelerating (or oscillating) charge radiates propagating electromagnetic waves.",
+    "explanation_ta": "ஓய்வு நிலையிலுள்ள மின்துகள் நிலைமின்புலத்தையும், சீரான திசைவேகத்தில் இயங்கும் மின்துகள் மாறாத மின் மற்றும் காந்தப்புலங்களையும் மட்டுமே உருவாக்கும். முடுக்குவிக்கப்பட்ட மின்துகள் (an accelerating charge) மட்டுமே மின்காந்த அலைகளை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The speed of light in an isotropic medium depends on:",
+    "question_text_ta": "திசையொப்பு பண்பினைப் பெற்ற (Isotropic) ஊடகத்தின் வழியே செல்லும் ஒளியின் வேகம், பின்வருவனவற்றுள் எதனைச் சார்ந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "the nature of propagation (பரவும் தன்மை)" },
+      { "key": "B", "text": "its intensity (அதன் ஒளிச்செறிவு)" },
+      { "key": "C", "text": "the motion of the source with respect to medium (ஊடகத்தைப் பொருத்து ஒளிமூலத்தின் இயக்கம்)" },
+      { "key": "D", "text": "its wavelength (அதன் அலைநீளம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In a material medium, the refractive index $n$ varies with wavelength $\\lambda$, so the speed of light $v = \\frac{c}{n}$ depends on its wavelength. (Repeated from March 2024).",
+    "explanation_ta": "திசையொப்பு ஊடகத்தில் ஒளிவிலகல் எண் $n$ ஒளியின் அலைநீளத்தைப் பொறுத்து மாறுபடுவதால், ஒளியின் வேகம் அதன் அலைநீளத்தைச் (wavelength) சார்ந்துள்ளது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "In a Young's double-slit experiment, the slit separation is doubled. To maintain the same fringe spacing on the screen, the screen-to-slit distance $D$ must be changed to:",
+    "question_text_ta": "யங் இரட்டைப் பிளவு ஆய்வில், பிளவுகளுக்கு இடையே உள்ள தொலைவு இருமடங்காக்கப்படுகிறது. திரையில் தோன்றும் பட்டை அகலம் மாறாமல் இருக்க வேண்டுமெனில், பிளவுகளுக்கும், திரைக்கும் இடையே உள்ள தொலைவு ($D$) எவ்வளவு இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "$\\sqrt{2}\\,D$" },
+      { "key": "B", "text": "$\\frac{D}{2}$" },
+      { "key": "C", "text": "$\\frac{D}{\\sqrt{2}}$" },
+      { "key": "D", "text": "$2\\,D$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Fringe width $\\beta = \\frac{\\lambda D}{d}$. When slit separation $d$ is doubled ($2d$), $D$ must also be doubled ($2D$) to maintain the same fringe spacing. (Repeated in 2021, 2023, and 2026).",
+    "explanation_ta": "பட்டை அகலம் $\\beta = \\frac{\\lambda D}{d}$. பிளவு இடைவெளி $d$ இருமடங்கானால், பட்டை அகலம் மாறாமல் இருக்கத் தொலைவு $D$-ம் இருமடங்காக ($2D$) மாற்றப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Emission of electrons by the absorption of heat energy is called ________ emission.",
+    "question_text_ta": "வெப்ப ஆற்றலை உட்கவர்வதால் எலக்ட்ரான் உமிழப்படுவது ________ உமிழ்வு எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "field (புல)" },
+      { "key": "B", "text": "thermionic (வெப்ப அயனி)" },
+      { "key": "C", "text": "photoelectric (ஒளிமின்)" },
+      { "key": "D", "text": "secondary (இரண்டாம் நிலை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When a metal is heated, free electrons absorb thermal energy to overcome the work function and escape—known as Thermionic emission. (Repeated in 2021, 2022, and 2026).",
+    "explanation_ta": "வெப்ப ஆற்றலை உட்கவர்வதால் உலோகப் பரப்பிலிருந்து எலக்ட்ரான்கள் உமிழப்படுவது 'வெப்ப அயனி உமிழ்வு' (Thermionic emission) எனப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The mass of a $^{7}_{3}\\text{Li}$ nucleus is $0.042\\text{ u}$ less than the sum of the masses of all its nucleons. The average binding energy per nucleon of $^{7}_{3}\\text{Li}$ nucleus is nearly:",
+    "question_text_ta": "$^{7}_{3}\\text{Li}$ அணுக்கருவின் நிறையானது அதிலுள்ள அனைத்து நியூக்ளியான்களின் மொத்த நிறையை விட $0.042\\text{ u}$ குறைவாக உள்ளது எனில், $^{7}_{3}\\text{Li}$ அணுக்கருவின் ஒரு நியூக்ளியானுக்கான பிணைப்பாற்றல் :",
+    "options": [
+      { "key": "A", "text": "$23\\text{ MeV}$" },
+      { "key": "B", "text": "$46\\text{ MeV}$" },
+      { "key": "C", "text": "$5.6\\text{ MeV}$" },
+      { "key": "D", "text": "$3.9\\text{ MeV}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Mass defect $\\Delta m = 0.042\\text{ u}$. Total binding energy $BE = 0.042 \\times 931.5\\text{ MeV} \\approx 39.12\\text{ MeV}$. For $^{7}_{3}\\text{Li}$, mass number $A = 7$, so average binding energy per nucleon $\\overline{BE} = \\frac{39.12}{7} \\approx 5.6\\text{ MeV}$.",
+    "explanation_ta": "நிறைக் குறைபாடு $\\Delta m = 0.042\\text{ u}$. மொத்தப் பிணைப்பாற்றல் $BE = 0.042 \\times 931.5 \\approx 39.12\\text{ MeV}$. நிறை எண் $A = 7$ என்பதால் ஒரு நியூக்ளியானுக்கான பிணைப்பாற்றல் $\\overline{BE} = \\frac{39.12}{7} \\approx 5.6\\text{ MeV}$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The principle based on which a solar cell operates is:",
+    "question_text_ta": "சூரிய மின்கலன் இந்தத் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது :",
+    "options": [
+      { "key": "A", "text": "Photovoltaic action (ஒளி வோல்டா செயல்பாடு)" },
+      { "key": "B", "text": "Diffusion (விரவல்)" },
+      { "key": "C", "text": "Carrier flow (ஊர்தியின் பாய்வு)" },
+      { "key": "D", "text": "Recombination (மறு இணைப்பு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A solar cell operates on the principle of Photovoltaic action, converting solar light energy directly into electrical energy. (Repeated from March 2024).",
+    "explanation_ta": "சூரிய மின்கலன் ஒளி ஆற்றலை நேரடியாக மின்னாற்றலாக மாற்றும் 'ஒளி வோல்டா செயல்பாடு' (Photovoltaic action) தத்துவத்தின் அடிப்படையில் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The particle which gives mass to protons and neutrons are:",
+    "question_text_ta": "புரோட்டான்கள் மற்றும் நியூட்ரான்களுக்கு நிறையை அளிக்கும் துகள் :",
+    "options": [
+      { "key": "A", "text": "Nano particle (நானோ துகள்)" },
+      { "key": "B", "text": "Higgs particle (ஹிக்ஸ் துகள்)" },
+      { "key": "C", "text": "Bulk particle (பேரளவு துகள்)" },
+      { "key": "D", "text": "Einstein particle (ஐன்ஸ்டீன் துகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Higgs boson (popularly referred to as the 'God particle' or Higgs particle) interacts with fundamental particles via the Higgs field to endow them with mass.",
+    "explanation_ta": "அடிப்படைத் துகள்களுக்கும் புரோட்டான், நியூட்ரான் ஆகியவற்றிற்கும் நிறையை அளிக்கும் துகள் 'ஹிக்ஸ் துகள்' (Higgs particle / Higgs boson) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The potential energy of a magnetic dipole whose dipole moment is $\\vec{p}_m = (-0.5\\hat{i} + 0.4\\hat{j})\\text{ A m}^2$ kept in uniform magnetic field $\\vec{B} = 2\\hat{j}\\text{ T}$:",
+    "question_text_ta": "$\\vec{p}_m = (-0.5\\hat{i} + 0.4\\hat{j})\\text{ A m}^2$ என்ற வெக்டர் மதிப்புடைய காந்த இருமுனையானது, $\\vec{B} = 2\\hat{j}\\text{ T}$ என்ற சீரான காந்தப்புலத்தில் வைக்கப்பட்டால் அதன் நிலையாற்றல் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$0.1\\text{ J}$" },
+      { "key": "B", "text": "$-0.1\\text{ J}$" },
+      { "key": "C", "text": "$0.8\\text{ J}$" },
+      { "key": "D", "text": "$-0.8\\text{ J}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Magnetic potential energy $U = -\\vec{p}_m \\cdot \\vec{B} = -(-0.5\\hat{i} + 0.4\\hat{j}) \\cdot (2\\hat{j}) = -(0 + 0.8) = -0.8\\text{ J}$.",
+    "explanation_ta": "காந்த நிலையாற்றல் $U = -\\vec{p}_m \\cdot \\vec{B} = -(-0.5\\hat{i} + 0.4\\hat{j}) \\cdot (2\\hat{j}) = -0.8\\text{ J}$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following statement is/are true for equipotential surface?",
+    "question_text_ta": "பின்வருவனவற்றுள் சம மின்னழுத்தப் பரப்பை பொருத்து சரியான கூற்று/கூற்றுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "The potential is different for different equipotential surfaces. (வெவ்வேறு சம மின்னழுத்தப் பரப்பிற்கு மின்னழுத்தம் வெவ்வேறாக இருக்கும்.)" },
+      { "key": "B", "text": "Electric field must always be normal to equipotential surface. (சம மின்னழுத்தப் பரப்புக்கு செங்குத்தாகவே மின்புலம் எப்போதும் அமையும்.)" },
+      { "key": "C", "text": "Work done to move a charge between any two points is zero. (இரு புள்ளிகளுக்கு இடையே மின்னூட்டம் கொண்ட மின்துகளை நகர்த்த செய்யப்படும் வேலை சுழியாகும்.)" },
+      { "key": "D", "text": "All of the above (மேற்கண்ட அனைத்தும்.)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Every equipotential surface has a distinct constant potential, electric field lines are always perpendicular ($90^\\circ$) to it, and since $\\Delta V = 0$ on the surface, work done $W = q\\Delta V = 0$. Thus, all statements are true.",
+    "explanation_ta": "வெவ்வேறு சம மின்னழுத்தப் பரப்புகளுக்கு மின்னழுத்தம் வெவ்வேறாக இருக்கும், மின்புலம் எப்போதும் பரப்புக்குச் செங்குத்தாக அமையும், மேலும் பரப்பில் இரு புள்ளிகளுக்கிடையே மின்துகளை நகர்த்தச் செய்யப்படும் வேலை சுழியாகும். எனவே மேற்கண்ட அனைத்தும் சரி."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Inside the calcite crystal, along the optic axis, the ratio of velocities of extraordinary ray to ordinary ray is:",
+    "question_text_ta": "கால்சைட் படிகத்தினுள், ஒளியியல் அச்சில் அசாதாரணக் கதிருக்கும், சாதாரணக் கதிருக்கும் இடையே உள்ள திசைவேகங்களின் விகிதம் :",
+    "options": [
+      { "key": "A", "text": "$2:1$" },
+      { "key": "B", "text": "$1:1.5$" },
+      { "key": "C", "text": "$1:2$" },
+      { "key": "D", "text": "$1:1$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Along the optic axis of a doubly refracting uniaxial crystal like calcite, both the ordinary ray (O-ray) and the extraordinary ray (E-ray) travel with the exact same speed ($v_e = v_o$), giving a velocity ratio of $1:1$.",
+    "explanation_ta": "கால்சைட் படிகத்தின் ஒளியியல் அச்சின் வழியே சாதாரணக் கதிரும் (O-ray) அசாதாரணக் கதிரும் (E-ray) ஒரே திசைவேகத்தில் ($v_e = v_o$) செல்வதால் அவற்றின் திசைவேக விகிதம் $1:1$ ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The range of the antenna is $64\\text{ km}$, then its height is (Radius of the earth is $6400\\text{ km}$):",
+    "question_text_ta": "ஒரு விண்ணலைக் கம்பியின் நெடுக்கம் $64\\text{ கி.மீ.}$ எனில், விண்ணலைக் கம்பியின் உயரம் (புவியின் ஆரம் $6400\\text{ கி.மீ.}$) :",
+    "options": [
+      { "key": "A", "text": "$32\\text{ m}$" },
+      { "key": "B", "text": "$0.32\\text{ km}$" },
+      { "key": "C", "text": "$640\\text{ m}$" },
+      { "key": "D", "text": "$32\\text{ km}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Antenna range $d = \\sqrt{2Rh} \\Rightarrow h = \\frac{d^2}{2R} = \\frac{(64\\text{ km})^2}{2 \\times 6400\\text{ km}} = \\frac{64 \\times 64}{12800}\\text{ km} = \\frac{64}{200}\\text{ km} = 0.32\\text{ km}$ ($320\\text{ m}$).",
+    "explanation_ta": "விண்ணலைக் கம்பியின் நெடுக்கம் $d = \\sqrt{2Rh} \\Rightarrow h = \\frac{d^2}{2R} = \\frac{64^2}{2 \\times 6400} = \\frac{4096}{12800} = 0.32\\text{ km}$."
+  }
+]

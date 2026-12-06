@@ -1,0 +1,317 @@
+[
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Pick the odd one in connection with Python collection data types:",
+    "question_text_ta": "பைத்தான் தொகுப்பு தரவு வகைகளில் பொருந்தாத ஒன்றைத் தேர்ந்தெடுக்கவும்:",
+    "options": [
+      { "key": "A", "text": "List (பட்டியல்)" },
+      { "key": "B", "text": "Tuple (டாப்பிள்)" },
+      { "key": "C", "text": "Dictionary (அகராதி)" },
+      { "key": "D", "text": "Loop (மடக்கு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "List, Tuple, Set, and Dictionary are built-in collection data types, whereas Loop is a control flow construct.",
+    "explanation_ta": "List, Tuple, Set மற்றும் Dictionary ஆகியவை தரவுத் தொகுப்புகள்; Loop என்பது ஒரு கட்டுப்பாட்டுக் கட்டமைப்பாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Let list1 = [2, 4, 6, 8, 10]. What will print(list1[-2]) result in?",
+    "question_text_ta": "list1 = [2, 4, 6, 8, 10] எனில், print(list1[-2]) என்பதன் விடை என்ன?",
+    "options": [
+      { "key": "A", "text": "10" },
+      { "key": "B", "text": "8" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Negative index -1 points to 10 (last element), and -2 points to the preceding element 8.",
+    "explanation_ta": "எதிர்மறை குறியீட்டில் -1 என்பது கடைசி உறுப்பான 10-ஐயும், -2 என்பது அதற்கு முந்தைய உறுப்பான 8-ஐயும் குறிக்கும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Which of the following functions is used to count the total number of elements in a list?",
+    "question_text_ta": "ஒரு பட்டியலில் உள்ள மொத்த உறுப்புகளின் எண்ணிக்கையைக் கணக்கிடப் பயன்படும் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "count()" },
+      { "key": "B", "text": "find()" },
+      { "key": "C", "text": "len()" },
+      { "key": "D", "text": "index()" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The len() function returns the length or total number of elements present in a sequence.",
+    "explanation_ta": "len() செயற்கூறு ஒரு பட்டியலில் உள்ள உறுப்புகளின் மொத்த எண்ணிக்கையைத் தருகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "If List = [10, 20, 30, 40, 50], what will be the result of List[2] = 35?",
+    "question_text_ta": "List = [10, 20, 30, 40, 50] எனில், List[2] = 35 என்ற கூற்றின் முடிவு என்ன?",
+    "options": [
+      { "key": "A", "text": "[35, 10, 20, 30, 40, 50]" },
+      { "key": "B", "text": "[10, 20, 30, 40, 50, 35]" },
+      { "key": "C", "text": "[10, 20, 35, 40, 50]" },
+      { "key": "D", "text": "[10, 35, 30, 40, 50]" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Lists are mutable; assigning a value to index 2 replaces the element 30 with 35.",
+    "explanation_ta": "பட்டியல் மாற்றப்படக்கூடியது என்பதால், index 2-ல் உள்ள 30 என்ற மதிப்பு 35 என மாற்றியமைக்கப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "If List = [17, 23, 41, 10], what will List.append(32) result in?",
+    "question_text_ta": "List = [17, 23, 41, 10] எனில், List.append(32) என்பதன் விடை என்ன?",
+    "options": [
+      { "key": "A", "text": "[32, 17, 23, 41, 10]" },
+      { "key": "B", "text": "[17, 23, 41, 10, 32]" },
+      { "key": "C", "text": "[10, 17, 23, 32, 41]" },
+      { "key": "D", "text": "[41, 32, 23, 17, 10]" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The append() method appends a single element to the very end of an existing list.",
+    "explanation_ta": "append() செயற்கூறு புதிய மதிப்பை பட்டியலின் இறுதியில் சேர்க்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Which of the following functions can be used to add more than one element to an existing list?",
+    "question_text_ta": "ஏற்கனவே உள்ள ஒரு பட்டியலில் ஒன்றுக்கும் மேற்பட்ட உறுப்புகளைச் சேர்க்கப் பயன்படும் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "append()" },
+      { "key": "B", "text": "append_more()" },
+      { "key": "C", "text": "extend()" },
+      { "key": "D", "text": "more()" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The extend() method adds multiple elements specified in an iterable list to an existing list.",
+    "explanation_ta": "extend() செயற்கூறு பல உறுப்புகளைக் கொண்ட ஒரு தொகுப்பை ஏற்கனவே உள்ள பட்டியலில் சேர்க்கப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "What will be the result of: S = [x**2 for x in range(5)] followed by print(S)?",
+    "question_text_ta": "S = [x**2 for x in range(5)], print(S) என்ற குறிமுறையின் வெளியீடு என்ன?",
+    "options": [
+      { "key": "A", "text": "[0, 1, 2, 4, 5]" },
+      { "key": "B", "text": "[0, 1, 4, 9, 16]" },
+      { "key": "C", "text": "[0, 1, 4, 9, 16, 25]" },
+      { "key": "D", "text": "[1, 4, 9, 16, 25]" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "range(5) generates numbers 0, 1, 2, 3, 4. Squaring each produces [0, 1, 4, 9, 16].",
+    "explanation_ta": "range(5) என்பது 0 முதல் 4 வரையிலான எண்களை உருவாக்கும்; அவற்றின் வர்க்கம் [0, 1, 4, 9, 16] ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "What is the primary purpose of the type() function in Python?",
+    "question_text_ta": "பைத்தானில் type() செயற்கூற்றின் முக்கியப் பயன் என்ன?",
+    "options": [
+      { "key": "A", "text": "To create a Tuple" },
+      { "key": "B", "text": "To know the type of an element in tuple" },
+      { "key": "C", "text": "To know the data type of a Python object (பொருளின் தரவு வகையை அறிய)" },
+      { "key": "D", "text": "To create a list" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The type() function returns the class/type of any given Python object or variable.",
+    "explanation_ta": "type() செயற்கூறு ஒரு பொருளின் தரவு வகையைக் கண்டறியப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Which of the following statements is INCORRECT regarding Python collections?",
+    "question_text_ta": "பைத்தான் தரவுக் கட்டமைப்புகள் குறித்து பின்வருவனவற்றில் எது தவறான கூற்று?",
+    "options": [
+      { "key": "A", "text": "A list is mutable" },
+      { "key": "B", "text": "A tuple is immutable" },
+      { "key": "C", "text": "The append() function is used to add an element" },
+      { "key": "D", "text": "The extend() function is used in tuple to add elements in a list" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Tuples are immutable and do not have an extend() method.",
+    "explanation_ta": "டாப்பிள்கள் மாற்ற முடியாதவை (immutable) என்பதால் அவற்றில் extend() என்ற செயற்கூறு இருக்காது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Let setA = {3, 6, 9} and setB = {1, 3, 9}. What will be the result of print(setA | setB)?",
+    "question_text_ta": "setA = {3, 6, 9} மற்றும் setB = {1, 3, 9} எனில், print(setA | setB) என்பதன் விடை என்ன?",
+    "options": [
+      { "key": "A", "text": "{3, 6, 9, 1, 3, 9}" },
+      { "key": "B", "text": "{3, 9}" },
+      { "key": "C", "text": "{1}" },
+      { "key": "D", "text": "{1, 3, 6, 9}" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The pipe (|) operator performs set union, combining elements from both sets while eliminating duplicate values.",
+    "explanation_ta": "குழாய் (|) குறியீடு சேர்ப்பு (Union) செயலைச் செய்யும்; இது நகல் உறுப்புகளை நீக்கி {1, 3, 6, 9} என வழங்கும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "Which set operation includes all elements from two sets except the elements that are common to both?",
+    "question_text_ta": "இரண்டு கணங்களின் பொதுவான உறுப்புகளைத் தவிர்த்து மற்ற அனைத்து உறுப்புகளையும் உள்ளடக்கிய கணம் எது?",
+    "options": [
+      { "key": "A", "text": "Symmetric difference (சமச்சீரான வேறுபாடு)" },
+      { "key": "B", "text": "Difference" },
+      { "key": "C", "text": "Intersection" },
+      { "key": "D", "text": "Union" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Symmetric difference (^) includes all elements present in either set A or set B, but not in both.",
+    "explanation_ta": "சமச்சீரான வேறுபாடு (^) என்பது இரண்டு கணங்களுக்கும் பொதுவான வெட்டுப் பகுதிகளைத் தவிர்த்த மற்ற உறுப்புகளைக் குறிக்கும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "question_text_en": "The key and value pair in a Python dictionary is separated by which symbol?",
+    "question_text_ta": "பைத்தான் அகராதியில் (Dictionary) திறவுகோலும் (Key) மதிப்பும் (Value) எந்தக் குறியீட்டால் பிரிக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "= (Equal)" },
+      { "key": "B", "text": "; (Semicolon)" },
+      { "key": "C", "text": "+ (Plus)" },
+      { "key": "D", "text": ": (Colon)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Python dictionaries, keys and their corresponding values are separated by a colon (:).",
+    "explanation_ta": "அகராதியில் ஒரு திறவுகோலையும் அதன் மதிப்பையும் பிரிக்க முக்கால்புள்ளி (:) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Which of the following are the primary key features of Object-Oriented Programming?",
+    "question_text_ta": "பொருள் நோக்கு நிரலாக்கத்தின் (OOP) மிக முக்கியமான முக்கிய கூறுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Constructor and Classes" },
+      { "key": "B", "text": "Constructor and Object" },
+      { "key": "C", "text": "Classes and Objects (இனக்குழுக்கள் மற்றும் பொருள்கள்)" },
+      { "key": "D", "text": "Constructor and Destructor" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Classes (user-defined types/templates) and Objects (instances of classes) are the foundational features of OOP.",
+    "explanation_ta": "இனக்குழுக்கள் (Classes) மற்றும் பொருள்கள் (Objects) ஆகியவையே பொருள் நோக்கு நிரலாக்கத்தின் முதன்மைக் கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Functions defined inside a class body are formally called:",
+    "question_text_ta": "இனக்குழுவின் உள்ளே வரையறுக்கப்படும் செயற்கூறுகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Functions" },
+      { "key": "B", "text": "Module" },
+      { "key": "C", "text": "Methods (செய்முறைகள்)" },
+      { "key": "D", "text": "Section" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Variables inside a class are class variables, and functions defined inside a class are referred to as Methods.",
+    "explanation_ta": "இனக்குழுவின் உள்ளே வரையறுக்கப்படும் மாறிகள் பண்புகள் என்றும், செயற்கூறுகள் செய்முறைகள் (Methods) என்றும் அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Class members are accessed using which operator?",
+    "question_text_ta": "இனக்குழுவின் உறுப்பினர்களை அணுக எந்தச் செயற்குறி பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "& (Ampersand)" },
+      { "key": "B", "text": ". (Dot operator / புள்ளிச் செயற்குறி)" },
+      { "key": "C", "text": "# (Hash)" },
+      { "key": "D", "text": "% (Percent)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The dot (.) operator is used together with the object name to reference class variables and invoke methods.",
+    "explanation_ta": "புள்ளிச் செயற்குறி (.) மூலமாகவே ஒரு பொருளின் உதவியுடன் இனக்குழுவின் மாறிகள் மற்றும் செய்முறைகளை அணுக முடியும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Which special method is automatically executed whenever an object of a class is instantiated?",
+    "question_text_ta": "ஒரு இனக்குழுவிற்குப் பொருள் உருவாக்கப்படும்போது தானாகவே இயங்கும் சிறப்புச் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "__object__()" },
+      { "key": "B", "text": "__del__()" },
+      { "key": "C", "text": "__func__()" },
+      { "key": "D", "text": "__init__() (ஆக்கி / Constructor)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The __init__() method acts as the class constructor in Python, executed upon object initialization.",
+    "explanation_ta": "__init__() என்பது ஆக்கி (Constructor) ஆகும்; ஒரு பொருளை உருவாக்கும் போது இது தானாகவே செயல்படுத்தப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "A private class variable in Python is prefixed with which symbol?",
+    "question_text_ta": "பைத்தானில் ஒரு தனிப்பட்ட (Private) இனக்குழு மாறி எந்தக் குறியீட்டுடன் முன்னொட்டாகத் தொடங்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "__ (Double underscore)" },
+      { "key": "B", "text": "&&" },
+      { "key": "C", "text": "##" },
+      { "key": "D", "text": "**" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Prefixing a variable name with double underscores (e.g., __num) makes it private to the class.",
+    "explanation_ta": "இரட்டை அடிக்கோடு (__) முன்னொட்டாகக் கொண்ட மாறிகள் இனக்குழுவின் தனிப்பட்ட (Private) மாறிகளாகக் கருதப்படுகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Which method is used as a Destructor in Python to destroy an object reference?",
+    "question_text_ta": "ஒரு பொருள் பயன்பாட்டிலிருந்து நீக்கப்படும்போது அதன் நினைவகத்தை விடுவிக்க அழிப்பியாகப் (Destructor) பயன்படும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "__init__()" },
+      { "key": "B", "text": "__dest__()" },
+      { "key": "C", "text": "__rem__()" },
+      { "key": "D", "text": "__del__()" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The __del__() method acts as the destructor, invoked automatically when an object is about to be destroyed.",
+    "explanation_ta": "__del__() செயற்கூறு அழிப்பியாகப் (Destructor) பயன்படுகிறது; ஒரு பொருள் பயன்பாட்டை விட்டு நீங்கும்போது இது இயங்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "Which of the following class declarations is syntactically correct in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் சரியான இனக்குழு அறிவிப்புத் தொடரியல் (Syntax) எது?",
+    "options": [
+      { "key": "A", "text": "class class_name" },
+      { "key": "B", "text": "class class_name<>" },
+      { "key": "C", "text": "class class_name: (முக்கால்புள்ளியுடன் முடிவது)" },
+      { "key": "D", "text": "class class_name[]" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A class header in Python begins with the keyword 'class', followed by the class identifier, and ends with a colon (:).",
+    "explanation_ta": "இனக்குழுவின் தலைப்புக் கூற்றானது 'class' என்ற சிறப்புச் சொல், இனக்குழுப் பெயர் மற்றும் முக்கால்புள்ளி (:) கொண்டு அமைய வேண்டும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "What will be the output of the following program?\nclass Student:\n  def __init__(self, name):\n    self.name = name\n    print(self.name)\nS = Student('Tamil')",
+    "question_text_ta": "பின்வரும் நிரலின் வெளியீடு என்ன?\nclass Student:\n  def __init__(self, name):\n    self.name = name\n    print(self.name)\nS = Student('Tamil')",
+    "options": [
+      { "key": "A", "text": "Error" },
+      { "key": "B", "text": "Tamil" },
+      { "key": "C", "text": "name" },
+      { "key": "D", "text": "self" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When Student('Tamil') is instantiated, the constructor receives 'Tamil' as the name argument and executes print(self.name).",
+    "explanation_ta": "பொருள் உருவாக்கப்படும்போது 'Tamil' என்ற மதிப்பு ஆக்கியால் ஏற்கப்பட்டு print கூற்றால் திரையில் அச்சிடப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "question_text_en": "The process of creating an object from a class template is called:",
+    "question_text_ta": "ஒரு இனக்குழுவிலிருந்து பொருளை உருவாக்கும் செயல்முறை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Constructor" },
+      { "key": "B", "text": "Destructor" },
+      { "key": "C", "text": "Initialize" },
+      { "key": "D", "text": "Instantiation (உருவாக்கம் / படி எடுத்தல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Class instantiation is the act of creating a concrete instance/object belonging to that class.",
+    "explanation_ta": "இனக்குழுவின் வார்ப்புருவிலிருந்து ஒரு குறிப்பிட்ட பொருளை உருவாக்கும் முறை Instantiation எனப்படும்."
+  }
+]

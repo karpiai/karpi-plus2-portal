@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "An element belongs to group-15 and $3^{\\text{rd}}$ period of the periodic table. Its electronic configuration would be:",
+    "question_text_ta": "தனிம வரிசை அட்டவணையில், 15-ம் தொகுதி 3-ம் வரிசையில் உள்ள ஒரு தனிமத்தின் எலக்ட்ரான் அமைப்பு :",
+    "options": [
+      { "key": "A", "text": "$1s^2 2s^2 2p^6 3s^2 3p^2$" },
+      { "key": "B", "text": "$1s^2 2s^2 2p^4$" },
+      { "key": "C", "text": "$1s^2 2s^2 2p^6 3s^2 3p^3$" },
+      { "key": "D", "text": "$1s^2 2s^2 2p^3$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Group 15 (nitrogen family) has a general valence shell configuration of $ns^2 np^3$, and Period 3 corresponds to principal quantum number $n = 3$. Thus, the element is Phosphorus ($Z = 15$): $1s^2 2s^2 2p^6 3s^2 3p^3$.",
+    "explanation_ta": "15-ம் தொகுதி தனிமங்களின் பொதுவான வெளிக்கூட்டு எலக்ட்ரான் அமைப்பு $ns^2 np^3$ மற்றும் 3-ம் வரிசைக்கு $n = 3$ என்பதால் பாஸ்பரஸின் ($Z = 15$) எலக்ட்ரான் அமைப்பு $1s^2 2s^2 2p^6 3s^2 3p^3$ ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Bauxite has the composition:",
+    "question_text_ta": "பாக்ஸைட்டின் இயைபு :",
+    "options": [
+      { "key": "A", "text": "$\\text{Al}_2\\text{O}_3 \\cdot n\\text{H}_2\\text{O}$" },
+      { "key": "B", "text": "$\\text{Fe}_2\\text{O}_3 \\cdot 2\\text{H}_2\\text{O}$" },
+      { "key": "C", "text": "$\\text{Al}_2\\text{O}_3$" },
+      { "key": "D", "text": "None of the above (இவை எதுவுமில்லை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bauxite, the principal ore of aluminium, is hydrated aluminium oxide with the composition $\\text{Al}_2\\text{O}_3 \\cdot n\\text{H}_2\\text{O}$ (commonly $\\text{Al}_2\\text{O}_3 \\cdot 2\\text{H}_2\\text{O}$).",
+    "explanation_ta": "அலுமினியத்தின் முக்கியத் தாதுவான பாக்ஸைட்டின் வேதி இயைபு $\\text{Al}_2\\text{O}_3 \\cdot n\\text{H}_2\\text{O}$ ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $75\\%$ of a first order reaction was completed in $60\\text{ min}$, $50\\%$ of the same reaction under the same conditions would be completed in:",
+    "question_text_ta": "ஒரு முதல் வகை வினையானது $60$ நிமிடங்களில் $75\\%$ நிறைவு பெறுகிறது. அதே வினை, அதே நிபந்தனைகளில் $50\\%$ நிறைவு பெறத் தேவையான காலம் :",
+    "options": [
+      { "key": "A", "text": "$35\\text{ minutes}$ ($35$ நிமிடங்கள்)" },
+      { "key": "B", "text": "$20\\text{ minutes}$ ($20$ நிமிடங்கள்)" },
+      { "key": "C", "text": "$75\\text{ minutes}$ ($75$ நிமிடங்கள்)" },
+      { "key": "D", "text": "$30\\text{ minutes}$ ($30$ நிமிடங்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For a first-order reaction, $75\\%$ completion requires two half-lives ($t_{75\\%} = 2 \\times t_{1/2}$). Since $t_{75\\%} = 60\\text{ min}$, the half-life ($50\\%$ completion) is $t_{1/2} = \\frac{60}{2} = 30\\text{ minutes}$.",
+    "explanation_ta": "முதல் வகை வினையில் $75\\%$ வினை நிறைவடைய இரண்டு அரை வாழ்வுக் காலங்கள் ($t_{75\\%} = 2 t_{1/2}$) ஆகும். எனவே $50\\%$ வினை நிறைவடையத் தேவையான காலம் $t_{1/2} = \\frac{60}{2} = 30$ நிமிடங்கள்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following reagent can be used to convert nitrobenzene to aniline?",
+    "question_text_ta": "பின்வருவனவற்றுள் எந்த வினைக் காரணி நைட்ரோ பென்சீனை அனிலீனாக மாற்றுகிறது?",
+    "options": [
+      { "key": "A", "text": "$\\text{ZnHg/NaOH}$" },
+      { "key": "B", "text": "$\\text{Zn/NH}_4\\text{Cl}$" },
+      { "key": "C", "text": "$\\text{Sn/HCl}$" },
+      { "key": "D", "text": "All of these (இவை அனைத்தும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In acidic medium, Tin and Hydrochloric acid ($\\text{Sn/HCl}$) reduces nitrobenzene ($\\text{C}_6\\text{H}_5\\text{NO}_2$) completely to aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$). ($\\text{Zn/NH}_4\\text{Cl}$ gives phenylhydroxylamine, and $\\text{Zn/NaOH}$ gives hydrazobenzene).",
+    "explanation_ta": "அமில ஊடகத்தில் வெள்ளீயம் மற்றும் ஹைட்ரோகுளோரிக் அமிலம் ($\\text{Sn/HCl}$) நைட்ரோ பென்சீனை அனிலீனாக ஒடுக்குகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$ on heating with periodic acid gives:",
+    "question_text_ta": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$-ஐ பெர்அயோடிக் அமிலத்துடன் வெப்பப்படுத்தும் போது உருவாவது :",
+    "options": [
+      { "key": "A", "text": "Methanal (மெத்தனல்)" },
+      { "key": "B", "text": "Methanoic acid (மெத்தனாயிக் அமிலம்)" },
+      { "key": "C", "text": "$\\text{CO}_2$" },
+      { "key": "D", "text": "Glyoxal (கிளையாக்சால்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Periodic acid ($\\text{HIO}_4$) cleaves the $\\text{C}-\\text{C}$ bond of vicinal diols: ethylene glycol ($\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$) undergoes oxidative cleavage to yield two molecules of formaldehyde (Methanal, $\\text{HCHO}$).",
+    "explanation_ta": "எத்திலீன் கிளைக்காலை பெர்அயோடிக் அமிலத்துடன் ($\\text{HIO}_4$) வெப்பப்படுத்தும்போது $\\text{C}-\\text{C}$ பிணைப்பு பிளக்கப்பட்டு இரண்டு மூலக்கூறு ஃபார்மால்டிஹைடு (மெத்தனல், $\\text{HCHO}$) உருவாகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A complex in which the oxidation number of the metal is zero is:",
+    "question_text_ta": "உலோக அயனியின் ஆக்ஸிஜனேற்ற எண் பூஜ்ய மதிப்பினைப் பெற்றிருக்கும் அணைவுச் சேர்மம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{K}_4[\\text{Fe}(\\text{CN})_6]$" },
+      { "key": "B", "text": "$[\\text{Fe}(\\text{CN})_3(\\text{NH}_3)_3]$" },
+      { "key": "C", "text": "$[\\text{Fe}(\\text{CO})_5]$" },
+      { "key": "D", "text": "Both (b) and (c) ((ஆ) மற்றும் (இ) இரண்டும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In iron pentacarbonyl $[\\text{Fe}(\\text{CO})_5]$, carbon monoxide ($\\text{CO}$) is a neutral ligand (charge $0$), so the oxidation state of $\\text{Fe}$ is $0$ (whereas in $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ it is $+2$, and in $[\\text{Fe}(\\text{CN})_3(\\text{NH}_3)_3]$ it is $+3$).",
+    "explanation_ta": "இரும்பு பென்டாகார்பனைலில் $[\\text{Fe}(\\text{CO})_5]$ ஈனியான $\\text{CO}$ நடுநிலைத்தன்மை கொண்டது என்பதால் இரும்பின் ($\\text{Fe}$) ஆக்சிஜனேற்ற எண் பூஜ்ஜியமாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following can act as Lowry-Bronsted acid as well as base?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது லௌரி-ப்ரான்ஸ்டட் அமிலமாகவும், காரமாகவும் செயல்பட முடியும்?",
+    "options": [
+      { "key": "A", "text": "$\\text{HPO}_4^{2-}$" },
+      { "key": "B", "text": "$\\text{HCl}$" },
+      { "key": "C", "text": "$\\text{Br}^-$" },
+      { "key": "D", "text": "$\\text{SO}_4^{2-}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$\\text{HPO}_4^{2-}$ is amphiprotic: it can donate a proton ($\\text{H}^+$) to form $\\text{PO}_4^{3-}$ (acting as an acid) and can accept a proton ($\\text{H}^+$) to form $\\text{H}_2\\text{PO}_4^-$ (acting as a base).",
+    "explanation_ta": "$\\text{HPO}_4^{2-}$ அயனியானது புரோட்டானை ($\\text{H}^+$) வழங்கி $\\text{PO}_4^{3-}$ ஆகவும் (அமிலம்), புரோட்டானை ஏற்று $\\text{H}_2\\text{PO}_4^-$ ஆகவும் (காரம்) செயல்பட முடியும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "An aqueous solution of borax is:",
+    "question_text_ta": "போராக்ஸின் நீர்க் கரைசலானது :",
+    "options": [
+      { "key": "A", "text": "basic (காரத் தன்மை உடையது)" },
+      { "key": "B", "text": "neutral (நடுநிலைத் தன்மை உடையது)" },
+      { "key": "C", "text": "amphoteric (ஈரியல்புத் தன்மை உடையது)" },
+      { "key": "D", "text": "acidic (அமிலத் தன்மை உடையது)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Borax ($\\text{Na}_2\\text{B}_4\\text{O}_7$) is a salt of a strong base ($\\text{NaOH}$) and a weak acid ($\\text{H}_3\\text{BO}_3$). In water, it hydrolyses to produce $\\text{NaOH}$ and boric acid, making the aqueous solution basic.",
+    "explanation_ta": "போராக்ஸ் வலிமை மிகு காரம் ($\\text{NaOH}$) மற்றும் வலிமை குறைந்த அமிலம் ($\\text{H}_3\\text{BO}_3$) ஆகியவற்றால் ஆன உப்பு என்பதால், இதன் நீர்க்கரைசல் காரத்தன்மை உடையது (basic)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the following is an example for homogeneous catalysis?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது ஒருபடித்தான வினைவேக மாற்றத்திற்கு எடுத்துக்காட்டு?",
+    "options": [
+      { "key": "A", "text": "Hydrogenation of oil (எண்ணெயின் ஹைட்ரஜனேற்றம்)" },
+      { "key": "B", "text": "Manufacture of ammonia by Haber's process (ஹேபர் முறையில் அமோனியா தயாரித்தல்)" },
+      { "key": "C", "text": "Hydrolysis of sucrose in presence of dil.$\\text{HCl}$ (நீர்த்த $\\text{HCl}$ முன்னிலையில் சுக்ரோசின் நீராற்பகுத்தல்)" },
+      { "key": "D", "text": "Manufacture of sulphuric acid by Contact process (தொடு முறையில் கந்தக அமிலம் தயாரித்தல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In acid-catalysed hydrolysis of aqueous sucrose, the reactant (sucrose solution), water, and the catalyst (dilute $\\text{HCl}$) are all in the same liquid (aqueous) phase, making it homogeneous catalysis.",
+    "explanation_ta": "நீர்த்த $\\text{HCl}$ முன்னிலையில் சுக்ரோசின் நீராற்பகுத்தலில் வினைபடுபொருட்கள் மற்றும் வினைவேகமாற்றி அனைத்தும் ஒரே நீர்ம நிலைமையில் உள்ளதால் இது ஒருபடித்தான வினைவேக மாற்றத்திற்கு எடுத்துக்காட்டாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The formation of cyanohydrin from acetone is an example of:",
+    "question_text_ta": "அசிட்டோனிலிருந்து சயனோஹைட்ரின் உருவாகும் வினை பின்வருவனவற்றுள் எதற்கு சான்றாக உள்ளது?",
+    "options": [
+      { "key": "A", "text": "electrophilic addition (எலக்ட்ரான் கவர் சேர்ப்பு வினை)" },
+      { "key": "B", "text": "nucleophilic substitution (கருகவர் பதிலீட்டு வினை)" },
+      { "key": "C", "text": "nucleophilic addition (கருகவர் சேர்ப்பு வினை)" },
+      { "key": "D", "text": "electrophilic substitution (எலக்ட்ரான் கவர் பதிலீட்டு வினை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In the reaction of acetone with $\\text{HCN}$, the nucleophile $\\text{CN}^-$ attacks the electrophilic carbonyl carbon ($>\\text{C}^{\\delta+}=\\text{O}^{\\delta-}$), followed by protonation to yield acetone cyanohydrin—a classic nucleophilic addition reaction.",
+    "explanation_ta": "அசிட்டோனுடன் $\\text{HCN}$ வினைபுரியும்போது கருகவர் காரணியான $\\text{CN}^-$ கார்பனைல் கார்பனைத் தாக்கி சயனோஹைட்ரினைத் தருவதால் இது 'கருகவர் சேர்ப்பு வினைக்கு' (nucleophilic addition) சான்றாகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following oxidation states is most common among the lanthanoids?",
+    "question_text_ta": "பின்வரும் ஆக்சிஜனேற்ற நிலைகளுள், லாந்தனாய்டுகளின் பொதுவான ஆக்சிஜனேற்ற நிலை யாது?",
+    "options": [
+      { "key": "A", "text": "$+5$" },
+      { "key": "B", "text": "$+4$" },
+      { "key": "C", "text": "$+2$" },
+      { "key": "D", "text": "$+3$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The most common and characteristic oxidation state exhibited by all lanthanoids is $+3$ (formed by losing two $6s$ electrons and one $5d$ or $4f$ electron).",
+    "explanation_ta": "அனைத்து லாந்தனாய்டுகளும் காட்டும் மிகப் பொதுவான மற்றும் நிலையான ஆக்சிஜனேற்ற நிலை $+3$ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Faraday constant is defined as:",
+    "question_text_ta": "ஃபாரடே மாறிலி ________ என வரையறுக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Charge required to deposit one mole of substance (ஒரு மோல் பொருளை விடுவிக்க தேவைப்படும் மின்னூட்டம்)" },
+      { "key": "B", "text": "Charge carried by 1 electron (1 எலக்ட்ரானால் சுமந்து செல்லப்படும் மின்னூட்டம்)" },
+      { "key": "C", "text": "Charge carried by $6.22 \\times 10^{10}$ electrons ($6.22 \\times 10^{10}$ எலக்ட்ரானால் சுமந்து செல்லப்படும் மின்னூட்டம்)" },
+      { "key": "D", "text": "Charge carried by one mole of electrons (1 மோல் எலக்ட்ரானால் சுமந்து செல்லப்படும் மின்னூட்டம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Faraday constant ($F = N_A \\cdot e \\approx 96485\\text{ C mol}^{-1} \\approx 96500\\text{ C mol}^{-1}$) is defined as the total electric charge carried by one mole of electrons.",
+    "explanation_ta": "ஃபாரடே மாறிலி ($F \\approx 96500\\text{ C mol}^{-1}$) என்பது '1 மோல் எலக்ட்ரான்களால் சுமந்து செல்லப்படும் மின்னூட்டம்' என வரையறுக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following amino acids is achiral?",
+    "question_text_ta": "பின்வரும் அமினோ அமிலங்களில் எது சீர்மையுடையது (Achiral)?",
+    "options": [
+      { "key": "A", "text": "Proline (புரோலின்)" },
+      { "key": "B", "text": "Alanine (அலனின்)" },
+      { "key": "C", "text": "Glycine (கிளைசீன்)" },
+      { "key": "D", "text": "Leucine (லியுசின்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Glycine ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$) is the only naturally occurring $\\alpha$-amino acid that lacks an asymmetric (chiral) $\\alpha$-carbon because its $\\alpha$-carbon is bonded to two identical hydrogen atoms, making it achiral and optically inactive.",
+    "explanation_ta": "கிளைசீன் ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$) மூலக்கூறில் $\\alpha$-கார்பனுடன் இரண்டு ஹைட்ரஜன் அணுக்கள் இணைந்துள்ளதால் சமச்சீரற்ற கார்பன் (Chiral carbon) இல்லை; எனவே இது சீர்மையுடையது (Achiral) மற்றும் ஒளிசுழற்றும் தன்மையற்றது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The crystal with a metal deficiency defect is:",
+    "question_text_ta": "உலோக குறையுள்ள குறைபாடு காணப்படும் படிகம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{ZnO}$" },
+      { "key": "B", "text": "$\\text{NaCl}$" },
+      { "key": "C", "text": "$\\text{KCl}$" },
+      { "key": "D", "text": "$\\text{FeO}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "$\\text{FeO}$ exhibits metal deficiency defect due to missing $\\text{Fe}^{2+}$ cations compensated by the presence of $\\text{Fe}^{3+}$ ions. (Repeated from May 2021).",
+    "explanation_ta": "ஃபெர்ரஸ் ஆக்சைடு ($\\text{FeO}$) படிகத்தில் சில $\\text{Fe}^{2+}$ அயனிகள் விடுபட்டு $\\text{Fe}^{3+}$ அயனிகள் உருவாவதால் உலோகக் குறையுள்ள குறைபாடு காணப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Fog is a colloidal solution of:",
+    "question_text_ta": "மூடுபனி என்பது எவ்வகை கூழ்மம்?",
+    "options": [
+      { "key": "A", "text": "liquid in gas (வாயுவில் நீர்மம்)" },
+      { "key": "B", "text": "solid in gas (வாயுவில் திண்மம்)" },
+      { "key": "C", "text": "gas in liquid (நீர்மத்தில் வாயு)" },
+      { "key": "D", "text": "gas in gas (வாயுவில் வாயு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fog is a liquid aerosol in which tiny liquid water droplets (dispersed phase) are suspended in air/gas (dispersion medium).",
+    "explanation_ta": "மூடுபனி (Fog) என்பது வாயு ஊடகத்தில் நீர்மத் துளிகள் விரவியுள்ள (வாயுவில் நீர்மம் - Liquid in gas) ஒரு வகை ஏரோசால் கூழ்மமாகும்."
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "________ members are accessible from outside the class.",
+    "question_text_ta": "________ உறுப்புகளை இனக்குழுவிற்கு வெளியே இருந்து அணுகமுடியும்.",
+    "options": [
+      { "key": "A", "text": "Secured members (Secured உறுப்புகள்)" },
+      { "key": "B", "text": "Public members (Public உறுப்புகள்)" },
+      { "key": "C", "text": "Private members (Private உறுப்புகள்)" },
+      { "key": "D", "text": "Protected members (Protected உறுப்புகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Public members (variables/methods defined without leading underscores) are accessible from anywhere—both inside and outside the class.",
+    "explanation_ta": "Public உறுப்புகளை இனக்குழுவின் உள்ளேயும் வெளியேயும் எங்கிருந்து வேண்டுமானாலும் அணுக முடியும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which of the following is not a keyword in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் எது பைத்தான் சிறப்புச் சொல் கிடையாது?",
+    "options": [
+      { "key": "A", "text": "`continue`" },
+      { "key": "B", "text": "`break`" },
+      { "key": "C", "text": "`operator`" },
+      { "key": "D", "text": "`while`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "`continue`, `break`, and `while` are reserved keywords in Python, whereas `operator` is a standard library module name and not a keyword.",
+    "explanation_ta": "`continue`, `break` மற்றும் `while` ஆகியவை பைத்தான் சிறப்புச் சொற்கள் (keywords); `operator` என்பது ஒரு கூறுநிலை (module) பெயராகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The small sections of code that are used to perform a particular task is called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட செயலைச் செய்வதற்காக பயன்படுத்தப்படும் குறிமுறையின் சிறிய பகுதி :",
+    "options": [
+      { "key": "A", "text": "Pseudo code" },
+      { "key": "B", "text": "Subroutines (துணை நிரல்கள்)" },
+      { "key": "C", "text": "Modules (தொகுதிகள்)" },
+      { "key": "D", "text": "Files (கோப்புகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Subroutines are small sections of code used to perform a particular task. (Repeated from May 2021).",
+    "explanation_ta": "ஒரு குறிப்பிட்ட செயலைச் செய்வதற்காகப் பயன்படுத்தப்படும் குறிமுறையின் சிறிய பகுதி 'துணை நிரல்கள்' (Subroutines) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The number of important control structures in Python:",
+    "question_text_ta": "பைத்தானில் முக்கியமான கட்டுப்பாட்டு அமைப்புகளின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$5$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$6$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Python, there are $3$ important control structures: Sequential, Alternative or Branching (`if...elif...else`), and Iterative or Looping (`for` and `while`).",
+    "explanation_ta": "பைத்தானில் முக்கியமான கட்டுப்பாட்டு அமைப்புகள் $3$ ஆகும்: தொடர் (Sequential), கிளை/மாற்று (Alternative/Branching) மற்றும் சுழல்/மடக்கு (Iterative/Looping)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Class members are accessed through ________ operator.",
+    "question_text_ta": "இனக்குழு உறுப்புகள் ________ செயற்குறியின் மூலம் அணுகப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "`#`" },
+      { "key": "B", "text": "`&`" },
+      { "key": "C", "text": "`%`" },
+      { "key": "D", "text": "`.` (Dot operator / புள்ளி செயற்குறி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Class members are accessed using the dot operator (`.`). (Repeated from April 2020).",
+    "explanation_ta": "இனக்குழு உறுப்புகள் புள்ளிச் செயற்குறி (`.`) மூலம் அணுகப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The database Model which represents the Parent-Child relationship:",
+    "question_text_ta": "பெற்றோர் குழந்தை உறவுநிலையைக் குறிப்பிடும் தரவுத்தள மாதிரி :",
+    "options": [
+      { "key": "A", "text": "Hierarchical (படிநிலை)" },
+      { "key": "B", "text": "Relational (உறவுநிலை)" },
+      { "key": "C", "text": "Object (பொருள்)" },
+      { "key": "D", "text": "Network (வலையமைப்பு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Hierarchical database model organizes data in a tree-like structure with a single root and represents a one-to-many Parent-Child relationship.",
+    "explanation_ta": "படிநிலைத் தரவுத்தள மாதிரி (Hierarchical model) மரக் கிளை அமைப்பில் பெற்றோர்-குழந்தை (Parent-Child) உறவுநிலையைக் குறிக்கிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The operator which is used for concatenation?",
+    "question_text_ta": "சரங்களை இணைக்க (concatenation) எந்த செயற்குறி பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "`+`" },
+      { "key": "B", "text": "`*`" },
+      { "key": "C", "text": "`=`" },
+      { "key": "D", "text": "`&`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Joining two or more strings together is called concatenation, performed in Python using the `+` operator.",
+    "explanation_ta": "இரண்டு அல்லது அதற்கு மேற்பட்ட சரங்களை இணைக்க (concatenation) `+` செயற்குறி பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Importing C++ program in a Python program is called:",
+    "question_text_ta": "பைத்தான் நிரலில் C++ நிரலை தருவித்தல் ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Interconnecting (இணைத்தல்)" },
+      { "key": "B", "text": "Wrapping (உறை இடுதல்)" },
+      { "key": "C", "text": "Parsing (பிரித்தல்)" },
+      { "key": "D", "text": "Downloading (பதிவிறக்கம் செய்தல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Importing/interfacing a C++ program inside a Python program is called Wrapping (putting a wrapper around C++ code so Python can call it).",
+    "explanation_ta": "பைத்தான் நிரலில் C++ நிரலை இணைத்துப் பயன்படுத்துவது 'உறை இடுதல்' (Wrapping) என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "________ command is used to remove a table from the database.",
+    "question_text_ta": "________ கட்டளை தரவுதளத்திலிருந்து ஒரு அட்டவணையை நீக்கப் பயன்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "`DELETE ALL`" },
+      { "key": "B", "text": "`DROP TABLE`" },
+      { "key": "C", "text": "`ALTER TABLE`" },
+      { "key": "D", "text": "`DELETE`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The SQL `DROP TABLE` command removes a table definition and all its data, indexes, and triggers permanently from the database.",
+    "explanation_ta": "தரவுத்தளத்திலிருந்து ஒரு முழு அட்டவணையையும் நீக்க `DROP TABLE` கட்டளை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The function that returns the largest value of the selected column is:",
+    "question_text_ta": "எந்த செயற்கூறு தேர்ந்தெடுக்கப்பட்ட புலத்தின் பெரிய மதிப்பைத் திருப்பி அனுப்பும்?",
+    "options": [
+      { "key": "A", "text": "`HIGH()`" },
+      { "key": "B", "text": "`MAX()`" },
+      { "key": "C", "text": "`MAXIMUM()`" },
+      { "key": "D", "text": "`LARGE()`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In SQL, the aggregate function `MAX(column_name)` returns the largest (maximum) value in the specified column.",
+    "explanation_ta": "SQL-இல் தேர்ந்தெடுக்கப்பட்ட புலத்தின் (column) மிகப்பெரிய மதிப்பைத் திருப்பி அனுப்பும் செயற்கூறு `MAX()` ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The datatype whose representation is known are called:",
+    "question_text_ta": "உருவமைப்பு அறியப்பட்ட தரவு வகை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Concrete datatype" },
+      { "key": "B", "text": "Built-in datatype" },
+      { "key": "C", "text": "Abstract datatype" },
+      { "key": "D", "text": "Derived datatype" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Concrete datatype is a datatype whose representation is known (whereas an Abstract datatype is defined by its behaviour/operations independently of its representation).",
+    "explanation_ta": "உருவமைப்பு (representation) அறியப்பட்ட தரவு வகை 'Concrete datatype' என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "A Function which calls itself, is called as:",
+    "question_text_ta": "தன்னைத்தானே அழைத்துக்கொள்ளும் செயற்கூறு ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Lambda (லாம்டா)" },
+      { "key": "B", "text": "Built-in (உள்ளிணைந்த)" },
+      { "key": "C", "text": "Return statement" },
+      { "key": "D", "text": "Recursion (தற்சுழற்சி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A function that calls itself directly or indirectly to solve a problem is called a Recursive function, and the process is Recursion.",
+    "explanation_ta": "தன்னைத்தானே அழைத்துக்கொள்ளும் செயற்கூறு 'தற்சுழற்சி' (Recursion) என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The mode which is used when dealing with non-text files like image or exe files:",
+    "question_text_ta": "உருவப்படம் அல்லது இயங்குநிலை கோப்பு போன்று உரை அல்லாத கோப்புகளை கையாள பயன்படும் முறை :",
+    "options": [
+      { "key": "A", "text": "`xls` mode" },
+      { "key": "B", "text": "Text mode (உரை)" },
+      { "key": "C", "text": "`csv` mode" },
+      { "key": "D", "text": "Binary mode (இருமநிலை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Binary mode (`'b'`, such as `'rb'` or `'wb'`) is used when reading or writing non-text files like images (`.jpg`, `.png`) or executable (`.exe`) files.",
+    "explanation_ta": "படம் (image) அல்லது `.exe` போன்ற உரை அல்லாத கோப்புகளைக் கையாள 'இருமநிலை முறை' (Binary mode) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "In dynamic programming, the technique of storing the previously calculated values is called:",
+    "question_text_ta": "இயங்கு நிரலாக்கத்தில், ஏற்கனவே கணக்கீடு செய்த மதிப்புகளை சேமிக்கும் யுக்தி ________ என அழைக்கப்படும்.",
+    "options": [
+      { "key": "A", "text": "Memoization (நினைவிருத்தல்)" },
+      { "key": "B", "text": "Saving value property (மதிப்பை சேமிக்கும் பண்பு)" },
+      { "key": "C", "text": "Mapping" },
+      { "key": "D", "text": "Storing value property (மதிப்பை சேகரிக்கும் பண்பு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Memoization is an optimization technique used in dynamic programming where results of expensive/overlapping subproblems are stored in a lookup table so they don't have to be recomputed.",
+    "explanation_ta": "இயங்கு நிரலாக்கத்தில் (Dynamic programming) ஏற்கனவே கணக்கிட்ட மதிப்புகளைச் சேமித்து மீண்டும் பயன்படுத்துவது 'நினைவிருத்தல்' (Memoization) எனப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Let `setA = {3, 6, 9}`, `setB = {1, 3, 9}`. The result of the following snippet `print(setA | setB)`:",
+    "question_text_ta": "`setA = {3, 6, 9}`, `setB = {1, 3, 9}` எனில், `print(setA | setB)`-ன் விளைவு :",
+    "options": [
+      { "key": "A", "text": "`{1}`" },
+      { "key": "B", "text": "`{3, 6, 9, 1, 3, 9}`" },
+      { "key": "C", "text": "`{1, 3, 6, 9}`" },
+      { "key": "D", "text": "`{3, 9}`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The pipe operator `|` performs the set union operation (`setA.union(setB)`), combining all unique elements from both sets without duplicates: `{1, 3, 6, 9}`.",
+    "explanation_ta": "`|` செயற்குறி இரு கணங்களின் சேர்ப்புக் கணத்தை (Union) உருவாக்கும்; எனவே வெளியீடு `{1, 3, 6, 9}` ஆகும்."
+  }
+]

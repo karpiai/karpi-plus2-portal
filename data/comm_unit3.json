@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which system gives full scope to individual strength and responsibility in an organization?",
+    "question_text_ta": "தனிநபரின் பலத்திற்கும் பொறுப்பிற்கும் முழு வாய்ப்பளிக்கும் மேலாண்மை முறை எது?",
+    "options": [
+      { "key": "A", "text": "MBO (Management by Objectives / குறிக்கோள்கள் வழி மேலாண்மை)" },
+      { "key": "B", "text": "MBE (Management by Exception)" },
+      { "key": "C", "text": "MBM (Management by Motivation)" },
+      { "key": "D", "text": "MBA" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management by Objectives (MBO) is a system that gives full scope to individual strength, self-control, and responsibility by involving subordinates in setting their own performance targets.",
+    "explanation_ta": "குறிக்கோள்கள் வழி மேலாண்மை (MBO) என்பது கீழ்நிலைப் பணியாளர்களை இலக்கு நிர்ணயத்தில் ஈடுபடுத்தி, அவர்களின் தனிநபர் திறனுக்கும் பொறுப்பிற்கும் முழு வாய்ப்பளிக்கும் முறையாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "What is the first step in the process of Management by Objectives (MBO)?",
+    "question_text_ta": "குறிக்கோள்கள் வழி மேலாண்மை (MBO) செயல்முறையின் முதல் படி எது?",
+    "options": [
+      { "key": "A", "text": "Defining Organisational Objectives (நிறுவனத்தின் குறிக்கோள்களை வரையறுத்தல்)" },
+      { "key": "B", "text": "Fixing Key Result Areas (KRAs)" },
+      { "key": "C", "text": "Appraisal of Activities" },
+      { "key": "D", "text": "Matching Resources with Activities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The first step in MBO is defining overall organizational objectives by the top management, from which all departmental and individual targets flow.",
+    "explanation_ta": "MBO-ன் முதல் படி நிறுவனத்தின் ஒட்டுமொத்த நீண்டகால மற்றும் குறுகிய காலக் குறிக்கோள்களை உயர்மட்ட மேலாண்மை வரையறுப்பதாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which system keeps management alert to opportunities and threats by identifying critical problems?",
+    "question_text_ta": "முக்கிய பிரச்சனைகளை அடையாளம் கண்டு வாய்ப்புகள் மற்றும் அச்சுறுத்தல்கள் குறித்து மேலாண்மையை விழிப்புடன் வைத்திருக்கும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "MBE (Management by Exception / விதிவிலக்கு வழி மேலாண்மை)" },
+      { "key": "B", "text": "MBO (Management by Objectives)" },
+      { "key": "C", "text": "MBM" },
+      { "key": "D", "text": "MBA" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management by Exception (MBE) keeps management alert to opportunities and threats by filtering routine matters and bringing only significant variances and critical problems to executive attention.",
+    "explanation_ta": "விதிவிலக்கு வழி மேலாண்மை (MBE) வழக்கமான பணிகளை கீழ்மட்டத்திடம் விட்டுவிட்டு, அசாதாரண விலகல்கள் மற்றும் முக்கிய பிரச்சனைகளை மட்டும் உயர்மட்டத்திற்குத் தெரிவித்து விழிப்புடன் வைக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Delegation of authority is easily done with the help of ______.",
+    "question_text_ta": "அதிகாரப் பகிர்வு எதன் உதவியுடன் மிக எளிதாகச் செய்யப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "MBO (Management by Objectives / குறிக்கோள்கள் வழி மேலாண்மை)" },
+      { "key": "B", "text": "MBM" },
+      { "key": "C", "text": "MBA" },
+      { "key": "D", "text": "Centralization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under MBO, targets and goals are clearly predefined, which makes delegation of authority to subordinates straightforward and measurable.",
+    "explanation_ta": "MBO முறையில் ஒவ்வொருவரின் இலக்கும் கடமையும் தெளிவாக வரையறுக்கப்படுவதால் அதிகாரப் பகிர்வு மிக எளிதாக நடைபெறுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Management by Objectives (MBO) was popularized in the USA by ______.",
+    "question_text_ta": "அமெரிக்காவில் குறிக்கோள்கள் வழி மேலாண்மையை (MBO) பிரபலப்படுத்தியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "George Odiorne (ஜார்ஜ் ஓடியோர்ன்)" },
+      { "key": "B", "text": "Henry Fayol" },
+      { "key": "C", "text": "F.W. Taylor" },
+      { "key": "D", "text": "Prof. Reddin" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "While Peter F. Drucker first introduced the concept in 1954, MBO was systematically developed and popularized in the USA by George Odiorne.",
+    "explanation_ta": "பீட்டர் எஃப். டிரக்கர் இக்கோட்பாட்டை அறிமுகப்படுத்தியிருந்தாலும், அமெரிக்காவில் இதனைப் பிரபலப்படுத்தியவர் ஜார்ஜ் ஓடியோர்ன் ஆவார்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Who originally coined and introduced the concept of Management by Objectives (MBO) in his 1954 book 'The Practice of Management'?",
+    "question_text_ta": "1954-ல் 'தி பிராக்டீஸ் ஆஃப் மேனேஜ்மென்ட்' என்ற நூலில் குறிக்கோள்கள் வழி மேலாண்மை (MBO) என்ற கருத்தை முதலில் அறிமுகப்படுத்தியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Peter F. Drucker (பீட்டர் எஃப். டிரக்கர்)" },
+      { "key": "B", "text": "George Odiorne" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "Elton Mayo" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Peter F. Drucker was the pioneer who introduced the concept of Management by Objectives in 1954.",
+    "explanation_ta": "1954 ஆம் ஆண்டில் பீட்டர் எஃப். டிரக்கர் தான் முதன்முதலில் MBO தத்துவத்தை தனது நூலில் அறிமுகப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "What does the abbreviation 'KRA' stand for in the MBO process?",
+    "question_text_ta": "MBO செயல்முறையில் 'KRA' என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Key Result Areas (முக்கிய முடிவுப் பகுதிகள்)" },
+      { "key": "B", "text": "Key Resource Allocations" },
+      { "key": "C", "text": "Knowledge Resource Areas" },
+      { "key": "D", "text": "Key Routine Activities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "KRA stands for Key Result Areas, which are specific priority operational areas where high performance is essential to achieve company objectives.",
+    "explanation_ta": "KRA என்பது Key Result Areas (முக்கிய முடிவுப் பகுதிகள்) ஆகும்; இவை நிறுவனத்தின் வெற்றிக்கு முதன்மையான செயல்பாட்டுத் துறைகளாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which of the following is commonly considered an example of a Key Result Area (KRA)?",
+    "question_text_ta": "பின்வருவனவற்றுள் முக்கிய முடிவுப் பகுதிக்கு (KRA) சிறந்த உதாரணம் எது?",
+    "options": [
+      { "key": "A", "text": "Profitability, Market Standing, and Innovation (இலாபத்தன்மை, சந்தை நிலை மற்றும் புதுமை)" },
+      { "key": "B", "text": "Daily office cleaning" },
+      { "key": "C", "text": "Typing speed of clerk" },
+      { "key": "D", "text": "Lunch break duration" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Key Result Areas relate to vital corporate metrics such as profitability, market standing, innovation, productivity, financial resources, and worker performance.",
+    "explanation_ta": "இலாபம் ஈட்டுதல், சந்தையில் நிறுவனத்தின் நன்மதிப்பு, புதிய கண்டுபிடிப்புகள், மற்றும் உற்பத்தித்திறன் ஆகியவை முக்கிய முடிவுப் பகுதிகளாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Management by Exception (MBE) is based on which fundamental managerial philosophy?",
+    "question_text_ta": "விதிவிலக்கு வழி மேலாண்மை (MBE) எந்த அடிப்படைக் கொள்கையின் மீது கட்டமைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "'An attempt to control everything results in controlling nothing' (எல்லாவற்றையும் கட்டுப்படுத்த முயன்றால் எதையும் கட்டுப்படுத்த முடியாது)" },
+      { "key": "B", "text": "'One plan and one head for all activities'" },
+      { "key": "C", "text": "'Do not think before acting'" },
+      { "key": "D", "text": "'Maximum centralization at all costs'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBE is rooted in the classical principle that attempting to micromanage and control every routine detail leads to loss of control over what truly matters.",
+    "explanation_ta": "எல்லா விவகாரங்களிலும் தலையிட்டு அனைத்தையும் கட்டுப்படுத்த நினைத்தால் எதையுமே கட்டுப்படுத்த முடியாமல் போய்விடும் என்ற தத்துவமே MBE-ன் அடிப்படையாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "In a factory, 5 defects per 100 units are permissible and handled by the floor supervisor. If defects reach 12 per 100, who must intervene under MBE?",
+    "question_text_ta": "100 அலகுகளில் 5 குறைபாடுகள் வரை மேற்பார்வையாளர் கையாளலாம்; குறைபாடுகள் 12 ஆக உயரும் போது MBE முறைப்படி யார் தலையிட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Production Manager / Senior Management (உற்பத்தி மேலாளர் / உயர்மட்ட மேலாளர்)" },
+      { "key": "B", "text": "Machine operator only" },
+      { "key": "C", "text": "Apprentice worker" },
+      { "key": "D", "text": "Security staff" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under MBE, normal variations within limits (≤5) are resolved locally. When deviations cross the threshold (>5), an exception has occurred that demands immediate senior executive intervention.",
+    "explanation_ta": "அனுமதிக்கப்பட்ட வரம்பை (5) மீறும் போது அது விதிவிலக்கு நிகழ்வாகக் கருதப்பட்டு, உற்பத்தி மேலாளரின் நேரடி கவனத்திற்கு கொண்டு செல்லப்படும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "How does Management by Objectives (MBO) improve worker motivation?",
+    "question_text_ta": "குறிக்கோள்கள் வழி மேலாண்மை (MBO) பணியாளர்களை எவ்வாறு ஊக்கப்படுத்துகிறது?",
+    "options": [
+      { "key": "A", "text": "Through job enrichment and active participation in goal setting (பணி செறிவூட்டல் மற்றும் இலக்கு நிர்ணயத்தில் பங்கேற்பின் மூலம்)" },
+      { "key": "B", "text": "By eliminating performance reviews" },
+      { "key": "C", "text": "By withholding annual increments" },
+      { "key": "D", "text": "Through constant punitive threats" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBO motivates subordinates by enriching their jobs, assigning clear personal responsibility, and encouraging participative target setting.",
+    "explanation_ta": "பணியாளர்களைத் திட்டமிடுதலிலும் இலக்கு நிர்ணயத்திலும் நேரடியாக ஈடுபடுத்துவதால் அவர்களின் பணித்திறனும் மனநிறைவும் கூடுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "What is the primary role of periodic review meetings in the MBO process?",
+    "question_text_ta": "MBO முறையில் குறிப்பிட்ட கால இடைவெளிக் கூட்டங்களின் (Periodic review meetings) முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To review progress, identify bottlenecks, and take corrective measures (முன்னேற்றத்தை மதிப்பீடு செய்து தடைகளை நீக்கி சரிசெய்தல்)" },
+      { "key": "B", "text": "To reduce employee salaries" },
+      { "key": "C", "text": "To celebrate social events" },
+      { "key": "D", "text": "To dissolve trade unions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Periodic meetings allow superiors and subordinates to check progress, assess difficulties, and fine-tune resources to ensure target completion.",
+    "explanation_ta": "செயல்பாடுகளைக் கண்காணித்து, எழும் தடைகளைக் கண்டறிந்து, உரிய காலத்தில் வழிகாட்டிக் குறிக்கோள்களை அடைய இக்கூட்டங்கள் உதவுகின்றன."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which of the following is a major disadvantage of MBO?",
+    "question_text_ta": "குறிக்கோள்கள் வழி மேலாண்மையின் (MBO) முக்கிய குறைபாடு எது?",
+    "options": [
+      { "key": "A", "text": "It is time-consuming, expensive, and involves heavy paperwork (அதிக நேரம், செலவு மற்றும் அதிக காகிதப்பணி தேவையாகிறது)" },
+      { "key": "B", "text": "It eliminates planning altogether" },
+      { "key": "C", "text": "It restricts subordinate involvement" },
+      { "key": "D", "text": "It ignores individual accountability" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBO requires substantial time from senior staff, frequent meetings, extensive documentation, and can focus overly on short-term quantifiable goals.",
+    "explanation_ta": "MBO முறையைச் செயல்படுத்த மூத்த அதிகாரிகளுக்கு அதிக நேரம் தேவைப்படுகிறது; மேலும் இது அதிக ஆவணப் பணிகளையும் செலவுகளையும் ஏற்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Why does MBO often place excessive emphasis on short-term objectives over long-term goals?",
+    "question_text_ta": "MBO ஏன் பெரும்பாலும் நீண்டகால இலக்குகளை விட குறுகிய காலக் குறிக்கோள்களுக்கு அதிக முக்கியத்துவம் அளிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Short-term operational targets are easier to measure and quantify (குறுகிய கால இலக்குகளை எளிதாக அளவிட முடியும்)" },
+      { "key": "B", "text": "Long-term goals are banned in MBO" },
+      { "key": "C", "text": "Governments forbid annual plans" },
+      { "key": "D", "text": "Short-term goals require zero budget" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because annual appraisals demand immediate quantifiable metrics, managers tend to prioritize 6- to 12-month measurable milestones at the cost of long-term vision.",
+    "explanation_ta": "மதிப்பீட்டிற்கு குறுகிய கால அளவிடக்கூடிய இலக்குகளே எளிதானவை என்பதால், நீண்டகால தொலைநோக்குத் திட்டங்கள் பின்தள்ளப்பட வாய்ப்புள்ளது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "What is the final step in the MBO process?",
+    "question_text_ta": "MBO செயல்முறையின் இறுதிப் படி எது?",
+    "options": [
+      { "key": "A", "text": "Reappraisal of Objectives (குறிக்கோள்களை மறுமதிப்பீடு செய்தல்)" },
+      { "key": "B", "text": "Appraisal of Activities" },
+      { "key": "C", "text": "Fixing Key Result Areas" },
+      { "key": "D", "text": "Matching Resources" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The final step in MBO is reappraising objectives to adapt to dynamic market, technological, and economic shifts.",
+    "explanation_ta": "மாறுபடும் தொழில் சூழல்களுக்கு ஏற்ப நிறுவனத்தின் குறிக்கோள்களை மீண்டும் ஆய்வு செய்து திருத்தியமைப்பதே (மறுமதிப்பீடு) இறுதிப் படியாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "How does Management by Exception (MBE) benefit senior executives the most?",
+    "question_text_ta": "விதிவிலக்கு வழி மேலாண்மை (MBE) உயர்மட்ட அதிகாரிகளுக்கு எவ்வாறு பெரிதும் பயனளிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Saves executive time by delegating routine tasks to subordinates (வழக்கமான பணிகளை ஒப்படைத்து மேலாளர்களின் நேரத்தைச் சேமிக்கிறது)" },
+      { "key": "B", "text": "Permits executives to stop working entirely" },
+      { "key": "C", "text": "Eliminates all operational risk" },
+      { "key": "D", "text": "Prevents any feedback from staff" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBE filters out mundane day-to-day matters, allowing senior leaders to channel their time and energy toward strategic planning and crisis resolution.",
+    "explanation_ta": "அன்றாட வழக்கமான சிக்கல்களை கீழ்நிலை ஊழியர்களே தீர்த்துக் கொள்வதால், மூத்த மேலாளர்களின் பொன்னான நேரம் சேமிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "In MBE, what action is required when performance deviation is insignificant or within permissible limits?",
+    "question_text_ta": "MBE-ல் விலகல்கள் மிகக் குறைவாகவோ அல்லது அனுமதிக்கப்பட்ட வரம்பிற்குள் இருக்கும்போதோ என்ன நடவடிக்கை தேவைப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "No action is required from senior management (உயர் மேலாண்மையின் எந்த நடவடிக்கையும் தேவையில்லை)" },
+      { "key": "B", "text": "Immediate termination of all staff" },
+      { "key": "C", "text": "Complete factory shutdown" },
+      { "key": "D", "text": "Calling an emergency board meeting" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If deviations are within acceptable tolerances, lower-level supervisors handle them normally; senior managers take no action and remain focused on strategic matters.",
+    "explanation_ta": "விலகல்கள் வரம்பிற்குள் இருக்கும் போது கீழ்நிலைப் பணியாளர்களே கையாள்வர்; உயர்மட்ட மேலாளர்கள் இதில் தலையிடத் தேவையில்லை."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which of the following is a drawback of Management by Exception (MBE)?",
+    "question_text_ta": "விதிவிலக்கு வழி மேலாண்மையின் (MBE) ஒரு குறைபாடு எது?",
+    "options": [
+      { "key": "A", "text": "Power remains concentrated only at top levels, which can demotivate lower staff (முக்கிய அதிகாரங்கள் உயர்மட்டத்தில் மட்டுமே குவிந்து கீழ்மட்டத்தினரைச் சோர்வடையச் செய்யலாம்)" },
+      { "key": "B", "text": "Requires daily board meetings" },
+      { "key": "C", "text": "Completely prevents business expansion" },
+      { "key": "D", "text": "Forces executives to handle every minor fault" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because only senior managers hold authority over major decisions, lower-level staff may feel marginalized, leading to demotivation.",
+    "explanation_ta": "முக்கியமான முடிவெடுக்கும் அதிகாரம் உயர்மட்ட மேலாளர்களிடம் மட்டுமே இருப்பதால், கீழ்மட்ட ஊழியர்களிடையே ஊக்கமின்மை ஏற்படலாம்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "What role does the 'Matching Resources with Objectives' step play in the MBO process?",
+    "question_text_ta": "MBO செயல்முறையில் 'வளங்களைக் குறிக்கோள்களுடன் பொருத்துதல்' என்பதன் முக்கியத்துவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Ensures that personnel have the required tools, raw materials, and funds to achieve their targets (இலக்குகளை எட்டத் தேவையான கருவிகள், மூலப்பொருட்கள் மற்றும் நிதியை உறுதி செய்கிறது)" },
+      { "key": "B", "text": "Forces employees to supply their own raw materials" },
+      { "key": "C", "text": "Freezes all organizational expenditure" },
+      { "key": "D", "text": "Transfers all assets to external agencies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Setting goals without assigning necessary resources leads to failure. Objectives must be supported with proper allocation of technical, physical, human, and financial capital.",
+    "explanation_ta": "இலக்குகளை நிர்ணயித்த பிறகு அவற்றை நிறைவேற்றத் தேவையான மூலப்பொருட்கள், கருவிகள் மற்றும் நிதியை ஒதுக்கீடு செய்வதே இதன் பணியாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Under MBO, what ensures that one department does not work at cross-purposes with another?",
+    "question_text_ta": "MBO முறையில் ஒரு துறை மற்றொரு துறையின் நோக்கத்திற்கு முரணாகச் செயல்படாமல் தடுப்பது எது?",
+    "options": [
+      { "key": "A", "text": "Departmental targets are aligned consistently with overall organizational objectives (துறை இலக்குகள் நிறுவனத்தின் பொதுக் குறிக்கோள்களுடன் ஒருங்கிணைக்கப்படுகின்றன)" },
+      { "key": "B", "text": "Elimination of departmental heads" },
+      { "key": "C", "text": "Complete isolation of production from sales" },
+      { "key": "D", "text": "Strict legal bans on internal communications" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBO integrates individual and departmental goals into the overarching company mission, eliminating conflicting efforts across departments.",
+    "explanation_ta": "ஒவ்வொரு துறையின் இலக்குகளும் நிறுவனத்தின் பொதுக் குறிக்கோளுடன் ஒத்திருக்குமாறு ஒருங்கிணைக்கப்படுவதால் துறைகளுக்கிடையே முரண்பாடு எழுவதில்லை."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "George Odiorne defined MBO as a process whereby superior and subordinate managers jointly do which of the following?",
+    "question_text_ta": "ஜார்ஜ் ஓடியோர்னின் கூற்றுப்படி MBO என்பது உயர் மற்றும் கீழ்நிலை மேலாளர்கள் இணைந்து எதைச் செய்வதாகும்?",
+    "options": [
+      { "key": "A", "text": "Identify common goals, define areas of responsibility, and assess performance (பொது இலக்குகளை அடையாளம் கண்டு, பொறுப்புகளை வரையறுத்து, செயல்திறனை மதிப்பிடுதல்)" },
+      { "key": "B", "text": "Fix arbitrary salary cuts" },
+      { "key": "C", "text": "Avoid day-to-day meetings" },
+      { "key": "D", "text": "Transfer company assets" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Odiorne defined MBO as a collaborative process where superiors and subordinates jointly define common goals, outline individual responsibilities, and evaluate performance contributions.",
+    "explanation_ta": "பொதுவான இலக்குகளைக் கண்டறிந்து, ஒவ்வொருவரின் பொறுப்பையும் வரையறுத்து, அதனடிப்படையில் செயல்பாடுகளை மதிப்பீடு செய்யும் கூட்டு முயற்சியே MBO ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "How does MBE increase the span of control for senior managers?",
+    "question_text_ta": "விதிவிலக்கு வழி மேலாண்மை (MBE) மேலாளர்களின் மேற்பார்வை வீச்செல்லையை (Span of control) எவ்வாறு அதிகரிக்கச் செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "Managers only handle major deviations, allowing them to oversee more teams efficiently (முக்கிய விலகல்களை மட்டும் கையாள்வதால் அதிக குழுக்களைக் கண்காணிக்க முடிகிறது)" },
+      { "key": "B", "text": "By eliminating middle management entirely" },
+      { "key": "C", "text": "By increasing manual inspections" },
+      { "key": "D", "text": "By making decisions without business data" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because routine operational decisions are handled locally, executives are freed from micromanagement, enabling them to comfortably manage a broader span of control.",
+    "explanation_ta": "அன்றாட சிக்கல்களை கீழ்மட்டத்தினரே தீர்ப்பதால், மேலாளர்கள் அதிக அளவிலான துறைகளையும் குழுக்களையும் எளிதாக வழிநடத்த முடிகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "Which of the following is a risk if objectives set under MBO are kept too rigid and inflexible?",
+    "question_text_ta": "MBO-ல் குறிக்கோள்கள் மிகவும் நெகிழ்வற்றதாகவும் (Rigid) இறுக்கமாகவும் வைக்கப்பட்டால் ஏற்படும் ஆபத்து என்ன?",
+    "options": [
+      { "key": "A", "text": "The organization cannot adapt to changing economic and market circumstances (மாறிவரும் பொருளாதார மற்றும் சந்தை சூழலுக்கு ஏற்ப மாற முடியாது)" },
+      { "key": "B", "text": "Product quality instantly becomes zero" },
+      { "key": "C", "text": "Company shares become invalid" },
+      { "key": "D", "text": "Subordinates gain total control of the board" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a dynamic commercial environment, if MBO targets cannot be revised as internal or external market factors shift, the planned business results will fail.",
+    "explanation_ta": "சந்தை மற்றும் பொருளாதார சூழல்கள் மாறும் போது குறிக்கோள்களை மாற்றாவிட்டால் நிறுவனத்தால் திட்டமிட்ட பலன்களைப் பெற முடியாது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "In the process of MBE, deviation analysis is performed by equating:",
+    "question_text_ta": "MBE செயல்முறையில் விலகல் பகுப்பாய்வு (Deviation analysis) எவற்றை ஒப்பிட்டு செய்யப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Actual performance with established standards or norms (உண்மையான செயல்பாட்டை நிர்ணயிக்கப்பட்ட தரநிலைகளுடன் ஒப்பிடுதல்)" },
+      { "key": "B", "text": "Last year's profits with competitors' losses" },
+      { "key": "C", "text": "Total bank assets with employee loans" },
+      { "key": "D", "text": "Raw material weight with finished goods count" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Deviation analysis in MBE compares actual performance against established standards to determine if variances exceed acceptable limits.",
+    "explanation_ta": "முன்கூட்டியே தீர்மானிக்கப்பட்ட தரநிலைகளுடன் உண்மையான செயல்பாடுகளை ஒப்பிட்டு விலகல்கள் அனுமதிக்கப்பட்ட வரம்பிற்குள் உள்ளதா என ஆராயப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management by Objectives (MBO) and Management by Exception (MBE)",
+    "question_text_en": "In performance appraisal under MBO, why is the process considered more objective than traditional appraisal methods?",
+    "question_text_ta": "MBO முறையில் பணியாளர் மதிப்பீடு பாரம்பரிய முறைகளை விட நடுநிலையானதாகக் (Objective) கருதப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Appraisal is based on pre-agreed verifiable targets rather than subjective personal traits (முன்கூட்டியே ஒப்புக்கொள்ளப்பட்ட அளவிடக்கூடிய இலக்குகளின் அடிப்படையில் அமைவதால்)" },
+      { "key": "B", "text": "Supervisors evaluate employees without records" },
+      { "key": "C", "text": "External agencies decide ratings by lottery" },
+      { "key": "D", "text": "Seniority is the sole criterion evaluated" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MBO evaluates performance against mutually agreed, verifiable, and measurable goals, eliminating supervisor bias, favoritism, and subjective personality judgements.",
+    "explanation_ta": "தனிப்பட்ட விருப்பு வெறுப்பின்றி, தொடக்கத்திலேயே ஒப்புக்கொள்ளப்பட்ட அளவிடக்கூடிய இலக்குகளை பணியாளர் அடைந்துள்ளாரா என்பதை வைத்து மட்டுமே மதிப்பிடப்படுகிறது."
+  }
+]

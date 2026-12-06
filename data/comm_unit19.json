@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The business environment is broadly classified into which two categories?",
+    "question_text_ta": "வணிகச் சூழல் பரவலாக எந்த இரு பிரிவுகளாக வகைப்படுத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Internal and External Environment (அக மற்றும் புறச் சூழல்)" },
+      { "key": "B", "text": "Financial and Physical Environment" },
+      { "key": "C", "text": "Political and Social Environment" },
+      { "key": "D", "text": "National and International Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The business environment consists of the Internal Environment (factors within the firm) and the External Environment (forces outside the control of the firm).",
+    "explanation_ta": "வணிகச் சூழல் என்பது நிறுவனத்தின் கட்டுப்பாட்டிற்குள் இருக்கும் அகச் சூழல் மற்றும் நிறுவனத்திற்கு வெளியே செயல்படும் புறச் சூழல் என இருவகைப்படும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which of the following is considered an element of the Internal Environment of a business?",
+    "question_text_ta": "பின்வருவனவற்றுள் ஒரு வணிகத்தின் அகச் சூழலின் கூறாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Vision, Mission, and Value System (தொலைநோக்குப் பார்வை, பணி இலக்கு மற்றும் நிறுவன விழுமியங்கள்)" },
+      { "key": "B", "text": "Customers" },
+      { "key": "C", "text": "Competitors" },
+      { "key": "D", "text": "Suppliers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The internal environment includes factors under the direct control of the firm, such as its vision, mission, objectives, value system, corporate culture, and organizational structure.",
+    "explanation_ta": "தொலைநோக்குப் பார்வை, பணிப்பணி, இலக்குகள், நன்னெறி விழுமியங்கள் மற்றும் நிறுவனக் கட்டமைப்பு ஆகியவை நிறுவனத்தின் நேரடிக் கட்டுப்பாட்டிலுள்ள அகச் சூழல் காரணிகளாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The external environment of a business is divided into which two sub-environments?",
+    "question_text_ta": "வணிகத்தின் புறச் சூழல் எந்த இரு துணைச் சூழல்களாகப் பிரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Micro and Macro Environment (நுண் சூழல் மற்றும் பருப்பொருள் / பேரியல் சூழல்)" },
+      { "key": "B", "text": "Local and Regional Environment" },
+      { "key": "C", "text": "Monetary and Fiscal Environment" },
+      { "key": "D", "text": "Physical and Digital Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The external environment is subdivided into the Micro Environment (operating factors close to the enterprise) and the Macro Environment (broad general societal forces).",
+    "explanation_ta": "புறச் சூழலானது நிறுவனத்திற்கு நெருக்கமான 'நுண் சூழல்' (Micro Environment) மற்றும் ஒட்டுமொத்த பொதுவான 'பேரியல் சூழல்' (Macro Environment) என இரண்டாகப் பிரிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which of the following is a component of the Micro Environment of a business?",
+    "question_text_ta": "பின்வருவனவற்றுள் வணிகத்தின் நுண் சூழலில் (Micro Environment) இடம்பெறும் காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Suppliers, Customers, and Competitors (வழங்குநர்கள், வாடிக்கையாளர்கள் மற்றும் போட்டியாளர்கள்)" },
+      { "key": "B", "text": "Gross Domestic Product (GDP)" },
+      { "key": "C", "text": "National Inflation rate" },
+      { "key": "D", "text": "Climatic conditions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The micro environment comprises actors in the firm's immediate environment that directly affect its operational capacity, including suppliers, customers, marketing intermediaries, competitors, and financiers.",
+    "explanation_ta": "நிறுவனத்தின் அன்றாட நடவடிக்கைகளை உடனடியாகப் பாதிக்கும் வாடிக்கையாளர்கள், போட்டியாளர்கள், வழங்குநர்கள் மற்றும் சந்தை இடைநிலையாளர்கள் நுண் சூழல் காரணிகள் ஆவர்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which of the following belongs to the Macro Environment of a business?",
+    "question_text_ta": "பின்வருவனவற்றுள் வணிகத்தின் பேரியல் சூழலைச் (Macro Environment) சார்ந்தது எது?",
+    "options": [
+      { "key": "A", "text": "Political, Economic, Socio-Cultural, and Technological forces (அரசியல், பொருளாதார, சமூக-கலாச்சார மற்றும் தொழில்நுட்பக் காரணிகள்)" },
+      { "key": "B", "text": "Company board members" },
+      { "key": "C", "text": "Raw material suppliers" },
+      { "key": "D", "text": "Retail distributors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The macro environment represents broad external forces that affect all enterprises across the economy, encompassing political, economic, socio-cultural, technological, environmental, and legal factors (PESTEL).",
+    "explanation_ta": "அரசியல், சட்ட, பொருளாதார, தொழில்நுட்ப, மற்றும் சமூகக் கலாச்சாரக் காரணிகள் ஒட்டுமொத்த சந்தையையும் பாதிக்கும் பேரியல் சூழலின் கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "In the modern strategic business model, what does the acronym 'VUCA' stand for?",
+    "question_text_ta": "நவீன வணிக உத்தி மாதிரியில் 'VUCA' என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Volatility, Uncertainty, Complexity, and Ambiguity (நிலையற்ற தன்மை, நிச்சயமற்ற தன்மை, சிக்கலான தன்மை மற்றும் தெளிவற்ற தன்மை)" },
+      { "key": "B", "text": "Value, Utility, Capacity, and Action" },
+      { "key": "C", "text": "Volume, Uniformity, Control, and Access" },
+      { "key": "D", "text": "Vision, Unity, Courage, and Assessment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "VUCA describes the dynamic future business landscape characterized by Volatility (rapid, unexpected change), Uncertainty (unpredictability), Complexity (multiple interconnected factors), and Ambiguity (lack of clarity).",
+    "explanation_ta": "VUCA என்பது நவீன வணிகத்தின் நிலையற்ற தன்மை (Volatility), நிச்சயமற்ற தன்மை (Uncertainty), சிக்கலான தன்மை (Complexity), மற்றும் தெளிவற்ற தன்மை (Ambiguity) ஆகியவற்றைக் குறிக்கிறது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Corporate Governance refers to the system of rules, practices, and processes by which a firm is:",
+    "question_text_ta": "நிறுவன ஆளுகை (Corporate Governance) என்பது எதனை வழிநடத்தும் விதிகள் மற்றும் நடைமுறைகளின் அமைப்பாகும்?",
+    "options": [
+      { "key": "A", "text": "Directed, controlled, and managed with fairness and transparency (நேர்மை மற்றும் வெளிப்படைத்தன்மையுடன் வழிநடத்தப்பட்டு கட்டுப்படுத்தப்படுவது)" },
+      { "key": "B", "text": "Exempted from paying income taxes" },
+      { "key": "C", "text": "Forced into compulsory state liquidation" },
+      { "key": "D", "text": "Operated without any Board of Directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Corporate governance is the framework through which companies are directed and controlled ethically, ensuring accountability, fairness, and transparency toward all stakeholders.",
+    "explanation_ta": "நிறுவன ஆளுகை என்பது அனைத்துப் பங்குதாரர்களின் நலனையும் பாதுகாத்து, வெளிப்படைத்தன்மை, நம்பகத்தன்மை மற்றும் நேர்மையுடன் நிறுவனத்தை வழிநடத்தும் முறையாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Goods and Services Tax (GST) is what type of tax?",
+    "question_text_ta": "சரக்கு மற்றும் சேவை வரி (GST) எவ்வகை வரியாகும்?",
+    "options": [
+      { "key": "A", "text": "Destination-based comprehensive indirect tax (இலக்கு அடிப்படையிலான விரிவான மறைமுக வரி)" },
+      { "key": "B", "text": "Origin-based direct property tax" },
+      { "key": "C", "text": "Direct personal income tax" },
+      { "key": "D", "text": "Municipal water tax" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "GST is a comprehensive, multi-stage, destination-based indirect tax levied on the supply of goods and services in India, replacing multiple central and state indirect levies.",
+    "explanation_ta": "GST என்பது நாடு முழுவதும் பொருட்கள் மற்றும் சேவைகளின் வழங்கல் மீது விதிக்கப்படும் விரிவான, இலக்கு அடிப்படையிலான மறைமுக வரியாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "On which historic date was the Goods and Services Tax (GST) officially rolled out across India?",
+    "question_text_ta": "இந்தியா முழுவதும் சரக்கு மற்றும் சேவை வரி (GST) அதிகாரப்பூர்வமாக எந்த நாளில் அமல்படுத்தப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "July 1, 2017 (1 ஜூலை 2017)" },
+      { "key": "B", "text": "April 1, 2017" },
+      { "key": "C", "text": "November 8, 2016" },
+      { "key": "D", "text": "January 1, 2018" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "GST was implemented across India on July 1, 2017, through the 101st Constitutional Amendment Act, unifying the nation under 'One Nation, One Tax'.",
+    "explanation_ta": "'ஒரே நாடு, ஒரே வரி' என்ற முழக்கத்துடன் 2017 ஆம் ஆண்டு ஜூலை 1 ஆம் தேதி முதல் இந்தியா முழுவதும் GST வரி நடைமுறைக்கு வந்தது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Under the Indian GST framework, what does 'IGST' stand for?",
+    "question_text_ta": "இந்திய GST வரி அமைப்பில் 'IGST' என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Integrated Goods and Services Tax (ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரி)" },
+      { "key": "B", "text": "Interstate General Sales Tax" },
+      { "key": "C", "text": "Indian Goods Supply Tariff" },
+      { "key": "D", "text": "Internal Government Service Tax" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "IGST stands for Integrated Goods and Services Tax, which is levied by the Central Government on all inter-state supplies of goods and services as well as on imports.",
+    "explanation_ta": "IGST என்பது மாநிலங்களுக்கு இடையேயான சரக்கு மற்றும் சேவைப் பரிமாற்றங்கள் மற்றும் இறக்குமதிகளின் மீது விதிக்கப்படும் ஒருங்கிணைந்த சரக்கு மற்றும் சேவை வரியாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "For intra-state transactions (sales within the same state), which two taxes are levied simultaneously in equal proportion under GST?",
+    "question_text_ta": "ஒரே மாநிலத்திற்குள் நடைபெறும் சரக்கு விற்பனையின் போது சம விகிதத்தில் விதிக்கப்படும் இரு வரிகள் எவை?",
+    "options": [
+      { "key": "A", "text": "CGST and SGST (மத்திய ஜிஎஸ்டி மற்றும் மாநில ஜிஎஸ்டி)" },
+      { "key": "B", "text": "IGST and UTGST" },
+      { "key": "C", "text": "Customs duty and Excise duty" },
+      { "key": "D", "text": "VAT and Octroi" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On intra-state transactions, GST is shared equally between the Centre and the State as Central GST (CGST) and State GST (SGST).",
+    "explanation_ta": "ஒரு மாநிலத்திற்குள்ளேயே நடைபெறும் விற்பனையின் போது மத்திய சரக்கு மற்றும் சேவை வரி (CGST) மற்றும் மாநில சரக்கு மற்றும் சேவை வரி (SGST) என இரண்டும் சமமாக வசூலிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The national slogan or motto adopted for the implementation of the Goods and Services Tax in India is:",
+    "question_text_ta": "இந்தியாவில் GST வரி அமலாக்கத்திற்காக ஏற்றுக்கொள்ளப்பட்ட தேசிய தாரக மந்திரம் எது?",
+    "options": [
+      { "key": "A", "text": "'One Nation, One Tax, One Market' ('ஒரே நாடு, ஒரே வரி, ஒரே சந்தை')" },
+      { "key": "B", "text": "'Make in India'" },
+      { "key": "C", "text": "'Digital India'" },
+      { "key": "D", "text": "'Clean India, Green India'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "GST was introduced under the vision of creating an integrated common national market under the unifying slogan 'One Nation, One Tax, One Market'.",
+    "explanation_ta": "பலதரப்பட்ட மாநில மற்றும் மத்திய மறைமுக வரிகளை நீக்கி, பொதுவான சந்தையை உருவாக்கும் நோக்குடன் 'ஒரே நாடு, ஒரே வரி, ஒரே சந்தை' என்ற முழக்கம் முன்னெடுக்கப்பட்டது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The Economic Environment of a business is directly shaped by which of the following forces?",
+    "question_text_ta": "வணிகத்தின் பொருளாதாரச் சூழல் பின்வரும் எவற்றால் நேரடியாக வடிவமைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Fiscal policy, monetary policy, inflation, and national income trends (நிதி நிலைக் கொள்கை, பணவியல் கொள்கை, பணவீக்கம் மற்றும் தேசிய வருமானம்)" },
+      { "key": "B", "text": "Weather forecasts only" },
+      { "key": "C", "text": "Personal dietary habits of factory guards" },
+      { "key": "D", "text": "Family rituals of local retailers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The economic environment consists of macro-economic parameters including GDP growth, inflation, interest rates, exchange rates, monetary policy (by the central bank), and fiscal policy (by the government).",
+    "explanation_ta": "அரசின் வரவு செலவுத் திட்டக் கொள்கை, ரிசர்வ் வங்கியின் பணக் கொள்கை, வட்டி விகிதங்கள், பணவீக்கம் மற்றும் மொத்த உள்நாட்டு உற்பத்தி ஆகியவை பொருளாதாரச் சூழலின் கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Demographic factors such as population size, age distribution, gender ratio, literacy rate, and rural-urban migration form part of the:",
+    "question_text_ta": "மக்கள் தொகை அளவு, வயது வரம்பு, பாலின விகிதம், கல்வியறிவு, மற்றும் நகரமயமாதல் போன்ற மக்கள் தொகையியல் காரணிகள் எந்தச் சூழலின் கீழ் வருகின்றன?",
+    "options": [
+      { "key": "A", "text": "Socio-Cultural Environment (சமூக-கலாச்சாரச் சூழல்)" },
+      { "key": "B", "text": "Internal Environment" },
+      { "key": "C", "text": "Technological Environment" },
+      { "key": "D", "text": "Legal Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Demographic composition, cultural values, religious beliefs, traditions, lifestyles, and literacy levels constitute the socio-cultural environment shaping customer demand patterns.",
+    "explanation_ta": "மக்கள்தொகை மாற்றங்கள், வாழ்க்கை முறை, மரபுகள், பழக்கவழக்கங்கள், மற்றும் குடும்ப அமைப்புகள் ஆகியவை சமூக-கலாச்சாரச் சூழலின் பகுதியாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The rapid adoption of Artificial Intelligence (AI), cloud computing, automation, and robotics in production represents the impact of the:",
+    "question_text_ta": "செயற்கை நுண்ணறிவு (AI), கணினி ஆட்டோமேஷன் மற்றும் ரோபாட்டிக்ஸ் ஆகியவற்றின் விரைவான வளர்ச்சி எந்தச் சூழலின் தாக்கத்தைப் பிரதிபலிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Technological Environment (தொழில்நுட்பச் சூழல்)" },
+      { "key": "B", "text": "Political Environment" },
+      { "key": "C", "text": "Natural Environment" },
+      { "key": "D", "text": "Social Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The technological environment encompasses scientific innovations, R&D breakthroughs, digitalization, and automation that transform products, processes, and service delivery.",
+    "explanation_ta": "அறிவியல் கண்டுபிடிப்புகள், புதிய மென்பொருட்கள், கணினிமயமாக்கல் மற்றும் அதிநவீன உற்பத்தி முறைகள் ஆகியவை தொழில்நுட்பச் சூழலின் ஆதிக்கமாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "A stable, corruption-free government with clear, consistent industrial policies creates which favorable business environment?",
+    "question_text_ta": "தெளிவான தொழில் கொள்கையுடன் கூடிய நிலையான, ஊழலற்ற அரசாங்கம் எவ்வகையான சாதகமான வணிகச் சூழலை உருவாக்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Political Environment (அரசியல் சூழல்)" },
+      { "key": "B", "text": "Natural Environment" },
+      { "key": "C", "text": "Internal Environment" },
+      { "key": "D", "text": "Micro Environment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The political environment encompasses political ideology, government stability, law enforcement, and state attitudes toward private enterprise and foreign investment.",
+    "explanation_ta": "அரசியல் உறுதித்தன்மை, அமைதியான சட்டம் ஒழுங்கு, மற்றும் முதலீட்டாளர்களுக்கு ஆதரவான அரசு கொள்கைகள் அரசியல் சூழலின் முக்கியக் கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The legal environment of business in India is governed by statutes enacted by:",
+    "question_text_ta": "இந்தியாவில் வணிகத்தின் சட்டச் சூழலானது எவரால் இயற்றப்படும் சட்டங்களால் நிர்வகிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Parliament and State Legislatures (நாடாளுமன்றம் மற்றும் மாநில சட்டமன்றங்கள்)" },
+      { "key": "B", "text": "Private trade cartels" },
+      { "key": "C", "text": "Chambers of commerce independently" },
+      { "key": "D", "text": "Foreign corporate boards" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The legal environment consists of legislation enacted by Parliament and State Assemblies (such as the Companies Act, Consumer Protection Act, Factories Act, and Competition Act) along with judicial pronouncements.",
+    "explanation_ta": "நாடாளுமன்றம் மற்றும் சட்டமன்றங்கள் இயற்றும் வணிகச் சட்டங்கள் (நிறுவனச் சட்டம், தொழிலாளர் சட்டம், நுகர்வோர் பாதுகாப்புச் சட்டம்) சட்டச் சூழலைத் தீர்மானிக்கின்றன."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The 'Cascading Effect' of taxation which was successfully eliminated by the introduction of GST refers to:",
+    "question_text_ta": "GST அறிமுகப்படுத்தப்பட்டதன் மூலம் வெற்றிகரமாக அகற்றப்பட்ட வரிகளின் 'அடுக்கு விளைவு' (Cascading Effect) என்பது எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "'Tax on Tax' leading to artificial price escalation ('வரி மீது வரி' விதிக்கப்பட்டு விலை அதிகரிப்பது)" },
+      { "key": "B", "text": "Zero tax on luxury imported cars" },
+      { "key": "C", "text": "Exemption of income tax for agriculturalists" },
+      { "key": "D", "text": "Uniform distribution of cash bonuses" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cascading effect refers to the compounding 'tax on tax' under pre-GST indirect regimes. GST's seamless input tax credit (ITC) chain eliminated this distortion, lowering supply costs.",
+    "explanation_ta": "பழைய வரி முறையில் ஒரு பொருளின் மீதான வரியின் மீதும் மீண்டும் வரி விதிக்கப்படும் 'வரி மீது வரி' என்ற இரட்டை வரிச் சுமையே அடுக்கு விளைவாகும்; GST இதனை நீக்கியது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which of the following goods is currently KEPT OUTSIDE the purview of the Goods and Services Tax (GST)?",
+    "question_text_ta": "தற்போது சரக்கு மற்றும் சேவை வரியின் (GST) வரம்பிற்கு வெளியே வைக்கப்பட்டுள்ள பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Petroleum crude, petrol, diesel, and alcohol for human consumption (கச்சா எண்ணெய், பெட்ரோல், டீசல் மற்றும் மனித நுகர்வுக்கான மதுபானம்)" },
+      { "key": "B", "text": "Automobiles and motorbikes" },
+      { "key": "C", "text": "Smartphones and laptops" },
+      { "key": "D", "text": "Processed food packets" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Alcohol for human consumption, petroleum crude, motor spirit (petrol), high-speed diesel, natural gas, and aviation turbine fuel are kept outside GST, subject to state excise and VAT.",
+    "explanation_ta": "பெட்ரோலியப் பொருட்கள் (பெட்ரோல், டீசல், கச்சா எண்ணெய்) மற்றும் மதுபானங்கள் ஆகியவை தற்போது GST வரம்பிற்குள் கொண்டுவரப்படவில்லை."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "The constitutional body responsible for making recommendations on GST tax slabs, exemptions, and threshold limits in India is the:",
+    "question_text_ta": "இந்தியாவில் GST வரி விகிதங்கள், விலக்குகள் மற்றும் வரம்புகளைத் தீர்மானிக்கும் அரசியலமைப்பு அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "GST Council (சரக்கு மற்றும் சேவை வரிக் குழு / கவுன்சில்)" },
+      { "key": "B", "text": "Planning Commission" },
+      { "key": "C", "text": "NITI Aayog exclusively" },
+      { "key": "D", "text": "Finance Commission of India" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The GST Council, chaired by the Union Finance Minister and comprising State Finance Ministers, is the apex constitutional body governing all GST rates, rules, and exemptions.",
+    "explanation_ta": "மத்திய நிதி அமைச்சர் தலைமையில் மாநில நிதி அமைச்சர்களை உறுப்பினர்களாகக் கொண்ட 'ஜிஎஸ்டி கவுன்சில்' தான் ஜிஎஸ்டி தொடர்பான முடிவுகளை எடுக்கும் உச்ச அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which of the following is an example of the Natural / Physical Environment influencing business?",
+    "question_text_ta": "இயற்கை அல்லது புவியியல் சூழல் (Natural Environment) வணிகத்தைப் பாதிப்பதற்கு சிறந்த உதாரணம் எது?",
+    "options": [
+      { "key": "A", "text": "Availability of natural minerals, river water, soil fertility, and climatic weather patterns (கனிம வளங்கள், ஆற்று நீர், நில வளம் மற்றும் பருவநிலை மாற்றங்கள்)" },
+      { "key": "B", "text": "Bank repo rate reductions" },
+      { "key": "C", "text": "Stock market fluctuations" },
+      { "key": "D", "text": "Changes in corporate tax slabs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The natural environment comprises geographical location, mineral wealth, water availability, climate, ecological balance, and natural resources required as raw materials for business.",
+    "explanation_ta": "புவியியல் அமைவிடம், கனிம வளங்கள், நதிகள், தட்பவெப்ப நிலை, மற்றும் பருவமழை ஆகியவை தொழில்களுக்குத் தேவையான மூலப்பொருட்களைத் தரும் இயற்கைச் சூழலாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Why is the business environment described as 'Dynamic' in nature?",
+    "question_text_ta": "வணிகச் சூழல் 'இயங்கு தன்மை' (Dynamic) கொண்டது என விவரிக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "It keeps constantly changing due to shifting technologies, consumer tastes, and government policies (தொழில்நுட்பம், வாடிக்கையாளர் ரசனை மற்றும் அரசு கொள்கைகள் தொடர்ந்து மாறுவதால்)" },
+      { "key": "B", "text": "It remains frozen and static for centuries" },
+      { "key": "C", "text": "It has no connection with corporate survival" },
+      { "key": "D", "text": "It operates strictly within factory gates" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The business environment is dynamic because its underlying economic, socio-cultural, political, and technological factors are in a state of continuous flux and evolution.",
+    "explanation_ta": "சந்தை விருப்பங்கள், அரசியல் முடிவுகள், தொழில்நுட்பப் புரட்சிகள் மற்றும் பொருளாதாரக் காரணிகள் தொடர்ந்து மாறுவதால் வணிகச் சூழல் நிலையானதல்ல, இயங்கு தன்மை கொண்டதாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Which classic Tamil couplet (Kural 484) introduces Chapter 19, highlighting the imperative of matching action with the right place, time, and environment?",
+    "question_text_ta": "'ஞாலம் கருதினுங் கைகூடும் காலம் கருதி இடத்தாற் செயின்' (குறள் 484) உணர்த்தும் முக்கிய வணிக நெறி எது?",
+    "options": [
+      { "key": "A", "text": "Even the whole world can be mastered if one chooses the right time, appropriate place, and suitable environment for action (காலத்தையும் இடத்தையும் அறிந்து தகுந்த சூழலில் செயல்பட்டால் உலகத்தையே வெல்ல முடியும்)" },
+      { "key": "B", "text": "One should start production without evaluating the market" },
+      { "key": "C", "text": "Time and place have zero influence on business profits" },
+      { "key": "D", "text": "Only money matters, regardless of external conditions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 484 affirms that an enterprise can accomplish even seemingly impossible goals if managers assess the external environment carefully, matching strategies to the right time and right location.",
+    "explanation_ta": "உரிய காலத்தையும், பொருத்தமான இடத்தையும் உணர்ந்து அதற்கேற்ற சூழலில் செயல்பட்டால் முழு உலகத்தையே அடைய நினைத்தாலும் அது கைகூடும் என இக்குறள் கூறுகிறது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Good corporate governance mandates the appointment of which independent professionals on company boards to safeguard minority shareholder interests?",
+    "question_text_ta": "சிறுபான்மைப் பங்குதாரர்களின் நலன்களைப் பாதுகாக்க நிறுவன இயக்குநரவையில் நியமிக்கப்பட வேண்டியவர்கள் யார்?",
+    "options": [
+      { "key": "A", "text": "Independent Directors (சார்பற்ற / சுதந்திரமான இயக்குநர்கள்)" },
+      { "key": "B", "text": "Promoter's immediate family members only" },
+      { "key": "C", "text": "Trade union daily workers" },
+      { "key": "D", "text": "Executive marketing agents" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under corporate governance norms and company law, Independent Directors who have no material or pecuniary interest with management are inducted to maintain objective, impartial oversight.",
+    "explanation_ta": "நிறுவனத்தின் வெளிப்படைத்தன்மையைப் பேணவும் பொது முதலீட்டாளர்களின் உரிமைகளைப் பாதுகாக்கவும் சுதந்திரமான சார்பற்ற இயக்குநர்கள் (Independent Directors) நியமிக்கப்படுகின்றனர்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "question_text_en": "Environmental scanning is an ongoing process of:",
+    "question_text_ta": "சுற்றுச்சூழல் நுண்ணாய்வு (Environmental Scanning) என்பது எதற்கான தொடர்ச்சியான செயல்முறையாகும்?",
+    "options": [
+      { "key": "A", "text": "Monitoring, evaluating, and identifying emerging external opportunities and threats facing the firm (நிறுவனத்திற்கு ஏற்படும் வெளிப்புற வாய்ப்புகள் மற்றும் அச்சுறுத்தல்களைக் கண்டறிந்து கண்காணித்தல்)" },
+      { "key": "B", "text": "Physically cleaning the shop floor" },
+      { "key": "C", "text": "Scanning barcode tags on grocery items" },
+      { "key": "D", "text": "Printing duplicate balance sheets" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Environmental scanning is the continuous monitoring and analysis of external forces, enabling management to identify emerging business opportunities and neutralize strategic threats.",
+    "explanation_ta": "சுற்றுச்சூழல் நுண்ணாய்வு என்பது சந்தையில் ஏற்படும் மாற்றங்களைக் கூர்ந்து கவனித்து, நிறுவனத்திற்கு வரும் வாய்ப்புகளையும் அச்சுறுத்தல்களையும் முன்கூட்டியே அறிந்து திட்டமிடுவதாகும்."
+  }
+]

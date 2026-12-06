@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following is a distinct syntactic block?",
+    "question_text_ta": "பின்வரும் எது தனித்தன்மையான தொடரியல் தொகுதிகளைக் கொண்டதாகும்?",
+    "options": [
+      { "key": "A", "text": "Subroutines (துணை நிரல்கள்)" },
+      { "key": "B", "text": "Function (செயற்கூறு)" },
+      { "key": "C", "text": "Definition (வரையறை)" },
+      { "key": "D", "text": "Modules (தொகுதிகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A Function is a distinct syntactic block of code that can be invoked with arguments. (Repeated from May 2022).",
+    "explanation_ta": "செயற்கூறு (Function) என்பது தனித்தன்மையான தொடரியல் தொகுதியாகும் (distinct syntactic block)."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following functions that build the abstract data type?",
+    "question_text_ta": "பின்வரும் எந்த செயற்கூறு அருவமாக்கம் தரவு வகையை உருவமைக்கப் பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Constructors" },
+      { "key": "B", "text": "Recursive" },
+      { "key": "C", "text": "Destructors" },
+      { "key": "D", "text": "Nested" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Constructors are functions that build/construct abstract data types. (Repeated from September 2020 & May 2021).",
+    "explanation_ta": "அருவமாக்கம் தரவு வகையை (ADT) உருவாக்கும் செயற்கூறுகள் 'Constructors' ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The ________ rule is used to decide the order in which the scopes are to be searched.",
+    "question_text_ta": "________ விதி வரையெல்லை தேடப்பட வேண்டிய வரிசையை தீர்மானிக்கப் பயன்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "`LBEG`" },
+      { "key": "B", "text": "`LEGB`" },
+      { "key": "C", "text": "`GEBL`" },
+      { "key": "D", "text": "`GBLE`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Python resolves variable names using the `LEGB` rule: Local → Enclosing → Global → Built-in scope.",
+    "explanation_ta": "பைத்தானில் மாறிகளின் வரையெல்லை தேடப்படும் வரிசையைத் தீர்மானிக்கும் விதி `LEGB` (Local → Enclosing → Global → Built-in) ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Binary search is also called as:",
+    "question_text_ta": "இருமத் தேடல் ________ என்றும் அழைக்கப்படும்.",
+    "options": [
+      { "key": "A", "text": "Random search (தொடரற்ற தேடல்)" },
+      { "key": "B", "text": "Linear search (வரிசைமுறைத் தேடல்)" },
+      { "key": "C", "text": "Half-interval search (பாதி இடைவெளித் தேடல்)" },
+      { "key": "D", "text": "Sequential search (தொடர் தேடல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Binary search repeatedly divides a sorted search interval in half, so it is also known as Half-interval search.",
+    "explanation_ta": "இருமத் தேடல் (Binary search) தேடல் இடைவெளியைப் பாதியாகக் குறைத்துச் செயல்படுவதால் இது 'பாதி இடைவெளித் தேடல்' (Half-interval search) எனவும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which operator is also called as conditional operator?",
+    "question_text_ta": "எந்த செயற்குறி நிபந்தனை செயற்குறி என்றும் அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Logical (தருக்க)" },
+      { "key": "B", "text": "Ternary (மும்ம செயற்குறி)" },
+      { "key": "C", "text": "Assignment (மதிப்பிருத்தல்)" },
+      { "key": "D", "text": "Relational (தொடர்புடைய)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Ternary operator (`x if condition else y`) evaluates an expression based on a condition and is therefore also called a conditional operator.",
+    "explanation_ta": "நிபந்தனையின் அடிப்படையில் மதிப்பீடு செய்யும் மும்ம செயற்குறி (Ternary operator) 'நிபந்தனை செயற்குறி' (conditional operator) எனவும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following is known as definite loop?",
+    "question_text_ta": "பின்வரும் எது வரையறுக்கப்பட்ட மடக்கு (definite loop) ஆகும்?",
+    "options": [
+      { "key": "A", "text": "`for`" },
+      { "key": "B", "text": "`do...while`" },
+      { "key": "C", "text": "`if...else`" },
+      { "key": "D", "text": "`while`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The `for` loop iterates over a known sequence/range with a definite number of iterations and is called a definite loop (`while` is an indefinite/entry-controlled condition loop).",
+    "explanation_ta": "தெளிவான எண்ணிக்கையிலான சுழற்சிகளைக் கொண்ட `for` மடக்கு 'வரையறுக்கப்பட்ட மடக்கு' (definite loop) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following keyword is used to exit a function block?",
+    "question_text_ta": "எந்த சிறப்பு சொல் செயற்கூறு தொகுதியை முடித்து வைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "`finally`" },
+      { "key": "B", "text": "`define`" },
+      { "key": "C", "text": "`def`" },
+      { "key": "D", "text": "`return`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "`return` exits a function block and returns control (and optionally a value) to the caller. (Repeated from May 2021).",
+    "explanation_ta": "செயற்கூறு தொகுதியை முடித்து வெளியேற `return` சிறப்புச் சொல் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The subscript of a string may be:",
+    "question_text_ta": "சரத்தின் கீழ் ஒட்டு (subscript/index) என்பது :",
+    "options": [
+      { "key": "A", "text": "positive or negative numbers (நேர்மறை அல்லது எதிர்மறை எண்கள்)" },
+      { "key": "B", "text": "positive numbers (நேர்மறை எண்கள்)" },
+      { "key": "C", "text": "both positive and negative numbers (நேர்மறை மற்றும் எதிர்மறை எண்கள்)" },
+      { "key": "D", "text": "negative numbers (எதிர்மறை எண்கள்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Python, a string subscript (index) can be both positive (starting from $0$ left-to-right) and negative (starting from $-1$ right-to-left).",
+    "explanation_ta": "பைத்தானில் சரத்தின் சுட்டெண் (subscript) நேர்மறை ($0, 1, 2...$) மற்றும் எதிர்மறை ($-1, -2...$) ஆகிய இரு எண்களாகவும் அமையலாம்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following is the output of the given Python code?\n```python\nstr1 = \"Computer Science\"\nprint(str1[::-1])\n```",
+    "question_text_ta": "பின்வருவனவற்றுள் எது கீழ்க்கண்ட பைத்தான் நிரலுக்கான வெளியீடாகும்?\n```python\nstr1 = \"Computer Science\"\nprint(str1[::-1])\n```",
+    "options": [
+      { "key": "A", "text": "`ecneicS retupmoC`" },
+      { "key": "B", "text": "`Computer Science`" },
+      { "key": "C", "text": "`eniS eumC`" },
+      { "key": "D", "text": "`Cmue Sine`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Slicing with step `-1` (`str1[::-1]`) reverses the entire string `\"Computer Science\"`, producing `\"ecneicS retupmoC\"`.",
+    "explanation_ta": "`str1[::-1]` என்பது சரத்தைத் தலைகீழாக (reverse) மாற்றி `ecneicS retupmoC` என வெளியிடும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Class members are accessed through ________ operator.",
+    "question_text_ta": "இனக்குழு உறுப்புகள் ________ செயற்குறியின் மூலம் அணுகப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "`#`" },
+      { "key": "B", "text": "`&`" },
+      { "key": "C", "text": "`%`" },
+      { "key": "D", "text": "`.` (Dot operator / புள்ளி செயற்குறி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Class members are accessed via the dot operator (`.`). (Repeated from April 2020 & April 2023).",
+    "explanation_ta": "இனக்குழு உறுப்புகள் புள்ளிச் செயற்குறி (`.`) மூலம் அணுகப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Who developed ER model?",
+    "question_text_ta": "ER மாதிரியை உருவாக்கியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Chend" },
+      { "key": "B", "text": "Chen" },
+      { "key": "C", "text": "Chand" },
+      { "key": "D", "text": "E F Codd" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Entity-Relationship (ER) model was developed by Peter Chen in 1976.",
+    "explanation_ta": "ER மாதிரியை (Entity-Relationship model) உருவாக்கியவர் பீட்டர் சென் (Chen) ஆவார்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Queries can be generated using:",
+    "question_text_ta": "வினவல்களை (queries) உருவாக்கப் பயன்படுவது :",
+    "options": [
+      { "key": "A", "text": "`MODIFY`" },
+      { "key": "B", "text": "`SELECT`" },
+      { "key": "C", "text": "`ALTER`" },
+      { "key": "D", "text": "`ORDER BY`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In SQL, queries to retrieve and filter records from tables are written using the `SELECT` command.",
+    "explanation_ta": "SQL-இல் வினவல்களை (queries) உருவாக்கித் தரவுகளைப் பெற `SELECT` கட்டளை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Making some changes in the data of the existing file or adding more data is called:",
+    "question_text_ta": "ஏற்கனவே உள்ள கோப்பில் உள்ள தரவுகளில் சில மாற்றங்கள் செய்வதும், அல்லது மேலும் தரவை சேர்ப்பதையும் ________ என்று அழைக்கலாம்.",
+    "options": [
+      { "key": "A", "text": "Modification (மாற்றம் செய்தல்)" },
+      { "key": "B", "text": "Editing (பதிப்பித்தல்)" },
+      { "key": "C", "text": "Alteration (திருத்துதல்)" },
+      { "key": "D", "text": "Appending (இறுதியில் சேர்த்தல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Adding more data to the end of an existing file is called Appending (using append mode `'a'`).",
+    "explanation_ta": "ஏற்கனவே உள்ள கோப்பின் இறுதியில் புதிய தரவுகளைச் சேர்ப்பது 'இறுதியில் சேர்த்தல்' (Appending) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The module which allows to interface with the Windows operating system is:",
+    "question_text_ta": "Windows இயக்க முறைமையுடன் தொடர்பு கொள்ள எந்த கூறுநிலை அனுமதிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "`csv` module" },
+      { "key": "B", "text": "`OS` module" },
+      { "key": "C", "text": "`getopt` module" },
+      { "key": "D", "text": "`sys` module" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The `os` module provides interfacing with the operating system. (Repeated from May 2021).",
+    "explanation_ta": "இயக்க முறைமையுடன் தொடர்பு கொள்ள `os` கூறுநிலை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which of the following keyword avoids the duplicate?",
+    "question_text_ta": "பின்வரும் எந்த சிறப்பு சொல் நகல்களைத் (duplicates) தவிர்க்கும்?",
+    "options": [
+      { "key": "A", "text": "`Where`" },
+      { "key": "B", "text": "`Distinct`" },
+      { "key": "C", "text": "`GroupBy`" },
+      { "key": "D", "text": "`Remove`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The SQL `DISTINCT` keyword in a `SELECT DISTINCT` query eliminates duplicate rows from the result set.",
+    "explanation_ta": "SQL வினவல்களில் நகல் மதிப்புகளைத் (duplicates) தவிர்க்க `DISTINCT` சிறப்புச் சொல் பயன்படுகிறது."
+  }
+]

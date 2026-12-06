@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Startup India scheme was officially launched by the Government of India in which year?",
+    "question_text_ta": "'ஸ்டார்ட்-அப் இந்தியா' (Startup India) திட்டம் இந்திய அரசாங்கத்தால் எந்த ஆண்டு அதிகாரப்பூர்வமாகத் தொடங்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "2016 (16 ஜனவரி 2016)" },
+      { "key": "B", "text": "2014" },
+      { "key": "C", "text": "2015" },
+      { "key": "D", "text": "2018" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Startup India initiative was launched on January 16, 2016, to build a strong ecosystem that nurtures innovation, generates employment, and fosters economic growth.",
+    "explanation_ta": "தொழில்முனைவோர் புத்தாக்கத்தை ஊக்குவித்து, வேலைவாய்ப்புகளைப் பெருக்கும் நோக்கில் 'ஸ்டார்ட்-அப் இந்தியா' இயக்கம் ஜனவரி 16, 2016 அன்று தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The Stand-Up India scheme specifically facilitates bank loans between ₹10 lakhs and ₹1 crore to at least one borrower per bank branch belonging to which category?",
+    "question_text_ta": "'ஸ்டாண்ட்-அப் இந்தியா' (Stand-Up India) திட்டம் ஒவ்வொரு வங்கிக் கிளையிலும் குறைந்தபட்சம் ஒருவருக்கு ₹10 இலட்சம் முதல் ₹1 கோடி வரை கடன் வழங்க எவ்வகைப் பிரிவினருக்கு வழிகோலுகிறது?",
+    "options": [
+      { "key": "A", "text": "SC or ST and at least one Woman borrower (பட்டியலின/பழங்குடியினர் மற்றும் குறைந்தபட்சம் ஒரு பெண் தொழில்முனைவோர்)" },
+      { "key": "B", "text": "Retired government officials only" },
+      { "key": "C", "text": "Multinational corporate directors" },
+      { "key": "D", "text": "Large industrial business houses" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Stand-Up India facilitates bank loans between ₹10 lakhs and ₹1 crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch for setting up greenfield enterprises.",
+    "explanation_ta": "ஒவ்வொரு வங்கிக் கிளையிலும் குறைந்தபட்சம் ஒரு பட்டியல் சாதி (SC) அல்லது பழங்குடியினர் (ST) மற்றும் ஒரு பெண் தொழில் முனைவோருக்கு புதிய தொழில்களைத் தொடங்க ₹10 இலட்சம் முதல் ₹1 கோடி வரை கடன் தருவதே ஸ்டாண்ட்-அப் இந்தியா திட்டமாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under the Make in India initiative, how many core manufacturing and service sectors were targeted for investment and technological innovation?",
+    "question_text_ta": "'மேக் இன் இந்தியா' (Make in India) இயக்கத்தின் கீழ் முதலீடு மற்றும் தொழில்நுட்ப வளர்ச்சிக்காக எத்தனை முக்கிய உற்பத்தி மற்றும் சேவைத் துறைகள் அடையாளம் காணப்பட்டன?",
+    "options": [
+      { "key": "A", "text": "25 Sectors (25 துறைகள்)" },
+      { "key": "B", "text": "10 Sectors" },
+      { "key": "C", "text": "15 Sectors" },
+      { "key": "D", "text": "50 Sectors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Make in India was launched in September 2014, covering 25 priority sectors to transform India into a global design and manufacturing hub.",
+    "explanation_ta": "இந்தியாவை உலகளாவிய உற்பத்தி மையமாக மாற்றும் நோக்கில் செப்டம்பர் 2014-ல் தொடங்கப்பட்ட 'மேக் இன் இந்தியா' திட்டத்தில் 25 முதன்மைத் துறைகள் தேர்ந்தெடுக்கப்பட்டன."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "What is the primary objective of the Atal Innovation Mission (AIM) established under NITI Aayog?",
+    "question_text_ta": "நிதி ஆயோக்கின் கீழ் நிறுவப்பட்ட 'அடல் புத்தாக்க இயக்கம்' (AIM) என்பதன் முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Promoting a culture of innovation and scientific entrepreneurship through Atal Tinkering Labs and Incubators (அடல் டிங்கரிங் ஆய்வகங்கள் மற்றும் இன்குபேட்டர்கள் மூலம் புத்தாக்கச் சிந்தனையை வளர்த்தல்)" },
+      { "key": "B", "text": "Direct cash distribution to agricultural labourers" },
+      { "key": "C", "text": "Banning private startup incubators" },
+      { "key": "D", "text": "Managing national road tax collections" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Atal Innovation Mission (AIM) fosters scientific curiosity, research, and innovation through Atal Tinkering Labs (ATLs) in schools and Atal Incubation Centres (AICs) in universities and industries.",
+    "explanation_ta": "பள்ளி மாணவர்களிடையே புதிய கண்டுபிடிப்பு ஆர்வத்தைத் தூண்ட அடல் டிங்கரிங் ஆய்வகங்களையும், கல்லூரிகளில் புதிய தொழில் காப்பகங்களையும் அமைப்பதே அடல் புத்தாக்க இயக்கத்தின் பணியாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under Pradhan Mantri MUDRA Yojana (PMMY), the 'Shishu' loan category covers micro-loans up to what amount?",
+    "question_text_ta": "பிரதம மந்திரி முத்ரா யோஜனா (PMMY) திட்டத்தின் கீழ், 'சிசு' (Shishu) கடன் பிரிவு எவ்வளவு தொகை வரையிலான கடன்களை வழங்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Up to ₹50,000 (ரூ. 50,000 வரை)" },
+      { "key": "B", "text": "Up to ₹1,00,000" },
+      { "key": "C", "text": "Up to ₹5,00,000" },
+      { "key": "D", "text": "Up to ₹10,00,000" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under MUDRA loans, the 'Shishu' category covers micro-credit requirements for newly starting entrepreneurs up to ₹50,000.",
+    "explanation_ta": "முத்ரா கடன் திட்டத்தின் தொடக்க நிலையான 'சிசு' கடன் பிரிவில் தொழில் தொடங்கும் சிறு வணிகர்களுக்கு ₹50,000 வரை கடன் வழங்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under Pradhan Mantri MUDRA Yojana (PMMY), the 'Kishore' loan category covers financial assistance in which range?",
+    "question_text_ta": "முத்ரா யோஜனா திட்டத்தின் கீழ், 'கிஷோர்' (Kishore) கடன் பிரிவு எந்த வரம்பில் கடனுதவி வழங்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Above ₹50,000 and up to ₹5 Lakhs (ரூ. 50,000-க்கு மேல் ரூ. 5 இலட்சம் வரை)" },
+      { "key": "B", "text": "Above ₹5 Lakhs and up to ₹10 Lakhs" },
+      { "key": "C", "text": "Up to ₹25,000 only" },
+      { "key": "D", "text": "Above ₹10 Lakhs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The 'Kishore' category under MUDRA provides business loans ranging from above ₹50,000 up to ₹5 lakhs for developing growing enterprises.",
+    "explanation_ta": "முத்ரா திட்டத்தில் தொழில் நிறுவனத்தை விரிவுபடுத்த விரும்பும் தொழில்முனைவோருக்கு ₹50,000 முதல் ₹5 இலட்சம் வரை கடன் வழங்குவது 'கிஷோர்' பிரிவாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under Pradhan Mantri MUDRA Yojana (PMMY), the 'Tarun' loan category provides credit assistance in which bracket?",
+    "question_text_ta": "முத்ரா யோஜனா திட்டத்தின் கீழ், 'தருண்' (Tarun) கடன் பிரிவு எந்த வரம்பில் கடன்களை வழங்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Above ₹5 Lakhs and up to ₹10 Lakhs (ரூ. 5 இலட்சத்திற்கு மேல் ரூ. 10 இலட்சம் வரை)" },
+      { "key": "B", "text": "Up to ₹50,000 only" },
+      { "key": "C", "text": "₹50,000 to ₹1,00,000" },
+      { "key": "D", "text": "Above ₹25 Lakhs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The 'Tarun' category represents the highest tier under MUDRA, offering credit assistance from above ₹5 lakhs up to ₹10 lakhs for well-established micro-units.",
+    "explanation_ta": "முத்ரா கடன் திட்டத்தின் உச்சகட்ட பிரிவான 'தருண்' பிரிவில் ஏற்கனவே இயங்கி வரும் தொழில் நிறுவனங்களுக்கு ₹5 இலட்சத்திற்கு மேல் ₹10 இலட்சம் வரை கடன் வழங்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The autonomous non-banking finance institution established by the Government of India to refinance banks lending to micro-enterprises is known by the acronym MUDRA, which stands for:",
+    "question_text_ta": "சிறு வணிகங்களுக்குக் கடன் வழங்கும் வங்கிகளுக்கு மறுநிதியளிப்பு செய்ய அமைக்கப்பட்ட 'முத்ரா' (MUDRA) என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Micro Units Development and Refinance Agency (சிறு தொழில் அலகுகள் மேம்பாடு மற்றும் மறுநிதியளிப்பு முகமை)" },
+      { "key": "B", "text": "Medium Undertakings Development and Revenue Agency" },
+      { "key": "C", "text": "Monetary Union for Direct Rural Assistance" },
+      { "key": "D", "text": "Modern Urban Development and Recovery Association" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MUDRA stands for Micro Units Development and Refinance Agency, set up to refinance scheduled commercial banks, RRBs, and micro-finance institutions extending credit to micro/small business entities.",
+    "explanation_ta": "MUDRA என்பதன் விரிவாக்கம் 'Micro Units Development and Refinance Agency' என்பதாகும்; இது சிறு வணிக நிறுவனங்களுக்குக் கடனளிக்கும் வங்கிகளுக்கு மறுநிதி வசதியை வழங்குகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "A specialized organization that helps startup companies grow by providing workspace, seed capital, mentoring, training, and networking is called a:",
+    "question_text_ta": "தொடக்கநிலை நிறுவனங்களுக்குத் தேவையான அலுவலக இடம், தொடக்க மூலதனம், வழிகாட்டுதல் மற்றும் தொழில்நுட்ப வசதிகளை வழங்கி வளர்த்தெடுக்கும் அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Business Incubator (தொழில் காப்பகம் / இன்குபேட்டர்)" },
+      { "key": "B", "text": "Stock Exchange" },
+      { "key": "C", "text": "Clearing House" },
+      { "key": "D", "text": "Discount House" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Business incubators nurture young startup ventures during their fragile early stages by providing shared office space, technology infrastructure, seed funding access, and hands-on managerial coaching.",
+    "explanation_ta": "தொழில் காப்பகங்கள் (Incubators) புதிய தொழில்முனைவோரின் நிறுவனங்களுக்கு அலுவலக இடம், வழிகாட்டுதல், நிதி திரட்டுதல் போன்ற உதவிகளைச் செய்து ஆரம்பக் கட்டத்தில் உறுதுணையாக நிற்கின்றன."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The national initiative 'Digital India' supports modern entrepreneurs primarily by:",
+    "question_text_ta": "'டிஜிட்டல் இந்தியா' (Digital India) திட்டம் தொழில் முனைவோருக்கு எதன் மூலம் முதன்மையாக ஆதரவளிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Providing high-speed digital highway connectivity, paperless governance, and online public services (அதிவேக இணைய வசதி, காகிதமில்லா நிர்வாகம் மற்றும் இணையவழி அரசுச் சேவைகளை வழங்குதல்)" },
+      { "key": "B", "text": "Banning online commercial trading websites" },
+      { "key": "C", "text": "Enforcing mandatory manual cash paper bookkeeping" },
+      { "key": "D", "text": "Restricting internet usage to government offices" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Digital India empowers enterprises by creating robust national broadband infrastructure, universal digital identity (Aadhaar), cashless electronic payment interfaces (UPI), and streamlined e-governance.",
+    "explanation_ta": "நாடு தழுவிய அகண்ட அலைவரிசை இணையம், இணையவழி உரிமங்கள், மின்னணு பணப்பரிவர்த்தனைகள் மூலம் தொழில் தொடங்குவதை எளிதாக்க டிஜிட்டல் இந்தியா வழிவகுக்கிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The national scheme 'Skill India' was launched under which dedicated Union Ministry?",
+    "question_text_ta": "'ஸ்கில் இந்தியா' (Skill India) இயக்கம் எந்த மத்திய அமைச்சகத்தின் கீழ் தொடங்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Ministry of Skill Development and Entrepreneurship (MSDE / திறன் மேம்பாடு மற்றும் தொழில்முனைவு அமைச்சகம்)" },
+      { "key": "B", "text": "Ministry of Defence" },
+      { "key": "C", "text": "Ministry of External Affairs" },
+      { "key": "D", "text": "Ministry of Civil Aviation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Skill Development Mission (Skill India) was launched under the Ministry of Skill Development and Entrepreneurship (MSDE) to train youth in industrial, vocational, and business skills.",
+    "explanation_ta": "மத்திய திறன் மேம்பாடு மற்றும் தொழில்முனைவு அமைச்சகத்தின் (MSDE) மூலம் இளைஞர்களுக்குத் தொழில்சார் பயிற்சிகளையும் வேலைவாய்ப்புத் திறன்களையும் வழங்க ஸ்கில் இந்தியா திட்டம் தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Which flagship credit-linked subsidy scheme launched by the Ministry of MSME generates non-farm employment in rural and urban areas through the Khadi and Village Industries Commission (KVIC)?",
+    "question_text_ta": "கதர் மற்றும் கிராமத் தொழில் ஆணையம் (KVIC) மூலம் ஊரக மற்றும் நகர்ப்புறங்களில் விவசாயம் அல்லாத வேலைவாய்ப்பை உருவாக்க மத்திய அரசால் செயல்படுத்தப்படும் கடன் இணைக்கப்பட்ட மானியத் திட்டம் எது?",
+    "options": [
+      { "key": "A", "text": "PMEGP - Prime Minister's Employment Generation Programme (பிரதமரின் வேலைவாய்ப்பு உருவாக்கும் திட்டம்)" },
+      { "key": "B", "text": "Mid-Day Meal Scheme" },
+      { "key": "C", "text": "Indira Awas Yojana" },
+      { "key": "D", "text": "Antyodaya Anna Yojana" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Prime Minister's Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme administered by KVIC to establish micro-enterprises in non-farm manufacturing and service sectors.",
+    "explanation_ta": "PMEGP திட்டம் என்பது கிராமப்புற மற்றும் நகர்ப்புற இளைஞர்கள் சிறுதொழில்களைத் தொடங்கி வேலைவாய்ப்புகளை உருவாக்க கேவிஐசி (KVIC) மூலம் மானியத்துடன் கூடிய வங்கிக் கடனை வழங்கும் திட்டமாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "In Tamil Nadu, the specialized scheme 'NEEDS' introduced to assist educated youth in establishing manufacturing and service enterprises stands for:",
+    "question_text_ta": "தமிழ்நாட்டில் படித்த இளைஞர்கள் தொழில் தொடங்க உதவும் 'NEEDS' திட்டத்தின் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "New Entrepreneur-cum-Enterprise Development Scheme (புதிய தொழில் முனைவோர் மற்றும் தொழில் நிறுவன மேம்பாட்டுத் திட்டம்)" },
+      { "key": "B", "text": "National Education and Employment Development Scheme" },
+      { "key": "C", "text": "Native Entrepreneur Economic Distribution System" },
+      { "key": "D", "text": "New Enterprise and Energy Development Strategy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "NEEDS stands for New Entrepreneur-cum-Enterprise Development Scheme, an initiative of the Government of Tamil Nadu providing entrepreneurship training and 25% capital subsidy up to ₹75 lakhs (originally ₹25 lakhs/₹30 lakhs) to educated youth.",
+    "explanation_ta": "தமிழ்நாடு அரசின் புகழ்பெற்ற 'NEEDS' திட்டம் என்பது 'New Entrepreneur-cum-Enterprise Development Scheme' ஆகும்; இது படித்த இளைஞர்களுக்கு மானியத்துடன் கடன் வழங்கி தொழில்முனைவோராக மாற்றுகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under the NEEDS scheme of Tamil Nadu, what is the capital subsidy percentage provided by the State Government for project costs?",
+    "question_text_ta": "தமிழ்நாடு அரசின் NEEDS திட்டத்தின் கீழ் திட்ட மதிப்பீட்டில் எத்தனை சதவீத முதலீட்டு மானியம் வழங்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "25% Capital Subsidy (25% முதலீட்டு மானியம்)" },
+      { "key": "B", "text": "10% Capital Subsidy" },
+      { "key": "C", "text": "50% Capital Subsidy" },
+      { "key": "D", "text": "75% Capital Subsidy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under the NEEDS scheme, the Government of Tamil Nadu provides a 25% capital subsidy on the project cost alongside a 3% interest subvention on commercial bank loans.",
+    "explanation_ta": "NEEDS திட்டத்தின் கீழ் தொழில்திட்ட மதிப்பீட்டில் 25% வரை முதலீட்டு மானியமும், 3% வட்டி மானியமும் தமிழ்நாடு அரசால் வழங்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Which apex state-level financial corporation in Tamil Nadu provides term loans and financial assistance to micro, small, and medium industrial units?",
+    "question_text_ta": "தமிழ்நாட்டில் குறு, சிறு மற்றும் நடுத்தர தொழில் நிறுவனங்களுக்கு நீண்டகாலக் கடன்களை வழங்கும் முதன்மை மாநில அளவிலான நிதிக் கழகம் எது?",
+    "options": [
+      { "key": "A", "text": "TIIC - Tamil Nadu Industrial Investment Corporation (தமிழ்நாடு தொழில் முதலீட்டுக் கழகம்)" },
+      { "key": "B", "text": "RBI" },
+      { "key": "C", "text": "LIC" },
+      { "key": "D", "text": "SEBI" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Tamil Nadu Industrial Investment Corporation Limited (TIIC) is a state-level premier development finance institution providing term loans to MSMEs for land, building, and machinery.",
+    "explanation_ta": "தமிழ்நாடு தொழில் முதலீட்டுக் கழகம் (TIIC) மாநிலத்தில் தொழில் தொடங்குவோருக்குத் தேவையான ஆலை இடம், கட்டிடங்கள் மற்றும் இயந்திரங்களை வாங்கக் கடனுதவி அளிக்கும் முதன்மை அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Which Tamil Nadu government agency develops industrial estates, provides developed plots, and constructs ready-built factory sheds for small entrepreneurs?",
+    "question_text_ta": "தமிழ்நாட்டில் தொழிற்பேட்டைகளை அமைத்து, மனைப் பிரிவுகளையும் ஆலை கட்டிடங்களையும் சிறுதொழில் முனைவோருக்கு வழங்கும் அரசு முகமை எது?",
+    "options": [
+      { "key": "A", "text": "TANSIDCO - Tamil Nadu Small Industries Development Corporation (தமிழ்நாடு சிறுதொழில் வளர்ச்சி நிறுவனம்)" },
+      { "key": "B", "text": "TIDCO exclusively for foreign MNCs" },
+      { "key": "C", "text": "TNSTC" },
+      { "key": "D", "text": "TNEB" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "TANSIDCO (Tamil Nadu Small Industries Development Corporation Limited) establishes industrial estates, allots developed plots and built sheds, procures raw materials, and assists small-scale units.",
+    "explanation_ta": "சிட்கோ (TANSIDCO) தமிழ்நாட்டில் சிறுதொழில்களுக்கான தொழிற்பேட்டைகளை உருவாக்கி, மனைகளையும் கட்டப்பட்ட தொழில் கூடங்களையும் நியாயமான விலையில் வழங்குகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The nodal agency at the district level that acts as a single-window interface providing registration, project clearances, and subsidies to MSME entrepreneurs is the:",
+    "question_text_ta": "மாவட்ட அளவில் குறு, சிறு மற்றும் நடுத்தர தொழில் நிறுவனங்களுக்குப் பதிவு, அனுமதிகள் மற்றும் மானியங்களை வழங்கும் ஒருங்கிணைந்த மையம் எது?",
+    "options": [
+      { "key": "A", "text": "DIC - District Industries Centre (மாவட்டத் தொழில் மையம்)" },
+      { "key": "B", "text": "District Police Office" },
+      { "key": "C", "text": "Taluk Supply Office" },
+      { "key": "D", "text": "District Consumer Court" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "District Industries Centres (DICs) operate in every district headquarters to provide all services, clearances, Udyam registrations, and subsidies to entrepreneurs under a single roof.",
+    "explanation_ta": "ஒவ்வொரு மாவட்டத் தலைநகரிலும் செயல்படும் மாவட்டத் தொழில் மையம் (DIC) புதிய தொழில்முனைவோருக்கு ஒரே கூரையின் கீழ் அனைத்து அனுமதிகளையும் ஆலோசனைகளையும் வழங்குகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "What is the primary role of SIDBI (Small Industries Development Bank of India) in the entrepreneurial ecosystem?",
+    "question_text_ta": "தொழில்முனைவு அமைப்பில் சிட்பி (SIDBI) வங்கியின் முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Promoting, financing, and developing micro, small, and medium enterprises (குறு, சிறு மற்றும் நடுத்தர தொழில் நிறுவனங்களுக்கு நிதி வழங்கி மேம்படுத்துதல்)" },
+      { "key": "B", "text": "Issuing national currency notes" },
+      { "key": "C", "text": "Conducting life insurance business" },
+      { "key": "D", "text": "Collecting municipal corporation property tax" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SIDBI is the apex statutory financial institution responsible for the promotion, financing, and development of micro, small, and medium enterprises (MSMEs) in India.",
+    "explanation_ta": "சிட்பி (SIDBI) என்பது இந்தியாவின் குறு, சிறு மற்றும் நடுத்தரத் தொழில்களுக்கு நிதி வழங்கி, வழிகாட்டி அவற்றை வளர்த்தெடுக்கும் முதன்மை வளர்ச்சி வங்கியாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Under the Startup India initiative, newly recognized startup ventures enjoy which significant tax advantage?",
+    "question_text_ta": "'ஸ்டார்ட்-அப் இந்தியா' திட்டத்தின் கீழ் அங்கீகரிக்கப்பட்ட புதிய தொழில் நிறுவனங்களுக்கு வழங்கப்படும் முக்கிய வரிச்சலுகை எது?",
+    "options": [
+      { "key": "A", "text": "100% Income Tax exemption for a continuous block of 3 years out of their initial operational years (தொடக்கக் காலத்தில் தொடர்ந்து 3 ஆண்டுகளுக்கு முழு வருமான வரி விலக்கு)" },
+      { "key": "B", "text": "Permanent lifetime exemption from all taxes" },
+      { "key": "C", "text": "Exemption from paying employee wages" },
+      { "key": "D", "text": "Free electricity for 50 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recognized startups under Section 80-IAC of the Income Tax Act can apply for 100% tax exemption on profits for 3 consecutive years out of their initial 10-year block.",
+    "explanation_ta": "அங்கீகரிக்கப்பட்ட புதிய தொழில் நிறுவனங்கள் தங்களின் ஆரம்பக் காலத்தில் தொடர்ந்து 3 ஆண்டுகளுக்கு வருமான வரி செலுத்துவதிலிருந்து 100% வரிவிலக்கு பெற முடியும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "What is the crucial role of Angel Investors and Venture Capitalists in entrepreneurial growth?",
+    "question_text_ta": "தொழில் முனைவோர் வளர்ச்சியில் ஏஞ்சல் முதலீட்டாளர்கள் மற்றும் துணிகர மூலதன நிறுவனங்களின் (Venture Capitalists) முக்கியப் பங்கு என்ன?",
+    "options": [
+      { "key": "A", "text": "Providing equity risk capital and mentorship to high-potential early-stage startups (வளர்ச்சி வாய்ப்புள்ள தொடக்க நிறுவனங்களுக்குத் துணிகர முதலீடும் வழிகாட்டுதலும் வழங்குதல்)" },
+      { "key": "B", "text": "Filing consumer complaints against defaulters" },
+      { "key": "C", "text": "Providing short-term consumer gold loans" },
+      { "key": "D", "text": "Auditing municipal utility connections" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Angel investors and venture capitalists inject equity finance and strategic mentoring into innovative, high-risk, high-growth startups when conventional banks decline loans due to lack of collateral.",
+    "explanation_ta": "வங்கிகள் கடன் தரத் தயங்கும் அதிக இடர் கொண்ட தொடக்கநிலை நிறுவனங்களுக்கு பங்குகளைப் பெற்றுக்கொண்டு துணிகர முதலீடும் நிர்வாக ஆலோசனையும் இவர்கள் தருகின்றனர்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The national online portal launched by the Government of India for self-declaration and paperless registration of MSMEs without any fee is:",
+    "question_text_ta": "குறு, சிறு மற்றும் நடுத்தர தொழில் நிறுவனங்கள் கட்டணமின்றி காகிதமில்லாமல் சுய அறிவிப்பு மூலம் பதிவு செய்ய அமைக்கப்பட்ட அதிகாரப்பூர்வ இணையதளம் எது?",
+    "options": [
+      { "key": "A", "text": "Udyam Registration Portal (உத்யம் பதிவு இணையதளம்)" },
+      { "key": "B", "text": "SCORES Portal" },
+      { "key": "C", "text": "EPFO Portal" },
+      { "key": "D", "text": "IRCTC Portal" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Udyam Registration is the official, paperless, free online registration portal based on Aadhaar and PAN launched by the Ministry of MSME to facilitate ease of doing business.",
+    "explanation_ta": "மத்திய MSME அமைச்சகத்தால் உருவாக்கப்பட்ட 'உத்யம்' (Udyam) இணையதளம் மூலம் எந்தவிதக் கட்டணமுமின்றி தொழில் நிறுவனங்களைப் பதிவு செய்துகொள்ள முடியும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "The state-sponsored scheme in Tamil Nadu known as 'UYEGP' which assists unemployed youth in establishing micro-enterprises stands for:",
+    "question_text_ta": "தமிழ்நாட்டில் வேலையற்ற இளைஞர்கள் சிறுதொழில் தொடங்க உதவும் 'UYEGP' திட்டத்தின் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Unemployed Youth Employment Generation Programme (வேலையற்ற இளைஞர்களுக்கான வேலைவாய்ப்பு உருவாக்கும் திட்டம்)" },
+      { "key": "B", "text": "Urban Youth Educational Growth Plan" },
+      { "key": "C", "text": "Universal Youth Enterprise Grant Project" },
+      { "key": "D", "text": "United Youth Economic Guidance Policy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "UYEGP stands for Unemployed Youth Employment Generation Programme, operated through DICs in Tamil Nadu providing subsidy-linked loans to socially and economically weaker unemployed youth.",
+    "explanation_ta": "UYEGP என்பது தமிழ்நாடு அரசால் செயல்படுத்தப்படும் 'வேலையற்ற இளைஞர்களுக்கான வேலைவாய்ப்பு உருவாக்கும் திட்டம்' (Unemployed Youth Employment Generation Programme) ஆகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Which classic Tamil couplet (Kural 619) introduces Chapter 25 to inspire entrepreneurs that hard physical and mental labor never fails, even if destiny opposes?",
+    "question_text_ta": "'தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்' (குறள் 619) உணர்த்தும் உன்னதத் தொழில்முனைவு உண்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "Even if fate/destiny refuses to grant success, honest bodily labour and relentless effort will yield its due reward (விதியால் ஒரு காரியம் முடியாது என்றாலும், விடாமுயற்சியோடு உழைக்கும் உழைப்பிற்கு நிச்சயம் உரிய பலன் உண்டு)" },
+      { "key": "B", "text": "One should depend purely on fate and avoid working" },
+      { "key": "C", "text": "Enterprises run without human labour" },
+      { "key": "D", "text": "Government loans need not be repaid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 619 provides timeless motivation for entrepreneurs: even when circumstance or destiny seems adverse, sincere hard work and physical labor guarantee their due reward.",
+    "explanation_ta": "தெய்வமே கூட முடியாது என்று தடுத்தாலும், ஒருவரின் விடாமுயற்சியும் உடல் உழைப்பும் நிச்சயம் அதற்குரிய நற்பலனைத் தரும் என்று வள்ளுவர் உழைப்பின் பெருமையைக் கூறுகிறார்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "Why does the Government of India provide 'Seed Capital Assistance' to budding entrepreneurs?",
+    "question_text_ta": "புதிய தொழில் முனைவோருக்கு இந்திய அரசு 'தொடக்க மூலதன உதவி' (Seed Capital Assistance) வழங்குவதன் நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To help entrepreneurs bridge their initial promoter equity contribution gap required to secure commercial bank loans (வங்கிக் கடனைப் பெறுவதற்குத் தேவையான தொடக்க சொந்த முதலீட்டுப் பற்றாக்குறையைப் பூர்த்தி செய்ய)" },
+      { "key": "B", "text": "To finance foreign leisure tours" },
+      { "key": "C", "text": "To pay personal household grocery bills" },
+      { "key": "D", "text": "To distribute cash gifts to political voters" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Seed capital assistance provides low-interest or soft loans to cover the promoter's minimum margin money contribution required by financial institutions before sanctioning term loans.",
+    "explanation_ta": "வங்கிகளில் முழு கடனைப் பெறுவதற்கு தொழில்முனைவோர் தங்கள் பங்காகச் செலுத்த வேண்டிய தொடக்க மூலதனத் தொகையை மானியமாகவோ அல்லது குறைந்த வட்டிக் கடனாகவோ அரசு தருகிறது."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "question_text_en": "What is the primary objective behind organizing Entrepreneurship Development Programmes (EDPs) across the country?",
+    "question_text_ta": "நாடு முழுவதும் தொழில் முனைவோர் மேம்பாட்டுப் பயிற்சிகள் (EDPs) நடத்தப்படுவதன் முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Equipping prospective entrepreneurs with managerial skills, project preparation techniques, and motivation to launch ventures (தொழில் திறன்கள், திட்ட தயாரிப்பு நுணுக்கங்கள் மற்றும் தன்னம்பிக்கையை ஊட்டி தொழில் தொடங்க ஊக்குவித்தல்)" },
+      { "key": "B", "text": "Encouraging youth to search exclusively for government jobs" },
+      { "key": "C", "text": "Teaching manual paper filing methods for government clerks" },
+      { "key": "D", "text": "Distributing duplicate certificates" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "EDPs are structured training interventions designed to identify latent entrepreneurial talent, impart managerial competence, explain government incentives, and guide participants from project ideation to execution.",
+    "explanation_ta": "தொழில்முனைவோர் மேம்பாட்டுத் திட்டங்கள் (EDPs) மூலம் இளைஞர்களுக்குத் தொழில் நுணுக்கங்கள், கணக்கு மேலாண்மை மற்றும் திட்ட அறிக்கை தயாரித்தல் போன்ற நடைமுறைப் பயிற்சிகள் வழங்கப்படுகின்றன."
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "What is the SI unit of specific conductance (conductivity, κ)?",
+    "question_text_ta": "மின்கடத்துத்திறனின் (Conductivity κ) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "S m⁻¹ (சீமென்ஸ் மீட்டர்⁻¹ / அல்லது Ω⁻¹ m⁻¹)" },
+      { "key": "B", "text": "S m² mol⁻¹" },
+      { "key": "C", "text": "Ω m" },
+      { "key": "D", "text": "S m" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Conductivity κ = (1/R) · (l/A) = S · (m / m²) = S m⁻¹ (or Ω⁻¹ m⁻¹).",
+    "explanation_ta": "மின்கடத்துத்திறன் κ = (1/R) (l/A) = S m⁻¹ (அல்லது Ω⁻¹ m⁻¹) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "The cell constant (l / A) of a conductivity cell is determined by measuring the resistance of a standard solution of:",
+    "question_text_ta": "மின்கடத்து மின்கலத்தின் மின்கல மாறிலி (l / A) எதன் திட்டக் கரைசலின் மின்தடையை அளவிடுவதன் மூலம் கண்டறியப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Standard Potassium chloride (KCl) solution (திட்ட KCl கரைசல்)" },
+      { "key": "B", "text": "Standard NaCl solution" },
+      { "key": "C", "text": "Pure distilled water" },
+      { "key": "D", "text": "Standard CuSO₄ solution" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Standard KCl solutions of known precise specific conductance at specific temperatures are experimentally used to calibrate the cell constant (l / A).",
+    "explanation_ta": "தெரிந்த மின்கடத்துத்திறன் கொண்ட திட்ட KCl கரைசலின் மின்தடையை அளந்து மின்கல மாறிலி (l/A) தீர்மானிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "What is the SI unit of molar conductivity (Λ_m)?",
+    "question_text_ta": "மோலார் மின்கடத்துத்திறனின் (Λ_m) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "S m² mol⁻¹ (சீமென்ஸ் மீட்டர்² மோல்⁻¹)" },
+      { "key": "B", "text": "S m⁻¹ mol⁻¹" },
+      { "key": "C", "text": "S m²" },
+      { "key": "D", "text": "Ω⁻¹ m⁻² mol⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Molar conductivity Λ_m = (κ × 10⁻³) / M has the unit (S m⁻¹) / (mol m⁻³) = S m² mol⁻¹.",
+    "explanation_ta": "மோலார் மின்கடத்துத்திறனின் SI அலகு S m² mol⁻¹ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "When an electrolytic solution is continuously diluted with solvent, what happens to specific conductivity (κ) and molar conductivity (Λ_m)?",
+    "question_text_ta": "ஒரு மின்பகுளிக் கரைசலை தொடர்ந்து நீர்க்கச் செய்யும்போது மின்கடத்துத்திறன் (κ) மற்றும் மோலார் கடத்துத்திறன் (Λ_m) எவ்வாறு மாறும்?",
+    "options": [
+      { "key": "A", "text": "Specific conductivity decreases while molar conductivity increases (κ குறைகிறது, Λ_m அதிகரிக்கிறது)" },
+      { "key": "B", "text": "Both increase" },
+      { "key": "C", "text": "Both decrease" },
+      { "key": "D", "text": "Specific conductivity increases while molar conductivity decreases" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dilution decreases the number of ions per unit volume (so κ decreases), but the total volume containing 1 mole of electrolyte expands dramatically and ion mobility increases (so Λ_m increases).",
+    "explanation_ta": "நீர்த்தல் அதிகரிக்கும் போது ஓரலகு பருமனில் உள்ள அயனிகளின் எண்ணிக்கை குறைவதால் κ குறைகிறது; ஆனால் 1 மோல் மின்பகுளி அடங்கிய பருமன் மற்றும் அயனிகளின் இயக்கம் அதிகரிப்பதால் Λ_m அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Kohlrausch's law of independent migration of ions states that at infinite dilution, the molar conductivity of an electrolyte is equal to:",
+    "question_text_ta": "கோல்ராஷ் விதிப்படி, முடிவிலா நீர்த்தலில் ஒரு மின்பகுளியின் மோலார் கடத்துத்திறன் எதற்குச் சமமாகும்?",
+    "options": [
+      { "key": "A", "text": "The sum of molar conductivities of its constituent cations and anions (நேரயனி மற்றும் எதிரயனிகளின் கடத்துத்திறன்களின் கூடுதல்)" },
+      { "key": "B", "text": "The difference between cation and anion conductivities" },
+      { "key": "C", "text": "The product of cation and anion conductivities" },
+      { "key": "D", "text": "Equivalent conductivity multiplied by cell constant" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Kohlrausch's law states that Λ°_m = ν₊ λ°₊ + ν₋ λ°₋, where each ion contributes independently to total conductivity at infinite dilution.",
+    "explanation_ta": "முடிவிலா நீர்த்தலில் மின்பகுளியின் மோலார் கடத்துத்திறன் அதன் பகுதி நேரயனி மற்றும் எதிரயனிகளின் தனித்தனி மோலார் கடத்துத்திறன்களின் கூடுதலுக்குச் சமமாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Given the limiting molar conductivities Λ°_m for HCl, NaCl, and CH₃COONa as 426.2, 126.5, and 91.0 S cm² mol⁻¹ respectively, what is Λ°_m for acetic acid (CH₃COOH)?",
+    "question_text_ta": "HCl, NaCl மற்றும் CH₃COONa ஆகியவற்றின் Λ°_m மதிப்புகள் முறையே 426.2, 126.5 மற்றும் 91.0 S cm² mol⁻¹ எனில் அசிட்டிக் அமிலத்தின் (CH₃COOH) Λ°_m மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "390.7 S cm² mol⁻¹" },
+      { "key": "B", "text": "517.2 S cm² mol⁻¹" },
+      { "key": "C", "text": "643.7 S cm² mol⁻¹" },
+      { "key": "D", "text": "208.7 S cm² mol⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Λ°_m(CH₃COOH) = Λ°_m(CH₃COONa) + Λ°_m(HCl) - Λ°_m(NaCl) = 91.0 + 426.2 - 126.5 = 390.7 S cm² mol⁻¹.",
+    "explanation_ta": "கோல்ராஷ் விதியைப் பயன்படுத்தி: Λ°(CH₃COOH) = 91.0 + 426.2 - 126.5 = 390.7 S cm² mol⁻¹."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "How is the degree of dissociation (α) of a weak electrolyte related to its molar conductivity Λ_m and limiting molar conductivity Λ°_m?",
+    "question_text_ta": "வலிமை குறைந்த மின்பகுளியின் பிரிகை வீதம் (α) மோலார் கடத்துத்திறன் (Λ_m) மற்றும் முடிவிலா நீர்த்தல் கடத்துத்திறனுடன் (Λ°_m) எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "α = Λ_m / Λ°_m" },
+      { "key": "B", "text": "α = Λ°_m / Λ_m" },
+      { "key": "C", "text": "α = Λ_m · Λ°_m" },
+      { "key": "D", "text": "α = √(Λ_m / Λ°_m)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Arrhenius and Kohlrausch established that the degree of dissociation is the ratio of conductivity at concentration C to limiting conductivity: α = Λ_m / Λ°_m.",
+    "explanation_ta": "வலிமை குறைந்த மின்பகுளியின் பிரிகை வீதம் சமன்பாடு α = Λ_m / Λ°_m ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "In a galvanic Daniel cell (Zn | Zn²⁺ || Cu²⁺ | Cu), which statement correctly describes the function of the salt bridge?",
+    "question_text_ta": "டேனியல் மின்கலத்தில் உப்புப் பாலத்தின் (Salt bridge) முதன்மையான செயல்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Maintains electrical neutrality in half-cells and completes the internal circuit (மின் நடுநிலைத் தன்மையைப் பராமரித்து மின்சுற்றை நிறைவு செய்கிறது)" },
+      { "key": "B", "text": "Increases cell voltage by producing extra electrons" },
+      { "key": "C", "text": "Mixes the zinc and copper sulphate electrolytes" },
+      { "key": "D", "text": "Stops the oxidation of the zinc electrode" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The salt bridge allows migration of inert ions (e.g., K⁺, Cl⁻ in agar-agar) to neutralize accumulating positive and negative charges in half-cells without mechanical mixing.",
+    "explanation_ta": "உப்புப் பாலம் இரு அரை மின்கலக் கரைசல்களின் மின் நடுநிலைத்தன்மையை நிலைநிறுத்தி, கரைசல்கள் ஒன்றோடொன்று கலக்காமல் மின்சுற்றை நிறைவு செய்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "According to IUPAC cell notation conventions, in a galvanic cell diagram, the anode and cathode are represented respectively at:",
+    "question_text_ta": "IUPAC முறைப்படி கால்வானிக் மின்கல அமைப்பில் நேர்மின்வாய் (Anode) மற்றும் எதிர்மின்வாய் (Cathode) எந்தப் பக்கங்களில் குறிக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Anode on the left, Cathode on the right (நேர்மின்வாய் இடதுபுறம், எதிர்மின்வாய் வலதுபுறம்)" },
+      { "key": "B", "text": "Cathode on the left, Anode on the right" },
+      { "key": "C", "text": "Both on the right separated by comma" },
+      { "key": "D", "text": "Anode at the bottom, Cathode at the top" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By convention, oxidation occurs at the anode which is written on the extreme left, followed by double vertical lines for salt bridge, and the cathode (reduction) on the extreme right.",
+    "explanation_ta": "IUPAC முறைப்படி ஆக்ஸிஜனேற்றம் நிகழும் நேர்மின்வாய் இடதுபுறத்திலும், ஒடுக்கம் நிகழும் எதிர்மின்வாய் வலதுபுறத்திலும் குறிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "What is the standard cell potential (E°_cell) for the Daniel cell Zn(s) | Zn²⁺(1M) || Cu²⁺(1M) | Cu(s)? (Given E°_Zn²⁺/Zn = -0.76 V, E°_Cu²⁺/Cu = +0.34 V)",
+    "question_text_ta": "டேனியல் மின்கலத்தின் திட்ட மின்னியக்கு விசை E°_cell என்ன? (E°_Zn²⁺/Zn = -0.76 V, E°_Cu²⁺/Cu = +0.34 V)",
+    "options": [
+      { "key": "A", "text": "+1.10 V" },
+      { "key": "B", "text": "-1.10 V" },
+      { "key": "C", "text": "+0.42 V" },
+      { "key": "D", "text": "-0.42 V" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E°_cell = E°_cathode - E°_anode = E°_Cu²⁺/Cu - E°_Zn²⁺/Zn = (+0.34 V) - (-0.76 V) = +1.10 V.",
+    "explanation_ta": "E°_cell = E°_வலது - E°_இடது = 0.34 - (-0.76) = +1.10 V."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "The Nernst equation for a general reversible redox cell reaction at 298 K is expressed as:",
+    "question_text_ta": "298 K வெப்பநிலையில் ஒரு பொதுவான மின்கல வினைக்கான நெர்ன்ஸ்ட் (Nernst) சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "E_cell = E°_cell - (0.0591 / n) log₁₀ Q" },
+      { "key": "B", "text": "E_cell = E°_cell + (0.0591 / n) log₁₀ Q" },
+      { "key": "C", "text": "E_cell = E°_cell - (n / 0.0591) log₁₀ Q" },
+      { "key": "D", "text": "E_cell = (0.0591 / n) ln Q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Substituting 2.303 RT / F = 0.0591 V at 298 K into the Nernst relation gives E_cell = E°_cell - (0.0591 / n) log₁₀ Q.",
+    "explanation_ta": "298 K வெப்பநிலையில் 2.303 RT / F = 0.0591 எனப் பிரதியிட நெர்ன்ஸ்ட் சமன்பாடு E_cell = E°_cell - (0.0591 / n) log₁₀ Q எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "The standard Gibbs free energy change (ΔG°) of a galvanic cell reaction is related to its standard cell potential (E°_cell) by:",
+    "question_text_ta": "திட்ட கிப்ஸ் கட்டற்ற ஆற்றல் மாற்றம் (ΔG°) மற்றும் திட்ட மின்கல மின்னழுத்தம் (E°_cell) இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "ΔG° = -n F E°_cell" },
+      { "key": "B", "text": "ΔG° = +n F E°_cell" },
+      { "key": "C", "text": "ΔG° = -E°_cell / (n F)" },
+      { "key": "D", "text": "ΔG° = -R T ln E°_cell" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Electrical work done by the cell equals the decrease in Gibbs free energy: W_max = -ΔG° = n F E°_cell => ΔG° = -n F E°_cell.",
+    "explanation_ta": "மின்கலத்தால் செய்யப்படும் பெரும மின்வேலை கட்டற்ற ஆற்றல் குறைவிற்குச் சமம்: ΔG° = -n F E°_cell."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "For a spontaneous cell reaction occurring inside an electrochemical cell, which conditions must be satisfied?",
+    "question_text_ta": "ஒரு மின்கல வினை தன்னிச்சையாக நிகழ தேவையான நிபந்தனைகள் எவை?",
+    "options": [
+      { "key": "A", "text": "E_cell > 0 (positive) and ΔG < 0 (negative) (E_cell நேர்க்குறி மற்றும் ΔG எதிர்க்குறி)" },
+      { "key": "B", "text": "E_cell < 0 and ΔG > 0" },
+      { "key": "C", "text": "Both E_cell and ΔG are zero" },
+      { "key": "D", "text": "Both E_cell and ΔG are positive" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thermodynamic spontaneity requires free energy change to be negative (ΔG < 0), which directly corresponds to a positive cell potential (E_cell > 0) via ΔG = -nFE.",
+    "explanation_ta": "தன்னிச்சையான வினைக்கு கட்டற்ற ஆற்றல் மாற்றம் எதிர்க்குறியாகவும் (ΔG < 0), மின்கல மின்னழுத்தம் நேர்க்குறியாகவும் (E_cell > 0) இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "An electrochemical cell constructed from identical electrodes dipping into solutions of the same electrolyte at different concentrations is called a:",
+    "question_text_ta": "ஒரே மின்பகுளியின் வெவ்வேறு செறிவு கொண்ட கரைசல்களில் ஒரே உலோக மின்முனைகளை அமைத்து உருவாக்கப்படும் மின்கலம் எது?",
+    "options": [
+      { "key": "A", "text": "Concentration cell (செறிவு மின்கலம்)" },
+      { "key": "B", "text": "Fuel cell" },
+      { "key": "C", "text": "Electrolytic cell" },
+      { "key": "D", "text": "Standard hydrogen electrode" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A concentration cell generates EMF solely due to difference in concentrations of electrolyte or electrode species (where standard potential E°_cell = 0).",
+    "explanation_ta": "மின்பகுளிகளின் செறிவுகளில் உள்ள வேறுபாட்டினால் மட்டுமே மின்னியக்கு விசையைத் தரும் மின்கலம் செறிவு மின்கலம் (Concentration cell) எனப்படும் (E°_cell = 0)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "For an electrolyte concentration cell Zn | Zn²⁺(C₁) || Zn²⁺(C₂) | Zn, the cell reaction is spontaneous only when:",
+    "question_text_ta": "Zn | Zn²⁺(C₁) || Zn²⁺(C₂) | Zn என்ற செறிவு மின்கலத்தில் வினை தன்னிச்சையாக நடைபெற நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "C₂ > C₁ (வலதுபுற செறிவு > இடதுபுற செறிவு)" },
+      { "key": "B", "text": "C₁ > C₂" },
+      { "key": "C", "text": "C₁ = C₂" },
+      { "key": "D", "text": "C₁ · C₂ = 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E_cell = (0.0591 / 2) log(C₂ / C₁). For E_cell to be positive and spontaneous, C₂ must be strictly greater than C₁.",
+    "explanation_ta": "E_cell = (0.0591 / 2) log(C₂ / C₁) என்பதால் மின்னழுத்தம் நேர்க்குறியாக அமைய C₂ > C₁ ஆக இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Faraday's first law of electrolysis states that the mass of substance deposited (m) at an electrode is directly proportional to:",
+    "question_text_ta": "பாரடேயின் முதல் மின்னாற்பகுப்பு விதிப்படி மின்முனையில் படியும் பொருளின் நிறை (m) எதற்கு நேர்த்தகவில் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Total quantity of electric charge passed (Q = I · t / பாய்ந்த மின்னூட்டத்தின் அளவு)" },
+      { "key": "B", "text": "Voltage applied" },
+      { "key": "C", "text": "Resistance of the solution" },
+      { "key": "D", "text": "Volume of electrolyte" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Faraday's first law states m ∝ Q => m = Z · I · t, where Z is the electrochemical equivalent of the substance.",
+    "explanation_ta": "மின்முனையில் படியும் பொருளின் நிறை கரைசலின் வழியே பாயும் மின்னூட்டத்தின் அளவிற்கு (Q = It) நேர்த்தகவில் அமையும்: m = Z I t."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "What is the electric charge carried by 1 mole of electrons (Faraday's constant, F)?",
+    "question_text_ta": "1 மோல் எலக்ட்ரான்கள் கொண்டுள்ள மொத்த மின்னூட்டம் (பாரடே மாறிலி F) என்ன?",
+    "options": [
+      { "key": "A", "text": "96,485 C mol⁻¹ (தோராயமாக 96,500 கூலும்)" },
+      { "key": "B", "text": "1.602 × 10⁻¹⁹ C" },
+      { "key": "C", "text": "6.023 × 10²³ C" },
+      { "key": "D", "text": "9.11 × 10⁻³¹ C" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "F = N_A × e = (6.022 × 10²³ mol⁻¹) × (1.602 × 10⁻¹⁹ C) ≈ 96,485 C mol⁻¹ ≈ 96,500 C.",
+    "explanation_ta": "1 பாரடே (F) என்பது ஒரு மோல் எலக்ட்ரான்களின் மின்னூட்டமாகும்; இதன் மதிப்பு சுமார் 96,485 C mol⁻¹ (96,500 C)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "How many Faradays of electricity are required to reduce 1 mole of dichromate ion (Cr₂O₇²⁻) to Cr³⁺ in acidic medium?",
+    "question_text_ta": "அமில ஊடகத்தில் 1 மோல் டைகுரோமேட் அயனியை (Cr₂O₇²⁻) Cr³⁺ ஆக ஒடுக்க எத்தனை பாரடே மின்னளவு தேவைப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "6 F (6 பாரடே மின்சாரம்)" },
+      { "key": "B", "text": "3 F" },
+      { "key": "C", "text": "1 F" },
+      { "key": "D", "text": "12 F" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. The reduction requires 6 moles of electrons, which equals 6 Faradays (6 F) of charge.",
+    "explanation_ta": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O; 1 மோல் டைகுரோமேட்டுக்கு 6 மோல் எலக்ட்ரான்கள் தேவைப்படுவதால் 6 F மின்சாரம் தேவைப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "In a commercial Leclanché dry cell, what substance acts as the depolarizer at the cathode to prevent hydrogen gas accumulation?",
+    "question_text_ta": "லெக்லாஞ்சே உலர் மின்கலத்தில் ஹைட்ரஜன் வாயு உருவாவதைத் தடுக்கும் முனைநீக்கியாகச் (Depolarizer) செயல்படும் பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Manganese dioxide (MnO₂ / மாங்கனீசு டை ஆக்சைடு)" },
+      { "key": "B", "text": "Ammonium chloride (NH₄Cl)" },
+      { "key": "C", "text": "Zinc chloride" },
+      { "key": "D", "text": "Potassium hydroxide" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "MnO₂ oxidizes nascent hydrogen formed at the carbon cathode into water, acting as an effective chemical depolarizer.",
+    "explanation_ta": "மாங்கனீசு டை ஆக்சைடு (MnO₂) கார்பன் தண்டில் உருவாகும் ஹைட்ரஜனை நீராக மாற்றி முனைநீக்கியாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "In a Lead-acid storage battery during discharging, what chemical substance is formed at BOTH the anode and the cathode?",
+    "question_text_ta": "லெட்-அமில சேமக்கலன் மின்னிறக்கம் (Discharging) அடையும் போது நேர்மின்வாய் மற்றும் எதிர்மின்வாய் இரண்டிலும் உருவாகும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Lead sulphate (PbSO₄ / காரீய சல்பேட்)" },
+      { "key": "B", "text": "Lead dioxide (PbO₂)" },
+      { "key": "C", "text": "Spongy lead (Pb)" },
+      { "key": "D", "text": "Lead oxide (PbO)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "During discharge: Anode: Pb + SO₄²⁻ → PbSO₄ + 2e⁻; Cathode: PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻ → PbSO₄ + 2H₂O. Solid insoluble PbSO₄ coats both plates.",
+    "explanation_ta": "மின்னிறக்கத்தின் போது நேர்மின்வாய் மற்றும் எதிர்மின்வாய் ஆகிய இரண்டு தகடுகளிலும் PbSO₄ வீழ்படிவாகப் படிகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "What is the electrolyte utilized in a rechargeable Lead-acid storage battery?",
+    "question_text_ta": "லெட்-அமில சேமக்கலனில் மின்பகுளியாகப் பயன்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Dilute aqueous sulphuric acid (~38% H₂SO₄, density ~1.28 g cm⁻³ / நீர்த்த கந்தக அமிலம்)" },
+      { "key": "B", "text": "Concentrated nitric acid" },
+      { "key": "C", "text": "Potassium hydroxide paste" },
+      { "key": "D", "text": "Hydrochloric acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The electrolyte is approximately 38% by mass aqueous sulphuric acid (H₂SO₄) with a specific gravity of around 1.28 g cm⁻³.",
+    "explanation_ta": "லெட் சேமக்கலனில் 38% அடர்வு கொண்ட நீர்த்த கந்தக அமிலம் (H₂SO₄) மின்பகுளியாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Which of the following rechargeable batteries is most widely used in modern smartphones, laptops, and electric vehicles due to its lightweight and high energy density?",
+    "question_text_ta": "குறைந்த எடை மற்றும் அதிக ஆற்றல் அடர்த்தி காரணமாக நவீன ஸ்மார்ட்போன்கள் மற்றும் மின்சார வாகனங்களில் பரவலாகப் பயன்படும் சேமக்கலன் எது?",
+    "options": [
+      { "key": "A", "text": "Lithium-ion battery (லித்தியம்-அயனி மின்கலம்)" },
+      { "key": "B", "text": "Lead-acid battery" },
+      { "key": "C", "text": "Nickel-Cadmium battery" },
+      { "key": "D", "text": "Leclanché dry cell" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lithium has the lowest reduction potential and lightest atomic mass, enabling Lithium-ion batteries to deliver high cell voltage (~3.7 V) and superior energy density.",
+    "explanation_ta": "லித்தியத்தின் மிகக் குறைந்த எடை மற்றும் அதிக மின்னழுத்தம் காரணமாக லித்தியம்-அயனி மின்கலங்கள் மடிக்கணினிகள் மற்றும் வாகனங்களில் பெரிதும் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "In a Hydrogen-Oxygen (H₂-O₂) fuel cell, what are the overall cell reaction and its only byproduct?",
+    "question_text_ta": "ஹைட்ரஜன்-ஆக்ஸிஜன் எரிபொருள் மின்கலத்தின் ஒட்டுமொத்த வினை மற்றும் உருவாகும் ஒரே துணை விளைபொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "2H₂(g) + O₂(g) → 2H₂O(l) (Pure water / தூய நீர்)" },
+      { "key": "B", "text": "H₂ + O₂ → H₂O₂" },
+      { "key": "C", "text": "CH₄ + 2O₂ → CO₂ + 2H₂O" },
+      { "key": "D", "text": "2H₂ + O₂ → 4H⁺ + 4e⁻" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the H₂-O₂ fuel cell, hydrogen oxidizes and oxygen reduces to form liquid water: 2H₂ + O₂ → 2H₂O. The reaction operates continuously with ~70% thermodynamic efficiency without carbon emissions.",
+    "explanation_ta": "எரிபொருள் மின்கலத்தில் H₂ மற்றும் O₂ இணைந்து நீரை மட்டுமே (2H₂ + O₂ → 2H₂O) கழிவாகத் தருவதால் இது மாசற்ற ஆற்றல் மூலமாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Rusting of iron is an electrochemical process. What is the chemical composition of rust?",
+    "question_text_ta": "இரும்பு துருப்பிடித்தல் என்பது ஒரு மின்வேதி செயல்முறையாகும்; துருவின் வேதி இயைபு என்ன?",
+    "options": [
+      { "key": "A", "text": "Hydrated ferric oxide, Fe₂O₃ · xH₂O (நீரேறிய ஃபெர்ரிக் ஆக்சைடு)" },
+      { "key": "B", "text": "FeO" },
+      { "key": "C", "text": "Fe₃O₄" },
+      { "key": "D", "text": "FeCO₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Iron is oxidized to Fe²⁺ at an anodic site, further oxidized by atmospheric oxygen to Fe³⁺, and deposits as reddish-brown hydrated ferric oxide: Fe₂O₃ · xH₂O.",
+    "explanation_ta": "இரும்பு ஆக்ஸிஜனேற்றமடைந்து வளிமண்டல ஈரப்பதம் மற்றும் காற்றில் உள்ள ஆக்ஸிஜனுடன் வினைபுரிந்து நீரேறிய ஃபெர்ரிக் ஆக்சைடாக (Fe₂O₃ · xH₂O) மாறுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "question_text_en": "Sacrificial cathodic protection prevents iron pipes from rusting by connecting them to a block of which more active sacrificial metal?",
+    "question_text_ta": "இரும்புக் குழாய்களைத் துருப்பிடித்தலிலிருந்து பாதுகாக்க தியாக உலோகம் (Sacrificial metal) கொண்டு இணைக்கப்படும் உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Magnesium or Zinc (மெக்னீசியம் அல்லது துத்தநாகம்)" },
+      { "key": "B", "text": "Copper" },
+      { "key": "C", "text": "Silver" },
+      { "key": "D", "text": "Lead" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Metals more electropositive than iron (such as Mg or Zn) oxidize preferentially, acting as sacrificial anodes and protecting iron cathodically.",
+    "explanation_ta": "இரும்பை விட அதிக வினைத்திறன் கொண்ட மெக்னீசியம் அல்லது துத்தநாகம் முன்னதாகவே ஆக்ஸிஜனேற்றமடைந்து இரும்பைக் காக்கிறது."
+  }
+]

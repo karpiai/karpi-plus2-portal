@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The function which cause side effects to the arguments passed are called:",
+    "question_text_ta": "அளபுருக்கள் அனுப்பும் போது பக்க விளைவுகளை ஏற்படுத்தும் செயற்கூறு ________ என்று அழைக்கப்படும்.",
+    "options": [
+      { "key": "A", "text": "Dynamic function (Dynamic செயற்கூறு)" },
+      { "key": "B", "text": "Impure function (Impure செயற்கூறு)" },
+      { "key": "C", "text": "Pure function (Pure செயற்கூறு)" },
+      { "key": "D", "text": "Partial function (Partial செயற்கூறு)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Impure functions have side effects—they modify external state, global variables, or arguments/data structures outside the function, and may return different outputs for the same inputs.",
+    "explanation_ta": "அளபுருக்கள் அனுப்பப்படும்போது வெளிப்புற மாறிகளிலோ தரவுகளிலோ மாற்றங்களை (பக்க விளைவுகள் / side effects) ஏற்படுத்தும் செயற்கூறுகள் 'Impure செயற்கூறுகள்' ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The datatype whose representation is known are called:",
+    "question_text_ta": "உருவமைப்பு அறியப்பட்ட தரவுவகை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Concrete datatype" },
+      { "key": "B", "text": "Built in datatype" },
+      { "key": "C", "text": "Abstract datatype" },
+      { "key": "D", "text": "Derived datatype" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Concrete datatype is a datatype whose representation is known. (Repeated from April 2023).",
+    "explanation_ta": "உருவமைப்பு அறியப்பட்ட தரவு வகை 'Concrete datatype' என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which members are accessible from outside the class?",
+    "question_text_ta": "எந்த உறுப்புகளை இனக்குழுவிற்கு வெளியே இருந்தும் அணுக முடியும்?",
+    "options": [
+      { "key": "A", "text": "Secured members (Secured உறுப்புகள்)" },
+      { "key": "B", "text": "Public members (Public உறுப்புகள்)" },
+      { "key": "C", "text": "Private members (Private உறுப்புகள்)" },
+      { "key": "D", "text": "Protected members (Protected உறுப்புகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Public members can be accessed from outside the class. (Repeated from April 2023).",
+    "explanation_ta": "Public உறுப்புகளை இனக்குழுவிற்கு வெளியேயும் அணுக முடியும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Two main measures for the efficiency of an algorithm are:",
+    "question_text_ta": "நெறிமுறையின் செயல்திறனை அளவிட இரண்டு முக்கிய அளவீடுகள் :",
+    "options": [
+      { "key": "A", "text": "Time and Space (நேரம் மற்றும் இடம்)" },
+      { "key": "B", "text": "Processor and Memory (செயலி மற்றும் நினைவகம்)" },
+      { "key": "C", "text": "Complexity and Time (சிக்கல் மற்றும் நேரம்)" },
+      { "key": "D", "text": "Data and Space (தரவு மற்றும் இடம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Time and space are the two main efficiency measures of an algorithm. (Repeated from April 2020).",
+    "explanation_ta": "நெறிமுறையின் செயல்திறனை அளவிடப் பயன்படும் இரண்டு முக்கிய அளவீடுகள் 'நேரம் மற்றும் இடம்' ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which key is used to execute Python Script?",
+    "question_text_ta": "பைத்தான் ஸ்கிரிப்ட்டை இயக்க பயன்படும் விசை எது?",
+    "options": [
+      { "key": "A", "text": "`F5`" },
+      { "key": "B", "text": "`F1`" },
+      { "key": "C", "text": "`F10`" },
+      { "key": "D", "text": "`F2`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`F5` executes a Python script in IDLE. (Repeated from September 2020 and March 2024).",
+    "explanation_ta": "பைத்தான் ஸ்கிரிப்ட்டை இயக்க `F5` விசை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following is the output of the given Python code if the value of `a` is $52$?\n```python\nx = \"even\" if a % 2 == 0 else \"odd\"\nprint(x)\n```",
+    "question_text_ta": "`a`-ன் மதிப்பு $52$ எனில், கீழ்காணும் பைத்தான் நிரலுக்கான வெளியீடு எது?\n```python\nx = \"even\" if a % 2 == 0 else \"odd\"\nprint(x)\n```",
+    "options": [
+      { "key": "A", "text": "`error`" },
+      { "key": "B", "text": "`even`" },
+      { "key": "C", "text": "`no output` (வெளியீடு இல்லை)" },
+      { "key": "D", "text": "`odd`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Since $52 \\bmod 2 == 0$ is `True`, the conditional (ternary) expression evaluates to `\"even\"`, so `print(x)` outputs `even`.",
+    "explanation_ta": "$52 \\bmod 2 == 0$ என்பது மெய்யாவதால் `x`-ன் மதிப்பு `\"even\"` என அமைந்து `even` என வெளியிடும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "A function which calls itself is called as:",
+    "question_text_ta": "தன்னைத்தானே அழைத்துக்கொள்ளும் செயற்கூறை ________ என அழைப்பர்.",
+    "options": [
+      { "key": "A", "text": "Lambda (லாம்டா)" },
+      { "key": "B", "text": "Built in (உள்ளிணைந்த)" },
+      { "key": "C", "text": "Return" },
+      { "key": "D", "text": "Recursion (தற்சுழற்சி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A function that calls itself is called Recursion. (Repeated from April 2023).",
+    "explanation_ta": "தன்னைத்தானே அழைத்துக்கொள்ளும் செயற்கூறு 'தற்சுழற்சி' (Recursion) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following operator is used for concatenation?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது சரங்களை இணைக்க பயன்படும் செயற்குறியாகும்?",
+    "options": [
+      { "key": "A", "text": "`*`" },
+      { "key": "B", "text": "`+`" },
+      { "key": "C", "text": "`=`" },
+      { "key": "D", "text": "`&`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The `+` operator concatenates strings in Python. (Repeated from April 2023).",
+    "explanation_ta": "சரங்களை இணைக்க `+` செயற்குறி பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "If `mylist = [10, 20, 30, 40]` then `mylist.append(35)` will result:",
+    "question_text_ta": "`mylist = [10, 20, 30, 40]` எனில், `mylist.append(35)`-ன் விளைவு :",
+    "options": [
+      { "key": "A", "text": "`[10, 35, 20, 30, 40]`" },
+      { "key": "B", "text": "`[10, 20, 30, 40, 35]`" },
+      { "key": "C", "text": "`[35, 10, 20, 30, 40]`" },
+      { "key": "D", "text": "`[10, 20, 30, 35, 40]`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "`append(35)` appends `35` at the end of `mylist`, producing `[10, 20, 30, 40, 35]`.",
+    "explanation_ta": "`append(35)` செயற்கூறு `35`-ஐப் பட்டியலின் இறுதியில் சேர்த்து `[10, 20, 30, 40, 35]` என மாற்றும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following is the private class variable?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது private இனக்குழு மாறி?",
+    "options": [
+      { "key": "A", "text": "`$$num`" },
+      { "key": "B", "text": "`__num`" },
+      { "key": "C", "text": "`++num`" },
+      { "key": "D", "text": "`##num`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Python classes, variables prefixed with a double underscore (`__num`) are treated as private variables (name-mangled), whereas a single underscore (`_num`) denotes protected.",
+    "explanation_ta": "பைத்தான் இனக்குழுவில் இரட்டை அடிக்கோடு (`__num`) கொண்டு தொடங்கப்படும் மாறிகள் Private மாறிகளாகக் கருதப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Who is called Father of Relational Database from the following?",
+    "question_text_ta": "உறவுநிலை தரவுதளத்தின் தந்தை என அழைக்கப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Edgar Frank Codd" },
+      { "key": "B", "text": "Chris Date" },
+      { "key": "C", "text": "Chand" },
+      { "key": "D", "text": "Hugh Darween" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Edgar Frank Codd (E.F. Codd) proposed the relational database model and is widely known as the Father of Relational Database.",
+    "explanation_ta": "உறவுநிலை தரவுத்தளத்தின் தந்தை என அழைக்கப்படுபவர் எட்கர் ஃபிராங்க் காட் (Edgar Frank Codd) ஆவார்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "`________` command is used to change the structure of the table.",
+    "question_text_ta": "`________` கட்டளை அட்டவணையின் வடிவமைப்பை மாற்றியமைக்க அனுமதிக்கிறது.",
+    "options": [
+      { "key": "A", "text": "`MODIFY`" },
+      { "key": "B", "text": "`SELECT`" },
+      { "key": "C", "text": "`ALTER`" },
+      { "key": "D", "text": "`ORDER BY`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The SQL `ALTER` (`ALTER TABLE`) DDL command modifies the structure of an existing table (such as adding, modifying, or dropping columns).",
+    "explanation_ta": "ஓர் அட்டவணையின் கட்டமைப்பை (புலங்களைச் சேர்க்க அல்லது மாற்ற) மாற்றியமைக்க `ALTER` கட்டளை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The expansion of CRLF is:",
+    "question_text_ta": "CRLF என்பதன் விரிவாக்கம் :",
+    "options": [
+      { "key": "A", "text": "Control Router and Line Feed" },
+      { "key": "B", "text": "Carriage Return and Line Feed" },
+      { "key": "C", "text": "Control Return and Line Feed" },
+      { "key": "D", "text": "Carriage Return and Form Feed" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "CRLF stands for Carriage Return and Line Feed. (Repeated from May 2022).",
+    "explanation_ta": "CRLF என்பதன் விரிவாக்கம் 'Carriage Return and Line Feed' ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "A framework for interfacing Python and C++ is:",
+    "question_text_ta": "பைத்தான் மற்றும் C++ நிரல்களை இடைமுகபடுத்துவதற்கான கட்டமைப்பு :",
+    "options": [
+      { "key": "A", "text": "Cython" },
+      { "key": "B", "text": "Ctypes" },
+      { "key": "C", "text": "Boost" },
+      { "key": "D", "text": "SWIG" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "SWIG is a framework for interfacing Python and C++. (Repeated from April 2020 and May 2022).",
+    "explanation_ta": "பைத்தான் மற்றும் C++ நிரல்களை இணைக்கும் கட்டமைப்பு 'SWIG' ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "`________` function returns the largest value of the selected column.",
+    "question_text_ta": "`________` செயற்கூறு தேர்ந்தெடுக்கப்பட்ட புலத்தின் பெரிய மதிப்பைத் திருப்பி அனுப்பும்.",
+    "options": [
+      { "key": "A", "text": "`HIGH()`" },
+      { "key": "B", "text": "`MAX()`" },
+      { "key": "C", "text": "`MAXIMUM()`" },
+      { "key": "D", "text": "`LARGE()`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "`MAX()` returns the largest value of the selected column. (Repeated from April 2023).",
+    "explanation_ta": "தேர்ந்தெடுக்கப்பட்ட புலத்தின் பெரிய மதிப்பைத் திருப்பி அனுப்பும் செயற்கூறு `MAX()` ஆகும்."
+  }
+]

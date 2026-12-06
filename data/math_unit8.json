@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "The linear approximation L(x) of a differentiable function f(x) near a point x₀ is defined as:",
+    "question_text_ta": "x₀ என்ற புள்ளிக்கு அருகில் வகையிடத்தக்க சார்பு f(x)-ன் நேரியல் தோராய மதிப்பு L(x) என்பது:",
+    "options": [
+      { "key": "A", "text": "L(x) = f(x₀) + f'(x₀)(x - x₀)" },
+      { "key": "B", "text": "L(x) = f(x₀) - f'(x₀)(x - x₀)" },
+      { "key": "C", "text": "L(x) = f'(x₀) + f(x₀)(x - x₀)" },
+      { "key": "D", "text": "L(x) = f(x₀) + f''(x₀)(x - x₀)² / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The tangent line to y = f(x) at x₀ provides the best local linear approximation to f(x) near x₀: L(x) = f(x₀) + f'(x₀)(x - x₀).",
+    "explanation_ta": "x₀ என்ற புள்ளியில் வளைவரைக்கு வரையப்படும் தொடுகோட்டின் சமன்பாடே அதன் நேரியல் தோராய மதிப்பாகும்: L(x) = f(x₀) + f'(x₀)(x - x₀)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "Using linear approximation, what is the estimated value of √(9.2)?",
+    "question_text_ta": "நேரியல் தோராய முறையைப் பயன்படுத்தி √(9.2)-ன் உத்தேச மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "3.0333" },
+      { "key": "B", "text": "3.0667" },
+      { "key": "C", "text": "3.0500" },
+      { "key": "D", "text": "3.0200" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let f(x) = √x and x₀ = 9 with Δx = 0.2. f'(x) = 1/(2√x), so f'(9) = 1/6. Linear approximation: L(9.2) = f(9) + f'(9)(0.2) = 3 + (0.2)/6 = 3 + 1/30 = 3 + 0.0333 = 3.0333.",
+    "explanation_ta": "f(x) = √x, x₀ = 9; f'(9) = 1/6; L(9.2) = 3 + (0.2)(1/6) = 3 + 0.0333 = 3.0333 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "Using linear approximation, what is the estimated value of (126)^(1/3)?",
+    "question_text_ta": "நேரியல் தோராய மதிப்பீட்டு முறையில் (126)^(1/3)-ன் தோராய மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "5.0133" },
+      { "key": "B", "text": "5.0200" },
+      { "key": "C", "text": "5.0067" },
+      { "key": "D", "text": "5.0500" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let f(x) = x^(1/3), x₀ = 125, Δx = 1. f'(x) = 1/(3 x^(2/3)), so f'(125) = 1/(3 × 25) = 1/75 ≈ 0.0133. L(126) = f(125) + f'(125)(1) = 5 + 0.0133 = 5.0133.",
+    "explanation_ta": "f(x) = x^(1/3), x₀ = 125; f'(125) = 1/75 ≈ 0.0133; L(126) = 5 + 1/75 = 5.0133 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If y = x³ + 2x² and x changes from 2 to 2.01, what is the value of the differential dy?",
+    "question_text_ta": "y = x³ + 2x² மற்றும் x-ன் மதிப்பு 2-லிருந்து 2.01 ஆக மாறும் போது வகையீடு dy-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0.20" },
+      { "key": "B", "text": "0.16" },
+      { "key": "C", "text": "0.24" },
+      { "key": "D", "text": "0.02" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "dy = (dy/dx) dx. Here, dy/dx = 3x² + 4x. At x = 2: dy/dx = 3(4) + 4(2) = 12 + 8 = 20. Given dx = 2.01 - 2 = 0.01: dy = 20 × 0.01 = 0.20.",
+    "explanation_ta": "dy = (3x² + 4x) dx; x = 2 எனில் dy/dx = 20; dx = 0.01; எனவே dy = 20 × 0.01 = 0.20 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "The radius of a sphere is measured as 10 cm with a potential error of 0.05 cm. What is the approximate percentage error in calculating the volume of the sphere?",
+    "question_text_ta": "ஒரு கோளத்தின் ஆரம் 10 cm என அளவிடப்படுகிறது, இதில் ஏற்படக்கூடிய பிழை 0.05 cm எனில், அதன் கனஅளவைக் கணக்கிடுவதில் ஏற்படும் தோராய சதவீதப் பிழை என்ன?",
+    "options": [
+      { "key": "A", "text": "1.5%" },
+      { "key": "B", "text": "0.5%" },
+      { "key": "C", "text": "3.0%" },
+      { "key": "D", "text": "0.15%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Volume V = (4/3)πr³. Taking natural logs: ln V = ln(4π/3) + 3 ln r. Differentiating: dV/V = 3(dr/r). Percentage error in V = (dV/V) × 100 = 3 × (dr/r) × 100 = 3 × (0.05/10) × 100 = 3 × 0.5% = 1.5%.",
+    "explanation_ta": "V = (4/3)πr³; dV/V = 3(dr/r); சதவீதப் பிழை = 3 × (0.05/10) × 100 = 3 × 0.5% = 1.5% ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "What is the relative error in measuring the surface area S of a sphere if the percentage error in its radius is 2%?",
+    "question_text_ta": "ஒரு கோளத்தின் ஆரத்தை அளவிடுவதில் ஏற்படும் சதவீதப் பிழை 2% எனில், அதன் புறப்பரப்பளவைக் கணக்கிடுவதில் ஏற்படும் சார்புப் பிழை (Relative error) என்ன?",
+    "options": [
+      { "key": "A", "text": "0.04" },
+      { "key": "B", "text": "0.02" },
+      { "key": "C", "text": "0.08" },
+      { "key": "D", "text": "0.40" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Surface area S = 4πr² => ln S = ln(4π) + 2 ln r => dS/S = 2(dr/r). Given dr/r × 100 = 2% => dr/r = 0.02. Relative error in S is dS/S = 2(0.02) = 0.04.",
+    "explanation_ta": "S = 4πr² => dS/S = 2(dr/r); dr/r = 0.02 என்பதால் சார்புப் பிழை dS/S = 2 × 0.02 = 0.04 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "What is the limit lim_{(x, y) → (0, 0)} (xy) / (x² + y²)?",
+    "question_text_ta": "lim_{(x, y) → (0, 0)} (xy) / (x² + y²)-ன் எல்லை மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Does not exist (எல்லை மதிப்பு இல்லை / பாதை சார்ந்தது)" },
+      { "key": "B", "text": "0" },
+      { "key": "C", "text": "1 / 2" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Approach along straight paths y = mx: lim_{x → 0} (x · mx) / (x² + m²x²) = lim_{x → 0} (m x²) / [x²(1 + m²)] = m / (1 + m²). Since the value depends on slope m, the limit does not exist.",
+    "explanation_ta": "y = mx என்ற பாதையில் நெருங்கும்போது எல்லை மதிப்பு m / (1 + m²) என சாய்வு m-ஐப் பொறுத்து மாறுபடுவதால் இவ்வெல்லைக்குத் தீர்வு இல்லை."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If f(x, y) = x³ y² - 4x² y + 7x - 5, what is the first-order partial derivative ∂f/∂x?",
+    "question_text_ta": "f(x, y) = x³ y² - 4x² y + 7x - 5 எனில், பகுதி வகைக்கெழு ∂f/∂x என்ன?",
+    "options": [
+      { "key": "A", "text": "3x² y² - 8xy + 7" },
+      { "key": "B", "text": "2x³ y - 4x²" },
+      { "key": "C", "text": "3x² y² - 8xy" },
+      { "key": "D", "text": "x² y² - 8xy + 7" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Differentiating with respect to x treating y as constant: ∂f/∂x = (3x²)(y²) - 4(2x)(y) + 7(1) - 0 = 3x²y² - 8xy + 7.",
+    "explanation_ta": "y-ஐ மாறிலியாகக் கருதி x-ஐப் பொறுத்து வகையிட ∂f/∂x = 3x²y² - 8xy + 7 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u(x, y) = e^(x² + y²), what is the partial derivative ∂u/∂y?",
+    "question_text_ta": "u(x, y) = e^(x² + y²) எனில், பகுதி வகைக்கெழு ∂u/∂y என்ன?",
+    "options": [
+      { "key": "A", "text": "2y e^(x² + y²)" },
+      { "key": "B", "text": "2x e^(x² + y²)" },
+      { "key": "C", "text": "e^(x² + y²)" },
+      { "key": "D", "text": "2(x + y) e^(x² + y²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By chain rule with x treated as a constant: ∂u/∂y = e^(x² + y²) · ∂/∂y(x² + y²) = 2y e^(x² + y²).",
+    "explanation_ta": "x-ஐ மாறிலியாகக் கருதி y-ஐப் பொறுத்து வகையிட ∂u/∂y = e^(x² + y²) · 2y = 2y e^(x² + y²) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "Clairaut's theorem (Schwarz's theorem) guarantees that the mixed second-order partial derivatives f_xy and f_yx are equal if:",
+    "question_text_ta": "கிளாரட்டின் தேற்றத்தின்படி f_xy = f_yx என அமைய தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "f_xy and f_yx are both continuous on an open disk containing the point (கலப்பு பகுதி வகைக்கெழுக்கள் தொடர்ச்சியாக இருத்தல்)" },
+      { "key": "B", "text": "f is a polynomial only" },
+      { "key": "C", "text": "f(x, y) = 0" },
+      { "key": "D", "text": "The first derivatives vanish" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If the mixed second-order partial derivatives ∂²f/(∂x∂y) and ∂²f/(∂y∂x) exist and are continuous in a neighborhood of (x₀, y₀), then f_xy(x₀, y₀) = f_yx(x₀, y₀).",
+    "explanation_ta": "இரண்டாம் வரிசை கலப்பு பகுதி வகைக்கெழுக்கள் அப்புள்ளியின் சூழலில் தொடர்ச்சியாக இருந்தால் f_xy = f_yx என்பது உண்மையாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u(x, y) = log(x² + y²), what is the value of ∂²u/∂x² + ∂²u/∂y² (Laplacian ∇²u)?",
+    "question_text_ta": "u(x, y) = log(x² + y²) எனில், ∂²u/∂x² + ∂²u/∂y²-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0 (இசைச் சார்பு / Harmonic function)" },
+      { "key": "B", "text": "2 / (x² + y²)" },
+      { "key": "C", "text": "4 / (x² + y²)" },
+      { "key": "D", "text": "1 / (x² + y²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "∂u/∂x = 2x/(x²+y²), ∂²u/∂x² = 2(y² - x²)/(x²+y²)². Similarly, ∂²u/∂y² = 2(x² - y²)/(x²+y²)². Adding them: ∇²u = [2(y² - x²) + 2(x² - y²)] / (x²+y²)² = 0. (u satisfies Laplace equation).",
+    "explanation_ta": "∂²u/∂x² = 2(y² - x²)/(x²+y²)² மற்றும் ∂²u/∂y² = 2(x² - y²)/(x²+y²)²; இரண்டையும் கூட்ட ∇²u = 0 கிடைக்கும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "For a function of two independent variables z = f(x, y), the total differential dz is given by:",
+    "question_text_ta": "இரு மாறிகளின் சார்பு z = f(x, y)-ன் மொத்த வகையீடு dz என்பது:",
+    "options": [
+      { "key": "A", "text": "dz = (∂f/∂x) dx + (∂f/∂y) dy" },
+      { "key": "B", "text": "dz = (∂f/∂x) dy + (∂f/∂y) dx" },
+      { "key": "C", "text": "dz = (∂f/∂x) dx - (∂f/∂y) dy" },
+      { "key": "D", "text": "dz = dx dy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, the total differential of z = f(x, y) is the linear combination of partial derivatives: dz = (∂f/∂x)dx + (∂f/∂y)dy.",
+    "explanation_ta": "வரையறைப்படி z = f(x, y)-ன் மொத்த வகையீடு dz = (∂f/∂x) dx + (∂f/∂y) dy ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If w(x, y, z) = x² y + y² z + z² x, what is the total differential dw?",
+    "question_text_ta": "w(x, y, z) = x² y + y² z + z² x எனில், மொத்த வகையீடு dw என்ன?",
+    "options": [
+      { "key": "A", "text": "(2xy + z²) dx + (x² + 2yz) dy + (y² + 2zx) dz" },
+      { "key": "B", "text": "(2xy) dx + (2yz) dy + (2zx) dz" },
+      { "key": "C", "text": "(x² + y² + z²)(dx + dy + dz)" },
+      { "key": "D", "text": "(2x + 2y + 2z) dx dy dz" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "∂w/∂x = 2xy + z², ∂w/∂y = x² + 2yz, ∂w/∂z = y² + 2zx. Total differential dw = (∂w/∂x)dx + (∂w/∂y)dy + (∂w/∂z)dz = (2xy + z²)dx + (x² + 2yz)dy + (y² + 2zx)dz.",
+    "explanation_ta": "dw = (∂w/∂x)dx + (∂w/∂y)dy + (∂w/∂z)dz = (2xy + z²)dx + (x² + 2yz)dy + (y² + 2zx)dz ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u = x² + y², where x = cos t and y = sin t, what is the value of du/dt by chain rule?",
+    "question_text_ta": "u = x² + y², x = cos t மற்றும் y = sin t எனில், சங்கிலி விதியைப் பயன்படுத்தி du/dt-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "2 sin t cos t" },
+      { "key": "D", "text": "-2 sin t cos t" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "du/dt = (∂u/∂x)(dx/dt) + (∂u/∂y)(dy/dt) = (2x)(-sin t) + (2y)(cos t) = 2(cos t)(-sin t) + 2(sin t)(cos t) = -2 sin t cos t + 2 sin t cos t = 0. (Also u = cos²t + sin²t = 1 => du/dt = 0).",
+    "explanation_ta": "du/dt = (2x)(-sin t) + (2y)(cos t) = -2 sin t cos t + 2 sin t cos t = 0 (மேலும் u = cos²t + sin²t = 1 என்பதால் du/dt = 0)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If z = f(x, y) where x = g(u, v) and y = h(u, v), the chain rule expression for ∂z/∂u is:",
+    "question_text_ta": "z = f(x, y), x = g(u, v) மற்றும் y = h(u, v) எனில், சங்கிலி விதிப்படி ∂z/∂u-ன் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "∂z/∂u = (∂z/∂x)(∂x/∂u) + (∂z/∂y)(∂y/∂u)" },
+      { "key": "B", "text": "∂z/∂u = (∂z/∂x)(∂x/∂v) + (∂z/∂y)(∂y/∂v)" },
+      { "key": "C", "text": "∂z/∂u = (∂z/∂x) + (∂z/∂y)" },
+      { "key": "D", "text": "∂z/∂u = (∂z/∂x)(∂y/∂u)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the multi-variable chain rule for functions of two intermediate variables, ∂z/∂u = (∂z/∂x)(∂x/∂u) + (∂z/∂y)(∂y/∂u).",
+    "explanation_ta": "இரு மாறிகளைக் கொண்ட சங்கிலி விதியின்படி ∂z/∂u = (∂z/∂x)(∂x/∂u) + (∂z/∂y)(∂y/∂u) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "A function f(x, y) is said to be homogeneous of degree n if for every non-zero scalar t:",
+    "question_text_ta": "f(x, y) என்ற சார்பு n படியுடைய சமபடித்தான சார்பு எனில், பூச்சியமற்ற திசையிலி t-க்கு அது நிறைவு செய்யும் நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "f(tx, ty) = tⁿ f(x, y)" },
+      { "key": "B", "text": "f(tx, ty) = n t f(x, y)" },
+      { "key": "C", "text": "f(tx, ty) = t f(x, y) + n" },
+      { "key": "D", "text": "f(tx, ty) = f(x, y)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A function f(x, y) is homogeneous of degree n if substituting tx for x and ty for y factors out tⁿ: f(tx, ty) = tⁿ f(x, y).",
+    "explanation_ta": "x மற்றும் y-க்கு பதிலாக tx மற்றும் ty எனப் பிரதியிடும் போது tⁿ காரணியாக வெளியே வந்தால் f(tx, ty) = tⁿ f(x, y) அது n படியுள்ள சமபடித்தான சார்பாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "What is the degree of homogeneity of the function f(x, y) = (x³ + y³) / (x² + y²)?",
+    "question_text_ta": "f(x, y) = (x³ + y³) / (x² + y²) என்ற சமபடித்தான சார்பின் படி என்ன?",
+    "options": [
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f(tx, ty) = (t³x³ + t³y³) / (t²x² + t²y²) = t³(x³ + y³) / [t²(x² + y²)] = t¹ f(x, y). Thus, degree n = 3 - 2 = 1.",
+    "explanation_ta": "f(tx, ty) = t³ / t² f(x, y) = t¹ f(x, y); எனவே படி n = 3 - 2 = 1 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "Euler's theorem on homogeneous functions states that if u(x, y) is a homogeneous function of degree n, then:",
+    "question_text_ta": "u(x, y) என்பது n படியுடைய சமபடித்தான சார்பு எனில், ஆய்லரின் தேற்றத்தின்படி:",
+    "options": [
+      { "key": "A", "text": "x (∂u/∂x) + y (∂u/∂y) = n u" },
+      { "key": "B", "text": "x (∂u/∂x) - y (∂u/∂y) = n u" },
+      { "key": "C", "text": "x² (∂u/∂x) + y² (∂u/∂y) = n u" },
+      { "key": "D", "text": "(∂u/∂x) + (∂u/∂y) = n u" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Euler's theorem states that for any continuously differentiable homogeneous function u(x, y) of degree n: x (∂u/∂x) + y (∂u/∂y) = n u.",
+    "explanation_ta": "ஆய்லரின் தேற்றப்படி n படியுள்ள சமபடித்தான சார்பிற்கு x (∂u/∂x) + y (∂u/∂y) = n u ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u(x, y) = x⁴ + y⁴ + 3x²y², then what is the value of x (∂u/∂x) + y (∂u/∂y)?",
+    "question_text_ta": "u(x, y) = x⁴ + y⁴ + 3x²y² எனில், x (∂u/∂x) + y (∂u/∂y)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "4 u" },
+      { "key": "B", "text": "2 u" },
+      { "key": "C", "text": "u" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "u(tx, ty) = t⁴ x⁴ + t⁴ y⁴ + 3(t²x²)(t²y²) = t⁴ [x⁴ + y⁴ + 3x²y²] = t⁴ u(x, y). The function is homogeneous of degree n = 4. By Euler's theorem, x(∂u/∂x) + y(∂u/∂y) = 4u.",
+    "explanation_ta": "u என்பது 4-ஆம் படி சமபடித்தான சார்பு; எனவே ஆய்லரின் தேற்றப்படி x(∂u/∂x) + y(∂u/∂y) = 4u ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u = sin⁻¹((x + y) / (√x + √y)), then the value of x (∂u/∂x) + y (∂u/∂y) is:",
+    "question_text_ta": "u = sin⁻¹((x + y) / (√x + √y)) எனில், x (∂u/∂x) + y (∂u/∂y)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "(1/2) tan u" },
+      { "key": "B", "text": "(1/2) sin u" },
+      { "key": "C", "text": "tan u" },
+      { "key": "D", "text": "2 tan u" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let f = sin u = (x + y)/(√x + √y). Degree of f is n = 1 - 1/2 = 1/2. By Euler's theorem on f: x(∂f/∂x) + y(∂f/∂y) = n f => x(cos u ∂u/∂x) + y(cos u ∂u/∂y) = (1/2) sin u => x(∂u/∂x) + y(∂u/∂y) = (1/2)(sin u / cos u) = (1/2) tan u.",
+    "explanation_ta": "f = sin u என்பது 1/2 படியுள்ள சமபடித்தான சார்பு; x(cos u ∂u/∂x) + y(cos u ∂u/∂y) = (1/2) sin u => x(∂u/∂x) + y(∂u/∂y) = (1/2) tan u ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If u = tan⁻¹((x³ + y³) / (x - y)), then the value of x (∂u/∂x) + y (∂u/∂y) is:",
+    "question_text_ta": "u = tan⁻¹((x³ + y³) / (x - y)) எனில், x (∂u/∂x) + y (∂u/∂y)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "sin(2u)" },
+      { "key": "B", "text": "2 tan u" },
+      { "key": "C", "text": "cos(2u)" },
+      { "key": "D", "text": "2 sin u" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let f = tan u = (x³ + y³)/(x - y). Degree of f is n = 3 - 1 = 2. By Euler's theorem: x(∂f/∂x) + y(∂f/∂y) = 2 f => x(sec²u ∂u/∂x) + y(sec²u ∂u/∂y) = 2 tan u => x(∂u/∂x) + y(∂u/∂y) = 2 tan u / sec²u = 2(sin u / cos u)(cos²u) = 2 sin u cos u = sin(2u).",
+    "explanation_ta": "f = tan u என்பது 2 படியுள்ள சமபடித்தான சார்பு; x(∂u/∂x) + y(∂u/∂y) = 2 tan u / sec²u = 2 sin u cos u = sin(2u) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If an implicit curve is defined by F(x, y) = 0, where F is continuously differentiable and F_y ≠ 0, then dy/dx is equal to:",
+    "question_text_ta": "F(x, y) = 0 என்ற உட்படு சமன்பாட்டிற்கு dy/dx எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "- (∂F/∂x) / (∂F/∂y) (or - F_x / F_y)" },
+      { "key": "B", "text": "(∂F/∂x) / (∂F/∂y)" },
+      { "key": "C", "text": "- (∂F/∂y) / (∂F/∂x)" },
+      { "key": "D", "text": "(∂F/∂y) / (∂F/∂x)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Differentiating F(x, y) = 0 with respect to x: (∂F/∂x)(dx/dx) + (∂F/∂y)(dy/dx) = 0 => F_x + F_y (dy/dx) = 0 => dy/dx = - F_x / F_y.",
+    "explanation_ta": "F(x, y) = 0-ஐ வகையிட F_x + F_y (dy/dx) = 0 => dy/dx = - F_x / F_y ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If x³ + y³ - 3axy = 0, what is dy/dx using partial derivatives?",
+    "question_text_ta": "x³ + y³ - 3axy = 0 எனில், பகுதி வகைக்கெழுக்களைப் பயன்படுத்தி dy/dx என்ன?",
+    "options": [
+      { "key": "A", "text": "(ay - x²) / (y² - ax)" },
+      { "key": "B", "text": "(x² - ay) / (y² - ax)" },
+      { "key": "C", "text": "(x² + ay) / (y² + ax)" },
+      { "key": "D", "text": "(y² - ax) / (x² - ay)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "F(x, y) = x³ + y³ - 3axy = 0. F_x = 3x² - 3ay, F_y = 3y² - 3ax. dy/dx = - F_x / F_y = - (3x² - 3ay) / (3y² - 3ax) = - (x² - ay) / (y² - ax) = (ay - x²) / (y² - ax).",
+    "explanation_ta": "F_x = 3(x² - ay), F_y = 3(y² - ax); dy/dx = - F_x / F_y = (ay - x²) / (y² - ax) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "For a homogeneous function u(x, y) of degree n, the value of x²(∂²u/∂x²) + 2xy(∂²u/∂x∂y) + y²(∂²u/∂y²) is equal to:",
+    "question_text_ta": "n படியுள்ள சமபடித்தான சார்பு u(x, y)-க்கு x²(∂²u/∂x²) + 2xy(∂²u/∂x∂y) + y²(∂²u/∂y²)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "n(n - 1) u" },
+      { "key": "B", "text": "n² u" },
+      { "key": "C", "text": "n(n + 1) u" },
+      { "key": "D", "text": "(n - 1) u" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the extended second-order Euler's theorem on homogeneous functions, x² u_xx + 2xy u_xy + y² u_yy = n(n - 1) u.",
+    "explanation_ta": "இரண்டாம் வரிசை ஆய்லரின் விரிவாக்கத் தேற்றப்படி இதன் மதிப்பு n(n - 1) u ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "question_text_en": "If V = π r² h is the volume of a right circular cylinder, what is the total differential dV?",
+    "question_text_ta": "ஒரு நேர்வட்ட உருளையின் கனஅளவு V = π r² h எனில், மொத்த வகையீடு dV என்ன?",
+    "options": [
+      { "key": "A", "text": "2π r h dr + π r² dh" },
+      { "key": "B", "text": "2π r dr + π dh" },
+      { "key": "C", "text": "π r² dr + 2π r h dh" },
+      { "key": "D", "text": "π r h (dr + dh)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "∂V/∂r = 2πrh and ∂V/∂h = πr². Total differential dV = (∂V/∂r)dr + (∂V/∂h)dh = 2πrh dr + πr² dh.",
+    "explanation_ta": "∂V/∂r = 2πrh மற்றும் ∂V/∂h = πr²; மொத்த வகையீடு dV = 2πrh dr + πr² dh ஆகும்."
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Off-the-job training is given to the employees:",
+    "question_text_ta": "பணிக்கு அப்பாற்பட்ட பயிற்சி (Off-the-job training) பணியாளர்களுக்கு எங்கு வழங்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Away from the work place (பணியிடத்திற்கு அப்பால்)" },
+      { "key": "B", "text": "At the work place" },
+      { "key": "C", "text": "Off the work place and at the work place" },
+      { "key": "D", "text": "None of the above" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Off-the-job training involves imparting training to employees outside the actual work environment, away from work place distractions[cite: 1.2].",
+    "explanation_ta": "பணிக்கு அப்பாற்பட்ட பயிற்சி என்பது ஊழியர்களுக்கு உண்மையான பணியிடத்திற்கு அப்பால் பயிற்சி மையங்களிலோ வகுப்பறைகளிலோ வழங்கப்படுவதாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Vestibule training is provided:",
+    "question_text_ta": "மாதிரிப் பயிற்சி (Vestibule training) எங்கு அளிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "On the job situated in adjacent location (உண்மையான பணியிடம் போன்ற மாதிரி சூழலில்)" },
+      { "key": "B", "text": "At the classroom" },
+      { "key": "C", "text": "In a library" },
+      { "key": "D", "text": "At home" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vestibule training trains employees in an environment replicating the actual workshop with identical tools, situated close to the workplace without disrupting ongoing factory production[cite: 1.2].",
+    "explanation_ta": "மாதிரிப் பயிற்சி என்பது உற்பத்திக்கு பாதிப்பின்றி, தொழிற்சாலைக்கு அருகிலேயே உண்மையான இயந்திரங்கள் போன்ற சூழலை உருவாக்கி வழங்கப்படும் பயிற்சியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Which of the following is an On-the-job training method?",
+    "question_text_ta": "பின்வருவனவற்றுள் பணிவழிப் பயிற்சி (On-the-job training) முறை எது?",
+    "options": [
+      { "key": "A", "text": "Job Rotation Method (பணி சுழற்சி முறை)" },
+      { "key": "B", "text": "Classroom lecture" },
+      { "key": "C", "text": "Seminar" },
+      { "key": "D", "text": "Role Play" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Job rotation is an on-the-job training method where employees learn by performing actual tasks periodically across different departments[cite: 1.2].",
+    "explanation_ta": "பணி சுழற்சி என்பது ஊழியர்களை வெவ்வேறு துறைகளுக்குச் சுழற்சி முறையில் மாற்றி பணியிடத்திலேயே நடைமுறைப் பயிற்சி அளிக்கும் பணிவழி முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Which of the following is an Off-the-job training method?",
+    "question_text_ta": "பின்வருவனவற்றுள் பணிக்கு அப்பாற்பட்ட பயிற்சி முறை எது?",
+    "options": [
+      { "key": "A", "text": "Case Study Method (சம்பவ ஆய்வு முறை)" },
+      { "key": "B", "text": "Coaching" },
+      { "key": "C", "text": "Mentoring" },
+      { "key": "D", "text": "Job Instruction Technique" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Case study method is an off-the-job training technique where trainees analyze simulated business situations in a classroom setting[cite: 1.2].",
+    "explanation_ta": "சம்பவ ஆய்வு முறை என்பது வகுப்பறையில் வணிகச் சிக்கல்களை ஆராய்ந்து விவாதிக்கும் பணிக்கு அப்பாற்பட்ட பயிற்சி முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Who defined training as 'the act of increasing the knowledge and skills of an employee for doing particular jobs'?",
+    "question_text_ta": "'பயிற்சி என்பது ஒரு குறிப்பிட்ட வேலையைச் செய்வதற்கான ஊழியரின் அறிவு மற்றும் திறன்களை அதிகரிக்கும் செயலாகும்' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Edwin B. Flippo (எட்வின் பி. ஃபிளிப்போ)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "Dale Yoder" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Edwin B. Flippo gave this standard definition of employee training emphasizing skill enhancement for specific jobs[cite: 1.2].",
+    "explanation_ta": "எட்வின் பி. ஃபிளிப்போ பயிற்சியை ஒரு குறிப்பிட்ட வேலையைச் செய்ய பணியாளரின் அறிவு மற்றும் திறனை மேம்படுத்தும் செயல் என வரையறுத்துள்ளார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "On-the-job training is based fundamentally on which dual operational principles?",
+    "question_text_ta": "பணிவழிப் பயிற்சி எந்த இரு அடிப்படைக் கொள்கைகளின் மீது கட்டமைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "'Learning by Doing' and 'Learning While Earning' (செய்து கற்றல் மற்றும் சம்பாதித்துக் கொண்டே கற்றல்)" },
+      { "key": "B", "text": "'Reading before Doing' and 'No Earning'" },
+      { "key": "C", "text": "'Testing before Selection'" },
+      { "key": "D", "text": "'Classroom Learning and Memorizing'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On-the-job training operates on the twin principles of 'Learning by Doing' and 'Learning While Earning' at the workplace[cite: 1.2].",
+    "explanation_ta": "பணிவழிப் பயிற்சி என்பது வேலையைச் செய்துகொண்டே கற்கும் 'செய்து கற்றல்' மற்றும் 'ஈட்டிக்கொண்டே கற்றல்' என்ற கோட்பாடுகளை அடிப்படையாகக் கொண்டது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "The training method where a superior personally guides a new employee, points out mistakes, and offers immediate remedial measures is called:",
+    "question_text_ta": "ஒரு மேலதிகாரி புதிய பணியாளருக்கு தனிப்பட்ட முறையில் வழிகாட்டி, தவறுகளைச் சுட்டிக்காட்டி உடனுக்குடன் திருத்தும் பயிற்சி முறை எது?",
+    "options": [
+      { "key": "A", "text": "Coaching Method (பயிற்சி முறை / வழிகாட்டுதல்)" },
+      { "key": "B", "text": "Vestibule Training" },
+      { "key": "C", "text": "Lecture Method" },
+      { "key": "D", "text": "Role Play" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the coaching method, a direct superior acts as a coach or instructor, guiding the employee and correcting operational mistakes immediately[cite: 1.2].",
+    "explanation_ta": "வழிகாட்டுதல் முறையில் மேலதிகாரி ஒரு பயிற்சியாளராக இருந்து பணியாளரின் தவறுகளைச் சுட்டிக்காட்டி அப்போதே சந்தேகங்களைத் தீர்த்து வைக்கிறார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A one-to-one interaction where a senior executive shares knowledge and experience, focusing predominantly on attitude development, is called:",
+    "question_text_ta": "முதுநிலை அலுவலர் தனது அறிவையும் அனுபவத்தையும் பகிர்ந்து கொண்டு, பணியாளரின் மனப்பான்மை மேம்பாட்டில் கவனம் செலுத்தும் பயிற்சி முறை:",
+    "options": [
+      { "key": "A", "text": "Mentoring Method (ஆலோசகர் முறை / அறிவுரை பகிர்தல்)" },
+      { "key": "B", "text": "Apprenticeship" },
+      { "key": "C", "text": "Vestibule Training" },
+      { "key": "D", "text": "Field Trip" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mentoring involves a senior executive providing strategic advice and attitude development to managerial subordinates[cite: 1.2].",
+    "explanation_ta": "ஆலோசகர் முறை (Mentoring) என்பது மூத்த அதிகாரி ஒருவர் இளநிலை மேலாளர்களின் மனப்பான்மையை உயர்த்தி வளர்ச்சிக்கு வழிகாட்டும் முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Under Job Instruction Techniques (JIT), training is imparted systematically in which four sequential steps?",
+    "question_text_ta": "பணி கற்பித்தல் நுட்ப முறையில் (JIT) பயிற்சி எந்த நான்கு படிநிலைகளில் வரிசையாக வழங்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Preparation, Presentation, Performance try-out, and Follow-up (தயார்ப்படுத்துதல், விளக்குதல், செய்து பார்த்தல், பின்தொடர்தல்)" },
+      { "key": "B", "text": "Selection, Placement, Transfer, and Promotion" },
+      { "key": "C", "text": "Lecture, Seminar, Conference, and Role Play" },
+      { "key": "D", "text": "Exam, Interview, Medical check, and Appointment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Job Instruction Techniques (JIT) involve four structured phases: preparing the trainee, presenting instructions, performance try-out by trainee, and supervisory follow-up[cite: 1.2].",
+    "explanation_ta": "JIT முறையில் பணியாளரைத் தயார் செய்தல், பணியை விளக்கிக் காட்டுதல், பணியாளரைச் செய்து பார்க்கச் சொல்லுதல், மற்றும் பின்தொடர்ந்து மேற்பார்வையிடுதல் ஆகிய 4 படிகள் உள்ளன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A trainee learns under the direct supervision of an experienced master craftsman for a stipulated multi-year period in:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட நீண்ட காலத்திற்கு அனுபவம் வாய்ந்த முதன்மை நிபுணரின் கீழ் பணியாளர் தொழில் நுணுக்கங்களைக் கற்கும் பயிற்சி முறை:",
+    "options": [
+      { "key": "A", "text": "Apprenticeship Training (தொழில் பழகுநர் பயிற்சி)" },
+      { "key": "B", "text": "Classroom lecture" },
+      { "key": "C", "text": "Role Play" },
+      { "key": "D", "text": "Programmed Instruction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Apprenticeship training is common in technical trades (plumbers, machinists, electricians) where learners assist a master craftsman for a fixed period[cite: 1.2].",
+    "explanation_ta": "கைவினைஞர்கள், தொழில்நுட்பப் பணியாளர்கள் போன்ற பணிகளில் முதன்மைத் தொழிலாளியிடம் இருந்து நேரடியாகக் கற்கும் பயிற்சி தொழில் பழகுநர் பயிற்சியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "In which on-the-job training method are trainees assigned to solve real organizational problems collaboratively under committee supervision?",
+    "question_text_ta": "உண்மையான நிறுவனப் பிரச்சனைகளைத் தீர்ப்பதற்காகப் பணியாளர்கள் குழுக்களாக அமைக்கப்பட்டு பயிற்சியளிக்கப்படும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Committee Assignment Method (குழு ஒப்படைப்பு முறை)" },
+      { "key": "B", "text": "Apprenticeship" },
+      { "key": "C", "text": "Lecture method" },
+      { "key": "D", "text": "Vestibule training" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under committee assignment, trainees form a committee to deliberate on actual corporate problems, developing administrative and decision-making skills[cite: 1.2].",
+    "explanation_ta": "குழு ஒப்படைப்பு முறையில் பணியாளர்கள் ஒரு குழுவாக இணைந்து நிறுவனத்தின் நடைமுறைச் சிக்கல்களை ஆராய்ந்து முடிவெடுக்கும் பயிற்சியைப் பெறுகின்றனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Joint programmes arranged by educational institutions in collaboration with commercial and industrial houses are called:",
+    "question_text_ta": "கல்வி நிறுவனங்களும் வணிகத் தொழில் நிறுவனங்களும் இணைந்து நடத்தும் கூட்டுப் பயிற்சித் திட்டங்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Internship Training Method (பயிற்சிப் பணி / உள்ளிருப்புப் பயிற்சி)" },
+      { "key": "B", "text": "Job Rotation" },
+      { "key": "C", "text": "Demonstration Method" },
+      { "key": "D", "text": "Stress Interview" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Internship training provides students theoretical knowledge in colleges alongside practical industrial exposure in sponsoring organizations[cite: 1.2].",
+    "explanation_ta": "மாணவர்கள் கல்லூரியில் ஏட்டறிவையும், தொழில் நிறுவனங்களில் நேரடி செய்முறை அறிவையும் ஒரே நேரத்தில் பெறும் பயிற்சி உள்ளிருப்புப் பயிற்சியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A training technique where participants act out hypothetical workplace characters to understand interpersonal dynamics is called:",
+    "question_text_ta": "பணியிடச் சூழல்களைப் புரிந்து கொள்வதற்காகப் பணியாளர்கள் கற்பனையான பாத்திரங்களை ஏற்று நடித்துக் காட்டும் பயிற்சி முறை:",
+    "options": [
+      { "key": "A", "text": "Role Play Method (நாடகப் பாங்கு / பாத்திரமேற்று நடித்தல் முறை)" },
+      { "key": "B", "text": "Apprenticeship" },
+      { "key": "C", "text": "Coaching" },
+      { "key": "D", "text": "Job Instruction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Role play assigns realistic roles to trainees without scripts, developing empathy, conflict resolution, and human relations skills[cite: 1.2].",
+    "explanation_ta": "பாத்திரமேற்று நடித்தல் முறையில் பணியாளர்கள் குறிப்பிட்ட சூழலில் பாத்திரங்களை ஏற்று நடித்து, மனித உறவுச் சிக்கல்களைத் தீர்க்கப் பழகுகின்றனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A visual training method where an instructor practically shows the step-by-step operation of an instrument or machine before trainees repeat it is called:",
+    "question_text_ta": "பயிற்றுநர் ஒரு கருவி அல்லது இயந்திரத்தை எவ்வாறு இயக்க வேண்டும் என்பதைச் செய்து காட்டிப் பயிற்றுவிக்கும் முறை:",
+    "options": [
+      { "key": "A", "text": "Demonstration Training Method (செயல்முறை விளக்கப் பயிற்சி முறை)" },
+      { "key": "B", "text": "Lecture method" },
+      { "key": "C", "text": "Mentoring" },
+      { "key": "D", "text": "Field trip" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Demonstration training visually illustrates procedures, machine controls, or safety steps to trainees before they execute them independently[cite: 1.2].",
+    "explanation_ta": "செயல்முறை விளக்கப் பயிற்சியில் ஒரு பணியை எப்படிச் செய்ய வேண்டும் என்பதை பயிற்றுநர் நேரில் செய்து காட்டி விளக்கமளிக்கிறார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A modern self-instructional training technique where learning material is broken down into small units called 'frames' and tested progressively is called:",
+    "question_text_ta": "கற்கும் பாடங்கள் சிறிய கூறுகளாகப் பிரிக்கப்பட்டு, சுயகற்றல் முறையில் கணினி வழி பயிற்றுவிக்கப்படும் முறை:",
+    "options": [
+      { "key": "A", "text": "Programmed Instruction Method (திட்டமிடப்பட்ட கற்பித்தல் முறை)" },
+      { "key": "B", "text": "Coaching" },
+      { "key": "C", "text": "Job rotation" },
+      { "key": "D", "text": "Committee assignment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Programmed instruction breaks educational content into bite-sized frames, requiring the learner to answer questions before advancing[cite: 1.2].",
+    "explanation_ta": "திட்டமிடப்பட்ட கற்பித்தல் முறையில் பாடங்கள் சிறிய பகுதிகளாகப் பிரிக்கப்பட்டு, கேள்விகளுக்கு விடையளித்து சுயமாக முன்னேறும் வகையில் அமைக்கப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Training conducted entirely through internet-based digital platforms, video modules, and learning portals is termed:",
+    "question_text_ta": "முழுக்க முழுக்க இணையதள வழியில் கணினி மற்றும் மெய்நிகர் தளங்கள் மூலம் வழங்கப்படும் பயிற்சி முறை:",
+    "options": [
+      { "key": "A", "text": "E-Learning Method (மின்-கற்றல் முறை)" },
+      { "key": "B", "text": "Vestibule training" },
+      { "key": "C", "text": "Apprenticeship" },
+      { "key": "D", "text": "Job rotation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-learning uses online platforms, audio-visual courses, webinars, and digital modules to deliver training anytime, anywhere[cite: 1.2].",
+    "explanation_ta": "மின்-கற்றல் (E-learning) என்பது இணையம் மற்றும் மென்பொருள் செயலிகள் மூலம் பணியாளர்கள் தங்கள் இருப்பிடத்திலிருந்தே கற்கும் நவீன முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Which of the following represents a primary benefit of training to the organization?",
+    "question_text_ta": "பணியாளர்களுக்குப் பயிற்சி அளிப்பதால் நிறுவனத்திற்கு ஏற்படும் முதன்மை நன்மை எது?",
+    "options": [
+      { "key": "A", "text": "Higher productivity, reduced accidents, and cost minimization through reduced wastage (அதிக உற்பத்தித்திறன், விபத்துகள் குறைதல் மற்றும் கழிவுகள் குறைந்து செலவு மிச்சமாதல்)" },
+      { "key": "B", "text": "Increase in labour turnover rate" },
+      { "key": "C", "text": "Higher supervision overheads" },
+      { "key": "D", "text": "Immediate closure of factories" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Training increases employee competence, raising output, improving safety, optimizing resource usage, and lowering costs[cite: 1.2].",
+    "explanation_ta": "பயிற்சி பெற்ற ஊழியர்கள் வளங்களை வீணாக்காமல் பாதுகாப்பாகவும் திறமையாகவும் பணியாற்றுவதால் உற்பத்தி பெருகி செலவு குறைகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Which of the following represents a primary benefit of training to the employee?",
+    "question_text_ta": "பயிற்சி பெறுவதால் ஒரு பணியாளருக்கு நேரடியாகக் கிடைக்கும் முதன்மை நன்மை எது?",
+    "options": [
+      { "key": "A", "text": "Improves technical skills, enhances career promotion avenues, and increases earning capacity (தொழில்நுட்பத் திறனை மேம்படுத்துகிறது, பதவி உயர்வு மற்றும் வருமான வாய்ப்புகளை உயர்த்துகிறது)" },
+      { "key": "B", "text": "Forces the employee to accept lower wages" },
+      { "key": "C", "text": "Limits job opportunities" },
+      { "key": "D", "text": "Prevents career advancement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Trained workers gain superior skills, higher confidence, promotion avenues, and greater earning potential[cite: 1.2].",
+    "explanation_ta": "பயிற்சி பணியாளரின் அறிவையும் செயல்திறனையும் வளர்த்து, அவருக்குப் பதவி உயர்வும் கூடுதல் வருமானமும் கிடைக்க வழிவகை செய்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "How does systematic training prevent technological obsolescence in a company?",
+    "question_text_ta": "முறையான பயிற்சி ஒரு நிறுவனத்தில் தொழில்நுட்ப வழக்கொழிவு (Obsolescence) ஏற்படுவதை எவ்வாறு தடுக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Updates existing employees with modern techniques, software, and dynamic market trends (நவீன தொழில்நுட்பங்கள் மற்றும் மென்பொருட்களைப் பணியாளர்களுக்குக் கற்றுத் தருவதன் மூலம்)" },
+      { "key": "B", "text": "Bans new equipment from entering the plant" },
+      { "key": "C", "text": "Freezes all production designs for 50 years" },
+      { "key": "D", "text": "Cancels internet connections" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Continuous training updates workers with modern technology and operational methods, preventing skills from becoming outdated[cite: 1.2].",
+    "explanation_ta": "புதிய கண்டுபிடிப்புகளையும் நவீன நுணுக்கங்களையும் அவ்வப்போது பயிற்றுவிப்பதால் பணியாளர்கள் புதிய மாற்றங்களுக்கு ஏற்ப தங்களை புதுப்பித்துக் கொள்கின்றனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Which Tamil classic couplet (Kural 513) introduces Chapter 12 on selecting and training personnel with clear minds and character?",
+    "question_text_ta": "'அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும் நன்குடையான் கட்டே தெளிவு' (குறள் 513) உணர்த்தும் முதன்மைப் பண்புகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Love, knowledge, clear mind, and freedom from covetousness (அன்பு, அறிவு, தெளிந்த மனம், மற்றும் பேராசையின்மை)" },
+      { "key": "B", "text": "Physical strength and aggressive behavior" },
+      { "key": "C", "text": "Secrecy, pride, and isolation" },
+      { "key": "D", "text": "Disregard for rules and authority" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 513 states that administrative trust should be placed in individuals possessing love, wisdom, clarity of mind, and freedom from greed[cite: 1.2].",
+    "explanation_ta": "அன்பு, அறிவு, ஐயமில்லாத தெளிவு, மற்றும் ஆசையின்மை ஆகிய நான்கையும் கொண்டவரிடமே பொறுப்புகளை ஒப்படைக்க வேண்டும் என இக்குறள் கூறுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Taking trainees on an industrial visit to observe operational factories and agricultural farms directly is called:",
+    "question_text_ta": "பணியாளர்களைத் தொழிற்சாலைகள் மற்றும் பண்ணைகளுக்கு நேரில் அழைத்துச் சென்று நடைமுறைச் செயல்பாடுகளைக் காட்டும் பயிற்சி முறை:",
+    "options": [
+      { "key": "A", "text": "Field Trip Method (களப்பயண முறை)" },
+      { "key": "B", "text": "Vestibule Training" },
+      { "key": "C", "text": "Mentoring" },
+      { "key": "D", "text": "Programmed Instruction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Field trips provide direct observational exposure to operational plants, supply chains, and industrial environments[cite: 1.2].",
+    "explanation_ta": "களப்பயணம் என்பது பணியாளர்களை நேரடியாக நிறுவனங்களுக்கு அழைத்துச் சென்று வேலைகள் எப்படி நடக்கின்றன என்பதை நேரில் காட்டும் முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "A trainer who teaches skills and prepares workers for corporate jobs is also known by which of the following designations?",
+    "question_text_ta": "பணியாளர்களுக்குத் தொழில் திறன்களைக் கற்பிக்கும் பயிற்றுநர் பின்வரும் எந்தப் பெயர்களாலும் அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Instructor, Coach, Mentor, Tutor, and Guide (பயிற்றுநர், பயிற்சியாளர், வழிகாட்டி, ஆசிரியர்)" },
+      { "key": "B", "text": "Debenture holder" },
+      { "key": "C", "text": "Underwriter" },
+      { "key": "D", "text": "Share broker" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A trainer may be designated as an instructor, coach, teacher, mentor, advisor, counsellor, guide, tutor, or educator[cite: 1.2].",
+    "explanation_ta": "பயிற்றுநர் என்பவர் பயிற்றுவிப்பாளர், வழிகாட்டி, ஆசிரியர், ஆலோசகர் அல்லது மேலாளர் போன்ற பல பெயர்களால் அழைக்கப்படுகிறார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "What is the primary difference in location and cost between On-the-job and Off-the-job training?",
+    "question_text_ta": "பணிவழிப் பயிற்சிக்கும் பணிக்கு அப்பாற்பட்ட பயிற்சிக்கும் இடையே உள்ள இடம் மற்றும் செலவு சார்ந்த வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "On-the-job is conducted at the workplace and is cost-effective; Off-the-job is away from the workplace and is expensive (பணிவழிப் பயிற்சி பணியிடத்தில் குறைந்த செலவில் நடக்கும்; பணிக்கு அப்பாற்பட்ட பயிற்சி வெளியிலும் அதிக செலவிலும் நடக்கும்)" },
+      { "key": "B", "text": "Both methods are conducted solely in libraries free of charge" },
+      { "key": "C", "text": "On-the-job is conducted in foreign countries only" },
+      { "key": "D", "text": "Off-the-job is conducted at the factory assembly line" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On-the-job training takes place at the actual workstation using existing machinery, making it inexpensive[cite: 1.2]. Off-the-job training requires separate facilities, experts, and materials, making it more costly[cite: 1.2].",
+    "explanation_ta": "பணிவழிப் பயிற்சி பணியிடத்திலேயே நடப்பதால் செலவு குறைவு; பணிக்கு அப்பாற்பட்ட பயிற்சிக்கு தனி வகுப்பறை மற்றும் பயிற்றுநர்கள் தேவைப்படுவதால் செலவு அதிகம்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "Why does training reduce the need for close and continuous supervisory oversight?",
+    "question_text_ta": "பயிற்சி பெற்ற பணியாளர்களுக்குத் தொடர்ச்சியான நெருக்கமான மேற்பார்வை தேவைப்படாததன் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Trained employees understand operating guidelines, safety norms, and tasks thoroughly, enabling independent working (பணியாளர்கள் வேலை நுணுக்கங்களையும் விதிமுறைகளையும் நன்கு அறிந்து சுயமாகச் செயல்படுவதால்)" },
+      { "key": "B", "text": "Supervisors are terminated after training" },
+      { "key": "C", "text": "Trained workers work without any targets" },
+      { "key": "D", "text": "Machines operate without electricity" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Training equips workers with comprehensive job knowledge and self-reliance, significantly reducing managerial supervision requirements[cite: 1.2].",
+    "explanation_ta": "பயிற்சியின் மூலம் பணியாளர்கள் வேலையின் அனைத்துக் கூறுகளையும் தெளிவாகக் கற்றுக்கொள்வதால், அவர்களை மேலதிகாரிகள் எப்போதும் கண்காணிக்க வேண்டியதில்லை[cite: 1.2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "question_text_en": "The famous quote: 'My employees are my most important assets. When they go home in the evening, my net worth drops to zero' was spoken by:",
+    "question_text_ta": "'என் பணியாளர்களே எனது மிக முக்கியமான சொத்துக்கள்; மாலையில் அவர்கள் வீட்டிற்குச் செல்லும்போது எனது நிகர மதிப்பு பூஜ்ஜியமாகிறது' எனக் கூறியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "A software billionaire in Silicon Valley (USA) (அமெரிக்க சிலிக்கான் பள்ளத்தாக்கின் மென்பொருள் கோடீஸ்வரர்)" },
+      { "key": "B", "text": "A coal mine owner in London" },
+      { "key": "C", "text": "A textile mill manager in Manchester" },
+      { "key": "D", "text": "A shipping merchant in Amsterdam" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chapter 12 highlights this quote from a Silicon Valley software billionaire, emphasizing the primacy of human capital over physical assets[cite: 1.2].",
+    "explanation_ta": "மனித வளத்தின் ஈடுசெய்ய முடியாத மதிப்பை உணர்த்தும் இந்த வாசகம் அமெரிக்க சிலிக்கான் பள்ளத்தாக்கு மென்பொருள் தொழிலதிபரின் வரிகளாகப் பாடநூலில் குறிப்பிடப்பட்டுள்ளது[cite: 1.2]."
+  }
+]

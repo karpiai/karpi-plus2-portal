@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Management is what a ______ does.",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு ______ செய்வது ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Manager (மேலாளர்)" },
+      { "key": "B", "text": "Subordinate" },
+      { "key": "C", "text": "Supervisor" },
+      { "key": "D", "text": "Superior" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to traditional definitions of management, 'Management is what a manager does', emphasizing the practical and operational role of a manager.",
+    "explanation_ta": "மேலாண்மை என்பது ஒரு மேலாளர் செய்யும் பணிகளையும் கடமைகளையும் குறிப்பதாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Management is an ______.",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு ______ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Art and Science (கலை மற்றும் அறிவியல்)" },
+      { "key": "B", "text": "Art only" },
+      { "key": "C", "text": "Science only" },
+      { "key": "D", "text": "Art or Science" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management is both an art and a science because it has an organized body of theoretical knowledge (science) and requires personal skill and practical application (art).",
+    "explanation_ta": "மேலாண்மை என்பது கோட்பாடுகளைக் கொண்டிருப்பதால் அறிவியலாகவும், தனிப்பட்ட திறன்களால் பயன்படுத்தப்படுவதால் கலையாகவும் விளங்குகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Scientific management is developed by ______.",
+    "question_text_ta": "அறிவியல் மேலாண்மையை உருவாக்கியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "F.W. Taylor (எஃப்.டபிள்யூ. டெய்லர்)" },
+      { "key": "B", "text": "Henry Fayol" },
+      { "key": "C", "text": "Elton Mayo" },
+      { "key": "D", "text": "Peter Drucker" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Frederick Winslow Taylor (F.W. Taylor) is recognized as the Father of Scientific Management.",
+    "explanation_ta": "எஃப்.டபிள்யூ. டெய்லர் அறிவியல் மேலாண்மையின் தந்தை என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Dividing the work into small tasks is known as ______.",
+    "question_text_ta": "ஒரு முழு வேலையைச் சிறிய பணிகளாகப் பிரிப்பது ______ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Division of Work (வேலைப் பகிர்வு)" },
+      { "key": "B", "text": "Discipline" },
+      { "key": "C", "text": "Unity of Command" },
+      { "key": "D", "text": "Equity" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Division of work is the principle of dividing total tasks among individuals or groups to achieve specialization and increase efficiency.",
+    "explanation_ta": "முழு பணியையும் சிறிய கூறுகளாகப் பிரித்து வழங்குவது வேலைப் பகிர்வு எனப்படும்; இது நிபுணத்துவத்தை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "With a wider span of management, there will be ______ hierarchical levels.",
+    "question_text_ta": "அகன்ற மேலாண்மை வீச்செல்லையில் (Wider span) அதிகார படிநிலைகள் ______ இருக்கும்.",
+    "options": [
+      { "key": "A", "text": "Less (குறைவான)" },
+      { "key": "B", "text": "More" },
+      { "key": "C", "text": "Multiple" },
+      { "key": "D", "text": "Additional" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under a wider span of management, a manager directly oversees more subordinates, which reduces the number of hierarchical levels and creates a flatter organizational structure.",
+    "explanation_ta": "அகன்ற வீச்செல்லையில் ஒரு மேலாளர் அதிக பணியாளர்களை மேற்பார்வையிடுவதால் படிநிலைகள் குறைவாக இருக்கும் (தட்டையான அமைப்பு)."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Who is known as the Father of Modern Management?",
+    "question_text_ta": "நவீன மேலாண்மையின் தந்தை என அழைக்கப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Henry Fayol (ஹென்றி ஃபயால்)" },
+      { "key": "B", "text": "F.W. Taylor" },
+      { "key": "C", "text": "Peter F. Drucker" },
+      { "key": "D", "text": "George Terry" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Henry Fayol is revered as the Father of Modern Management for developing the 14 fundamental principles of general management.",
+    "explanation_ta": "14 மேலாண்மைக் கோட்பாடுகளை வகுத்த ஹென்றி ஃபயால் நவீன மேலாண்மையின் தந்தை எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "How many principles of general management were propounded by Henry Fayol?",
+    "question_text_ta": "ஹென்றி ஃபயால் எத்தனை மேலாண்மைக் கோட்பாடுகளை உருவாக்கியுள்ளார்?",
+    "options": [
+      { "key": "A", "text": "14 (14 கோட்பாடுகள்)" },
+      { "key": "B", "text": "10" },
+      { "key": "C", "text": "12" },
+      { "key": "D", "text": "16" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Henry Fayol formulated 14 principles of management in his famous book 'General and Industrial Management'.",
+    "explanation_ta": "ஹென்றி ஃபயால் 14 பொது மேலாண்மைக் கோட்பாடுகளை வழங்கியுள்ளார்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which principle states that an employee should receive orders from only one superior at a time?",
+    "question_text_ta": "ஒரு பணியாளர் ஒரே நேரத்தில் ஒரே ஒரு மேலதிகாரியிடமிருந்து மட்டுமே கட்டளைகளைப் பெற வேண்டும் என்ற கோட்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Unity of Command (கட்டளை ஒருமை)" },
+      { "key": "B", "text": "Unity of Direction" },
+      { "key": "C", "text": "Scalar Chain" },
+      { "key": "D", "text": "Order" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unity of command states that each employee must have only one direct boss to prevent confusion, conflicting instructions, and overlapping duties.",
+    "explanation_ta": "கட்டளை ஒருமை என்பது ஒரு தொழிலாளி ஒரு மேலதிகாரியிடம் மட்டுமே உத்தரவுகளைப் பெற்று அவருக்கு மட்டுமே பொறுப்பானவராக இருக்க வேண்டும் என்பதாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which principle of management states 'One head and one plan for a group of activities having the same objective'?",
+    "question_text_ta": "'ஒரே நோக்கத்தைக் கொண்ட நடவடிக்கைக் குழுவிற்கு ஒரே தலைவர் மற்றும் ஒரே திட்டம்' எனக் கூறும் கோட்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Unity of Direction (செயல் ஒருமை)" },
+      { "key": "B", "text": "Unity of Command" },
+      { "key": "C", "text": "Division of Work" },
+      { "key": "D", "text": "Centralization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unity of direction requires that all operations with the same objective must be directed by one manager following one single operational plan.",
+    "explanation_ta": "செயல் ஒருமை என்பது ஒரே நோக்கத்தைக் கொண்ட அனைத்து நடவடிக்கைகளும் ஒரு தலைவரின் கீழ் ஒரே திட்டத்தைக் கொண்டு இயங்க வேண்டும் என்பதாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The formal line of authority and communication running from the highest executive to the lowest rank is called:",
+    "question_text_ta": "உயர்மட்ட அதிகாரியிலிருந்து கீழ்மட்டப் பணியாளர் வரை தொடரும் அதிகாரத் தொடர்பு சங்கிலி எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Scalar Chain (அதிகார வரிசைத் தொடர்பு)" },
+      { "key": "B", "text": "Span of Control" },
+      { "key": "C", "text": "Unity of Command" },
+      { "key": "D", "text": "Order" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The scalar chain is the formal line of authority from the top management to the lowest levels in an organization. In emergencies, cross-communication via 'gang plank' is permitted.",
+    "explanation_ta": "அதிகார வரிசைத் தொடர்பு (Scalar Chain) என்பது மேலிருந்து கீழ் வரை செல்லும் முறையான அதிகார மற்றும் தகவல் தொடர்பு சங்கிலியாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The management principle 'Esprit de Corps' refers to:",
+    "question_text_ta": "'எஸ்ஃப்பிரிட் டி கார்ப்ஸ்' (Esprit de Corps) என்ற மேலாண்மைக் கோட்பாட்டின் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Team Spirit and Harmony (ஒற்றுமையே பலம் / குழு உணர்வு)" },
+      { "key": "B", "text": "Individual excellence" },
+      { "key": "C", "text": "Strict penal discipline" },
+      { "key": "D", "text": "Job rotation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Esprit de Corps emphasizes the need for team spirit, mutual trust, and harmony among personnel to achieve organizational targets efficiently.",
+    "explanation_ta": "'ஒற்றுமையே பலம்' என்ற இந்த பிரெஞ்சு வாசகம் நிறுவனத்தில் குழு உணர்வையும் பரஸ்பர நல்லுறவையும் வளர்ப்பதைக் குறிக்கிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which level of management is primarily concerned with policy formulation and overall goal setting?",
+    "question_text_ta": "கொள்கைகளை உருவாக்குவதிலும் இலக்குகளை நிர்ணயிப்பதிலும் முதன்மையாக ஈடுபடும் மேலாண்மை நிலை எது?",
+    "options": [
+      { "key": "A", "text": "Administration / Top Level Management (நிர்வாகம் / உயர்மட்ட மேலாண்மை)" },
+      { "key": "B", "text": "Middle Level Management" },
+      { "key": "C", "text": "Lower Level Management" },
+      { "key": "D", "text": "Supervisory Level" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Administration operates at the top level and focuses on decisive functions like formulating broad policies, objectives, and capital allocation.",
+    "explanation_ta": "நிர்வாகம் (Administration) என்பது உயர்மட்டத்தில் கொள்கைகளை வகுக்கும் தீர்மானிக்கும் பணியாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Management is mainly an executive function, whereas Administration is a ______ function.",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு செயலாக்கப் பணியாகும், ஆனால் நிர்வாகம் என்பது ஒரு ______ பணியாகும்.",
+    "options": [
+      { "key": "A", "text": "Decisive / Thinking function (தீர்மானிக்கும் / சிந்தனைப் பணி)" },
+      { "key": "B", "text": "Doing function" },
+      { "key": "C", "text": "Operational function" },
+      { "key": "D", "text": "Routine function" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Administration determines what is to be done and when (decisive/thinking), while management executes who will do it and how (doing/executive).",
+    "explanation_ta": "நிர்வாகம் என்ன செய்ய வேண்டும் என்பதைத் தீர்மானிக்கும் சிந்தனைப் பணியாகும்; மேலாண்மை அதை நடைமுறைப்படுத்தும் செயலாக்கப் பணியாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The principle of 'Mental Revolution' introduced by F.W. Taylor implies:",
+    "question_text_ta": "எஃப்.டபிள்யூ. டெய்லர் அறிமுகப்படுத்திய 'மனப்புரட்சி' (Mental Revolution) என்பது எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Complete change of outlook between workers and management towards cooperation (தொழிலாளர்களுக்கும் மேலாண்மைக்கும் இடையிலான பரஸ்பர மனநிலை மாற்றம்)" },
+      { "key": "B", "text": "Brainstorming for product innovations" },
+      { "key": "C", "text": "Trade union strikes" },
+      { "key": "D", "text": "Reducing workforce through automation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mental revolution demands a complete transformation in the mental outlook of workers and management, shifting from conflict over surplus sharing to mutual cooperation in increasing productivity.",
+    "explanation_ta": "தொழிலாளர்களும் மேலாண்மையும் மோதல் போக்கை விடுத்து பரஸ்பரம் ஒத்துழைப்புடன் உற்பத்தியைப் பெருக்கும் மனநிலை மாற்றமே மனப்புரட்சியாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which scientific management technique did Taylor advocate to replace 'Rule of Thumb'?",
+    "question_text_ta": "பழைய 'கட்டைவிரல் விதியை' (Rule of Thumb) மாற்றி டெய்லர் பரிந்துரைத்த முறை எது?",
+    "options": [
+      { "key": "A", "text": "Scientific study and analysis of work (அறிவியல் முறை ஆய்வு மற்றும் மதிப்பீடு)" },
+      { "key": "B", "text": "Trial and error method" },
+      { "key": "C", "text": "Intuitive estimation by supervisors" },
+      { "key": "D", "text": "Worker preference" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Taylor emphasized 'Science, not Rule of Thumb', meaning every job should be broken down and standardized based on scientific study rather than trial-and-error intuition.",
+    "explanation_ta": "முன்னோர்களின் பழக்கவழக்க முறைகளைத் தவிர்த்து பணிகளை அறிவியல் ரீதியாக ஆராய்ந்து தரப்படுத்துவதையே டெய்லர் வலியுறுத்தினார்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "What does the term 'Span of Management' mean?",
+    "question_text_ta": "'மேலாண்மை வீச்செல்லை' (Span of Management) என்பதன் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "The number of subordinates who can be managed effectively by a superior (ஒரு மேலாளரால் திறம்பட நிர்வகிக்கப்படக்கூடிய கீழ்நிலைப் பணியாளர்களின் எண்ணிக்கை)" },
+      { "key": "B", "text": "The total lifespan of an organization" },
+      { "key": "C", "text": "The geographical reach of branches" },
+      { "key": "D", "text": "The time required to complete a project" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Span of Management (or Span of Control) refers to the optimal number of subordinates directly reporting to and controlled efficiently by an executive.",
+    "explanation_ta": "ஒரு மேலதிகாரியால் நேரடிக் கட்டுப்பாட்டின் கீழ் திறம்பட மேற்பார்வையிடப்படக்கூடிய பணியாளர்களின் எண்ணிக்கையே மேலாண்மை வீச்செல்லையாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "A narrow span of management typically results in which kind of organizational structure?",
+    "question_text_ta": "குறுகிய மேலாண்மை வீச்செல்லை (Narrow span) எவ்வகையான அமைப்புக் கட்டமைப்பை உருவாக்கும்?",
+    "options": [
+      { "key": "A", "text": "Tall organizational structure (உயரமான படிநிலை கட்டமைப்பு)" },
+      { "key": "B", "text": "Flat organizational structure" },
+      { "key": "C", "text": "Matrix structure" },
+      { "key": "D", "text": "Circular structure" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A narrow span means fewer subordinates per manager, resulting in more management layers and producing a tall organizational hierarchy.",
+    "explanation_ta": "குறுகிய வீச்செல்லையில் குறைவான பணியாளர்களே கண்காணிக்கப்படுவதால் அதிகமான படிநிலைகள் தோன்றி உயரமான (Tall) கட்டமைப்பு உருவாகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Authority means the right of a superior to give orders, whereas Responsibility means:",
+    "question_text_ta": "அதிகாரம் என்பது மேலதிகாரி ஆணை பிறப்பிக்கும் உரிமை எனில், பொறுப்பு (Responsibility) என்பது:",
+    "options": [
+      { "key": "A", "text": "Obligation to perform the assigned duty (ஒதுக்கப்பட்ட பணியைச் செய்து முடிக்கும் கடமை)" },
+      { "key": "B", "text": "Right to penalize others" },
+      { "key": "C", "text": "Power to issue funds" },
+      { "key": "D", "text": "Freedom to take leave" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to Fayol, authority is the right to give orders and command obedience, while responsibility is the duty or obligation to carry out the assigned work.",
+    "explanation_ta": "பொறுப்பு என்பது தனக்கு வழங்கப்பட்ட கடமையை செவ்வனே செய்து முடிக்கும் கடப்பாடாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which of the following is considered an important management tool?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது முக்கியமான மேலாண்மைக் கருவியாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Accounting, Statistics, and Data Processing (கணக்கியல், புள்ளியியல் மற்றும் தரவு செயலாக்கம்)" },
+      { "key": "B", "text": "Machinery only" },
+      { "key": "C", "text": "Factory raw materials" },
+      { "key": "D", "text": "Storage warehouse" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern management relies on quantitative and conceptual tools like cost accounting, business law, psychology, statistics, econometrics, and data processing.",
+    "explanation_ta": "கணக்கியல், வணிகச் சட்டம், உளவியல், புள்ளியியல் மற்றும் கணினித் தரவு செயலாக்கம் ஆகியவை நவீன மேலாண்மைக் கருவிகளாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The management principle of 'Order' (பொருத்தமான இடம்) states that:",
+    "question_text_ta": "ஹென்றி ஃபயாலின் 'ஒழுங்கு அல்லது முறைமை' (Order) என்ற கோட்பாட்டின் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "A place for everything and everything in its place (ஒவ்வொரு பொருளுக்கும் உரிய இடம், உரிய இடத்தில் ஒவ்வொரு பொருள்)" },
+      { "key": "B", "text": "Issuing continuous military commands" },
+      { "key": "C", "text": "Punishing errant employees" },
+      { "key": "D", "text": "Purchasing materials regularly" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fayol's principle of 'Order' covers both material and social order: every material and person should have an allocated place and be in their designated spot.",
+    "explanation_ta": "பொருட்கள் மற்றும் மனித வளம் சரியான இடத்தில் முறைப்படி அமைக்கப்பட வேண்டும் என்பதை இக்கோட்பாடு வலியுறுத்துகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Who defined management as 'The art of getting things done through others'?",
+    "question_text_ta": "'பிறரை கொண்டு பணிகளைச் செய்விக்கும் ஒரு கலை மேலாண்மை' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Mary Parker Follett (மேரி பார்க்கர் ஃபோலட்)" },
+      { "key": "B", "text": "Henry Fayol" },
+      { "key": "C", "text": "Peter Drucker" },
+      { "key": "D", "text": "F.W. Taylor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mary Parker Follett gave the popular behavioral definition of management as 'the art of getting things done through people'.",
+    "explanation_ta": "மேரி பார்க்கர் ஃபோலட் மேலாண்மையை 'பிறரைக் கொண்டு வேலைகளை முடிக்கும் கலை' என வரையறுத்தார்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The principle of 'Remuneration' emphasizes that employee compensation must be:",
+    "question_text_ta": "ஃபயாலின் 'ஊதியம்' (Remuneration) கோட்பாடு வலியுறுத்துவது என்ன?",
+    "options": [
+      { "key": "A", "text": "Fair, just, and satisfactory to both employees and employers (ஊழியர் மற்றும் நிறுவனம் இருவருக்கும் நியாயமான ஊதியம்)" },
+      { "key": "B", "text": "The lowest possible cost to increase profits" },
+      { "key": "C", "text": "Equal for all workers regardless of skill" },
+      { "key": "D", "text": "Decided solely by trade unions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The principle of remuneration states that wages should be fair, reasonable, and provide maximum satisfaction to both the worker and the organization.",
+    "explanation_ta": "பணியாளர்களுக்கு வழங்கப்படும் ஊதியம் நியாயமாகவும், வாழ்க்கைச் செலவை ஈடுகட்டுவதாகவும், இரு தரப்பினருக்கும் திருப்தியளிப்பதாகவும் இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "Which of the following is NOT one of the 4 M's managed in business operations?",
+    "question_text_ta": "வணிக நடவடிக்கைகளில் மேலாண்மை செய்யப்படும் 4M-களில் சேராத ஒன்று எது?",
+    "options": [
+      { "key": "A", "text": "Mobility (நகர்வுத்தன்மை - இது 4M அல்ல)" },
+      { "key": "B", "text": "Men (மனிதர்கள்)" },
+      { "key": "C", "text": "Machines (இயந்திரங்கள்)" },
+      { "key": "D", "text": "Money (பணம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The traditional four Ms of management are Men, Materials, Machines, and Money. Mobility is not part of this core resource classification.",
+    "explanation_ta": "மேலாண்மையின் நான்கு முக்கிய வளங்கள் Men (மனிதர்), Materials (பொருட்கள்), Machines (இயந்திரங்கள்), மற்றும் Money (பணம்) ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The principle of 'Equity' in modern management implies that managers should:",
+    "question_text_ta": "மேலாண்மையில் 'நேர்மை அல்லது சமநீதி' (Equity) கோட்பாட்டின்படி மேலாளர்கள் எவ்வாறு செயல்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Treat all subordinates with kindness and justice without prejudice (பணியாளர்களை பாரபட்சமின்றி கருணையோடும் நீதியோடும் நடத்துதல்)" },
+      { "key": "B", "text": "Distribute equal company shares to all staff" },
+      { "key": "C", "text": "Pay everyone the exact same salary" },
+      { "key": "D", "text": "Eliminate hierarchy completely" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Equity requires managers to be fair, impartial, and kind towards subordinates, fostering loyalty and dedication.",
+    "explanation_ta": "பணியாளர்களிடம் பாரபட்சமின்றி நீதி, நேர்மை மற்றும் தோழமையுடன் பழகுவதே நேர்மைக் கோட்பாடாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "question_text_en": "The short-cut communication link allowed across scalar chain lines in emergency situations is called:",
+    "question_text_ta": "அவசரக் காலங்களில் அதிகார வரிசை தொடர்பைத் தவிர்த்து சம அதிகாரிகளிடையே நேரடித் தொடர்புகொள்ள உதவும் முறை:",
+    "options": [
+      { "key": "A", "text": "Gang Plank (பலகை நடைமுறை)" },
+      { "key": "B", "text": "Grapevine" },
+      { "key": "C", "text": "Span of control" },
+      { "key": "D", "text": "Feedback loop" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Henry Fayol proposed 'Gang Plank' to enable horizontal cross-communication between employees of identical rank in emergencies to avoid delays in communication.",
+    "explanation_ta": "ஹென்றி ஃபயால் அறிமுகப்படுத்திய பலகை நடைமுறை (Gang Plank) அவசரத் தருணங்களில் அதிகாரிகள் நேரடியாக தொடர்பு கொள்ள வழிசெய்கிறது."
+  }
+]

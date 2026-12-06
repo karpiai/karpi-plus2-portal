@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In the Rosenmund reduction, barium sulphate (BaSO₄) poisoned with sulphur or quinoline is added to the palladium catalyst in order to:",
+    "question_text_ta": "ரோசன்முண்ட் ஒடுக்க வினையில் பல்லேடியம் வினையூக்கியுடன் சேர்க்கப்படும் BaSO₄ மற்றும் சல்பர் எதற்காகப் பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Act as a catalytic poison to prevent further reduction of aldehyde to alcohol (ஆல்டிஹைடு ஆல்கஹாலாக ஒடுங்குவதைத் தடுக்க வினையூக்கி நச்சாகச் செயல்பட)" },
+      { "key": "B", "text": "Increase the rate of hydrogenation" },
+      { "key": "C", "text": "Promote oxidation of the acid chloride" },
+      { "key": "D", "text": "Neutralize the hydrochloric acid formed" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "BaSO₄ poisoned with sulphur/quinoline moderates the activity of the Pd catalyst, stopping the reduction of acid chloride (R-COCl) at the aldehyde stage without continuing to a primary alcohol.",
+    "explanation_ta": "BaSO₄ மற்றும் சல்பர் ஆகியவை பல்லேடியத்தின் வினையூக்கத் திறனைக் குறைக்கும் வினையூக்கி நச்சாகச் செயல்பட்டு, உருவான ஆல்டிஹைடு மேலும் ஆல்கஹாலாக ஒடுக்கமடைவதைத் தடுக்கின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In the Etard reaction, toluene is oxidized to benzaldehyde using which specific reagent?",
+    "question_text_ta": "எட்டார்ட் (Etard) வினையில் டொலுவினை பென்சால்டிஹைடாக மாற்றப் பயன்படும் குறிப்பிட்ட காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Chromyl chloride in CS₂ followed by hydrolysis (CrO₂Cl₂ மற்றும் CS₂)" },
+      { "key": "B", "text": "Alkaline KMnO₄" },
+      { "key": "C", "text": "Acidified K₂Cr₂O₇" },
+      { "key": "D", "text": "Chromium trioxide in acetic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chromyl chloride (CrO₂Cl₂) in CS₂ or CCl₄ selectively oxidizes the methyl group of toluene to form a brown chromium complex, which on aqueous hydrolysis gives benzaldehyde.",
+    "explanation_ta": "டொலுவீனை CS₂ கரைப்பானில் உள்ள குரோமைல் குளோரைடுடன் (CrO₂Cl₂) வினைப்படுத்தி, பின்னர் நீராற்பகுக்கும் போது பென்சால்டிஹைடு உருவாகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "The Gattermann-Koch reaction converts benzene into benzaldehyde by treating benzene with:",
+    "question_text_ta": "காட்டர்மேன்-கோச் வினையில் பென்சீனை பென்சால்டிஹைடாக மாற்றப் பயன்படும் வினைபடு கலவை எது?",
+    "options": [
+      { "key": "A", "text": "Carbon monoxide and HCl in the presence of anhydrous AlCl₃ / CuCl (CO + HCl / நீரற்ற AlCl₃)" },
+      { "key": "B", "text": "HCN and HCl in the presence of AlCl₃" },
+      { "key": "C", "text": "Chloroform and aqueous NaOH" },
+      { "key": "D", "text": "Acetyl chloride and AlCl₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Benzene reacts with a high-pressure gaseous mixture of CO and HCl in the presence of anhydrous AlCl₃ and CuCl catalyst to produce benzaldehyde.",
+    "explanation_ta": "நீரற்ற AlCl₃ மற்றும் CuCl முன்னிலையில் பென்சீன், CO மற்றும் HCl கலவையுடன் வினைபுரிந்து பென்சால்டிஹைடைத் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "What is the hybridisation state and approximate bond angle of the carbonyl carbon atom in aldehydes and ketones?",
+    "question_text_ta": "ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களில் உள்ள கார்பனைல் கார்பன் அணுவின் இனக்கலப்பு மற்றும் பிணைப்புக் கோணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "sp² hybridised with ~120° bond angles (sp² இனக்கலப்பு, ~120°)" },
+      { "key": "B", "text": "sp³ hybridised with 109.5°" },
+      { "key": "C", "text": "sp hybridised with 180°" },
+      { "key": "D", "text": "dsp² hybridised with 90°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The carbonyl carbon forms three σ-bonds using sp² hybrid orbitals in a coplanar trigonal arrangement (~120°), and one unhybridized p-orbital forms a π-bond with oxygen.",
+    "explanation_ta": "கார்பனைல் கார்பன் sp² இனக்கலப்பு அடைந்து முக்கோண சமதள அமைப்பில் (~120°) மூன்று σ-பிணைப்புகளையும், ஆக்சிஜனுடன் ஒரு π-பிணைப்பையும் உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Why are aldehydes generally more reactive than ketones towards nucleophilic addition reactions?",
+    "question_text_ta": "கருக்கவர் சேர்க்கை வினைகளில் கீட்டோன்களை விட ஆல்டிஹைடுகள் அதிக வினைத்திறன் கொண்டிருக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Lesser steric hindrance and smaller +I electron-donating effect in aldehydes (குறைவான கொள்ளிட நெருக்கடி மற்றும் குறைவான +I விளைவு)" },
+      { "key": "B", "text": "Greater resonance stabilization of aldehydes" },
+      { "key": "C", "text": "Ketones contain more polar C=O bonds" },
+      { "key": "D", "text": "Aldehydes form intermolecular hydrogen bonds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ketones have two electron-donating alkyl groups (+I effect) that reduce electrophilicity of the carbonyl carbon, and bulky alkyl groups cause greater steric hindrance compared to aldehydes.",
+    "explanation_ta": "கீட்டோன்களில் உள்ள இரு அல்கைல் தொகுதிகள் கொள்ளிட நெருக்கடியை ஏற்படுத்துவதுடன், +I விளைவினால் கார்பனைல் கார்பனின் நேர்மின் தன்மையைக் குறைக்கின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Which of the following compounds gives a positive iodoform test (yellow precipitate of CHI₃ with I₂ / NaOH)?",
+    "question_text_ta": "பின்வருவனவற்றுள் அயோடோஃபார்ம் சோதனைக்கு (I₂ / NaOH உடன் மஞ்சள் நிற CHI₃ வீழ்படிவு) உட்படும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Pentan-2-one (பெண்டன்-2-ஒன் / CH₃-CO- தொகுதி உடையது)" },
+      { "key": "B", "text": "Pentan-3-one" },
+      { "key": "C", "text": "Benzophenone" },
+      { "key": "D", "text": "Methanol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The haloform reaction requires a methyl ketone group (CH₃-C=O) or CH₃-CH(OH)- group. Pentan-2-one contains a CH₃-CO- group and forms yellow CHI₃, whereas pentan-3-one lacks it.",
+    "explanation_ta": "அயோடோஃபார்ம் சோதனைக்கு CH₃-C=O அல்லது CH₃-CH(OH)- தொகுதி தேவை; பெண்டன்-2-ஒனில் மெத்தில் கீட்டோன் தொகுதி உள்ளதால் மஞ்சள் நிற CHI₃ வீழ்படிவைத் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Aldol condensation between two molecules of acetaldehyde in the presence of dilute NaOH yields 3-hydroxybutanal (aldol), which on heating loses water to form:",
+    "question_text_ta": "நீர்த்த NaOH முன்னிலையில் அசிட்டால்டிஹைடு ஆல்டால் குறுக்கமடைந்து தரும் 3-ஹைட்ராக்ஸிபியூட்டனல், வெப்பப்படுத்தும்போது நீரை இழந்து தரும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "Crotonaldehyde / But-2-enal (CH₃-CH=CH-CHO / குரோட்டனால்டிஹைடு)" },
+      { "key": "B", "text": "But-1-enal" },
+      { "key": "C", "text": "Butan-1-ol" },
+      { "key": "D", "text": "Butanoic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dehydration of 3-hydroxybutanal (aldol) forms conjugated α,β-unsaturated but-2-enal (crotonaldehyde): CH₃-CH(OH)-CH₂-CHO --Δ--> CH₃-CH=CH-CHO + H₂O.",
+    "explanation_ta": "ஆல்டால் விளைபொருளை வெப்பப்படுத்தும் போது α-ஹைட்ரஜனும் β-OH தொகுதியும் நீங்கி குரோட்டனால்டிஹைடு (பியூட்-2-ஈனல்) உருவாகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Which of the following aldehydes lacks α-hydrogen atoms and undergoes the Cannizzaro disproportionation reaction when treated with concentrated (50%) NaOH?",
+    "question_text_ta": "α-ஹைட்ரஜன் இல்லாததால் அடர் (50%) NaOH முன்னிலையில் கான்னிசாரோ விகிதச்சிதைவு வினைக்கு உட்படும் ஆல்டிஹைடு எது?",
+    "options": [
+      { "key": "A", "text": "Benzaldehyde (C₆H₅CHO / பென்சால்டிஹைடு)" },
+      { "key": "B", "text": "Acetaldehyde (CH₃CHO)" },
+      { "key": "C", "text": "Propionaldehyde (CH₃CH₂CHO)" },
+      { "key": "D", "text": "Phenylacetaldehyde (C₆H₅CH₂CHO)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aldehydes without α-hydrogens (such as HCHO and C₆H₅CHO) undergo self-oxidation and reduction (Cannizzaro reaction) to form an alcohol and a carboxylate salt.",
+    "explanation_ta": "பென்சால்டிஹைடில் α-ஹைட்ரஜன் இல்லாததால் கான்னிசாரோ வினைக்கு உட்பட்டு பென்சைல் ஆல்கஹால் மற்றும் சோடியம் பென்சோயேட்டாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In a cross-Cannizzaro reaction between benzaldehyde (C₆H₅CHO) and formaldehyde (HCHO) using concentrated alkali, what are the primary products?",
+    "question_text_ta": "பென்சால்டிஹைடு மற்றும் ஃபார்மால்டிஹைடு இடையேயான கலப்பு கான்னிசாரோ வினையில் கிடைக்கும் முதன்மை விளைபொருட்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Benzyl alcohol and Sodium formate (பென்சைல் ஆல்கஹால் மற்றும் சோடியம் ஃபார்மேட்)" },
+      { "key": "B", "text": "Sodium benzoate and Methanol" },
+      { "key": "C", "text": "Benzyl alcohol and Methanol" },
+      { "key": "D", "text": "Benzoic acid and Formic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Formaldehyde is more electrophilic than benzaldehyde, so hydride transfer occurs readily from HCHO to C₆H₅CHO. HCHO is oxidized to sodium formate, and benzaldehyde is reduced to benzyl alcohol.",
+    "explanation_ta": "ஃபார்மால்டிஹைடு அதிக வினைத்திறன் கொண்டதால் அது ஆக்சிஜனேற்றமடைந்து சோடியம் ஃபார்மேட்டாகவும், பென்சால்டிஹைடு ஒடுக்கமடைந்து பென்சைல் ஆல்கஹாலாகவும் மாறுகின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In Perkin's reaction, benzaldehyde is heated with acetic anhydride in the presence of sodium acetate catalyst to produce an α,β-unsaturated aromatic acid. The product is:",
+    "question_text_ta": "பெர்கின் வினையில் பென்சால்டிஹைடு சோடியம் அசிட்டேட் முன்னிலையில் அசிட்டிக் அன்ஹைட்ரைடுடன் வினைபுரிந்து தரும் நிறைவுறா அரோமேட்டிக் அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "Cinnamic acid / 3-Phenylprop-2-enoic acid (சின்னமிக் அமிலம்)" },
+      { "key": "B", "text": "Benzoic acid" },
+      { "key": "C", "text": "Salicylic acid" },
+      { "key": "D", "text": "Mandeleic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "C₆H₅CHO + (CH₃CO)₂O --CH₃COONa / Δ--> C₆H₅-CH=CH-COOH (cinnamic acid) + CH₃COOH.",
+    "explanation_ta": "பெர்கின் வினையில் பென்சால்டிஹைடு அசிட்டிக் அன்ஹைட்ரைடுடன் வினைபுரிந்து சின்னமிக் அமிலத்தைத் (C₆H₅-CH=CH-COOH) தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In the Knoevenagel reaction, benzaldehyde condenses with malonic acid in the presence of pyridine catalyst to give:",
+    "question_text_ta": "நோவெனகல் (Knoevenagel) வினையில் பிரிடினின் முன்னிலையில் பென்சால்டிஹைடு மேலோனிக் அமிலத்துடன் குறுக்கமடைந்து கொடுக்கும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "Cinnamic acid (சின்னமிக் அமிலம் + CO₂)" },
+      { "key": "B", "text": "Benzil" },
+      { "key": "C", "text": "Benzyl alcohol" },
+      { "key": "D", "text": "Phthalic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Benzaldehyde reacts with active methylene malonic acid in pyridine, followed by spontaneous decarboxylation upon heating, yielding cinnamic acid.",
+    "explanation_ta": "பிரிடின் கார முன்னிலையில் பென்சால்டிஹைடு மேலோனிக் அமிலத்துடன் வினைபுரிந்து கார்பன் டைஆக்சைடை இழந்து சின்னமிக் அமிலத்தைத் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Clemmensen reduction converts a carbonyl group (>C=O) into a methylene group (>CH₂) using which reagent?",
+    "question_text_ta": "கிளமென்சன் ஒடுக்கத்தில் கார்பனைல் தொகுதியை (>C=O) மெத்திலீன் தொகுதியாக (>CH₂) மாற்றப் பயன்படும் காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Zinc amalgam and concentrated HCl (Zn-Hg / conc. HCl / துத்தநாக இரசக்கலவை + அடர் HCl)" },
+      { "key": "B", "text": "Hydrazine and KOH in ethylene glycol" },
+      { "key": "C", "text": "Lithium aluminium hydride (LiAlH₄)" },
+      { "key": "D", "text": "Sodium borohydride (NaBH₄)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Clemmensen reduction uses zinc amalgam (Zn-Hg) and concentrated hydrochloric acid to reduce aldehydes or ketones directly to hydrocarbons.",
+    "explanation_ta": "அமில ஊடகத்தில் துத்தநாக இரசக்கலவை (Zn-Hg) மற்றும் அடர் HCl கொண்டு கார்பனைல் சேர்மங்களை ஹைட்ரோகார்பன்களாக ஒடுக்கும் முறையே கிளமென்சன் ஒடுக்கமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Wolff-Kishner reduction reduces aldehydes and ketones to corresponding alkanes using which reagent mixture?",
+    "question_text_ta": "உல்ஃப்-கிஷ்னர் ஒடுக்கத்தில் ஆல்டிஹைடுகள் மற்றும் கீட்டோன்களை ஆல்கேன்களாக ஒடுக்கப் பயன்படும் வினைபடு கலவை எது?",
+    "options": [
+      { "key": "A", "text": "Hydrazine (NH₂NH₂) and KOH in ethylene glycol (ஹைட்ரசீன் மற்றும் எத்திலீன் கிளைக்காலில் கரைத்த KOH)" },
+      { "key": "B", "text": "Zn-Hg / concentrated HCl" },
+      { "key": "C", "text": "Red Phosphorus and HI" },
+      { "key": "D", "text": "H₂ / Lindlar's catalyst" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The carbonyl compound is converted to a hydrazone with hydrazine (NH₂NH₂), which on heating with KOH in high-boiling ethylene glycol eliminates N₂ to form an alkane.",
+    "explanation_ta": "கார ஊடகத்தில் ஹைட்ரசீன் மற்றும் KOH கொண்டு எத்திலீன் கிளைக்காலில் சூடுபடுத்தி கார்பனைல் தொகுதியை >CH₂ ஆக மாற்றும் முறை உல்ஃப்-கிஷ்னர் ஒடுக்கமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "When acetone is reduced with magnesium amalgam (Mg-Hg) in water, it forms a vicinal diol known as:",
+    "question_text_ta": "அசிட்டோனை நீர் முன்னிலையில் மெக்னீசியம் இரசக்கலவையுடன் (Mg-Hg) ஒடுக்கும் போது கிடைக்கும் இருமுனை ஆல்கஹால் (Vicinal diol) எது?",
+    "options": [
+      { "key": "A", "text": "Pinacol / 2,3-Dimethylbutane-2,3-diol (பினகால்)" },
+      { "key": "B", "text": "Propan-2-ol" },
+      { "key": "C", "text": "Propane-1,2-diol" },
+      { "key": "D", "text": "Mesityl oxide" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Two molecules of acetone undergo bimolecular reduction via radical coupling over Mg-Hg to form pinacol [(CH₃)₂C(OH)-C(OH)(CH₃)₂].",
+    "explanation_ta": "இரு மூலக்கூறுகள் அசிட்டோன் Mg-Hg கொண்டு இருமூலக்கூறு ஒடுக்கமடைந்து 2,3-டைமெத்தில்பியூட்டேன்-2,3-டையாலைத் (பினகால்) தருகின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Tollens' reagent used to distinguish aldehydes from ketones consists of:",
+    "question_text_ta": "ஆல்டிஹைடுகளைக் கண்டறிய உதவும் டாலன்ஸ் காரணி (Tollens' reagent) என்பது:",
+    "options": [
+      { "key": "A", "text": "Ammoniacal silver nitrate solution, [Ag(NH₃)₂]⁺ (அம்மோனியா கலந்த சில்வர் நைட்ரேட் கரைசல்)" },
+      { "key": "B", "text": "Alkaline solution of copper sulphate complexed with tartarate" },
+      { "key": "C", "text": "Neutral ferric chloride" },
+      { "key": "D", "text": "Potassium permanganate in dilute acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tollens' reagent is an ammoniacal solution of silver nitrate containing [Ag(NH₃)₂]⁺. Aldehydes reduce Ag⁺ to metallic silver, forming a shining silver mirror.",
+    "explanation_ta": "டாலன்ஸ் காரணி என்பது [Ag(NH₃)₂]⁺ அயனியைக் கொண்ட அம்மோனியா கலந்த சில்வர் நைட்ரேட் கரைசலாகும்; இது ஆல்டிஹைடுகளால் ஒடுக்கப்பட்டு வெள்ளி ஆடியைத் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "When an aliphatic aldehyde is heated with Fehling's solution, a characteristic red precipitate is formed due to:",
+    "question_text_ta": "அலிஃபாட்டிக் ஆல்டிஹைடு ஃபெலிங் கரைசலுடன் சூடுபடுத்தப்படும் போது தோன்றும் சிவப்பு நிற வீழ்படிவுக்குக் காரணமான சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Cuprous oxide (Cu₂O / குப்ரஸ் ஆக்சைடு)" },
+      { "key": "B", "text": "Cupric oxide (CuO)" },
+      { "key": "C", "text": "Metallic copper (Cu)" },
+      { "key": "D", "text": "Copper hydroxide" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aldehydes reduce the blue alkaline Cu²⁺-tartrate complex to insoluble red cuprous oxide: R-CHO + 2Cu²⁺ + 5OH⁻ → R-COO⁻ + Cu₂O↓ (red) + 3H₂O.",
+    "explanation_ta": "ஆல்டிஹைடுகள் ஃபெலிங் கரைசலில் உள்ள Cu²⁺ அயனிகளை Cu⁺ ஆக ஒடுக்கி சிவப்பு நிற குப்ரஸ் ஆக்சைடு (Cu₂O) வீழ்படிவைத் தருகின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Why does benzaldehyde NOT reduce Fehling's solution, unlike aliphatic aldehydes?",
+    "question_text_ta": "அலிஃபாட்டிக் ஆல்டிஹைடுகளைப் போலன்றி பென்சால்டிஹைடு ஃபெலிங் கரைசலை ஒடுக்காததற்குக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Fehling's solution is a weaker oxidizing agent than Tollens' reagent and resonance stabilization in aromatic aldehydes reduces carbonyl reactivity (ஃபெலிங் காரணி வலிமை குறைந்த ஆக்ஸிஜனேற்றி)" },
+      { "key": "B", "text": "Benzaldehyde lacks a carbonyl group" },
+      { "key": "C", "text": "Benzaldehyde decomposes in basic solution" },
+      { "key": "D", "text": "Benzaldehyde is completely insoluble in water" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fehling's solution is a weaker oxidizing agent than Tollens' reagent. The electron-donating resonance of the phenyl ring decreases electrophilicity of the carbonyl carbon, preventing oxidation by Fehling's solution.",
+    "explanation_ta": "பென்சால்டிஹைடில் பென்சீன் வளையத்தின் உடனிசைவு காரணமாக கார்பனைல் கார்பனின் வினைத்திறன் குறைகிறது; மேலும் ஃபெலிங் காரணி வலிமை குறைந்த ஆக்ஸிஜனேற்றி என்பதால் பென்சால்டிஹைடு ஒடுக்குவதில்லை."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Formaldehyde reacts with ammonia (NH₃) to form a crystalline heterocyclic compound hexamethylenetetramine [(CH₂)₆N₄]. What is its common medicinal name?",
+    "question_text_ta": "ஃபார்மால்டிஹைடு அம்மோனியாவுடன் வினைபுரிந்து உருவாகும் ஹெக்சாமெத்திலீன் டெட்ராஅமீனின் [(CH₂)₆N₄] பொதுவான மருத்துவப் பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "Urotropine (யுரோட்ரோபின் / சிறுநீரக தொற்று மருந்து)" },
+      { "key": "B", "text": "Aspirin" },
+      { "key": "C", "text": "Paracetamol" },
+      { "key": "D", "text": "Chloramine-T" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "6 HCHO + 4 NH₃ → (CH₂)₆N₄ + 6 H₂O. Hexamethylenetetramine is called Urotropine, widely used as an antiseptic for urinary tract infections and to make the explosive RDX.",
+    "explanation_ta": "6 HCHO + 4 NH₃ → (CH₂)₆N₄ + 6 H₂O வினையில் உருவாகும் சேர்மம் யுரோட்ரோபின் (Urotropine) ஆகும்; இது சிறுநீரகத் தொற்று நீக்கியாகவும் RDX வெடிமருந்து தயாரிக்கவும் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Which of the following carboxylic acids is the STRONGEST acid?",
+    "question_text_ta": "பின்வரும் கார்பாக்சிலிக் அமிலங்களுள் மிக வலிமையான அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "Trichloroacetic acid, CCl₃COOH (டிரைகுளோரோஅசிட்டிக் அமிலம்)" },
+      { "key": "B", "text": "Dichloroacetic acid, CHCl₂COOH" },
+      { "key": "C", "text": "Monochloroacetic acid, CH₂ClCOOH" },
+      { "key": "D", "text": "Acetic acid, CH₃COOH" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Three strongly electronegative chlorine atoms exert powerful cumulative -I (electron-withdrawing inductive) effects, stabilizing the conjugate carboxylate anion (CCl₃COO⁻) and lowering pK_a to ~0.7.",
+    "explanation_ta": "மூன்று குளோரின் அணுக்களின் வலிமையான எலக்ட்ரான் கவரும் (-I) தூண்டல் விளைவு கார்பாக்சிலேட் எதிரயனியை அதிக அளவில் நிலைப்படுத்துவதால் CCl₃COOH மிக வலிமையான அமிலமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "In the Hell-Volhard-Zelinsky (HVZ) reaction, carboxylic acids having α-hydrogen atoms react with chlorine or bromine in the presence of red phosphorus to form:",
+    "question_text_ta": "ஹெல்-வோல்ஹார்ட்-செலின்ஸ்கி (HVZ) வினையில் சிவப்பு பாஸ்பரஸ் முன்னிலையில் கார்பாக்சிலிக் அமிலங்கள் Cl₂ அல்லது Br₂ உடன் வினைபுரிந்து தரும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "α-Halocarboxylic acids (α-ஹேலோ கார்பாக்சிலிக் அமிலங்கள்)" },
+      { "key": "B", "text": "β-Halocarboxylic acids" },
+      { "key": "C", "text": "Acid chlorides" },
+      { "key": "D", "text": "Alkyl halides" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The HVZ reaction selectively replaces an α-hydrogen of an aliphatic carboxylic acid with a halogen atom (Cl or Br) using catalytic red phosphorus: R-CH₂-COOH + X₂ --red P / H₂O--> R-CH(X)-COOH.",
+    "explanation_ta": "HVZ வினையில் சிவப்பு பாஸ்பரஸ் முன்னிலையில் அமிலத்தின் α-ஹைட்ரஜன் அணு ஹேலஜனால் பதிலீடு செய்யப்பட்டு α-ஹேலோ அமிலம் உருவாகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "Which of the following carboxylic acids uniquely acts as both an acid and a reducing agent (reducing Tollens' reagent and Fehling's solution)?",
+    "question_text_ta": "அமிலமாகவும் அதே சமயம் ஒடுக்கும் காரணியாகவும் (டாலன்ஸ் மற்றும் ஃபெலிங் கரைசல்களை ஒடுக்கும்) செயல்படும் தனித்துவமான கார்பாக்சிலிக் அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "Formic acid / Methanoic acid (HCOOH / ஃபார்மிக் அமிலம்)" },
+      { "key": "B", "text": "Acetic acid (CH₃COOH)" },
+      { "key": "C", "text": "Benzoic acid" },
+      { "key": "D", "text": "Propanoic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Formic acid (HCOOH) contains both an aldehyde group (-CHO) and a carboxylic acid group (-COOH) in its structure, enabling it to act as a reducing agent towards Tollens' and Fehling's reagents.",
+    "explanation_ta": "ஃபார்மிக் அமிலத்தில் (H-COOH) கார்பாக்சிலிக் அமிலத் தொகுதியுடன் ஆல்டிஹைடு தொகுதியும் (-CHO) இணைந்துள்ளதால் இது டாலன்ஸ் மற்றும் ஃபெலிங் கரைசல்களை ஒடுக்குகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "When sodium ethanoate (CH₃COONa) undergoes Kolbe's electrolytic decarboxylation in aqueous solution, which gas is liberated at the anode?",
+    "question_text_ta": "சோடியம் அசிட்டேட் கரைசலை கோல்ப் மின்னாற்பகுப்பு முறையில் சிதைக்கும் போது நேர்மின்வாயில் வெளியேறும் வாயுக்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Ethane and Carbon dioxide (C₂H₆ and CO₂ / ஈத்தேன் மற்றும் கார்பன் டை ஆக்சைடு)" },
+      { "key": "B", "text": "Methane and CO₂" },
+      { "key": "C", "text": "Hydrogen only" },
+      { "key": "D", "text": "Ethene and CO" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At the anode, acetate ions lose electrons and eliminate CO₂ to form methyl radicals that dimerize: 2 CH₃COO⁻ - 2e⁻ → C₂H₆ + 2 CO₂. Hydrogen gas (H₂) is liberated at the cathode.",
+    "explanation_ta": "நேர்மின்வாயில் அசிட்டேட் அயனிகள் எலக்ட்ரானை இழந்து CO₂ வாயுவை வெளியேற்றி ஈத்தேனைத் (C₂H₆) தருகின்றன; எதிர்மின்வாயில் H₂ வாயு வெளியேறுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "What is the organic product formed when benzoic acid is heated with soda-lime (NaOH + CaO)?",
+    "question_text_ta": "பென்சாயிக் அமிலத்தை சோடா-சுண்ணாம்புடன் (NaOH + CaO) சேர்த்து சூடுபடுத்தும்போது கார்பாக்சில் நீக்கமடைந்து உருவாகும் முதன்மை விளைபொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Benzene (C₆H₆ / பென்சீன்)" },
+      { "key": "B", "text": "Toluene" },
+      { "key": "C", "text": "Benzaldehyde" },
+      { "key": "D", "text": "Phenol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Decarboxylation of sodium benzoate or benzoic acid with soda-lime removes the -COOH group as Na₂CO₃, yielding benzene: C₆H₅COOH + 2NaOH --CaO / Δ--> C₆H₆ + Na₂CO₃ + H₂O.",
+    "explanation_ta": "சோடா-சுண்ணாம்புடன் சேர்த்து வெப்பப்படுத்தும் போது கார்பாக்சில் தொகுதி கார்பனேட்டாக நீக்கப்பட்டு பென்சீன் (C₆H₆) உருவாகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "What is the product formed when calcium acetate is subjected to dry distillation in the absence of air?",
+    "question_text_ta": "கால்சியம் அசிட்டேட்டை உலர் காய்ச்சி வடித்தலுக்கு உட்படுத்தும்போது கிடைக்கும் முதன்மை விளைபொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Acetone / Propan-2-one ((CH₃)₂CO / அசிட்டோன்)" },
+      { "key": "B", "text": "Acetaldehyde" },
+      { "key": "C", "text": "Acetic acid" },
+      { "key": "D", "text": "Ethyl acetate" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dry distillation of calcium acetate yields acetone and calcium carbonate: (CH₃COO)₂Ca --Δ--> CH₃COCH₃ + CaCO₃.",
+    "explanation_ta": "கால்சியம் அசிட்டேட்டை உலர் காய்ச்சி வடிக்கும் போது கால்சியம் கார்பனேட் நீங்கி அசிட்டோன் (CH₃COCH₃) உருவாகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "question_text_en": "What is the IUPAC name of the compound CH₃-CH(CH₃)-CH₂-COOH?",
+    "question_text_ta": "CH₃-CH(CH₃)-CH₂-COOH என்ற சேர்மத்தின் சரியான IUPAC பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "3-Methylbutanoic acid (3-மெத்தில்பியூட்டனாயிக் அமிலம்)" },
+      { "key": "B", "text": "2-Methylbutanoic acid" },
+      { "key": "C", "text": "Isovaleric acid" },
+      { "key": "D", "text": "3-Methylbutanal" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Numbering starts at the carboxylic carbon as C1: C1(OOH) - C2(H₂) - C3(H, CH₃) - C4(H₃). The longest chain has 4 carbons with a methyl substituent at position 3, giving 3-methylbutanoic acid.",
+    "explanation_ta": "-COOH கார்பனுக்கு எண் 1 கொடுத்து சங்கிலியை எண்ணும்போது, 3-வது கார்பனில் மெத்தில் உள்ள 4 கார்பன் கொண்ட முதன்மை அமிலம் 3-மெத்தில்பியூட்டனாயிக் அமிலம் ஆகும்."
+  }
+]

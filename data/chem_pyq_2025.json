@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "During the decomposition of $\\text{H}_2\\text{O}_2$ to give dioxygen, $48\\text{ g}\\; \\text{O}_2$ is formed per minute at certain point of time. The rate of formation of water at this point is:",
+    "question_text_ta": "$\\text{H}_2\\text{O}_2$ சிதைவடைந்து $\\text{O}_2$-வைத் தரும் வினையில் ஒரு குறிப்பிட்ட நேரத்தில் ஒரு நிமிடத்திற்கு $48\\text{ g}\\; \\text{O}_2$ உருவானால் அக்குறிப்பிட்ட நேரத்தில் நீரின் உருவாதல் வேகம் :",
+    "options": [
+      { "key": "A", "text": "$2.25\\text{ mol min}^{-1}$" },
+      { "key": "B", "text": "$0.75\\text{ mol min}^{-1}$" },
+      { "key": "C", "text": "$3.0\\text{ mol min}^{-1}$" },
+      { "key": "D", "text": "$1.5\\text{ mol min}^{-1}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Balanced equation: $2\\text{H}_2\\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O} + \\text{O}_2$. Rate of formation of $\\text{O}_2 = \\frac{48\\text{ g}}{32\\text{ g mol}^{-1}} = 1.5\\text{ mol min}^{-1}$. From stoichiometry, $\\frac{1}{2}\\frac{d[\\text{H}_2\\text{O}]}{dt} = \\frac{d[\\text{O}_2]}{dt} \\Rightarrow \\frac{d[\\text{H}_2\\text{O}]}{dt} = 2 \\times 1.5 = 3.0\\text{ mol min}^{-1}$.",
+    "explanation_ta": "சமன்படுத்தப்பட்ட வினை: $2\\text{H}_2\\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O} + \\text{O}_2$. $\\text{O}_2$ உருவாகும் வேகம் $= \\frac{48}{32} = 1.5\\text{ mol min}^{-1}$. வினைவேக விகிதப்படி நீர் உருவாகும் வேகம் $= 2 \\times 1.5 = 3.0\\text{ mol min}^{-1}$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "How many moles of $\\text{I}_2$ are liberated when $1\\text{ mole}$ of potassium dichromate reacts with potassium iodide?",
+    "question_text_ta": "$1$ மோல் பொட்டாசியம் டைகுரோமேட் ஆனது பொட்டாசியம் அயோடைடுடன் வினைபட்டு வெளியேற்றும் அயோடின் மோல்களின் எண்ணிக்கை?",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In acidic medium, the ionic redox equation is $\\text{Cr}_2\\text{O}_7^{2-} + 6\\text{I}^- + 14\\text{H}^+ \\rightarrow 2\\text{Cr}^{3+} + 3\\text{I}_2 + 7\\text{H}_2\\text{O}$. Thus, $1\\text{ mole}$ of $\\text{K}_2\\text{Cr}_2\\text{O}_7$ liberates $3\\text{ moles}$ of $\\text{I}_2$.",
+    "explanation_ta": "அமில ஊடகத்தில் நிகழும் வினை: $\\text{Cr}_2\\text{O}_7^{2-} + 6\\text{I}^- + 14\\text{H}^+ \\rightarrow 2\\text{Cr}^{3+} + 3\\text{I}_2 + 7\\text{H}_2\\text{O}$. எனவே $1$ மோல் $\\text{K}_2\\text{Cr}_2\\text{O}_7$ வினைபுரிந்து $3$ மோல் $\\text{I}_2$-ஐ வெளியேற்றுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Non-stick cookwares generally have a coating of a polymer, whose monomer is:",
+    "question_text_ta": "பொதுவாக, ஒட்டா சமையல் பாத்திரங்களின் மேற்பரப்பில் பலபடி பூசப்பட்டுள்ளது. அந்த பலபடியின் ஒற்றைப்படி மூலக்கூறு :",
+    "options": [
+      { "key": "A", "text": "chloroethene (குளோரோஈத்தீன்)" },
+      { "key": "B", "text": "ethane (ஈத்தேன்)" },
+      { "key": "C", "text": "1,1,2,2-tetrafluoroethene (1,1,2,2-டெட்ராஃபுளூரோஈத்தீன்)" },
+      { "key": "D", "text": "prop-2-enenitrile (புரப்-2-ஈன்நைட்ரைல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Non-stick cookware is coated with Teflon (Polytetrafluoroethylene, PTFE), which is formed by the addition polymerization of the monomer 1,1,2,2-tetrafluoroethene ($\\text{CF}_2=\\text{CF}_2$). (Note: In the DGE printed paper, '-ethene' had a minor spelling typo as '-ethane').",
+    "explanation_ta": "ஒட்டா சமையல் பாத்திரங்களில் பூசப்படும் டெஃப்லான் (PTFE) பலபடியின் ஒற்றைப்படி மூலக்கூறு 1,1,2,2-டெட்ராஃபுளூரோஈத்தீன் ($\\text{CF}_2=\\text{CF}_2$) ஆகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The compound that reacts with nitrous acid to give yellow oily liquid is:",
+    "question_text_ta": "நைட்ரஸ் அமிலத்துடன் வினைபுரிந்து மஞ்சள் நிற எண்ணெய் போன்ற நீர்மத்தைத் தருவது :",
+    "options": [
+      { "key": "A", "text": "N-methylaniline (N-மெத்தில் அனிலீன்)" },
+      { "key": "B", "text": "Nitro benzene (நைட்ரோ பென்சீன்)" },
+      { "key": "C", "text": "N,N-dimethyl aniline (N,N-டைமெத்தில் அனிலீன்)" },
+      { "key": "D", "text": "Aniline (அனிலீன்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Secondary amines such as N-methylaniline ($\\text{C}_6\\text{H}_5\\text{NHCH}_3$) react with nitrous acid ($\\text{HNO}_2$) to form N-nitroso-N-methylaniline, which separates as a yellow oily liquid (Liebermann's nitroso reaction).",
+    "explanation_ta": "ஈரிணைய அமீனான N-மெத்தில் அனிலீன் நைட்ரஸ் அமிலத்துடன் ($\\text{HNO}_2$) வினைபுரிந்து N-நைட்ரசோ-N-மெத்தில் அனிலீன் எனும் மஞ்சள் நிற எண்ணெய் போன்ற நீர்மத்தைத் தருகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Boric acid is an acid because its molecule:",
+    "question_text_ta": "போரிக் அமிலம் ஒரு அமிலமாகும். ஏனெனில் அதன் மூலக்கூறு :",
+    "options": [
+      { "key": "A", "text": "combines with proton to form water molecule. (புரோட்டானுடன் இணைந்து நீர் மூலக்கூறினைத் தருகிறது.)" },
+      { "key": "B", "text": "contains replaceable $\\text{H}^+$ ion. (இடப்பெயர்ச்சி அடையும் தன்மையுடைய $\\text{H}^+$ அயனியைக் கொண்டுள்ளது.)" },
+      { "key": "C", "text": "accepts $\\text{OH}^-$ from water, releasing proton. (நீர் மூலக்கூறிலிருந்து $\\text{OH}^-$ அயனியை ஏற்றுக் கொண்டு புரோட்டானைத் தருகிறது.)" },
+      { "key": "D", "text": "gives up a proton. (புரோட்டானைத் தரவல்லது.)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Boric acid ($\\text{B(OH)}_3$) is a weak monobasic Lewis acid—it does not donate a proton directly, but accepts a hydroxyl ion ($\\text{OH}^-$) from water to form $[\\text{B(OH)}_4]^-$ and releases an $\\text{H}^+$ ion: $\\text{B(OH)}_3 + 2\\text{H}_2\\text{O} \\rightleftharpoons [\\text{B(OH)}_4]^- + \\text{H}_3\\text{O}^+$.",
+    "explanation_ta": "போரிக் அமிலம் ஒரு வலிமை குறைந்த ஒரு காரத்துவ லூயி அமிலமாகும்; இது நீர் மூலக்கூறிலிருந்து $\\text{OH}^-$ அயனியை ஏற்றுக்கொண்டு புரோட்டானை ($\n\\text{H}^+$) வெளியேற்றுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In an electrical field, the particles of a Colloidal system move towards cathode. The coagulation of the same sol is studied using (i) $\\text{K}_2\\text{SO}_4$, (ii) $\\text{Na}_3\\text{PO}_4$, (iii) $\\text{K}_4[\\text{Fe(CN)}_6]$ and (iv) $\\text{NaCl}$. Their coagulating power should be:",
+    "question_text_ta": "மின்புலத்தில் வைக்கப்பட்டுள்ள ஒரு கூழ்மநிலை அமைப்பில் உள்ள துகள்கள் எதிர்மின்முனையை நோக்கி நகருகின்றன. அதே கூழ்மக்கரைசலின் திரிதல் நிகழ்வானது (i) $\\text{K}_2\\text{SO}_4$, (ii) $\\text{Na}_3\\text{PO}_4$, (iii) $\\text{K}_4[\\text{Fe(CN)}_6]$ மற்றும் (iv) $\\text{NaCl}$ கொண்டு ஆய்வு செய்யப்படுகின்றது. அவற்றின் வீழ்படிவாகும் திறன் வரிசை :",
+    "options": [
+      { "key": "A", "text": "$(\\text{iii}) > (\\text{ii}) > (\\text{i}) > (\\text{iv})$" },
+      { "key": "B", "text": "$(\\text{i}) > (\\text{ii}) > (\\text{iii}) > (\\text{iv})$" },
+      { "key": "C", "text": "$(\\text{ii}) > (\\text{i}) > (\\text{iv}) > (\\text{iii})$" },
+      { "key": "D", "text": "None of these (இவற்றில் எதுவுமில்லை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since the colloidal particles move towards the cathode, the sol is positively charged and is coagulated by anions. By the Hardy-Schulze rule, higher negative valency gives greater coagulating power: $[\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} > \\text{SO}_4^{2-} > \\text{Cl}^-$, i.e., $(\\text{iii}) > (\\text{ii}) > (\\text{i}) > (\\text{iv})$.",
+    "explanation_ta": "கூழ்மத் துகள்கள் எதிர்மின்முனையை நோக்கி நகர்வதால் அவை நேர்மின்சுமை கொண்டவை. ஹார்டி-ஷுல்ஸ் விதிப்படி எதிர் அயனிகளின் இணைதிறன் அதிகரிக்க வீழ்படிவாக்கும் திறன் அதிகரிக்கும்: $[\\text{Fe(CN)}_6]^{4-} > \\text{PO}_4^{3-} > \\text{SO}_4^{2-} > \\text{Cl}^-$ அதாவது $(\\text{iii}) > (\\text{ii}) > (\\text{i}) > (\\text{iv})$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Assertion: Bond dissociation energy of Fluorine is greater than Chlorine gas.\nReason: Chlorine has more electronic repulsion than Fluorine.",
+    "question_text_ta": "கூற்று : குளோரின் வாயுவைக் காட்டிலும் ஃபுளூரினின் பிணைப்பு பிளவு ஆற்றல் அதிகம்.\nகாரணம் : குளோரினானது, ஃபுளூரினைக் காட்டிலும் அதிக எலக்ட்ரான் விலக்கு விசையினை பெற்றுள்ளது.",
+    "options": [
+      { "key": "A", "text": "Assertion is true but Reason is false. (கூற்று சரி ஆனால் காரணம் தவறு.)" },
+      { "key": "B", "text": "Both Assertion and Reason are true and Reason is the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி, மேலும் காரணமானது கூற்றிற்கு சரியான விளக்கமாகும்.)" },
+      { "key": "C", "text": "Both Assertion and Reason are false. (கூற்று மற்றும் காரணம் இரண்டும் தவறு.)" },
+      { "key": "D", "text": "Both Assertion and Reason are true but Reason is not the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி, ஆனால் காரணமானது கூற்றிற்கு சரியான விளக்கமல்ல.)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Both Assertion and Reason are false: Fluorine ($\\text{F}_2$) actually has a LOWER bond dissociation energy ($155\\text{ kJ mol}^{-1}$) than Chlorine ($\\text{Cl}_2$, $242\\text{ kJ mol}^{-1}$) because the small $\\text{F}$ atoms experience greater lone-pair interelectronic repulsion than $\\text{Cl}$ atoms.",
+    "explanation_ta": "கூற்று மற்றும் காரணம் இரண்டும் தவறு: சிறிய உருவளவால் ஃபுளூரின் அணுக்களுக்கிடையே தனித்த எலக்ட்ரான் இரட்டை விலக்கு விசை அதிகமாக உள்ளதால், குளோரினை விட ஃபுளூரினின் பிணைப்பு பிளவு ஆற்றல் குறைவாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In calcium fluoride, having the fluorite structure, the coordination number of $\\text{Ca}^{2+}$ ion and $\\text{F}^-$ ion are:",
+    "question_text_ta": "ஃபுளூரைட் வடிவமைப்பைப் பெற்றுள்ள கால்சியம் ஃபுளூரைடில் காணப்படும் $\\text{Ca}^{2+}$ மற்றும் $\\text{F}^-$ அயனிகளின் அணைவு எண்கள் முறையே :",
+    "options": [
+      { "key": "A", "text": "$8$ and $4$ ($8$ மற்றும் $4$)" },
+      { "key": "B", "text": "$4$ and $2$ ($4$ மற்றும் $2$)" },
+      { "key": "C", "text": "$4$ and $8$ ($4$ மற்றும் $8$)" },
+      { "key": "D", "text": "$6$ and $6$ ($6$ மற்றும் $6$)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the fluorite ($\\text{CaF}_2$) crystal structure, each $\\text{Ca}^{2+}$ ion is surrounded by $8$ fluoride ($\\text{F}^-$) ions in a cubic arrangement, while each $\\text{F}^-$ ion is tetrahedrally surrounded by $4$ $\\text{Ca}^{2+}$ ions.",
+    "explanation_ta": "கால்சியம் ஃபுளூரைடு ($\\text{CaF}_2$) படிக அமைப்பில் ஒவ்வொரு $\\text{Ca}^{2+}$ அயனியும் $8$ $\\text{F}^-$ அயனிகளாலும், ஒவ்வொரு $\\text{F}^-$ அயனியும் $4$ $\\text{Ca}^{2+}$ அயனிகளாலும் சூழப்பட்டுள்ளன; எனவே அணைவு எண்கள் முறையே $8$ மற்றும் $4$ ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The secondary structure of a protein refers to:",
+    "question_text_ta": "புரதத்தின் இரண்டாம் நிலை அமைப்பானது எதைக் குறிக்கின்றது?",
+    "options": [
+      { "key": "A", "text": "sequence of $\\alpha$-amino acids ($\\alpha$-அமினோ அமிலங்களின் வரிசை)" },
+      { "key": "B", "text": "fixed configuration of the polypeptide backbone (பாலிபெப்டைடு முதுகெலும்பின் நிலையான வசஅமைப்பு)" },
+      { "key": "C", "text": "$\\alpha$-helical backbone ($\\alpha$-சுருள் முதுகெலும்பு)" },
+      { "key": "D", "text": "hydrophobic interaction (நீர்வெறுக்கும் இடையீடுகள்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The secondary structure of a protein refers to the local regular folding of the polypeptide backbone stabilized by intramolecular hydrogen bonds, chiefly the $\\alpha$-helix ($\\alpha$-helical backbone) and $\\beta$-pleated sheet structures.",
+    "explanation_ta": "புரதத்தின் இரண்டாம் நிலை அமைப்பு என்பது ஹைட்ரஜன் பிணைப்புகளால் நிலைப்படுத்தப்பட்ட பாலிபெப்டைடு சங்கிலியின் '$\\alpha$-சுருள் முதுகெலும்பு' ($\\alpha$-helical backbone) மற்றும் $\\beta$-மடிப்புத் தாள் அமைப்பைக் குறிக்கின்றது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "At $25^\\circ\\text{C}$, ionic product constant $K_w$ of water is $1.00 \\times 10^{-14}$. Its value at $40^\\circ\\text{C}$ is:",
+    "question_text_ta": "நீரின் அயனிப் பெருக்க மாறிலி $K_w$-இன் மதிப்பு $25^\\circ\\text{C}$ வெப்பநிலையில் $1.00 \\times 10^{-14}$ எனில், $40^\\circ\\text{C}$ வெப்பநிலையில் அதன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1.00 \\times 10^{-14}$" },
+      { "key": "B", "text": "$1.14 \\times 10^{-15}$" },
+      { "key": "C", "text": "$2.71 \\times 10^{-14}$" },
+      { "key": "D", "text": "$2.95 \\times 10^{-15}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Self-ionization of water is an endothermic process, so $K_w$ increases with temperature. According to the TN Class 12 Chemistry textbook table (Chapter 8), at $40^\\circ\\text{C}$, $K_w = 2.71 \\times 10^{-14}$.",
+    "explanation_ta": "நீரின் சுய அயனியாதல் ஒரு வெப்ப கொள் வினை என்பதால் வெப்பநிலை அதிகரிக்கும்போது $K_w$ மதிப்பு அதிகரிக்கும். பாடப்புத்தக அட்டவணைப்படி $40^\\circ\\text{C}$-இல் $K_w = 2.71 \\times 10^{-14}$ ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "What is the oxidation number of the central metal ion in the complex $[\\text{Pt}(\\text{NO}_2)(\\text{H}_2\\text{O})(\\text{NH}_3)_2]\\text{Br}$?",
+    "question_text_ta": "$[\\text{Pt}(\\text{NO}_2)(\\text{H}_2\\text{O})(\\text{NH}_3)_2]\\text{Br}$ என்ற அணைவுச் சேர்மத்தில் மைய உலோக அயனியின் ஆக்சிஜனேற்ற எண் என்ன?",
+    "options": [
+      { "key": "A", "text": "$+4$" },
+      { "key": "B", "text": "$+2$" },
+      { "key": "C", "text": "$+6$" },
+      { "key": "D", "text": "$+3$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Let the oxidation state of $\\text{Pt}$ be $x$. Using ligand charges ($\\text{NO}_2^- = -1$, $\\text{H}_2\\text{O} = 0$, $\\text{NH}_3 = 0$) and counter-ion $\\text{Br}^- = -1$: $x + (-1) + 0 + 2(0) + (-1) = 0 \\Rightarrow x = +2$.",
+    "explanation_ta": "$\\text{Pt}$-ன் ஆக்சிஜனேற்ற எண் $x$ எனில்: $x + (-1) + 0 + 2(0) + (-1) = 0 \\Rightarrow x = +2$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The number of electrons that have a total charge of $9650\\text{ coulombs}$ is:",
+    "question_text_ta": "மொத்தமாக $9650\\text{ கூலூம்கள்}$ மின்னூட்டத்தை பெற்றுள்ள எலக்ட்ரான்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$6.022 \\times 10^{22}$" },
+      { "key": "B", "text": "$6.22 \\times 10^{23}$" },
+      { "key": "C", "text": "$6.022 \\times 10^{-34}$" },
+      { "key": "D", "text": "$6.022 \\times 10^{24}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$96500\\text{ C} = 6.022 \\times 10^{23}$ electrons, so $9650\\text{ C} = 0.1\\text{ F} = 6.022 \\times 10^{22}$ electrons. (Repeated from May 2021).",
+    "explanation_ta": "$96500\\text{ C} = 6.022 \\times 10^{23}$ எலக்ட்ரான்கள் என்பதால், $9650\\text{ C}$ மின்னூட்டத்தைப் பெற்றுள்ள எலக்ட்ரான்களின் எண்ணிக்கை $6.022 \\times 10^{22}$ ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which one of the following is the strongest acid?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது வலிமை மிக்க அமிலம்?",
+    "options": [
+      { "key": "A", "text": "4-nitrophenol (4-நைட்ரோபீனால்)" },
+      { "key": "B", "text": "2-nitrophenol (2-நைட்ரோபீனால்)" },
+      { "key": "C", "text": "3-nitrophenol (3-நைட்ரோபீனால்)" },
+      { "key": "D", "text": "4-chlorophenol (4-குளோரோபீனால்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "4-nitrophenol ($\\text{p}K_a = 7.1$) is more acidic than 2-nitrophenol ($\\text{p}K_a = 7.2$, slightly reduced by intramolecular hydrogen bonding), 3-nitrophenol ($\\text{p}K_a = 8.4$), and 4-chlorophenol ($\\text{p}K_a = 9.4$) due to strong $-I$ and $-R$ stabilization of the 4-nitrophenoxide ion.",
+    "explanation_ta": "4-நைட்ரோபீனாக்சைடு அயனி வலிமையான $-I$ மற்றும் $-R$ விளைவுகளால் அதிக நிலைப்புத்தன்மை பெறுவதாலும், 2-நைட்ரோபீனாலில் மூலக்கூறினுள் ஹைட்ரஜன் பிணைப்பு உள்ளதாலும், '4-நைட்ரோபீனால்' மிக வலிமை மிக்க அமிலமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "$\\text{CH}_3\\text{Br} \\xrightarrow{\\text{KCN}} (A) \\xrightarrow{\\text{H}_3\\text{O}^+} (B) \\xrightarrow{\\text{PCl}_5} (C)$\nProduct $(C)$ is:",
+    "question_text_ta": "$\\text{CH}_3\\text{Br} \\xrightarrow{\\text{KCN}} (A) \\xrightarrow{\\text{H}_3\\text{O}^+} (B) \\xrightarrow{\\text{PCl}_5} (C)$\nவிளைப் பொருள் $(C)$ என்பது :",
+    "options": [
+      { "key": "A", "text": "chloro acetic acid (குளோரோ அசிட்டிக் அமிலம்)" },
+      { "key": "B", "text": "$\\alpha$-chlorocyano ethanoic acid ($\\alpha$-குளோரோ சயனோ எத்தனாயிக் அமிலம்)" },
+      { "key": "C", "text": "acetylchloride (அசிட்டைல் குளோரைடு)" },
+      { "key": "D", "text": "none of these (இவற்றில் ஏதுமில்லை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Step 1: $\\text{CH}_3\\text{Br} + \\text{KCN} \\rightarrow \\text{CH}_3\\text{CN}$ ($A$, acetonitrile). Step 2: Complete acidic hydrolysis gives acetic acid $\\text{CH}_3\\text{COOH}$ ($B$). Step 3: Reaction with $\\text{PCl}_5$ converts the carboxylic acid into acetyl chloride $\\text{CH}_3\\text{COCl}$ ($C$).",
+    "explanation_ta": "$\\text{CH}_3\\text{Br}$ உடன் $\\text{KCN}$ வினைபுரிந்து $\\text{CH}_3\\text{CN}$ ($A$)-ஐயும், நீராற்பகுத்தலில் அசிட்டிக் அமிலம் $\\text{CH}_3\\text{COOH}$ ($B$)-ஐயும், தொடர்ந்து $\\text{PCl}_5$ உடன் வினைபுரிந்து 'அசிட்டைல் குளோரைடு' $\\text{CH}_3\\text{COCl}$ ($C$)-ஐயும் தருகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Extraction of gold and silver involves leaching with cyanide ion. Silver is later recovered by:",
+    "question_text_ta": "சில்வர் மற்றும் தங்கம் பிரித்தெடுத்தல் முறையானது சயனைடைக் கொண்டு கழுவுதலை உள்ளடக்கியது. இம்முறையில் பின்னர் சில்வர் மீளப் பெறப்படுதல் :",
+    "options": [
+      { "key": "A", "text": "Displacement with Zinc (துத்தநாகத்துடன் உலோக இடப்பெயர்ச்சி வினை)" },
+      { "key": "B", "text": "Distillation (வாலை வடித்தல்)" },
+      { "key": "C", "text": "Liquation (நீர்மமாக்கல்)" },
+      { "key": "D", "text": "Zone refining (புல தூய்மையாக்கல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In cyanide leaching, silver forms the soluble complex $[\\text{Ag(CN)}_2]^-$, from which metallic silver is precipitated by cementation (displacement) using more electropositive Zinc dust: $2[\\text{Ag(CN)}_2]^- + \\text{Zn} \\rightarrow [\\text{Zn(CN)}_4]^{2-} + 2\\text{Ag}\\downarrow$.",
+    "explanation_ta": "சயனைடு கழுவுதலில் உருவான $[\\text{Ag(CN)}_2]^-$ அணைவுக் கரைசலுடன் அதிக மின்நேர்தன்மை கொண்ட துத்தநாகத் தூளைச் சேர்த்து உலோக இடப்பெயர்ச்சி வினை (Displacement with Zinc) மூலம் சில்வர் மீளப் பெறப்படுகிறது."
+  }
+]

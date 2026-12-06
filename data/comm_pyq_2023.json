@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The goals are achieved with the help of ________.",
+    "question_text_ta": "________ ன் உதவியுடன் இலக்குகள் அடையப்படுகின்றன.",
+    "options": [
+      { "key": "A", "text": "Planning (திட்டமிடுதல்)" },
+      { "key": "B", "text": "Motivation (செயலூக்கமளித்தல்)" },
+      { "key": "C", "text": "Staffing (பணியமர்த்துதல்)" },
+      { "key": "D", "text": "Controlling (கட்டுப்படுத்துதல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Organizational goals are achieved with the help of Motivation, which encourages and stimulates employees to perform effectively toward common objectives.",
+    "explanation_ta": "செயலூக்கமளித்தலின் (Motivation) உதவியுடன் பணியாளர்களை ஊக்குவித்து நிறுவனத்தின் இலக்குகள் அடையப்படுகின்றன."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Who can become a Secretary of a Company?",
+    "question_text_ta": "யார் ஒருவர் நிறுமத்தின் செயலாளராக முடியும்?",
+    "options": [
+      { "key": "A", "text": "Co-operative Society (கூட்டுறவு சங்கம்)" },
+      { "key": "B", "text": "Individual person (தனி நபர்)" },
+      { "key": "C", "text": "Trade Union (தொழிற்சங்கம்)" },
+      { "key": "D", "text": "Partnership Firm (கூட்டாண்மை நிறுமம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under Section 2(24) of the Companies Act, 2013, only an individual person possessing the prescribed qualifications (member of ICSI) can be appointed as a Company Secretary.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 2(24)-ன் படி, உரிய தகுதி பெற்ற ஒரு தனி நபர் (Individual person) மட்டுமே நிறுமத்தின் செயலாளராக நியமிக்கப்பட முடியும்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Number of parties in a Bill of Exchange are:",
+    "question_text_ta": "மாற்றுச்சீட்டில் ஈடுபட்டுள்ள தரப்பினர்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "There are 3 parties to a Bill of Exchange: the Drawer (maker), the Drawee (acceptor), and the Payee (person to whom payment is made).",
+    "explanation_ta": "மாற்றுச்சீட்டில் ஈடுபட்டுள்ள தரப்பினர்கள் 3 பேர்: வரைபவர் (Drawer), வரைவு பெறுபவர் (Drawee) மற்றும் பணம் பெறுபவர் (Payee)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "There are ________ Stock Exchanges in the Country.",
+    "question_text_ta": "நாட்டில் ________ பங்குச் சந்தைகள் உள்ளன.",
+    "options": [
+      { "key": "A", "text": "20" },
+      { "key": "B", "text": "21" },
+      { "key": "C", "text": "25" },
+      { "key": "D", "text": "24" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 7), there are 24 stock exchanges in India.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 7), இந்தியாவில் 24 பங்குச் சந்தைகள் உள்ளன."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Who is the Father of Consumer Movement?",
+    "question_text_ta": "நுகர்வோர் இயக்கத்தின் தந்தை யார்?",
+    "options": [
+      { "key": "A", "text": "Ralph Nader (ரால்ப் நாடர்)" },
+      { "key": "B", "text": "Mahatma Gandhi (மகாத்மா காந்தி)" },
+      { "key": "C", "text": "Jawaharlal Nehru (ஜவஹர்லால் நேரு)" },
+      { "key": "D", "text": "John F. Kennedy (ஜான் எப். கென்னடி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ralph Nader is globally recognized as the Father of the Consumer Movement for his pioneering advocacy of consumer safety and protection.",
+    "explanation_ta": "நுகர்வோர் பாதுகாப்பு மற்றும் உரிமைகளுக்காகப் போராடிய ரால்ப் நாடர் (Ralph Nader) 'நுகர்வோர் இயக்கத்தின் தந்தை' என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "A major player in the money market is the ________.",
+    "question_text_ta": "பணச் சந்தையில் முக்கிய பங்காற்றும் அமைப்பு :",
+    "options": [
+      { "key": "A", "text": "State Bank of India (பாரத ஸ்டேட் வங்கி)" },
+      { "key": "B", "text": "Commercial Bank (வணிக வங்கி)" },
+      { "key": "C", "text": "Central Bank (மைய வங்கி)" },
+      { "key": "D", "text": "Reserve Bank of India (இந்திய ரிசர்வ் வங்கி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 6, Book Back Q4), Commercial Banks are the major players in the money market, mobilizing short-term funds and discounting bills.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 6), வணிக வங்கிகள் (Commercial Banks) பணச் சந்தையில் முக்கிய பங்காற்றும் அமைப்புகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The characteristics of an entrepreneur is/are:",
+    "question_text_ta": "தொழில் முனைவோர்க்கு உரித்தான பண்பு(கள்) :",
+    "options": [
+      { "key": "A", "text": "Flexibility (நெளிவு சுளிவு)" },
+      { "key": "B", "text": "Self-confidence (தன்னம்பிக்கை)" },
+      { "key": "C", "text": "Spirit of enterprise (துணிகர உணர்வு)" },
+      { "key": "D", "text": "All of the above (மேற்கூறிய அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Flexibility, self-confidence, and spirit of enterprise are all essential characteristics of a successful entrepreneur.",
+    "explanation_ta": "நெளிவு சுளிவு, தன்னம்பிக்கை மற்றும் துணிகர உணர்வு ஆகிய அனைத்தும் ஒரு தொழில் முனைவோருக்கு உரித்தான பண்புகளாகும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The Chairman of the National Consumer Disputes Redressal Commission is:",
+    "question_text_ta": "தேசிய நுகர்வோர் குறைதீர்ப்பு ஆணையத்தின் தலைவர் :",
+    "options": [
+      { "key": "A", "text": "President of India (இந்திய குடியரசுத் தலைவர்)" },
+      { "key": "B", "text": "Serving or retired Judge of the Supreme Court of India (இந்திய உச்ச நீதிமன்றத்தின் சேவை அல்லது ஓய்வு பெற்ற நீதிபதி)" },
+      { "key": "C", "text": "High Court Judge (உயர் நீதிமன்ற நீதிபதி)" },
+      { "key": "D", "text": "Prime Minister (பிரதம மந்திரி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The National Consumer Disputes Redressal Commission (NCDRC) is headed by a person who is or has been a Judge of the Supreme Court of India.",
+    "explanation_ta": "தேசிய நுகர்வோர் குறைதீர்ப்பு ஆணையத்தின் (NCDRC) தலைவராக இந்திய உச்ச நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வு பெற்ற நீதிபதி நியமிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Social Marketing deals with:",
+    "question_text_ta": "சமூக சந்தைப்படுத்துதல் என்பது ________ உடன் தொடர்புடையது.",
+    "options": [
+      { "key": "A", "text": "Social change (சமூக மாற்றம்)" },
+      { "key": "B", "text": "Society (சமூகம்)" },
+      { "key": "C", "text": "Social evil (சமூக தீமை)" },
+      { "key": "D", "text": "Social class (சமூக வகுப்பு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Social Marketing applies marketing principles and techniques to influence behaviors that benefit individuals and communities for positive social change.",
+    "explanation_ta": "சமூக சந்தைப்படுத்துதல் (Social Marketing) என்பது சமுதாய நலனுக்கான நேர்மறையான 'சமூக மாற்றம்' (Social change) ஏற்படுத்துவதோடு தொடர்புடையது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The final aim of Modern Marketing is:",
+    "question_text_ta": "நவீன சந்தையியலின் இறுதியான நோக்கம் :",
+    "options": [
+      { "key": "A", "text": "Consumer satisfaction (நுகர்வோர் திருப்தி)" },
+      { "key": "B", "text": "Maximum profit (அதிகமான இலாபம்)" },
+      { "key": "C", "text": "Service to the Society (சமுதாயத்திற்கு சேவை)" },
+      { "key": "D", "text": "Minimum profit (குறைவான இலாபம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern marketing focuses on identifying and fulfilling customer needs, making Consumer Satisfaction its ultimate goal. (Repeated in 2021, 2022, and 2023).",
+    "explanation_ta": "நவீன சந்தையியலின் இறுதியான நோக்கம் நுகர்வோர் திருப்தி (Consumer Satisfaction) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Human Resource is a ________ asset.",
+    "question_text_ta": "மனித வளம் என்பது ஒரு ________ சொத்து.",
+    "options": [
+      { "key": "A", "text": "Fixed (நிலையான)" },
+      { "key": "B", "text": "Tangible (கண்ணுக்குப் புலனாகும்)" },
+      { "key": "C", "text": "Current (நடப்பு)" },
+      { "key": "D", "text": "Intangible (கண்ணுக்குப் புலனாகா)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Human resource is an intangible asset because human knowledge, skills, and capabilities cannot be physically touched or seen.",
+    "explanation_ta": "மனிதர்களின் அறிவு, திறமை ஆகியவற்றைக் கண்ணால் பார்க்க முடியாது என்பதால் மனிதவளம் கண்ணுக்குப் புலனாகாத (Intangible) சொத்தாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "In the following Variables which one is not the Variable of marketing mix?",
+    "question_text_ta": "கீழ்கொடுக்கப்பட்டுள்ள கூறுகளில் சந்தையிடுகை கலவைக்கு தொடர்பு இல்லாத ஒரு கூறு எது?",
+    "options": [
+      { "key": "A", "text": "Program Variable (திட்டக் கூறு)" },
+      { "key": "B", "text": "Place Variable (இடக் கூறு)" },
+      { "key": "C", "text": "Price Variable (விலை கூறு)" },
+      { "key": "D", "text": "Product Variable (பொருள் கூறு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The 4 Ps of Marketing Mix are Product, Price, Place, and Promotion. 'Program Variable' is not part of the Marketing Mix.",
+    "explanation_ta": "சந்தையிடுகை கலவையின் 4 கூறுகள்: பொருள், விலை, இடம் மற்றும் மேம்பாடு. 'திட்டக் கூறு' (Program Variable) இதில் தொடர்பில்லாதது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Training methods can be classified into ________ and ________ training.",
+    "question_text_ta": "பயிற்சி முறைகளை ________ மற்றும் ________ பயிற்சி என வகைப்படுத்தலாம்.",
+    "options": [
+      { "key": "A", "text": "Job analysis and Job design (வேலை பகுப்பாய்வு மற்றும் வேலை வடிவமைப்பு)" },
+      { "key": "B", "text": "Job rotation and Job enrichment (வேலை சுழற்சி மற்றும் வேலை செறிவூட்டல்)" },
+      { "key": "C", "text": "Physical and Mental (உடல் மற்றும் மனம்)" },
+      { "key": "D", "text": "On the Job and Off the Job (பணிவழி மற்றும் பணிவழியற்ற பயிற்சி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Employee training methods are broadly classified into two categories: On-the-Job training (learning while working) and Off-the-Job training (learning away from the actual work environment).",
+    "explanation_ta": "பயிற்சி முறைகளை பணிவழிப் பயிற்சி (On the Job) மற்றும் பணிவழியற்ற பயிற்சி (Off the Job) என இரு வகைகளாகப் பிரிக்கலாம்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Macro Environment of business is an ________ factor.",
+    "question_text_ta": "வணிகத்தின் பரந்த சூழல் ஒரு ________ காரணியாகும்.",
+    "options": [
+      { "key": "A", "text": "Manageable (சமாளிக்கக் கூடிய)" },
+      { "key": "B", "text": "Uncontrollable (கட்டுப்படுத்த முடியாத)" },
+      { "key": "C", "text": "Unmanageable (சமாளிக்க முடியாத)" },
+      { "key": "D", "text": "Controllable (கட்டுப்பாட்டிற்கு உட்பட்ட)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Macro environment factors (economic, political, legal, technological, and socio-cultural forces) lie outside the business and are uncontrollable by an individual firm.",
+    "explanation_ta": "பொருளாதார, அரசியல், சட்ட மற்றும் தொழில்நுட்பக் காரணிகளை உள்ளடக்கிய பரந்த சூழல் (Macro Environment) வணிக நிறுவனத்தால் கட்டுப்படுத்த முடியாத (Uncontrollable) காரணியாகும்."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Public Company shall have a minimum number of ________ Directors.",
+    "question_text_ta": "பொது நிறுமம் குறைந்தபட்சம் ________ இயக்குநர்களைக் கொண்டிருக்க வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "5" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "6" },
+      { "key": "D", "text": "3" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Under Section 149(1) of the Companies Act, 2013, a Public Company must have at least 3 Directors.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி, ஒரு பொது நிறுமம் குறைந்தபட்சம் 3 இயக்குநர்களைக் கொண்டிருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Primary market is also called as:",
+    "question_text_ta": "முதல் நிலைச் சந்தை ________ எனவும் அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "New Issue Market (புதிய வெளியீடுகளுக்கான சந்தை)" },
+      { "key": "B", "text": "Capital Market (மூலதனச் சந்தை)" },
+      { "key": "C", "text": "Indirect Market (மறைமுக சந்தை)" },
+      { "key": "D", "text": "Money Market (பணச் சந்தை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Primary Market is also called the New Issue Market (NIM) because companies issue brand-new securities directly to investors for the first time.",
+    "explanation_ta": "நிறுமங்கள் முதன்முறையாகப் புதிய பங்குகளை வெளியிடுவதால் முதல் நிலைச் சந்தை 'புதிய வெளியீடுகளுக்கான சந்தை' (New Issue Market) எனவும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Trading in dematerialized shares commenced on the NSE in the year ________.",
+    "question_text_ta": "________ ஆம் ஆண்டில் தேசிய பங்குச் சந்தை முதன்முதலாக புறத்தோற்றமற்ற பத்திரங்கள் வர்த்தகத்தைத் தொடங்கியது.",
+    "options": [
+      { "key": "A", "text": "1997" },
+      { "key": "B", "text": "1995" },
+      { "key": "C", "text": "1998" },
+      { "key": "D", "text": "1996" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 8, Book Back Q4), trading in dematerialized (demat) shares commenced on the National Stock Exchange (NSE) in December 1996.",
+    "explanation_ta": "தேசிய பங்குச் சந்தை (NSE) 1996-ஆம் ஆண்டு டிசம்பர் மாதம் முதன்முதலாக புறத்தோற்றமற்ற (Demat) பத்திரங்கள் வர்த்தகத்தைத் தொடங்கியது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Green Marketing is also known as ________.",
+    "question_text_ta": "பசுமை சந்தைப்படுத்தல் ________ எனவும் அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Referral Marketing (பரிந்துரை சந்தைப்படுத்தல்)" },
+      { "key": "B", "text": "Social Marketing (சமூக சந்தைப்படுத்தல்)" },
+      { "key": "C", "text": "Environmental Marketing (சுற்றுச்சூழல் சந்தைப்படுத்தல்)" },
+      { "key": "D", "text": "Guerrilla Marketing (கொரில்லா சந்தைப்படுத்தல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Green Marketing (also called Environmental Marketing or Ecological Marketing) involves promoting products and packaging that are environmentally safe and sustainable.",
+    "explanation_ta": "பசுமை சந்தைப்படுத்தல் (Green Marketing) என்பது சுற்றுச்சூழலுக்கு உகந்த பொருட்களைச் சந்தைப்படுத்துவதால் 'சுற்றுச்சூழல் சந்தைப்படுத்தல்' (Environmental Marketing) எனவும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "________ results from the removal of barriers between national economies to encourage the flow of goods, services, capital and labour.",
+    "question_text_ta": "________ பொருட்கள், சேவைகள், மூலதனம் மற்றும் உழைப்பு ஆகியவற்றை ஊக்குவிப்பதற்காக தேசிய பொருளாதாரங்களுக்கு இடையில் தடைகளை அகற்றுவதால் ஏற்படும் விளைவுகளாகும்.",
+    "options": [
+      { "key": "A", "text": "Globalisation (உலகமயமாக்கல்)" },
+      { "key": "B", "text": "Privatisation (தனியார்மயமாக்கல்)" },
+      { "key": "C", "text": "Foreign Trade (வெளிநாட்டு வர்த்தகம்)" },
+      { "key": "D", "text": "Liberalisation (தாராளமயமாக்கல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Globalisation integrates the domestic economy with the world economy by removing trade barriers to encourage the cross-border flow of goods, services, capital, and labour.",
+    "explanation_ta": "உலகமயமாக்கல் (Globalisation) என்பது நாடுகளுக்கு இடையேயான வர்த்தகத் தடைகளை அகற்றி பொருட்கள், சேவைகள், மூலதனம் மற்றும் உழைப்பு ஆகியவற்றின் தடையற்ற பரிமாற்றத்தை ஊக்குவிக்கிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Management is an:",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு :",
+    "options": [
+      { "key": "A", "text": "Art and Science (கலை மற்றும் அறிவியல்)" },
+      { "key": "B", "text": "Art (கலை)" },
+      { "key": "C", "text": "Art or Science (கலை அல்லது அறிவியல்)" },
+      { "key": "D", "text": "Science (அறிவியல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management is both an Art and a Science because it combines systematic theoretical principles with practical, personalized managerial skill.",
+    "explanation_ta": "மேலாண்மை என்பது கோட்பாடுகளைக் கொண்ட அறிவியலாகவும், நடைமுறைத் திறன் கொண்ட கலையாகவும் திகழ்கிறது (கலை மற்றும் அறிவியல்)."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Advertisement is a ________ source of recruitment.",
+    "question_text_ta": "விளம்பரம் என்பது ஒரு ________ ஆட்சேர்ப்பு வளமாகும்.",
+    "options": [
+      { "key": "A", "text": "Agent (முகவர்)" },
+      { "key": "B", "text": "Internal (அகவளங்கள்)" },
+      { "key": "C", "text": "Outsourcing (புறத்திறனீட்டல்)" },
+      { "key": "D", "text": "External (புறவளங்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Advertising job vacancies in newspapers, trade journals, or online portals attracts candidates from outside the organization, making it an External source of recruitment.",
+    "explanation_ta": "விளம்பரம் என்பது நிறுவனத்திற்கு வெளியே உள்ள விண்ணப்பதாரர்களை ஈர்க்கும் புறவள (External) ஆட்சேர்ப்பு முறையாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Human resource is a ________ asset.",
+    "question_text_ta": "மனிதவளம் என்பது ஒரு ________ சொத்து.",
+    "options": [
+      { "key": "A", "text": "Fixed (நிலையான)" },
+      { "key": "B", "text": "Tangible (கண்ணுக்கு புலனாகும்)" },
+      { "key": "C", "text": "Current (நடப்பு)" },
+      { "key": "D", "text": "Intangible (கண்ணுக்கு புலனாகா)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Human resource is considered an intangible asset because human knowledge, skills, creativity, and capabilities cannot be physically touched or measured directly on a traditional balance sheet.",
+    "explanation_ta": "மனிதர்களின் அறிவு, திறமை மற்றும் ஆற்றல் ஆகியவற்றைக் கண்ணால் பார்க்கவோ தொடவோ முடியாது என்பதால் மனிதவளம் கண்ணுக்குப் புலனாகாத (Intangible) சொத்தாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "New Economic Policy was introduced in the year ________.",
+    "question_text_ta": "புதிய பொருளாதாரக் கொள்கை ________ ஆம் ஆண்டு அறிமுகப்படுத்தப்பட்டது.",
+    "options": [
+      { "key": "A", "text": "2013" },
+      { "key": "B", "text": "1980" },
+      { "key": "C", "text": "2015" },
+      { "key": "D", "text": "1991" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The New Economic Policy (LPG — Liberalisation, Privatisation, and Globalisation) was introduced in India in July 1991.",
+    "explanation_ta": "இந்தியாவில் புதிய பொருளாதாரக் கொள்கை (தாராளமயமாக்கல், தனியார்மயமாக்கல், உலகமயமாக்கல்) 1991-ஆம் ஆண்டு அறிமுகப்படுத்தப்பட்டது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Scientific management is developed by:",
+    "question_text_ta": "அறிவியல் பூர்வ மேலாண்மை கோட்பாட்டினை உருவாக்கி வளர்த்தவர் :",
+    "options": [
+      { "key": "A", "text": "Mayo (மேயோ)" },
+      { "key": "B", "text": "Fayol (ஃபோயல்)" },
+      { "key": "C", "text": "Jacob (ஜேக்கப்)" },
+      { "key": "D", "text": "Taylor (டேலர்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Frederick Winslow Taylor (F.W. Taylor) is regarded as the Father of Scientific Management for formulating scientific principles of work efficiency and standardization.",
+    "explanation_ta": "ஃபிரடெரிக் வின்ஸ்லோ டேலர் (F.W. Taylor) அறிவியல் பூர்வ மேலாண்மைக் கோட்பாட்டினை உருவாக்கி வளர்த்தவர் ஆவார்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Who is the father of 'Consumer Movement'?",
+    "question_text_ta": "நுகர்வோர் இயக்கத்தின் தந்தை யார்?",
+    "options": [
+      { "key": "A", "text": "Ralph Nader (ரால்ப் நாடர்)" },
+      { "key": "B", "text": "Mahatma Gandhi (மகாத்மா காந்தி)" },
+      { "key": "C", "text": "Jawaharlal Nehru (ஜவஹர்லால் நேரு)" },
+      { "key": "D", "text": "John F. Kennedy (ஜான் எப். கென்னடி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ralph Nader, an American consumer advocate who campaigned extensively for consumer safety and rights, is widely recognized as the Father of the Consumer Movement.",
+    "explanation_ta": "நுகர்வோர் பாதுகாப்பு மற்றும் உரிமைகளுக்காகப் போராடிய ரால்ப் நாடர் (Ralph Nader) 'நுகர்வோர் இயக்கத்தின் தந்தை' என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "A Public Company shall have a minimum of ________ Directors.",
+    "question_text_ta": "ஒரு பொது நிறுமத்தில் குறைந்தது ________ இயக்குநர்கள் இருக்க வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "7" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 149(1) of the Companies Act, 2013, a Public Limited Company must have a minimum of 3 Directors (and a maximum of 15 without a special resolution).",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி, ஒரு பொது நிறுமத்தில் குறைந்தபட்சம் 3 இயக்குநர்கள் இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The purpose of an application blank is to gather information about the:",
+    "question_text_ta": "நிரப்பப்படாத விண்ணப்பத்தின் நோக்கம் ________ பற்றிய தகவல்களை சேகரிப்பதற்காகும்.",
+    "options": [
+      { "key": "A", "text": "Questionnaire (வினாப்பட்டியல்)" },
+      { "key": "B", "text": "Company (நிறுமம்)" },
+      { "key": "C", "text": "Competitors (போட்டியாளர்கள்)" },
+      { "key": "D", "text": "Candidate (விண்ணப்பதாரர்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "An application blank (application form) is a standardized document designed to collect structured biographical, educational, and work experience information about the candidate.",
+    "explanation_ta": "நிரப்பப்படாத விண்ணப்பப் படிவத்தின் முக்கிய நோக்கம் விண்ணப்பதாரரின் (Candidate) கல்வித் தகுதி, அனுபவம் மற்றும் தனிப்பட்ட விவரங்களைச் சேகரிப்பதாகும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the below constitutes the essential element of contract of sale?",
+    "question_text_ta": "சரக்கு விற்பனை ஒப்பந்தத்திற்கு எது முக்கிய உறுப்பாக இருக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Transfer of property (சொத்துரிமை மாற்றம்)" },
+      { "key": "B", "text": "Price (விலை)" },
+      { "key": "C", "text": "Two parties (இரு தரப்பினர்)" },
+      { "key": "D", "text": "All of the above (அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Two parties (buyer and seller), transfer of property (ownership) in goods, and price (money consideration) are all essential elements of a contract of sale under the Sale of Goods Act, 1930.",
+    "explanation_ta": "சொத்துரிமை மாற்றம், விலை மற்றும் இரு தரப்பினர் ஆகிய அனைத்தும் சரக்கு விற்பனை ஒப்பந்தத்தின் முக்கிய உறுப்புகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the following is a factor of production?",
+    "question_text_ta": "கீழ் குறிப்பிடப்பட்டவைகளில் எது உற்பத்திக் காரணி?",
+    "options": [
+      { "key": "A", "text": "Labour (உழைப்பு)" },
+      { "key": "B", "text": "Entrepreneurship (தொழில்முனைவு)" },
+      { "key": "C", "text": "Land (நிலம்)" },
+      { "key": "D", "text": "All of the above (மேற்கூறிய அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The four classical factors of production are Land, Labour, Capital, and Entrepreneurship (Organization). Hence, all of the above are factors of production.",
+    "explanation_ta": "நிலம், உழைப்பு, முதல் மற்றும் தொழில்முனைவு ஆகிய அனைத்தும் உற்பத்திக் காரணிகளாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The Spot market is classified on the basis of ________.",
+    "question_text_ta": "களச் சந்தை ________ அடிப்படையில் வகைப்படுத்தப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Regulation (ஒழுங்குமுறை)" },
+      { "key": "B", "text": "Commodity (பொருட்கள்)" },
+      { "key": "C", "text": "Time (காலம்)" },
+      { "key": "D", "text": "Transaction (பரிவர்த்தனை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "On the basis of Transaction, markets are classified into Spot Market (immediate delivery and payment) and Future Market (delivery and payment at a future date).",
+    "explanation_ta": "பரிவர்த்தனையின் (Transaction) அடிப்படையில் சந்தையானது களச் சந்தை (Spot Market) மற்றும் எதிர்காலச் சந்தை (Future Market) என வகைப்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Management is an ________.",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு ________.",
+    "options": [
+      { "key": "A", "text": "Art and Science (கலை மற்றும் அறிவியல்)" },
+      { "key": "B", "text": "Art (கலை)" },
+      { "key": "C", "text": "Art or Science (கலை அல்லது அறிவியல்)" },
+      { "key": "D", "text": "Science (அறிவியல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management is both an Art and a Science: it has systematic theoretical principles like a science and requires personalized skill and creativity like an art.",
+    "explanation_ta": "மேலாண்மை என்பது முறையான கோட்பாடுகளைக் கொண்ட அறிவியலாகவும், நடைமுறைத் திறன் கொண்ட கலையாகவும் திகழ்கிறது (கலை மற்றும் அறிவியல்)."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "________ is included in every managerial function.",
+    "question_text_ta": "________ நிர்வாக செயல்பாடுகளும் உள்ளடங்கியுள்ளது.",
+    "options": [
+      { "key": "A", "text": "Staffing (பணியமர்த்துதல்)" },
+      { "key": "B", "text": "Co-ordinating (ஒருங்கிணைத்தல்)" },
+      { "key": "C", "text": "Organising (ஒழுங்கமைத்தல்)" },
+      { "key": "D", "text": "Controlling (கட்டுப்படுத்துதல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Co-ordinating is the essence of management and is embedded in every managerial function (planning, organising, staffing, directing, and controlling) to harmonize group efforts.",
+    "explanation_ta": "ஒருங்கிணைத்தல் (Co-ordinating) என்பது மேலாண்மையின் சாராம்சமாகும்; இது அனைத்து நிர்வாகச் செயல்பாடுகளிலும் உள்ளடங்கியுள்ளது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The initial stage of Marketing System is ________.",
+    "question_text_ta": "சந்தையிடுகை முறையின் ஆரம்ப நிலை ________.",
+    "options": [
+      { "key": "A", "text": "Barter System (பண்டமாற்று முறை)" },
+      { "key": "B", "text": "Monopoly System (முற்றுரிமை முறை)" },
+      { "key": "C", "text": "Self producing (தற்சார்பு உற்பத்தி)" },
+      { "key": "D", "text": "Exchange to Money (பணத்திற்கு மாற்றுதல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the historical evolution of marketing, the Barter System (direct exchange of goods for goods without money) represents the initial stage of exchange.",
+    "explanation_ta": "சந்தையிடுகையின் பரிணாம வளர்ச்சியில் பண்டத்திற்குப் பண்டம் மாற்றிக்கொள்ளும் 'பண்டமாற்று முறை' (Barter System) ஆரம்ப நிலையாகும்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Negotiable Instrument Act was passed in the year ________.",
+    "question_text_ta": "மாற்று முறை ஆவணச் சட்டம் எந்த ஆண்டு இயற்றப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1994" },
+      { "key": "B", "text": "1981" },
+      { "key": "C", "text": "1818" },
+      { "key": "D", "text": "1881" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The Indian Negotiable Instruments Act was enacted in the year 1881 (coming into effect on 1st March 1882).",
+    "explanation_ta": "இந்திய மாற்றுமுறை ஆவணச் சட்டம் 1881-ஆம் ஆண்டு இயற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "How many times a security can be sold in a secondary market?",
+    "question_text_ta": "ஒரு இரண்டாம் நிலைச் சந்தையில் ஒரு பத்திரம் ________ எத்தனை முறை விற்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "Three times (மூன்று முறை)" },
+      { "key": "B", "text": "Only one time (ஒரே ஒரு முறை)" },
+      { "key": "C", "text": "Multiple times (பல முறை)" },
+      { "key": "D", "text": "Two times (இரண்டு முறை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Unlike the Primary Market (where securities are issued only once), existing securities in a Secondary Market (Stock Exchange) can be bought and sold multiple times.",
+    "explanation_ta": "இரண்டாம் நிலைச் சந்தையில் (பங்குச் சந்தை) ஏற்கனவே வெளியிடப்பட்ட பத்திரங்களைப் பல முறை (Multiple times) வாங்கி விற்கலாம்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The shares which are offered first to the existing shareholder at free of cost is known as ________.",
+    "question_text_ta": "முந்தைய பங்குதாரர்களுக்கு எவ்வித கட்டணமும் இல்லாமல் வெளியிடும் பங்குகள் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "The Right Share (உரிமைப் பங்குகள்)" },
+      { "key": "B", "text": "Bonus Share (ஊக்கப் பங்குகள்)" },
+      { "key": "C", "text": "Preference Share (முன்னுரிமைப் பங்குகள்)" },
+      { "key": "D", "text": "Equity Share (சாதாரணப் பங்குகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Bonus Shares are additional shares issued free of cost to existing equity shareholders out of a company's accumulated reserves and surplus.",
+    "explanation_ta": "நிறுமத்தின் திரண்ட இலாபம் மற்றும் காப்பு நிதியிலிருந்து தற்போதைய பங்குதாரர்களுக்கு இலவசமாக வழங்கப்படும் பங்குகள் 'ஊக்கப் பங்குகள்' (Bonus Shares) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The rules and regulations of Stock exchange is framed by ________.",
+    "question_text_ta": "விதிகள் மற்றும் கட்டுப்பாடுகளை பங்குச் சந்தைக்காக ஏற்படுத்தித் தரும் அமைப்பு ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "SEBI (செபி)" },
+      { "key": "B", "text": "Reserve Bank (ரிசர்வ் வங்கி)" },
+      { "key": "C", "text": "Bombay Stock Exchange (பம்பாய் பங்குச் சந்தை)" },
+      { "key": "D", "text": "Central Government (மத்திய அரசு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Securities and Exchange Board of India (SEBI) is the statutory regulatory authority that frames rules, guidelines, and regulations governing stock exchanges in India.",
+    "explanation_ta": "இந்திய பங்குச் சந்தைகளுக்கான விதிகள் மற்றும் கட்டுப்பாடுகளை உருவாக்கும் அமைப்பு 'செபி' (SEBI) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Risk in the Money Market is ________.",
+    "question_text_ta": "பணச் சந்தையில் இடர் என்பது ________.",
+    "options": [
+      { "key": "A", "text": "Low Credit and Market Risk (குறைந்த கடன் மற்றும் சந்தை இடர்)" },
+      { "key": "B", "text": "High (அதிகம்)" },
+      { "key": "C", "text": "Medium Risk (நடுத்தர இடர்)" },
+      { "key": "D", "text": "Market Risk (சந்தை இடர்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because money market instruments have short maturities (less than one year) and are issued by highly creditworthy institutions (like RBI, Government, and top banks), they carry very low credit and market risk.",
+    "explanation_ta": "பணச் சந்தை ஆவணங்கள் குறுகிய கால முதிர்வு கொண்டவை மற்றும் நம்பகமான நிறுவனங்களால் வெளியிடப்படுபவை என்பதால் இதில் கடன் மற்றும் சந்தை இடர் குறைவாக (Low Credit and Market Risk) இருக்கும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Jobbers transact in a stock exchange:",
+    "question_text_ta": "தன் வணிகர் பங்குச் சந்தையில் ஈடுபடுவது :",
+    "options": [
+      { "key": "A", "text": "For other Brokers (மற்ற தரகர்களுக்காக)" },
+      { "key": "B", "text": "For their Clients (அவர்களின் வாடிக்கையாளர்களுக்காக)" },
+      { "key": "C", "text": "For other Members (மற்ற உறுப்பினர்களுக்காக)" },
+      { "key": "D", "text": "For their Own Transactions (தனது சொந்த நடவடிக்கைகளுக்காக)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Jobber is an independent dealer in a stock exchange who buys and sells securities in his own name and for his own profit, whereas a Broker acts on behalf of clients.",
+    "explanation_ta": "தன் வணிகர் (Jobber) பங்குச் சந்தையில் தனது சொந்தப் பெயரிலும் சொந்த இலாபத்திற்காகவும் பங்குகளை வாங்கி விற்கும் நடவடிக்கையில் ஈடுபடுகிறார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The final aim of modern marketing is ________.",
+    "question_text_ta": "நவீன சந்தையியலின் இறுதியான நோக்கம் ________.",
+    "options": [
+      { "key": "A", "text": "Consumer satisfaction (நுகர்வோர் திருப்தி)" },
+      { "key": "B", "text": "Maximum profit (அதிகமான இலாபம்)" },
+      { "key": "C", "text": "Service to the society (சமுதாயத்திற்கு சேவை)" },
+      { "key": "D", "text": "Minimum profit (குறைவான இலாபம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern marketing revolves around identifying and fulfilling customer needs, making Consumer Satisfaction its ultimate goal. (Note: This question also appeared in May 2022).",
+    "explanation_ta": "நவீன சந்தையியலின் இறுதியான நோக்கம் நுகர்வோர் திருப்தி (Consumer Satisfaction) ஆகும்."
+  }
+]

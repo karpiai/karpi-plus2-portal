@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Milk of Magnesia is used as:",
+    "question_text_ta": "மெக்னீஷியா பால்மம் ________ ஆக பயன்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Tranquilizer (மன அமைதிபடுத்தி)" },
+      { "key": "B", "text": "Analgesic (வலி நிவாரணி)" },
+      { "key": "C", "text": "Antacid (அமில நீக்கி)" },
+      { "key": "D", "text": "Anaesthetic (உணர்வு நீக்கி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Milk of Magnesia (an aqueous suspension of magnesium hydroxide, $\\text{Mg(OH)}_2$) is a mild base used to neutralize excess stomach acid, functioning as an Antacid.",
+    "explanation_ta": "மெக்னீஷியா பால்மம் ($\\text{Mg(OH)}_2$ தொங்கல்) வயிற்றில் சுரக்கும் அதிகப்படியான அமிலத்தை நடுநிலையாக்கும் 'அமில நீக்கியாக' (Antacid) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The addition of a catalyst during a chemical reaction alters which of the following quantities?",
+    "question_text_ta": "ஒரு வேதி வினையின்போது சேர்க்கப்படும் வினைவேக மாற்றி பின்வருவனவற்றுள் எதனை மாற்றியமைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Entropy (என்ட்ரோபி)" },
+      { "key": "B", "text": "Internal energy (அக ஆற்றல்)" },
+      { "key": "C", "text": "Activation energy (கிளர்வு ஆற்றல்)" },
+      { "key": "D", "text": "Enthalpy (என்தால்பி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A catalyst provides an alternative reaction pathway with a lower Activation energy ($E_a$), thereby increasing the rate of reaction without altering thermodynamic state functions like $\\Delta H$, $\\Delta S$, or $\\Delta U$.",
+    "explanation_ta": "வினைவேக மாற்றியானது குறைந்த கிளர்வு ஆற்றல் (Activation energy) கொண்ட மாற்று வினைப்பாதையை உருவாக்கி வினைவேகத்தை அதிகரிக்கிறது; இது என்தால்பி, என்ட்ரோபி அல்லது அக ஆற்றலை மாற்றுவதில்லை."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The metal extracted by Hall-Heroult process is:",
+    "question_text_ta": "ஹால் ஹெரால்ட் செயல்முறையின்படி பிரித்தெடுக்கப்படும் உலோகம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{Cu}$" },
+      { "key": "B", "text": "$\\text{Al}$" },
+      { "key": "C", "text": "$\\text{Zn}$" },
+      { "key": "D", "text": "$\\text{Ni}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Aluminium ($\\text{Al}$) is extracted by the electrolytic reduction of purified alumina ($\\text{Al}_2\\text{O}_3$) dissolved in molten cryolite ($\\text{Na}_3\\text{AlF}_6$) via the Hall-Heroult process.",
+    "explanation_ta": "ஹால்-ஹெரால்ட் மின்னாற்பகுப்பு செயல்முறையின் மூலம் பாக்ஸைட்டிலிருந்து (அலுமினா) பிரித்தெடுக்கப்படும் உலோகம் 'அலுமினியம்' ($\\text{Al}$) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "A magnetic moment of $1.73\\text{ BM}$ will be shown by one among the following:",
+    "question_text_ta": "பின்வருவனவற்றுள் $1.73\\text{ BM}$ காந்தத் திருப்புத்திறன் மதிப்பினை பெற்றுள்ளது :",
+    "options": [
+      { "key": "A", "text": "$[\\text{CoCl}_6]^{4-}$" },
+      { "key": "B", "text": "$\\text{TiCl}_4$" },
+      { "key": "C", "text": "$[\\text{Cu}(\\text{NH}_3)_4]^{2+}$" },
+      { "key": "D", "text": "$[\\text{Ni}(\\text{CN})_4]^{2-}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Spin-only magnetic moment $\\mu = \\sqrt{n(n+2)}\\text{ BM}$. For $\\mu = 1.73\\text{ BM}$, $n = 1$ unpaired electron. In $[\\text{Cu}(\\text{NH}_3)_4]^{2+}$, $\\text{Cu}^{2+}$ ($3d^9$) has $1$ unpaired electron (whereas $\\text{Ti}^{4+}$ and $[\\text{Ni}(\\text{CN})_4]^{2-}$ have $n=0$, and $[\\text{CoCl}_6]^{4-}$ has $n=3$).",
+    "explanation_ta": "காந்தத் திருப்புத்திறன் $\\mu = \\sqrt{n(n+2)} = 1.73\\text{ BM}$ எனில் இணையாகாத எலக்ட்ரான்களின் எண்ணிக்கை $n = 1$. $[\\text{Cu}(\\text{NH}_3)_4]^{2+}$-இல் உள்ள $\\text{Cu}^{2+}$ ($3d^9$) அயனி $1$ இணையாகாத எலக்ட்ரானைப் பெற்றுள்ளது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which one is correctly matched?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது சரியாகப் பொருந்தியுள்ளது?",
+    "options": [
+      { "key": "A", "text": "Foam — mist (நுரைப்பு — பனிமூட்டம்)" },
+      { "key": "B", "text": "Emulsion — smoke (பால்மம் — புகை)" },
+      { "key": "C", "text": "Sol — whipped cream (கூழ்மக் கரைசல் — கலக்கப்பட்ட க்ரீம்)" },
+      { "key": "D", "text": "Gel — butter (களி — வெண்ணெய்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Butter is a Gel (liquid dispersed in solid), whereas mist is a liquid aerosol, smoke is a solid aerosol, and whipped cream is a foam.",
+    "explanation_ta": "வெண்ணெய் என்பது 'களி' (Gel - திண்மத்தில் நீர்மம்) வகைக் கூழ்மமாகும்; மற்ற மூன்றும் தவறாகப் பொருத்தப்பட்டுள்ளன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which one of the following will cause common-ion-effect when added to the following dissociation equilibrium reaction?\n$$\\text{CH}_3\\text{COOH}_{(aq)} \\rightleftharpoons \\text{CH}_3\\text{COO}^-_{(aq)} + \\text{H}^+_{(aq)}$$",
+    "question_text_ta": "பின்வருவனவற்றுள் எதை சேர்க்கும் போது கீழ்கண்ட பிரிகைச் சமநிலை வினையில் பொது அயனி விளைவை உருவாக்கும்?\n$$\\text{CH}_3\\text{COOH}_{(aq)} \\rightleftharpoons \\text{CH}_3\\text{COO}^-_{(aq)} + \\text{H}^+_{(aq)}$$",
+    "options": [
+      { "key": "A", "text": "$\\text{CH}_3\\text{COCl}$" },
+      { "key": "B", "text": "$\\text{AgCl}$" },
+      { "key": "C", "text": "$\\text{CH}_3\\text{Cl}$" },
+      { "key": "D", "text": "$\\text{HCl}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Hydrochloric acid ($\\text{HCl}$) is a strong electrolyte that dissociates completely in water to give $\\text{H}^+$ ions—the common ion with weak acetic acid ($\\text{CH}_3\\text{COOH}$)—suppressing its dissociation.",
+    "explanation_ta": "வலிமை மிகு மின்பகுளியான $\\text{HCl}$ நீரில் முழுவதுமாகப் பிரிகையடைந்து பொது அயனியான $\\text{H}^+$ அயனியைத் தருவதால் அசிட்டிக் அமிலத்தின் பிரிகையைக் குறைத்துப் பொது அயனி விளைவை ஏற்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Carbon atoms in Fullerene with formula $\\text{C}_{60}$ have ________ hybridisation.",
+    "question_text_ta": "$\\text{C}_{60}$ என்ற வாய்பாடுடைய புல்லரீனில் உள்ள கார்பன் ________ இனக் கலப்புடையது.",
+    "options": [
+      { "key": "A", "text": "$sp^2$" },
+      { "key": "B", "text": "$sp^3$" },
+      { "key": "C", "text": "$sp^3d$" },
+      { "key": "D", "text": "$sp$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Buckminsterfullerene ($\\text{C}_{60}$), each carbon atom is bonded to three other carbon atoms via $\\sigma$-bonds with one delocalized $\\pi$-electron, so every carbon atom is $sp^2$ hybridised.",
+    "explanation_ta": "$\\text{C}_{60}$ புல்லரீனில் உள்ள ஒவ்வொரு கார்பன் அணுவும் மூன்று கார்பன் அணுக்களுடன் சகப்பிணைப்பில் ஈடுபட்டு $sp^2$ இனக்கலப்பில் உள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The most common oxidation state of Actinoids is:",
+    "question_text_ta": "ஆக்டினாய்டுகளின் பொதுவான ஆக்சிஜனேற்ற நிலை :",
+    "options": [
+      { "key": "A", "text": "$+4$" },
+      { "key": "B", "text": "$+2$" },
+      { "key": "C", "text": "$+6$" },
+      { "key": "D", "text": "$+3$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Just like Lanthanoids, the most common and stable oxidation state exhibited by Actinoids is $+3$ (though early actinoids also show higher oxidation states up to $+7$).",
+    "explanation_ta": "லாந்தனாய்டுகளைப் போலவே ஆக்டினாய்டுகளின் மிகப் பொதுவான ஆக்சிஜனேற்ற நிலை $+3$ ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Assertion: Hex-4-ennitrile on reaction with Di-isobutyl aluminium hydride followed by Hydrolysis gives Hex-4-enal.\nReason: Di-isobutyl aluminium hydride is a selective reducing agent.",
+    "question_text_ta": "கூற்று : ஹெக்ஸ்-4-ஈன்நைட்ரில்-ஐ டைஐசோபியூட்டைல் அலுமினியம் ஹைட்ரைடுடன் வினைப்படுத்தி பின் நீராற்பகுத்தால் ஹெக்ஸ்-4-ஈனல்-ஐத் தருகிறது.\nகாரணம் : டைஐசோபியூட்டைல் அலுமினியம் ஹைட்ரைடு ஒரு தேர்ந்த ஒடுக்கி ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Assertion is true but Reason is false. (கூற்று சரி ஆனால் காரணம் தவறு.)" },
+      { "key": "B", "text": "Both Assertion and Reason are true, but reason is not the correct explanation of assertion. (கூற்று, காரணம் இரண்டும் சரி, ஆனால் காரணம் கூற்றிற்கான சரியான விளக்கமல்ல.)" },
+      { "key": "C", "text": "Both Assertion and Reason are false. (கூற்று, காரணம் இரண்டும் தவறு.)" },
+      { "key": "D", "text": "Both Assertion and Reason are true and reason is the correct explanation of assertion. (கூற்று, காரணம் இரண்டும் சரி, மேலும் காரணம் கூற்றிற்கான சரியான விளக்கமாகும்.)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "DIBAL-H (Di-isobutyl aluminium hydride) selectively reduces the nitrile ($-\\text{C}\\equiv\\text{N}$) group to an aldehyde ($-\\text{CHO}$) without reducing the isolated carbon-carbon double bond ($\\text{C}=\\text{C}$), so both Assertion and Reason are true and Reason explains Assertion.",
+    "explanation_ta": "DIBAL-H என்பது ஒரு தேர்ந்த ஒடுக்கியாகச் செயல்பட்டு, கார்பன்-கார்பன் இரட்டைப் பிணைப்பைப் பாதிக்காமல் நைட்ரைல் தொகுதியை ($-\\text{CN}$) மட்டும் ஆல்டிஹைடாக ($-\\text{CHO}$) ஒடுக்குகிறது. எனவே கூற்று மற்றும் காரணம் இரண்டும் சரி; காரணம் சரியான விளக்கமாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which of the following is used as the source of gamma rays?",
+    "question_text_ta": "பின்வருவனவற்றில் எது காமா கதிர்வீச்சிற்கு ஒரு மூலமாக பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "$\\text{Xe}$" },
+      { "key": "B", "text": "$\\text{Ar}$" },
+      { "key": "C", "text": "$\\text{Rn}$" },
+      { "key": "D", "text": "$\\text{Kr}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Radon ($\\text{Rn}$) is a radioactive noble gas that emits $\\alpha$-particles and $\\gamma$-radiation, and is used as a source of gamma rays in radiotherapy.",
+    "explanation_ta": "கதிரியக்க மந்த வாயுவான ரேடான் ($\\text{Rn}$) காமா கதிர்வீச்சிற்கு ஒரு மூலமாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The emf of Standard Hydrogen Electrode (SHE) is:",
+    "question_text_ta": "திட்ட ஹைட்ரஜன் மின்முனையின் (SHE) emf மதிப்பானது :",
+    "options": [
+      { "key": "A", "text": "$-1.0$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$1.1$" },
+      { "key": "D", "text": "$+1.0$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By international convention, the standard electrode potential (emf) of the Standard Hydrogen Electrode (SHE) at all temperatures is arbitrarily assigned a value of $0\\text{ V}$.",
+    "explanation_ta": "திட்ட ஹைட்ரஜன் மின்முனையின் (SHE) மின்முனை மின்னழுத்த மதிப்பு அனைத்து வெப்பநிலைகளிலும் $0\\text{ V}$ என வரையறுக்கப்பட்டுள்ளது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The crystal with metal excess defect is:",
+    "question_text_ta": "உலோகம் அதிகமுள்ள குறைபாடு காணப்படும் படிகம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{NaCl}$" },
+      { "key": "B", "text": "$\\text{AgBr}$" },
+      { "key": "C", "text": "$\\text{AgCl}$" },
+      { "key": "D", "text": "$\\text{FeO}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When $\\text{NaCl}$ crystals are heated in sodium vapour, $\\text{Cl}^-$ ions diffuse to the surface and leave anionic vacancies occupied by unpaired electrons (F-centres), creating a metal excess defect (imparting a yellow colour). ($\\text{FeO}$ shows metal deficiency defect, while $\\text{AgBr}$ and $\\text{AgCl}$ show Frenkel defect).",
+    "explanation_ta": "$\\text{NaCl}$ படிகத்தை சோடியம் ஆவியில் வெப்பப்படுத்தும்போது எதிர் அயனி வெற்றிடங்களில் எலக்ட்ரான்கள் (F-மையங்கள்) சிறைபட்டு உலோகம் அதிகமுள்ள குறைபாடு ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which of the following base is not present in DNA?",
+    "question_text_ta": "பின்வருவனவற்றில் எந்த காரம் DNA-வில் இல்லை?",
+    "options": [
+      { "key": "A", "text": "Uracil (யூராசில்)" },
+      { "key": "B", "text": "Adenine (அடினைன்)" },
+      { "key": "C", "text": "Cytosine (சைட்டோசைன்)" },
+      { "key": "D", "text": "Guanine (குவானைன்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "DNA contains Adenine, Guanine, Cytosine, and Thymine; Uracil is present only in RNA and is absent in DNA.",
+    "explanation_ta": "DNA-வில் அடினைன், குவானைன், சைட்டோசைன் மற்றும் தையமின் ஆகிய காரங்கள் மட்டுமே உள்ளன; 'யூராசில்' (Uracil) RNA-வில் மட்டுமே காணப்படும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Which of the following compound is used as an anti-freeze in automobile radiator?",
+    "question_text_ta": "பின்வருவனவற்றுள் தானியங்கி இயந்திரங்களின் ரேடியேட்டர்களில் உறை எதிர் பொருளாகப் பயன்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Methanol (மெத்தனால்)" },
+      { "key": "B", "text": "Ethane-1, 2-diol (ஈத்தேன்-1, 2-டை ஆல்)" },
+      { "key": "C", "text": "Ethanol (எத்தனால்)" },
+      { "key": "D", "text": "Glycerol (கிளசரால்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Ethane-1,2-diol (commonly known as ethylene glycol) lowers the freezing point of water when mixed with it, so it is widely used as an anti-freeze in automobile radiators.",
+    "explanation_ta": "ஈத்தேன்-1, 2-டையால் (எத்திலீன் கிளைக்கால்) நீரின் உறைநிலையைக் குறைப்பதால் தானியங்கி வாகனங்களின் ரேடியேட்டர்களில் உறை எதிர் பொருளாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The product formed by the reaction of an Aromatic aldehyde with primary amines is:",
+    "question_text_ta": "ஓரிணைய அமீன்கள் அரோமேடிக் ஆல்டிஹைடுடன் வினைபுரிந்து கொடுக்கும் விளைபொருள் :",
+    "options": [
+      { "key": "A", "text": "Schiff's base (ஷிஃப் காரம்)" },
+      { "key": "B", "text": "Carboxylic acid (கார்பாக்சிலிக் அமிலம்)" },
+      { "key": "C", "text": "Ketone (கீட்டோன்)" },
+      { "key": "D", "text": "Aromatic acid (அரோமேடிக் அமிலம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Primary amines react with aromatic aldehydes (such as benzaldehyde) with elimination of water to form substituted imines ($\\text{Ar-CH=N-R}$), commonly known as Schiff's bases (or anils).",
+    "explanation_ta": "ஓரிணைய அமீன்கள் அரோமேடிக் ஆல்டிஹைடுகளுடன் குறுக்கமடைந்து நீர் மூலக்கூறை வெளியேற்றி 'ஷிஃப் காரத்தை' (Schiff's base) உருவாக்குகின்றன."
+  }
+]

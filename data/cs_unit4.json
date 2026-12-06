@@ -1,0 +1,272 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "What is the acronym of DBMS?",
+    "question_text_ta": "DBMS என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "DataBase Management Symbol" },
+      { "key": "B", "text": "Database Managing System" },
+      { "key": "C", "text": "DataBase Management System (தரவுத்தள மேலாண்மை அமைப்பு)" },
+      { "key": "D", "text": "DataBasic Management System" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "DBMS stands for DataBase Management System, which is software for creating and managing databases.",
+    "explanation_ta": "DBMS என்பது DataBase Management System (தரவுத்தள மேலாண்மை அமைப்பு) என்பதைக் குறிக்கும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "In a relational database, a table is formally known as a:",
+    "question_text_ta": "உறவுமுறைத் தரவுத்தளத்தில் ஓர் அட்டவணை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Tuple (வரிசை)" },
+      { "key": "B", "text": "Attribute (பண்புக்கூறு)" },
+      { "key": "C", "text": "Relation (உறவுநிலை)" },
+      { "key": "D", "text": "Entity (உருப்பொருள்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In relational database terminology, a table is formally referred to as a Relation.",
+    "explanation_ta": "உறவுமுறைத் தரவுத்தளத்தில் அட்டவணையானது உறவுநிலை (Relation) என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "Which database model represents a parent-child relationship in a tree-like structure?",
+    "question_text_ta": "பெற்றோர்-குழந்தை உறவுநிலையை மர வடிவில் விவரிக்கும் தரவுத்தள மாதிரி எது?",
+    "options": [
+      { "key": "A", "text": "Relational Model" },
+      { "key": "B", "text": "Network Model" },
+      { "key": "C", "text": "Hierarchical Model (படிநிலை மாதிரி)" },
+      { "key": "D", "text": "Object Model" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Hierarchical model organizes data in a tree structure showing a one-to-many parent-child relationship.",
+    "explanation_ta": "படிநிலை மாதிரி (Hierarchical Model) தரவுகளை மர அமைப்பில் பெற்றோர்-குழந்தை உறவாக விவரிக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "The Relational Database model was first proposed in 1970 by:",
+    "question_text_ta": "உறவுமுறைத் தரவுத்தள மாதிரியை 1970-இல் முதன்முதலில் முன்மொழிந்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "E.F. Codd (எட்கர் எஃப் காட்)" },
+      { "key": "B", "text": "E.E. Codd" },
+      { "key": "C", "text": "E.F. Cadd" },
+      { "key": "D", "text": "E.F. Codder" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dr. Edgar Frank Codd (E.F. Codd) proposed the relational database model while at IBM.",
+    "explanation_ta": "டாக்டர் எட்கர் எஃப் காட் (E.F. Codd) 1970-இல் உறவுமுறைத் தரவுத்தள மாதிரியை அறிமுகப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "What type of relationship mapping does the Hierarchical Model represent?",
+    "question_text_ta": "படிநிலை மாதிரி (Hierarchical model) எந்த வகையான உறவுநிலையைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "One-to-One" },
+      { "key": "B", "text": "One-to-Many (ஒன்றிலிருந்து பல)" },
+      { "key": "C", "text": "Many-to-One" },
+      { "key": "D", "text": "Many-to-Many" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Hierarchical model represents a one-to-many relationship where one parent can have multiple child records.",
+    "explanation_ta": "படிநிலை மாதிரி ஒரு பெற்றோர் பல குழந்தைகளைக் கொண்டிருக்கும் 'ஒன்றிலிருந்து பல' உறவை மட்டுமே குறிக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "Who is known as the 'Father of Relational Databases'?",
+    "question_text_ta": "'உறவுமுறைத் தரவுத்தளத்தின் தந்தை' என அழைக்கப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Chris Date" },
+      { "key": "B", "text": "Hugh Darwen" },
+      { "key": "C", "text": "Edgar Frank Codd" },
+      { "key": "D", "text": "Peter Chen" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Edgar Frank Codd is regarded as the Father of Relational Databases for inventing the relational model.",
+    "explanation_ta": "எட்கர் ஃபிரான்க் காட் உறவுமுறைத் தரவுத்தள மாதிரியை உருவாக்கியதால் அதன் தந்தை எனப் போற்றப்படுகிறார்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "Which of the following software is classified as an RDBMS?",
+    "question_text_ta": "பின்வருவனவற்றில் எது ஒரு RDBMS மென்பொருள் ஆகும்?",
+    "options": [
+      { "key": "A", "text": "dBase" },
+      { "key": "B", "text": "FoxPro" },
+      { "key": "C", "text": "Microsoft Access / MySQL" },
+      { "key": "D", "text": "Microsoft Excel" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Microsoft Access, MySQL, Oracle, and MariaDB are RDBMS platforms, whereas dBase and FoxPro are earlier flat-file DBMSs.",
+    "explanation_ta": "Microsoft Access மற்றும் MySQL ஆகியவை உறவுமுறைத் தரவுத்தள மேலாண்மை அமைப்புகள் (RDBMS) ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "Which mathematical Greek symbol is used to represent the SELECT operation in Relational Algebra?",
+    "question_text_ta": "உறவுமுறை இயற்கணிதத்தில் SELECT செயல்பாட்டைக் குறிக்கப் பயன்படும் கிரேக்கக் குறியீடு எது?",
+    "options": [
+      { "key": "A", "text": "σ (Sigma)" },
+      { "key": "B", "text": "Π (Pi)" },
+      { "key": "C", "text": "X (Cartesian Product)" },
+      { "key": "D", "text": "Ω (Omega)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The lowercase Greek letter Sigma (σ) denotes horizontal row selection based on a condition.",
+    "explanation_ta": "சிக்மா (σ) என்ற குறியீடு நிபந்தனைக்குட்பட்ட வரிசைகளைத் தேர்ந்தெடுக்கும் SELECT செயலுக்குப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "In database terminology, a single row in a table is also known as a:",
+    "question_text_ta": "தரவுத்தளத்தில் ஓர் அட்டவணையின் ஒரு கிடைமட்ட வரிசை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Table" },
+      { "key": "B", "text": "Tuple (வரிசை / பதிவு)" },
+      { "key": "C", "text": "Attribute" },
+      { "key": "D", "text": "Field" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A horizontal row in a relation representing an individual entity instance is called a Tuple or Record.",
+    "explanation_ta": "ஓர் அட்டவணையின் ஒரு வரிசை பதிவு அல்லது Tuple என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "question_text_en": "Who developed the Entity-Relationship (ER) model in 1976?",
+    "question_text_ta": "1976-இல் உருப்பொருள் தொடர்பு மாதிரியை (ER model) உருவாக்கியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Peter Chen (பீட்டர் சென்)" },
+      { "key": "B", "text": "E.F. Codd" },
+      { "key": "C", "text": "Dennis Ritchie" },
+      { "key": "D", "text": "Charles Babbage" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Entity-Relationship (ER) conceptual modeling diagram was developed by Peter Chen in 1976.",
+    "explanation_ta": "1976-இல் பீட்டர் சென் (Peter Chen) உருப்பொருள் தொடர்பு (ER) மாதிரியை உருவாக்கினார்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "question_text_en": "Which category of SQL commands is used to define database schema structures like CREATE, ALTER, and DROP?",
+    "question_text_ta": "CREATE, ALTER, DROP போன்ற தரவுத்தளக் கட்டமைப்புகளை வரையறுக்கப் பயன்படும் SQL கட்டளைப் பிரிவு எது?",
+    "options": [
+      { "key": "A", "text": "DML (Data Manipulation Language)" },
+      { "key": "B", "text": "DDL (Data Definition Language / தரவு வரையறை மொழி)" },
+      { "key": "C", "text": "DCL (Data Control Language)" },
+      { "key": "D", "text": "TCL (Transaction Control Language)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "DDL (Data Definition Language) commands build, alter, and delete database objects and table schemas.",
+    "explanation_ta": "DDL (Data Definition Language) கட்டளைகள் அட்டவணைகளின் கட்டமைப்பை உருவாக்கவும் மாற்றவும் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "question_text_en": "Which SQL clause is used to filter records according to a specified search condition?",
+    "question_text_ta": "ஒரு குறிப்பிட்ட நிபந்தனையின் அடிப்படையில் பதிவுகளை வடிகட்டப் பயன்படும் SQL பகுதி எது?",
+    "options": [
+      { "key": "A", "text": "GROUP BY" },
+      { "key": "B", "text": "ORDER BY" },
+      { "key": "C", "text": "WHERE" },
+      { "key": "D", "text": "SELECT" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The WHERE clause filters rows returning only those satisfying the logical predicate.",
+    "explanation_ta": "WHERE நிபந்தனைக் கூற்று குறிப்பிட்ட நிபந்தனைக்கு ஏற்ற பதிவுகளை மட்டும் வடிகட்டித் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "question_text_en": "Which command permanently saves all changes made in the current database transaction?",
+    "question_text_ta": "தற்போதைய பரிவர்த்தனையில் செய்யப்பட்ட மாற்றங்களை நிரந்தரமாகச் சேமிக்கும் கட்டளை எது?",
+    "options": [
+      { "key": "A", "text": "ROLLBACK" },
+      { "key": "B", "text": "COMMIT (நிரந்தர சேமிப்பு)" },
+      { "key": "C", "text": "SAVEPOINT" },
+      { "key": "D", "text": "GRANT" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The COMMIT command writes all pending transactional changes permanently to the database storage.",
+    "explanation_ta": "COMMIT கட்டளையானது மாற்றங்களை நிரந்தரமாகத் தரவுத்தளத்தில் சேமிக்கப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "question_text_en": "Which constraint ensures that all values in a column are distinct and not null?",
+    "question_text_ta": "ஒரு புலத்தில் நகல் மதிப்புகள் இன்றியும் மற்றும் வெற்று மதிப்புகள் இன்றியும் இருக்க உதவும் கட்டுப்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "UNIQUE" },
+      { "key": "B", "text": "NOT NULL" },
+      { "key": "C", "text": "PRIMARY KEY (முதன்மைத் திறவுகோல்)" },
+      { "key": "D", "text": "CHECK" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A PRIMARY KEY uniquely identifies each record in a table and automatically enforces both uniqueness and non-null values.",
+    "explanation_ta": "முதன்மைத் திறவுகோல் (Primary Key) தனித்துவமானதாகவும் மற்றும் வெற்று மதிப்புகள் அற்றதாகவும் பதிவுகளை அடையாளப்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "question_text_en": "What does the abbreviation CSV stand for?",
+    "question_text_ta": "CSV என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Comma Separated Values (காற்புள்ளியால் பிரிக்கப்பட்ட மதிப்புகள்)" },
+      { "key": "B", "text": "Column Separated Values" },
+      { "key": "C", "text": "Computer System Values" },
+      { "key": "D", "text": "Control Separated Variable" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "CSV stands for Comma Separated Values, a plain text file format for structured tabular data.",
+    "explanation_ta": "CSV என்பது Comma Separated Values (காற்புள்ளியால் பிரிக்கப்பட்ட மதிப்புகள்) என்பதைக் குறிக்கும் எளிய உரைக்கோப்பு வடிவம்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "question_text_en": "Which built-in Python module is imported to read and write CSV files?",
+    "question_text_ta": "CSV கோப்புகளைப் படிக்கவும் எழுதவும் பைத்தானில் இறக்குமதி செய்யப்படும் தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "import sys" },
+      { "key": "B", "text": "import os" },
+      { "key": "C", "text": "import csv (csv தொகுதி)" },
+      { "key": "D", "text": "import math" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The 'csv' module provides reader and writer objects to process structured CSV files.",
+    "explanation_ta": "பைத்தானில் CSV கோப்புகளைக் கையாள 'csv' தொகுதி பயன்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "question_text_en": "Which method in Python's csv module is used to read data from a CSV file into a reader object?",
+    "question_text_ta": "CSV கோப்பிலிருந்து தரவுகளைப் படிக்க csv தொகுதியில் உள்ள எந்த செயற்கூறு பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "csv.read()" },
+      { "key": "B", "text": "csv.reader() (csv.reader செயற்கூறு)" },
+      { "key": "C", "text": "csv.load()" },
+      { "key": "D", "text": "csv.open()" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The csv.reader() function parses lines from a delimited file into an iterable reader object.",
+    "explanation_ta": "csv.reader() செயற்கூறு கோப்பிலுள்ள வரிகளைப் படித்து ஒவ்வொன்றாக அணுக உதவுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "question_text_en": "What is the default delimiter used in standard CSV files to separate fields?",
+    "question_text_ta": "வழக்கமான CSV கோப்புகளில் புலங்களைப் பிரிக்கப் பயன்படும் இயல்புநிலை பிரிப்பான் எது?",
+    "options": [
+      { "key": "A", "text": ": (Colon)" },
+      { "key": "B", "text": "; (Semicolon)" },
+      { "key": "C", "text": ", (Comma / காற்புள்ளி)" },
+      { "key": "D", "text": "\\t (Tab)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A comma (,) is the default delimiter that separates adjacent columns in a CSV file.",
+    "explanation_ta": "CSV கோப்புகளில் பொதுவாகத் தரவுப் புலங்களைப் பிரிக்கக் காற்புள்ளி (,) இயல்புநிலைப் பிரிப்பானாக உள்ளது."
+  }
+]

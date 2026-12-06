@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "An alcohol (X) gives a blue colouration in the Victor Meyer's test. When 3.7 g of X is treated with metallic sodium, it liberates 560 mL of hydrogen gas at STP. What is the structure of alcohol (X)?",
+    "question_text_ta": "விக்டர் மேயர் சோதனையில் நீல நிறத்தைத் தரும் ஆல்கஹால் (X), 3.7 g அளவில் சோடியத்துடன் வினைபடும் போது STP-இல் 560 mL ஹைட்ரஜன் வாயுவை வெளிவிடுகிறது எனில் X-ன் அமைப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "CH₃-CH(OH)-CH₂-CH₃ (Butan-2-ol / பியூட்டன்-2-ஆல்)" },
+      { "key": "B", "text": "CH₃-CH(OH)-CH₃ (Propan-2-ol)" },
+      { "key": "C", "text": "(CH₃)₃C-OH (2-Methylpropan-2-ol)" },
+      { "key": "D", "text": "CH₃-CH₂-CH₂-CH₂-OH (Butan-1-ol)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A blue colour in Victor Meyer's test indicates a secondary (2°) alcohol. 2 R-OH + 2 Na → 2 RONa + H₂. 560 mL H₂ at STP = 560 / 22400 = 0.025 mol. Moles of alcohol = 2 × 0.025 = 0.05 mol. Molar mass = 3.7 / 0.05 = 74 g/mol. Formula C_n H_(2n+1)OH = 74 gives n = 4. The 4-carbon 2° alcohol is butan-2-ol.",
+    "explanation_ta": "விக்டர் மேயர் சோதனையில் நீல நிறம் உருவாவதால் இது ஓர் இரண்டாம் நிலை (2°) ஆல்கஹால்; மூலக்கூறு நிறை 74 g/mol மற்றும் 4 கார்பன் கொண்ட 2° ஆல்கஹால் பியூட்டன்-2-ஆல் ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In the Lucas test, an unknown alcohol reacts immediately at room temperature with Lucas reagent (anhydrous ZnCl₂ + concentrated HCl) to produce cloudiness/turbidity. The alcohol is:",
+    "question_text_ta": "லூகாஸ் சோதனையில் (நீரற்ற ZnCl₂ + அடர் HCl) அறை வெப்பநிலையிலேயே உடனடியாக கலங்கல் தன்மையைத் தரும் ஆல்கஹால் எது?",
+    "options": [
+      { "key": "A", "text": "Tertiary alcohol (3° ஆல்கஹால்)" },
+      { "key": "B", "text": "Secondary alcohol (2° ஆல்கஹால்)" },
+      { "key": "C", "text": "Primary alcohol (1° ஆல்கஹால்)" },
+      { "key": "D", "text": "Methanol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tertiary alcohols react immediately due to the high stability of 3° carbocations, secondary alcohols react within 5-10 minutes, and primary alcohols do not produce turbidity at room temperature.",
+    "explanation_ta": "மூன்றாம் நிலை கார்பன் நேர்அயனி அதிக நிலைப்புத்தன்மை கொண்டிருப்பதால் 3° ஆல்கஹால்கள் உடனடியாக கலங்கல் தன்மையைத் தருகின்றன; 2° ஆல்கஹால்கள் 5-10 நிமிடங்களிலும், 1° ஆல்கஹால்கள் அறை வெப்பநிலையில் கலங்கலையும் தருவதில்லை."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Which of the following carbonyl compounds reacts with methyl magnesium bromide (Grignard reagent) followed by acid hydrolysis to yield a tertiary alcohol?",
+    "question_text_ta": "மெத்தில் மெக்னீசியம் புரோமைடுடன் வினைபுரிந்து நீராற்பகுப்பில் மூன்றாம் நிலை ஆல்கஹாலைத் தரும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Acetone (CH₃COCH₃ / அசிட்டோன்)" },
+      { "key": "B", "text": "Acetaldehyde (CH₃CHO)" },
+      { "key": "C", "text": "Formaldehyde (HCHO)" },
+      { "key": "D", "text": "Formic acid (HCOOH)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Formaldehyde gives 1° alcohols, other aldehydes give 2° alcohols, and ketones (such as acetone) react with Grignard reagents to yield 3° alcohols (tert-butyl alcohol).",
+    "explanation_ta": "ஃபார்மால்டிஹைடு 1° ஆல்கஹாலையும், பிற ஆல்டிஹைடுகள் 2° ஆல்கஹாலையும், கீட்டோன்கள் (அசிட்டோன்) 3° ஆல்கஹாலையும் தருகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Hydroboration-oxidation of propene with diborane followed by alkaline hydrogen peroxide yields:",
+    "question_text_ta": "புரோப்பீனை டைபோரேனுடன் வினைப்படுத்தி தொடர்ந்து கார H₂O₂ கொண்டு ஆக்சிஜனேற்றம் செய்யும்போது கிடைக்கும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "Propan-1-ol (Anti-Markovnikov addition / புரோப்பன்-1-ஆல்)" },
+      { "key": "B", "text": "Propan-2-ol (Markovnikov product)" },
+      { "key": "C", "text": "Propane-1,2-diol" },
+      { "key": "D", "text": "Propanone" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Hydroboration-oxidation results in the net anti-Markovnikov addition of water across the alkene double bond, converting propene into propan-1-ol.",
+    "explanation_ta": "ஹைட்ரோபோரேற்றம்-ஆக்சிஜனேற்றம் என்பது ஆன்டி-மார்கோவ்னிகாவ் விதியின்படி நீரைச் சேர்க்கும் வினையாகும்; இதனால் புரோப்பீன் புரோப்பன்-1-ஆலாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When vapours of ethanol are passed over heated copper catalyst at 573 K, the product formed is:",
+    "question_text_ta": "573 K வெப்பநிலையில் செஞ்சூடான தாமிரத்தின் மீது எத்தனால் ஆவியைச் செலுத்தும்போது கிடைக்கும் விளைபொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Ethanal / Acetaldehyde (CH₃CHO / அசிட்டால்டிஹைடு)" },
+      { "key": "B", "text": "Ethene (CH₂=CH₂)" },
+      { "key": "C", "text": "Ethanoic acid (CH₃COOH)" },
+      { "key": "D", "text": "Diethyl ether" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Primary alcohols undergo catalytic dehydrogenation over Cu at 573 K to form aldehydes: CH₃CH₂OH --Cu/573K--> CH₃CHO + H₂.",
+    "explanation_ta": "573 K-இல் Cu வினையூக்கி முன்னிலையில் ஓரினைய ஆல்கஹால்கள் ஹைட்ரஜன் நீக்கமடைந்து ஆல்டிஹைடைத் தருகின்றன: CH₃CH₂OH → CH₃CHO + H₂."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When vapours of tert-butyl alcohol are passed over heated copper at 573 K, what reaction occurs?",
+    "question_text_ta": "573 K வெப்பநிலையில் சூடான தாமிரத்தின் மீது மூவிணைய பியூட்டைல் ஆல்கஹால் ஆவியைச் செலுத்தும்போது நிகழும் வினை என்ன?",
+    "options": [
+      { "key": "A", "text": "Dehydration forming 2-methylpropene (நீரிழப்பு மூலம் 2-மெத்தில்புரோப்பீன் உருவாதல்)" },
+      { "key": "B", "text": "Dehydrogenation forming ketone" },
+      { "key": "C", "text": "Oxidation to carboxylic acid" },
+      { "key": "D", "text": "No reaction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tertiary alcohols lack an α-hydrogen atom and therefore cannot undergo dehydrogenation; instead, they undergo dehydration to form an alkene (2-methylpropene / isobutylene).",
+    "explanation_ta": "மூவிணைய ஆல்கஹால்களில் α-ஹைட்ரஜன் இல்லாததால் அவை ஹைட்ரஜன் நீக்கமடைவதற்குப் பதிலாக நீரிழப்பு அடைந்து ஆல்கீனைத் (2-மெத்தில்புரோப்பீன்) தருகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Which mild oxidizing reagent selectively oxidizes primary alcohols to aldehydes without further oxidation to carboxylic acids?",
+    "question_text_ta": "ஓரிணைய ஆல்கஹால்களை அமிலங்களாக மாறாமல் ஆல்டிஹைடுகளாக மட்டுமே தேர்ந்தெடுத்து ஆக்சிஜனேற்றம் செய்யும் காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Pyridinium chlorochromate (PCC / பிரிடினியம் குளோரோகுரோமேட்)" },
+      { "key": "B", "text": "Acidified KMnO₄" },
+      { "key": "C", "text": "Acidified K₂Cr₂O₇" },
+      { "key": "D", "text": "Concentrated HNO₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "PCC (Corey's reagent: C₅H₅NH⁺CrO₃Cl⁻ in CH₂Cl₂) oxidizes 1° alcohols strictly to aldehydes and prevents over-oxidation to carboxylic acids.",
+    "explanation_ta": "PCC (பிரிடினியம் குளோரோகுரோமேட்) ஒரு சிறந்த தெரிவு ஆக்சிஜனேற்றி; இது 1° ஆல்கஹால்களை ஆல்டிஹைடு நிலையிலேயே நிறுத்துகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Oxidative cleavage of ethylene glycol (ethane-1,2-diol) with periodic acid (HIO₄) produces:",
+    "question_text_ta": "எத்திலீன் கிளைக்காலை பெர்அயோடிக் அமிலத்துடன் (HIO₄) சேர்த்து பிளக்கும்போது கிடைக்கும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "Two moles of Formaldehyde (2 HCHO / இரு மோல்கள் ஃபார்மால்டிஹைடு)" },
+      { "key": "B", "text": "Glyoxal (CHO-CHO)" },
+      { "key": "C", "text": "Formic acid (HCOOH)" },
+      { "key": "D", "text": "Oxalic acid (HOOC-COOH)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Periodic acid cleaves vicinal diols at the C-C bond: HO-CH₂-CH₂-OH + HIO₄ → 2 HCHO + HIO₃ + H₂O.",
+    "explanation_ta": "பெர்அயோடிக் அமிலம் விசினல் டைஆல்களின் C-C பிணைப்பை உடைத்து 2 மோல்கள் ஃபார்மால்டிஹைடைத் (HCHO) தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When ethylene glycol is heated with concentrated sulphuric acid, which cyclic diether is produced?",
+    "question_text_ta": "எத்திலீன் கிளைக்காலை அடர் கந்தக அமிலத்துடன் சேர்த்து காய்ச்சி வடிக்கப்படும் போது கிடைக்கும் வளைய ஈதர் எது?",
+    "options": [
+      { "key": "A", "text": "1,4-Dioxane (1,4-டையாக்சேன்)" },
+      { "key": "B", "text": "Ethylene oxide (Oxirane)" },
+      { "key": "C", "text": "Tetrahydrofuran (THF)" },
+      { "key": "D", "text": "Crown ether" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Intermolecular dehydration of two molecules of ethylene glycol with concentrated H₂SO₄ yields cyclic 1,4-dioxane.",
+    "explanation_ta": "இரு மூலக்கூறுகள் எத்திலீன் கிளைக்கால் அடர் H₂SO₄ உடன் மூலக்கூறுகளுக்கிடையேயான நீரிழப்பிற்கு உட்பட்டு வளைய 1,4-டையாக்சேனைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When glycerol is heated with potassium bisulphate (KHSO₄) or concentrated H₂SO₄, an irritating pungent-smelling unsaturated aldehyde is formed. The compound is:",
+    "question_text_ta": "கிளிசராலை பொட்டாசியம் பைசல்பேட் (KHSO₄) உடன் வெப்பப்படுத்தும்போது காரமான நெடியுடைய நிறைவுறா ஆல்டிஹைடு உருவாகிறது; அச்சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Acrolein / Propenal (CH₂=CH-CHO / அக்ரோலின்)" },
+      { "key": "B", "text": "Crotonaldehyde" },
+      { "key": "C", "text": "Formaldehyde" },
+      { "key": "D", "text": "Glyceraldehyde" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Glycerol undergoes catalytic dehydration with KHSO₄ losing two water molecules to yield acrolein (propenal), which has an acrid pungent smell (Acrolein test).",
+    "explanation_ta": "கிளிசரால் KHSO₄ உடன் இரு நீர் மூலக்கூறுகளை இழந்து நெடியுடைய அக்ரோலின் (புரோப்பீனல், CH₂=CH-CHO) சேர்மத்தைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Which of the following compounds is the most acidic?",
+    "question_text_ta": "பின்வருவனவற்றுள் மிக அதிக அமிலத்தன்மை கொண்ட சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "4-Nitrophenol / p-Nitrophenol (4-நைட்ரோபீனால்)" },
+      { "key": "B", "text": "Phenol" },
+      { "key": "C", "text": "4-Methylphenol (p-Cresol)" },
+      { "key": "D", "text": "Ethanol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The -NO₂ group is strongly electron-withdrawing (-I and -M effects), which stabilizes the phenoxide ion by delocalizing negative charge, making 4-nitrophenol significantly more acidic than phenol or cresols.",
+    "explanation_ta": "-NO₂ தொகுதி வலிமையான எலக்ட்ரான் கவரும் (-I, -M) பண்பைப் பெற்றுள்ளதால் ஃபீனாக்சைடு அயனியின் நிலைப்புத்தன்மையை அதிகரித்து 4-நைட்ரோபீனாலின் அமிலத்தன்மையை மிக அதிகமாக உயர்த்துகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In the industrial manufacturing process, cumene (isopropylbenzene) is converted into phenol by:",
+    "question_text_ta": "தொழில்துறையில் கியூமினை (ஐசோபுரோப்பைல்பென்சீன்) பீனாலாக மாற்றும் முறையில் பயன்படுத்தப்படும் வினை வழிமுறை எது?",
+    "options": [
+      { "key": "A", "text": "Air oxidation to cumene hydroperoxide followed by dilute acid hydrolysis (காற்றில் ஆக்சிஜனேற்றம் செய்து அமில நீராற்பகுப்பு செய்தல்)" },
+      { "key": "B", "text": "Reduction with LiAlH₄" },
+      { "key": "C", "text": "Reaction with alkaline KMnO₄" },
+      { "key": "D", "text": "Hydrolysis with aqueous NaOH at room temperature" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cumene reacts with oxygen to form cumene hydroperoxide, which on hydrolysis with dilute H₂SO₄ yields phenol and acetone as a commercially valuable co-product.",
+    "explanation_ta": "கியூமினை காற்றில் ஆக்சிஜனேற்றம் செய்து கியூமீன் ஹைட்ரோபெராக்சைடு பெறப்பட்டு, பின்னர் நீர்த்த அமிலத்தால் நீராற்பகுக்கப்பட்டு பீனால் மற்றும் அசிட்டோன் பெறப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "What is the organic product formed when phenol is heated with zinc dust?",
+    "question_text_ta": "பீனாலை துத்தநாகத் தூளுடன் (Zn dust) சேர்த்து காய்ச்சி வடிக்கும்போது கிடைக்கும் விளைபொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Benzene (C₆H₆ / பென்சீன்)" },
+      { "key": "B", "text": "Toluene" },
+      { "key": "C", "text": "Benzoquinone" },
+      { "key": "D", "text": "Diphenyl ether" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Phenol is reduced by zinc dust upon heating, removing the phenolic oxygen atom: C₆H₅OH + Zn → C₆H₆ + ZnO.",
+    "explanation_ta": "பீனால் துத்தநாகத் தூளினால் ஒடுக்கமடைந்து பென்சீனைத் தருகிறது: C₆H₅OH + Zn → C₆H₆ + ZnO."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In the Kolbe-Schmitt reaction, sodium phenoxide reacts with carbon dioxide under pressure at 400 K followed by acidification to produce:",
+    "question_text_ta": "கோல்ப் வினையில் சோடியம் ஃபீனாக்சைடு கார்பன் டைஆக்சைடுடன் 400 K வெப்பநிலையில் அழுத்தத்தில் வினைபுரிந்து அமிலமாக்கலில் தரும் விளைபொருள்:",
+    "options": [
+      { "key": "A", "text": "Salicylic acid / 2-Hydroxybenzoic acid (சாலிசிலிக் அமிலம்)" },
+      { "key": "B", "text": "Salicylaldehyde" },
+      { "key": "C", "text": "Benzoic acid" },
+      { "key": "D", "text": "Aspirin directly" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sodium phenoxide undergoes electrophilic aromatic substitution with CO₂ at 400 K and 4-7 atm to yield sodium salicylate, which on acidification gives salicylic acid (Kolbe's reaction).",
+    "explanation_ta": "சோடியம் ஃபீனாக்சைடு 400 K வெப்பநிலையில் CO₂ உடன் வினைபுரிந்து சாலிசிலிக் அமிலத்தைத் (2-ஹைட்ராக்ஸி பென்சாயிக் அமிலம்) தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In the Reimer-Tiemann reaction, phenol reacts with chloroform (CHCl₃) in the presence of aqueous sodium hydroxide to form:",
+    "question_text_ta": "ரைமர்-டீமன் வினையில் பீனால் சோடியம் ஹைட்ராக்சைடு முன்னிலையில் குளோரோஃபார்முடன் (CHCl₃) வினைபுரிந்து கொடுக்கும் முதன்மை விளைபொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Salicylaldehyde / 2-Hydroxybenzaldehyde (சாலிசிலால்டிஹைடு)" },
+      { "key": "B", "text": "Salicylic acid" },
+      { "key": "C", "text": "Chlorobenzene" },
+      { "key": "D", "text": "Benzaldehyde" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The electrophile dichlorocarbene (:CCl₂) generated from CHCl₃ attacks the ortho position of phenoxide to introduce a formyl (-CHO) group, forming salicylaldehyde.",
+    "explanation_ta": "டைகுளோரோகார்பீன் (:CCl₂) எலக்ட்ரான் கவர் காரணியாகச் செயல்பட்டு பீனாலின் ஆர்த்தோ நிலையில் -CHO தொகுதியை இணைத்து சாலிசிலால்டிஹைடைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When phenol is treated with excess bromine water, a white precipitate is formed immediately. The precipitate is:",
+    "question_text_ta": "பீனாலுடன் அதிகளவு புரோமின் நீரைச் சேர்க்கும்போது உடனடியாக உருவாகும் வெள்ளை நிற வீழ்படிவு எது?",
+    "options": [
+      { "key": "A", "text": "2,4,6-Tribromophenol (2,4,6-டிரைபுரோமோபீனால்)" },
+      { "key": "B", "text": "2-Bromophenol" },
+      { "key": "C", "text": "4-Bromophenol" },
+      { "key": "D", "text": "1,3,5-Tribromobenzene" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Water ionizes phenol into highly reactive phenoxide ion, activating all ortho and para positions towards electrophilic bromination to give 2,4,6-tribromophenol precipitate.",
+    "explanation_ta": "நீரிய ஊடகத்தில் பீனால் ஃபீனாக்சைடாக மாறி தீவிரமாக கிளர்வுறுவதால் ஆர்த்தோ மற்றும் பாரா நிலைகள் அனைத்திலும் பதிலீடு அடைந்து 2,4,6-டிரைபுரோமோபீனால் வெள்ளை வீழ்படிவைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "What is the common commercial name of 2,4,6-trinitrophenol obtained by treating phenol with a mixture of concentrated HNO₃ and concentrated H₂SO₄?",
+    "question_text_ta": "பீனாலை அடர் நைட்ரிக் அமிலம் மற்றும் அடர் கந்தக அமிலக் கலவையுடன் நைட்ரோஏற்றம் செய்து பெறப்படும் 2,4,6-டிரைநைட்ரோபீனாலின் பொதுப் பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "Picric acid (பிக்ரிக் அமிலம்)" },
+      { "key": "B", "text": "Salicylic acid" },
+      { "key": "C", "text": "Carbolic acid" },
+      { "key": "D", "text": "Aspirin" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nitration of phenol gives 2,4,6-trinitrophenol, commonly called picric acid, which is a yellow crystalline strong acid used in explosives.",
+    "explanation_ta": "பீனாலின் தீவிர நைட்ரோஏற்ற விளைபொருளான 2,4,6-டிரைநைட்ரோபீனால் பிக்ரிக் அமிலம் (Picric acid) என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In the Phthalein dye reaction, phenol is heated with phthalic anhydride in the presence of concentrated H₂SO₄ to produce which indicator?",
+    "question_text_ta": "தாலீன் வினையில் பீனாலை தாலிக் அன்ஹைட்ரைடு மற்றும் அடர் H₂SO₄ உடன் சூடுபடுத்தும்போது உருவாகும் நிறங்காட்டி எது?",
+    "options": [
+      { "key": "A", "text": "Phenolphthalein (ஃபீனால்ஃப்தலீன்)" },
+      { "key": "B", "text": "Methyl orange" },
+      { "key": "C", "text": "Fluorescein" },
+      { "key": "D", "text": "Litmus" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Condensation of two moles of phenol with one mole of phthalic anhydride using concentrated H₂SO₄ yields phenolphthalein indicator.",
+    "explanation_ta": "இரு மூலக்கூறுகள் பீனால் தாலிக் அன்ஹைட்ரைடுடன் அடர் H₂SO₄ முன்னிலையில் குறுக்கமடைந்து ஃபீனால்ஃப்தலீன் நிறங்காட்டியைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "Why is the C-O-C bond angle in diethyl ether (approximately 111.7°) slightly greater than the normal tetrahedral angle (109.5°)?",
+    "question_text_ta": "டைஎத்தில் ஈதரில் C-O-C பிணைப்புக் கோணம் (111.7°) வழக்கமான நான்முகி கோணத்தை (109.5°) விட சற்றே அதிகமாக இருக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Steric repulsion between bulky alkyl groups attached to oxygen (பெரிய அல்கைல் தொகுதிகளுக்கு இடையேயான விலக்கு விசை)" },
+      { "key": "B", "text": "sp² hybridization of the oxygen atom" },
+      { "key": "C", "text": "Absence of lone pairs on oxygen" },
+      { "key": "D", "text": "Strong hydrogen bonding" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Repulsive steric interactions between the bulky alkyl groups attached to the central oxygen overcome lone pair-lone pair repulsions, widening the C-O-C bond angle to ~111.7°.",
+    "explanation_ta": "ஆக்சிஜனுடன் இணைக்கப்பட்டுள்ள பெரிய அல்கைல் தொகுதிகளுக்கு இடையே உள்ள கொள்ளிட விலக்கு விசை காரணமாக பிணைப்புக் கோணம் நான்முகி கோணத்தை விட சற்று விரிவடைகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In Williamson's ether synthesis, preparing tert-butyl ethyl ether is best achieved by reacting:",
+    "question_text_ta": "வில்லியம்சன் ஈதர் தொகுப்பு முறையில் மூவிணைய பியூட்டைல் எத்தில் ஈதரை மிகச் சிறந்த முறையில் தயாரிக்கப் பயன்படும் வினைபடு பொருட்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Sodium tert-butoxide and Ethyl bromide (சோடியம் மூவிணைய பியூட்டாக்சைடு + எத்தில் புரோமைடு)" },
+      { "key": "B", "text": "tert-Butyl bromide and Sodium ethoxide" },
+      { "key": "C", "text": "tert-Butyl alcohol and Ethanol" },
+      { "key": "D", "text": "Ethanol and tert-butyl chloride with acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Williamson synthesis follows an S_N2 pathway. The alkyl halide MUST be primary (ethyl bromide). Using a 3° alkyl halide with a strong base leads to E2 elimination, yielding an alkene (isobutylene) instead of an ether.",
+    "explanation_ta": "வில்லியம்சன் தொகுப்பு S_N2 வழிமுறையாகும்; இதில் அல்கைல் ஹேலைடு 1°-ஆக (CH₃CH₂Br) இருக்க வேண்டும்; 3° ஹேலைடைப் பயன்படுத்தினால் நீக்கல் வினை நடந்து ஆல்கீன் உருவாகிவிடும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When 1-methoxypropane is heated with excess concentrated hydroiodic acid (HI), the cleavage products are:",
+    "question_text_ta": "1-மெத்தாக்சிபுரோப்பேனை அதிகளவு அடர் HI உடன் வெப்பப்படுத்தும்போது கிடைக்கும் விளைபொருட்கள் யாவை?",
+    "options": [
+      { "key": "A", "text": "Methyl iodide and 1-Iodopropane (CH₃I and CH₃CH₂CH₂I)" },
+      { "key": "B", "text": "Methanol and 1-Iodopropane" },
+      { "key": "C", "text": "Methyl iodide and Propan-1-ol" },
+      { "key": "D", "text": "Methane and Propane" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "With cold/equimolar HI, cleavage of 1-methoxypropane gives CH₃I and propan-1-ol. With excess HI at high temperature, the alcohol also converts to alkyl iodide, yielding CH₃I and 1-iodopropane.",
+    "explanation_ta": "அதிகளவு HI-ஐப் பயன்படுத்தும்போது ஈதர் பிளவடைவதுடன் உருவாகும் ஆல்கஹாலும் அயோடைடாக மாறி மெத்தில் அயோடைடு மற்றும் 1-அயோடோபுரோப்பேனைத் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When tert-butyl methyl ether is heated with one equivalent of HI, the products formed are:",
+    "question_text_ta": "மூவிணைய பியூட்டைல் மெத்தில் ஈதரை ஒரு சமான HI உடன் வெப்பப்படுத்தும்போது உருவாகும் விளைபொருட்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "tert-Butyl iodide and Methanol ((CH₃)₃C-I and CH₃OH)" },
+      { "key": "B", "text": "Methyl iodide and tert-Butyl alcohol" },
+      { "key": "C", "text": "Methanol and Isobutylene" },
+      { "key": "D", "text": "Methyl iodide and Isobutylene" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because one alkyl group is tertiary, the cleavage proceeds via an S_N1 mechanism. The stable tertiary carbocation (CH₃)₃C⁺ formed is attacked by I⁻ to yield tert-butyl iodide, leaving methanol.",
+    "explanation_ta": "மூவிணைய அல்கைல் தொகுதி இருப்பதால் இவ்வினை S_N1 வழிமுறையில் நடைபெறுகிறது; நிலைப்புத்தன்மை வாய்ந்த 3° கார்பன் நேர்அயனி I⁻ உடன் இணைந்து மூவிணைய பியூட்டைல் அயோடைடையும் மெத்தனாலையும் தருகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "When diethyl ether is exposed to atmospheric oxygen and light over a prolonged period, it slowly forms an explosive compound known as:",
+    "question_text_ta": "டைஎத்தில் ஈதரை நீண்ட காலம் காற்று மற்றும் ஒளியில் வைத்திருக்கும் போது உருவாகும் வெடிக்கும் தன்மையுடைய சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Diethyl ether peroxide (ஈதர் பெராக்சைடு)" },
+      { "key": "B", "text": "Ethyl acetate" },
+      { "key": "C", "text": "Diacetyl peroxide" },
+      { "key": "D", "text": "Ethanoic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diethyl ether undergoes spontaneous auto-oxidation at the α-carbon in the presence of air and light, forming 1-ethoxyethyl hydroperoxide and diethyl peroxide, which explode violently upon distillation.",
+    "explanation_ta": "ஈதரின் α-ஹைட்ரஜனில் தானியங்கு ஆக்சிஜனேற்றம் நிகழ்ந்து ஆபத்தான வெடிக்கும் தன்மையுடைய ஈதர் பெராக்சைடு உருவாகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "In Friedel-Crafts acylation, anisole (methoxybenzene) reacts with acetyl chloride in the presence of anhydrous AlCl₃ to predominantly form:",
+    "question_text_ta": "அனிசோல் நீரற்ற AlCl₃ முன்னிலையில் அசிட்டைல் குளோரைடுடன் ஃபிரீடல்-கிராஃப்ட்ஸ் அசைலேற்ற வினைக்கு உட்பட்டு முதன்மையாகக் கொடுப்பது எது?",
+    "options": [
+      { "key": "A", "text": "4-Methoxyacetophenone (p-Methoxyacetophenone / பாரா-மாற்றியம்)" },
+      { "key": "B", "text": "2-Methoxyacetophenone" },
+      { "key": "C", "text": "Acetophenone" },
+      { "key": "D", "text": "Methoxybenzene" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The methoxy (-OCH₃) group is ortho/para-directing. Due to steric hindrance at the ortho position, the para isomer (4-methoxyacetophenone) is the major product.",
+    "explanation_ta": "-OCH₃ தொகுதி ஆர்த்தோ/பாரா வழிநடத்தும் தொகுதியாகும்; ஆர்த்தோ நிலையில் கொள்ளிட நெருக்கடி இருப்பதால் பாரா-விளைபொருளான 4-மெத்தாக்சிஅசிட்டோபீனோன் முதன்மை விளைபொருளாகக் கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "question_text_en": "What is the correct IUPAC name of the compound CH₃-CH(OH)-CH₂-CH(CH₃)-CH₃?",
+    "question_text_ta": "CH₃-CH(OH)-CH₂-CH(CH₃)-CH₃ என்ற சேர்மத்தின் சரியான IUPAC பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "4-Methylpentan-2-ol (4-மெத்தில்பெண்டன்-2-ஆல்)" },
+      { "key": "B", "text": "2-Methylpentan-4-ol" },
+      { "key": "C", "text": "1,1-Dimethylbutan-3-ol" },
+      { "key": "D", "text": "Hexan-2-ol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Numbering starts from the end giving the -OH principal functional group the lowest locant (C2). The longest carbon chain has 5 carbons with a methyl substituent at C4, giving 4-methylpentan-2-ol.",
+    "explanation_ta": "முதன்மையான -OH தொகுதிக்கு குறைந்த எண் (2) கிடைக்கும் வகையில் எண்ணிடும் போது 4-வது கார்பனில் மெத்தில் உள்ளதால் சரியான பெயர் 4-மெத்தில்பெண்டன்-2-ஆல் ஆகும்."
+  }
+]

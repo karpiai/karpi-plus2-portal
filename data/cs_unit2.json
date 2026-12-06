@@ -1,0 +1,527 @@
+[
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Who developed the Python programming language?",
+    "question_text_ta": "பைத்தான் நிரலாக்க மொழியை உருவாக்கியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Dennis Ritchie" },
+      { "key": "B", "text": "Guido Van Rossum" },
+      { "key": "C", "text": "Bill Gates" },
+      { "key": "D", "text": "Sundar Pichai" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Python was created by Guido Van Rossum from CWI (Centrum Wiskunde & Informatica) in the Netherlands and released in 1991.",
+    "explanation_ta": "நெதர்லாந்தின் CWI நிறுவனத்தைச் சேர்ந்த கைடோ வான் ரோஸம் 1991-ஆம் ஆண்டில் பைத்தான் மொழியை உருவாக்கினார்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which prompt indicates that the Python Interpreter is ready to accept instructions in interactive mode?",
+    "question_text_ta": "ஊடாடும் முறையில் (Interactive mode) பைத்தான் மொழிபெயர்ப்பான் வழிமுறைகளை ஏற்கத் தயாராக இருப்பதை எந்தக் குறி காட்டுகிறது?",
+    "options": [
+      { "key": "A", "text": ">>>" },
+      { "key": "B", "text": "<<<" },
+      { "key": "C", "text": "#" },
+      { "key": "D", "text": "<<" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The triple chevron prompt (>>>) in the Python IDLE indicates that the interpreter is ready to execute commands interactively.",
+    "explanation_ta": "பைத்தான் ஷெல்லில் உள்ள (>>>) என்ற குறியீடு பயனரிடமிருந்து கட்டளைகளைப் பெறத் தயாராக இருப்பதைக் குறிக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which shortcut key is used to create a new Python script file in IDLE?",
+    "question_text_ta": "பைத்தான் IDLE-ல் புதிய ஸ்கிரிப்ட் கோப்பை உருவாக்கப் பயன்படும் குறுக்குவழி விசை எது?",
+    "options": [
+      { "key": "A", "text": "Ctrl + C" },
+      { "key": "B", "text": "Ctrl + F" },
+      { "key": "C", "text": "Ctrl + B" },
+      { "key": "D", "text": "Ctrl + N" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Pressing Ctrl + N opens a blank script editor to write reusable Python code.",
+    "explanation_ta": "Ctrl + N குறுக்குவழி விசையை அழுத்தி புதிய ஸ்கிரிப்ட் சாளரத்தைத் திறக்க முடியும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which character is used to indicate single-line comments in Python?",
+    "question_text_ta": "பைத்தான் நிரலில் ஒருவரி குறிப்புகளை (Comments) எழுதப் பயன்படும் குறியீடு எது?",
+    "options": [
+      { "key": "A", "text": "# (Hash)" },
+      { "key": "B", "text": "& (Ampersand)" },
+      { "key": "C", "text": "@ (At rate)" },
+      { "key": "D", "text": "$ (Dollar)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python, single-line comments begin with the # symbol and are ignored by the interpreter.",
+    "explanation_ta": "பைத்தானில் ஒற்றை வரிக் குறிப்புகள் # என்ற குறியீட்டுடன் தொடங்கும்; இவை மொழிபெயர்ப்பாளரால் புறக்கணிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which symbol is used as a separator to print more than one item on a single line in print()?",
+    "question_text_ta": "print() கூற்றில் ஒரே வரியில் ஒன்றுக்கும் மேற்பட்ட உருப்படிகளை அச்சிடப் பயன்படும் பிரிப்பான் எது?",
+    "options": [
+      { "key": "A", "text": "; (Semicolon)" },
+      { "key": "B", "text": "$ (Dollar)" },
+      { "key": "C", "text": ", (Comma)" },
+      { "key": "D", "text": ": (Colon)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A comma (,) is used within the print() statement to separate multiple items or expressions.",
+    "explanation_ta": "print() செயல்பாட்டில் ஒன்றுக்கும் மேற்பட்ட மதிப்புகளை அச்சிட காற்புள்ளி (,) பிரிப்பானாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which of the following is NOT a lexical token in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் எது பைத்தானின் டோக்கன் (Token) வகை அல்ல?",
+    "options": [
+      { "key": "A", "text": "Interpreter" },
+      { "key": "B", "text": "Identifiers" },
+      { "key": "C", "text": "Keyword" },
+      { "key": "D", "text": "Operators" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tokens comprise Identifiers, Keywords, Operators, Delimiters, and Literals. The interpreter is the execution engine, not a token.",
+    "explanation_ta": "அடையாளக்குறிகள், சிறப்புச்சொற்கள், செயற்குறிகள், வரம்புக்குறிகள் மற்றும் நிலையுருக்கள் ஆகியவை டோக்கன்கள் ஆகும்; Interpreter ஒரு டோக்கன் அல்ல."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which of the following is NOT a Python keyword?",
+    "question_text_ta": "பின்வருவனவற்றில் எது பைத்தானின் சிறப்புச் சொல் (Keyword) அல்ல?",
+    "options": [
+      { "key": "A", "text": "break" },
+      { "key": "B", "text": "while" },
+      { "key": "C", "text": "continue" },
+      { "key": "D", "text": "operators" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "'break', 'while', and 'continue' are reserved language keywords, while 'operators' is a general programming term.",
+    "explanation_ta": "'break', 'while', 'continue' ஆகியவை பைத்தானின் சிறப்புச் சொற்கள்; 'operators' என்பது சிறப்புச் சொல் அல்ல."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Relational operators in Python are also known as:",
+    "question_text_ta": "தொடர்புச் செயற்குறிகள் (Relational operators) வேறு எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Arithmetic operators" },
+      { "key": "B", "text": "Comparative operators (ஒப்பீட்டுச் செயற்குறிகள்)" },
+      { "key": "C", "text": "Logical operators" },
+      { "key": "D", "text": "Assignment operators" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Relational operators determine the relationship between two operands and are also known as comparative operators.",
+    "explanation_ta": "இரண்டு மதிப்புகளுக்கு இடையே உள்ள உறவை அல்லது சமநிலையை ஒப்பிடுவதால் இவை ஒப்பீட்டுச் செயற்குறிகள் என்றும் அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which of the following is NOT a Logical operator in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் எது பைத்தானின் தருக்கச் செயற்குறி (Logical operator) அல்ல?",
+    "options": [
+      { "key": "A", "text": "and" },
+      { "key": "B", "text": "or" },
+      { "key": "C", "text": "not" },
+      { "key": "D", "text": "Assignment (=)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Python's logical operators are 'and', 'or', and 'not'. The assignment operator '=' is used for binding values to variables.",
+    "explanation_ta": "'and', 'or', 'not' ஆகியவை மட்டுமே பைத்தானின் தருக்கச் செயற்குறிகள்; மதிப்புகளை இருத்தப் பயன்படும் '=' ஒரு தருக்கச் செயற்குறி அல்ல."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "question_text_en": "Which operator is also referred to as the Conditional operator?",
+    "question_text_ta": "நிபந்தனைச் செயற்குறி (Conditional operator) என அழைக்கப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Ternary operator (மும்மச் செயற்குறி)" },
+      { "key": "B", "text": "Relational operator" },
+      { "key": "C", "text": "Logical operator" },
+      { "key": "D", "text": "Assignment operator" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The ternary operator evaluates a condition in a single compact line and is also called the conditional operator.",
+    "explanation_ta": "மும்மச் செயற்குறி (Ternary operator) என்பது ஒரு வரியில் நிபந்தனையைச் சோதிக்க உதவும் நிபந்தனைச் செயற்குறியாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "How many important control structures are there in Python?",
+    "question_text_ta": "பைத்தானில் எத்தனை முக்கியமான கட்டுப்பாட்டுக் கட்டமைப்புகள் உள்ளன?",
+    "options": [
+      { "key": "A", "text": "3 (Sequential, Alternative/Branching, Iterative/Looping)" },
+      { "key": "B", "text": "4" },
+      { "key": "C", "text": "5" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Python programs utilize three basic control structures: Sequential, Alternative/Branching, and Iterative/Looping.",
+    "explanation_ta": "வரிசைமுறை (Sequential), கிளைபிரித்தல் (Branching), மற்றும் சுழற்சி (Looping) ஆகிய 3 முக்கிய கட்டுப்பாட்டுக் கட்டமைப்புகள் உள்ளன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "'elif' can be considered as the abbreviation of which clause?",
+    "question_text_ta": "'elif' என்பது எதன் சுருக்கமாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "nested if" },
+      { "key": "B", "text": "if..else" },
+      { "key": "C", "text": "else if" },
+      { "key": "D", "text": "if..elif" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Python, 'elif' serves as the abbreviation for 'else if' when chaining conditions together.",
+    "explanation_ta": "பைத்தானில் பல நிபந்தனைகளை வரிசையாகச் சோதிக்க 'else if' என்பதன் சுருக்கமாக 'elif' பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "What plays a vital role in defining code blocks in Python instead of curly braces?",
+    "question_text_ta": "பைத்தானில் நெளிவு அடைப்புக் குறிகளுக்கு ({}) பதிலாக குறிமுறை தொகுதிகளை வரையறுப்பதில் முக்கிய பங்கு வகிப்பது எது?",
+    "options": [
+      { "key": "A", "text": "Statements" },
+      { "key": "B", "text": "Control" },
+      { "key": "C", "text": "Structure" },
+      { "key": "D", "text": "Indentation (உள்தள்ளல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Python uses whitespace indentation to define statement blocks for functions, loops, and conditional structures.",
+    "explanation_ta": "பைத்தானில் பிற மொழிகளைப் போல {} அடைப்புகள் இன்றி, உள்தள்ளலே (Indentation) நிரல் தொகுதிகளைத் தீர்மானிக்கிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "Which statement is generally used as a placeholder in empty loop bodies or functions?",
+    "question_text_ta": "செயற்கூறுகள் அல்லது சுழற்சிகளில் எதிர்கால பயன்பாட்டிற்கான இடப்பொதிப்பானாக (Placeholder) பயன்படும் கூற்று எது?",
+    "options": [
+      { "key": "A", "text": "continue" },
+      { "key": "B", "text": "break" },
+      { "key": "C", "text": "pass" },
+      { "key": "D", "text": "goto" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The 'pass' statement is a null statement that does nothing and acts as a placeholder to prevent syntax errors.",
+    "explanation_ta": "'pass' என்பது ஒரு வெற்று கூற்றாகும் (Null statement); இது பிழை ஏற்படுவதைத் தவிர்க்க இடப்பொதிப்பானாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "The condition expression in an 'if' statement must evaluate to which type of value?",
+    "question_text_ta": "'if' கூற்றில் உள்ள நிபந்தனையானது எந்த வடிவில் இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Arithmetic or Relational expression" },
+      { "key": "B", "text": "Arithmetic or Logical expression" },
+      { "key": "C", "text": "Relational or Logical expression (உறவுமுறை அல்லது தருக்கக் கோவை)" },
+      { "key": "D", "text": "Arithmetic expression only" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "An 'if' condition must be expressed as a relational or logical expression evaluating to True or False.",
+    "explanation_ta": "if கூற்றின் நிபந்தனை True அல்லது False என்பதைத் தரும் உறவுமுறை அல்லது தருக்கக் கோவையாக இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "Which loop in Python is called a 'definite loop' because the number of iterations is known?",
+    "question_text_ta": "மடக்கு எத்தனை முறை சுழலும் என்பதை முன்கூட்டியே அறிய முடிவதால் எந்த மடக்கு திட்டவட்டமான மடக்கு (Definite loop) எனப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "do..while" },
+      { "key": "B", "text": "while" },
+      { "key": "C", "text": "for loop" },
+      { "key": "D", "text": "if..elif" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The 'for' loop is known as a definite loop because it iterates over a predefined sequence or range of values.",
+    "explanation_ta": "for மடக்கு ஒரு குறிப்பிட்ட தொடர் அல்லது எல்லை வரை திட்டவட்டமாக இயங்குவதால் Definite loop எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "What will be the output of the following code?\ni = 1\nwhile True:\n  if i % 3 == 0:\n    break\n  print(i, end=' ')\n  i += 1",
+    "question_text_ta": "கொடுக்கப்பட்டுள்ள குறிமுறையின் வெளியீடு என்ன?\ni = 1\nwhile True:\n  if i % 3 == 0:\n    break\n  print(i, end=' ')\n  i += 1",
+    "options": [
+      { "key": "A", "text": "1 2" },
+      { "key": "B", "text": "1 2 3" },
+      { "key": "C", "text": "1 2 3 4" },
+      { "key": "D", "text": "1 2 4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The loop prints 1 and 2. When i reaches 3, 3 % 3 == 0 evaluates to True, and the break statement immediately terminates the loop.",
+    "explanation_ta": "i=1 மற்றும் 2 அச்சிடப்படும்; i=3 ஆகும்போது 3%3==0 நிபந்தனை மெய்யாகி break கூற்றால் மடக்கு நிறுத்தப்படும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "Which of the following is NOT a jump statement in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் எது பைத்தானில் தாவல் கூற்று (Jump statement) அல்ல?",
+    "options": [
+      { "key": "A", "text": "for" },
+      { "key": "B", "text": "pass" },
+      { "key": "C", "text": "continue" },
+      { "key": "D", "text": "break" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The three jump statements in Python are 'break', 'continue', and 'pass'. 'for' is a looping structure.",
+    "explanation_ta": "break, continue, மற்றும் pass ஆகியவை தாவல் கூற்றுகள்; for என்பது சுழற்சிக் கூற்று (Looping construct) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "question_text_en": "Which punctuation mark must be placed at the end of an 'if <condition>' clause in Python?",
+    "question_text_ta": "பைத்தானில் if <condition> என்ற நிபந்தனையின் முடிவில் இடப்பட வேண்டிய நிறுத்தற்குறி எது?",
+    "options": [
+      { "key": "A", "text": "; (Semicolon)" },
+      { "key": "B", "text": ": (Colon)" },
+      { "key": "C", "text": ":: (Scope resolution)" },
+      { "key": "D", "text": "! (Exclamation)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Every compound header statement in Python (such as if, else, for, while, def) must terminate with a colon (:).",
+    "explanation_ta": "பைத்தானில் if, else, while, for மற்றும் def போன்ற அனைத்து தலைப்புக் கூற்றுகளும் முக்கால்புள்ளி (:) கொண்டு முடிய வேண்டும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "A named block of code designed to perform one specific task is called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட வேலையைச் செய்வதற்காக வடிவமைக்கப்பட்ட பெயரிடப்பட்ட குறிமுறை தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "Loop" },
+      { "key": "B", "text": "Branching" },
+      { "key": "C", "text": "Function (செயற்கூறு)" },
+      { "key": "D", "text": "Block" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A function is a named sequence of statements grouped to perform a specific computational operation.",
+    "explanation_ta": "ஒரு குறிப்பிட்ட பணியைச் செய்வதற்காக உருவாக்கப்பட்ட பெயரிடப்பட்ட குறிமுறைத் தொகுதி செயற்கூறு (Function) எனப்படும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "A function that calls itself is known as:",
+    "question_text_ta": "தன்னைத்தானே மீண்டும் அழைத்துக் கொள்ளும் செயற்கூறு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Built-in function" },
+      { "key": "B", "text": "Recursion (தற்சுழற்சி)" },
+      { "key": "C", "text": "Lambda function" },
+      { "key": "D", "text": "Return" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When a function definition contains a call to itself, the process is known as recursion.",
+    "explanation_ta": "ஒரு செயற்கூறு தனக்குத்தானே அழைப்பை விடுக்கும் செயல்முறை தற்சுழற்சி (Recursion) எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "Which of the following refers to an anonymous, un-named function in Python?",
+    "question_text_ta": "பெயரற்ற அனாமதேயச் செயற்கூறு (Anonymous function) என அழைக்கப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Lambda function" },
+      { "key": "B", "text": "Recursion" },
+      { "key": "C", "text": "User-defined function" },
+      { "key": "D", "text": "Built-in function" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Anonymous functions in Python are created using the 'lambda' keyword without giving them a standard def identifier.",
+    "explanation_ta": "def என்ற முதன்மைச் சொல் இன்றி 'lambda' என்ற சொல்லைப் பயன்படுத்தி உருவாக்கப்படும் பெயரற்ற செயற்கூறு Lambda function ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "Which keyword is used to begin a function definition block in Python?",
+    "question_text_ta": "பைத்தானில் ஒரு பயனர் வரையறுக்கும் செயற்கூற்றைத் தொடங்கப் பயன்படும் சிறப்புச் சொல் எது?",
+    "options": [
+      { "key": "A", "text": "define" },
+      { "key": "B", "text": "for" },
+      { "key": "C", "text": "finally" },
+      { "key": "D", "text": "def" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Every standard user-defined function in Python begins with the reserved keyword 'def'.",
+    "explanation_ta": "பைத்தானில் ஒரு புதிய செயற்கூறை வரையறுக்க 'def' என்ற சிறப்புச் சொல் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "Which keyword is used to exit a function and optionally send a value back to the caller?",
+    "question_text_ta": "செயற்கூறிலிருந்து வெளியேறி அதன் முடிவை அழைத்த இடத்திற்கே திருப்பி அனுப்பப் பயன்படும் கூற்று எது?",
+    "options": [
+      { "key": "A", "text": "define" },
+      { "key": "B", "text": "return" },
+      { "key": "C", "text": "finally" },
+      { "key": "D", "text": "exit" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The 'return' statement exits the executing function and passes computed values back to the invoking block.",
+    "explanation_ta": "'return' கூற்றானது செயற்கூற்றை விட்டு வெளியேறி, அதன் விடையை அழைத்த பகுதிக்குத் திருப்பி அனுப்புகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "In which type of function arguments must the values be passed in exact positional order matching the definition?",
+    "question_text_ta": "செயற்கூறு வரையறையில் உள்ள அதே சரியான வரிசையில் மதிப்புகள் அனுப்பப்பட வேண்டிய செயலுருபுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Required arguments (தேவைப்படும் செயலுருபுகள்)" },
+      { "key": "B", "text": "Keyword arguments" },
+      { "key": "C", "text": "Default arguments" },
+      { "key": "D", "text": "Variable-length arguments" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Required arguments must match the exact position and count specified in the function signature.",
+    "explanation_ta": "தேவைப்படும் செயலுருபுகள் (Required arguments) வரையறையில் உள்ள சரியான வரிசையிலும் எண்ணிக்கையிலும் அனுப்பப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "question_text_en": "Read the following statements:\n(I) In Python, you do not have to mention specific data types while defining functions.\n(II) Python keywords can be used as function names.\nChoose the correct evaluation:",
+    "question_text_ta": "பின்வரும் கூற்றுகளைப் படித்துச் சரியான விடையைத் தேர்வு செய்க:\n(I) பைத்தானில் செயற்கூறை வரையறுக்கும் போது தரவு வகைகளைக் குறிப்பிடத் தேவையில்லை.\n(II) பைத்தானின் சிறப்புச் சொற்களைச் செயற்கூற்றின் பெயராகப் பயன்படுத்தலாம்.",
+    "options": [
+      { "key": "A", "text": "I is correct and II is wrong" },
+      { "key": "B", "text": "Both are correct" },
+      { "key": "C", "text": "I is wrong and II is correct" },
+      { "key": "D", "text": "Both are wrong" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Python is dynamically typed so types are inferred automatically, but reserved keywords can never be used as custom identifiers.",
+    "explanation_ta": "பைத்தானில் தரவு வகைகளைக் குறிப்பிட வேண்டியதில்லை (கூற்று I சரி); ஆனால் சிறப்புச் சொற்களைப் பெயராகப் பயன்படுத்த முடியாது (கூற்று II தவறு)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "What will be the output of the following Python slice operation?\nstr1 = 'TamilNadu'\nprint(str1[::-1])",
+    "question_text_ta": "பின்வரும் பைத்தான் குறிமுறையின் வெளியீடு என்ன?\nstr1 = 'TamilNadu'\nprint(str1[::-1])",
+    "options": [
+      { "key": "A", "text": "Tamilnadu" },
+      { "key": "B", "text": "Tmlau" },
+      { "key": "C", "text": "udanlimaT" },
+      { "key": "D", "text": "udaNlimaT" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A stride of -1 slices and reverses the entire string while preserving original letter cases, yielding 'udaNlimaT'.",
+    "explanation_ta": "எதிர்மறை -1 கொண்டு ஸ்லைசிங் செய்யும் போது சரம் தலைகீழாக மாறும், எனவே 'udaNlimaT' என்பது விடையாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "What will be the output when trying to mutate an index in a string:\nstr1 = 'Chennai Schools'\nstr1[7] = '-'",
+    "question_text_ta": "சரத்தின் ஒரு எழுத்தை மாற்ற முயற்சிக்கும் போது கிடைக்கும் வெளியீடு என்ன?\nstr1 = 'Chennai Schools'\nstr1[7] = '-'",
+    "options": [
+      { "key": "A", "text": "Chennai-Schools" },
+      { "key": "B", "text": "Chenna-School" },
+      { "key": "C", "text": "TypeError (பிழைச் செய்தி)" },
+      { "key": "D", "text": "Chennai" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Strings in Python are immutable; attempting to reassign a specific index directly throws a TypeError.",
+    "explanation_ta": "பைத்தானில் சரங்கள் மாற்ற முடியாதவை (Immutable); எனவே str1[7] என மாற்ற முயன்றால் TypeError பிழை தோன்றும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "Which operator is used to concatenate two strings in Python?",
+    "question_text_ta": "பைத்தானில் இரண்டு சரங்களை இணைக்கப் பயன்படும் செயற்குறி எது?",
+    "options": [
+      { "key": "A", "text": "+ (Plus)" },
+      { "key": "B", "text": "&" },
+      { "key": "C", "text": "*" },
+      { "key": "D", "text": "=" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The plus (+) operator concatenates two or more strings together.",
+    "explanation_ta": "கூட்டல் (+) செயற்குறி இரண்டு அல்லது அதற்கு மேற்பட்ட சரங்களை ஒன்றிணைக்கப் (Concatenation) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "Strings in Python are defined as:",
+    "question_text_ta": "பைத்தான் மொழியில் சரங்கள் (Strings) என்பவை எத்தகையவை?",
+    "options": [
+      { "key": "A", "text": "Changeable" },
+      { "key": "B", "text": "Mutable" },
+      { "key": "C", "text": "Immutable (மாற்ற முடியாதவை)" },
+      { "key": "D", "text": "Flexible" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Strings are immutable sequences in Python; their individual character elements cannot be modified in-place after instantiation.",
+    "explanation_ta": "பைத்தானில் சரங்கள் மாற்ற முடியாதவை (Immutable) ஆகும்; அவற்றை உருவாக்கிய பின் எழுத்துகளை நேரடியாக மாற்ற முடியாது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "Which of the following is the slicing operator in Python?",
+    "question_text_ta": "பின்வருவனவற்றில் சரங்களைப் பிரித்தெடுக்கப் பயன்படும் ஸ்லைசிங் செயற்குறி எது?",
+    "options": [
+      { "key": "A", "text": "{ }" },
+      { "key": "B", "text": "[ ] (Square brackets)" },
+      { "key": "C", "text": "< >" },
+      { "key": "D", "text": "( )" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Square brackets [start:end:step] function as the slicing operator to extract substrings.",
+    "explanation_ta": "சதுர அடைப்புக்குறி [ ] ஆனது சரத்திலிருந்து குறிப்பிட்ட துணைக் கூறுகளைப் பிரித்தெடுக்கும் ஸ்லைசிங் செயற்குறியாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "What is 'stride' in a Python string slicing operation?",
+    "question_text_ta": "சரப் பிரித்தெடுத்தலில் (Slicing) 'stride' என்பது எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Index value of slice operation" },
+      { "key": "B", "text": "First argument of slice operation" },
+      { "key": "C", "text": "Second argument of slice operation" },
+      { "key": "D", "text": "Third argument indicating characters to step forward" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Stride is the optional third argument in slicing that determines the step size and direction between characters.",
+    "explanation_ta": "Stride என்பது ஸ்லைசிங்கில் ஒவ்வொரு எழுத்துக்கும் இடையே நகர்த்தப்பட வேண்டிய இடைவெளி அல்லது திசையைக் குறிக்கும் மூன்றாவது மதிப்பு ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "Which format specifier is used to display numbers in uppercase exponential notation?",
+    "question_text_ta": "அடுக்குக் குறிப்பீட்டை பெரிய எழுத்தில் (Uppercase) வெளியிடப் பயன்படும் வடிவமைப்பு எழுத்துரு எது?",
+    "options": [
+      { "key": "A", "text": "%f" },
+      { "key": "B", "text": "%E" },
+      { "key": "C", "text": "%g" },
+      { "key": "D", "text": "%n" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "%E formats floating-point values into uppercase scientific exponential notation.",
+    "explanation_ta": "%E என்ற வடிவமைப்பு எழுத்துரு அறிவியல் அடுக்குக் குறியீட்டை பெரிய ஆங்கில எழுத்தில் (Uppercase) வெளியிட உதவுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "Which symbols serve as replacement placeholders in Python's format() function?",
+    "question_text_ta": "format() செயல்பாட்டில் இடப்பொதிப்பானாகப் (Placeholders) பயன்படும் குறியீடுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "{ } (Curly braces)" },
+      { "key": "B", "text": "< >" },
+      { "key": "C", "text": "++" },
+      { "key": "D", "text": "^^" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Curly brackets { } act as placeholders inside a format string, filled in by arguments provided to format().",
+    "explanation_ta": "format() செயற்கூற்றில் மதிப்புகளை மாற்றியமைத்து அச்சிட நெளிவு அடைப்புக் குறிகள் { } பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulation",
+    "question_text_en": "The subscript (index) of a Python string can be:",
+    "question_text_ta": "பைத்தான் சரத்தின் கீழொட்டு (Subscript / Index) எத்தகைய எண்ணாக இருக்கலாம்?",
+    "options": [
+      { "key": "A", "text": "Positive integer only" },
+      { "key": "B", "text": "Negative integer only" },
+      { "key": "C", "text": "Both Positive and Negative integers" },
+      { "key": "D", "text": "Floating point number" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Python supports both positive indexing (starting from 0 on the left) and negative indexing (starting from -1 from the end).",
+    "explanation_ta": "சரத்தின் குறியீடானது இடமிருந்து 0 எனத் தொடங்கும் நேர்மறை எண்ணாகவும், வலமிருந்து -1 எனத் தொடங்கும் எதிர்மறை எண்ணாகவும் அமையலாம்."
+  }
+]

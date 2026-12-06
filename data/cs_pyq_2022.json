@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following is a distinct Syntactic block?",
+    "question_text_ta": "பின்வரும் எது தனித்தன்மையான தொடரியல் பகுதி ஆகும்?",
+    "options": [
+      { "key": "A", "text": "Definition (வரையறை)" },
+      { "key": "B", "text": "Subroutines (துணை நிரல்கள்)" },
+      { "key": "C", "text": "Modules (தொகுதிகள்)" },
+      { "key": "D", "text": "Function (செயற்கூறு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Function is a distinct syntactic block of code that can be defined once and called/invoked whenever needed with arguments.",
+    "explanation_ta": "செயற்கூறு (Function) என்பது தனித்தன்மையான தொடரியல் பகுதியாக (distinct syntactic block) செயல்பட்டுத் தேவையானபோது அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following will retrieve information from the data type?",
+    "question_text_ta": "பின்வரும் எந்த செயற்கூறு தரவு வகையில் இருந்து தகவல்களை மீட்டெடுக்கும்?",
+    "options": [
+      { "key": "A", "text": "Recursive" },
+      { "key": "B", "text": "Constructors" },
+      { "key": "C", "text": "Nested" },
+      { "key": "D", "text": "Selectors" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Selectors are functions that retrieve or extract individual pieces of information from a data type/pair, whereas Constructors build the data type.",
+    "explanation_ta": "தரவு வகையில் இருந்து தகவல்களை மீட்டெடுக்கும் செயற்கூறுகள் 'Selectors' ஆகும் (உருவாக்குபவை 'Constructors')."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Containers for mapping names of variables to object is called:",
+    "question_text_ta": "மாறியின் பெயரை பொருளுடன் மேப்பிங் செய்வதற்கான இடம் ________ என அழைக்கப்படும்.",
+    "options": [
+      { "key": "A", "text": "Binding (பிணைத்தல்)" },
+      { "key": "B", "text": "Scope (வரையெல்லை)" },
+      { "key": "C", "text": "Namespaces" },
+      { "key": "D", "text": "Mapping (மேப்பிங்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Namespaces are containers (dictionaries/environments) that map variable names to objects.",
+    "explanation_ta": "மாறியின் பெயரை ஒரு பொருளுடன் மேப்பிங் (mapping) செய்வதற்கான இடங்கள் (containers) 'Namespaces' எனப்படும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The word comes from the name of a Persian mathematician Abu Jafar Mohammed ibn-i Musa al Khowarizmi is called:",
+    "question_text_ta": "எந்த சொல் பெர்ஷிய கணிதமேதை அபு ஜாஃபர் முகமது இபின்-ஐ முசா அல் கௌவாரிஸ்மி பெயரில் இருந்து வந்தது?",
+    "options": [
+      { "key": "A", "text": "Algorithm (நெறிமுறை)" },
+      { "key": "B", "text": "Flow chart (பாய்வுபடம்)" },
+      { "key": "C", "text": "Syntax (பொதுவடிவம்)" },
+      { "key": "D", "text": "Flow (பாய்வு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The word 'Algorithm' derives from the name of the Persian mathematician al Khowarizmi. (Repeated from May 2021).",
+    "explanation_ta": "'Algorithm' (நெறிமுறை) என்ற சொல் கணிதமேதை அல் கௌவாரிஸ்மியின் பெயரிலிருந்து வந்தது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which Operator is also called as Comparative Operator?",
+    "question_text_ta": "எந்த செயற்குறி ஒப்பீடு செயற்குறி என்று அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Logical Operator (தருக்க செயற்குறி)" },
+      { "key": "B", "text": "Arithmetic Operator (கணக்கீடு செயற்குறி)" },
+      { "key": "C", "text": "Assignment Operator (மதிப்பிருத்தல் செயற்குறி)" },
+      { "key": "D", "text": "Relational Operator (தொடர்புடைய செயற்குறி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Relational operators (`==`, `!=`, `<`, `>`, `<=`, `>=`) compare two values and return a boolean (`True`/`False`), so they are also called Comparative operators.",
+    "explanation_ta": "மதிப்புகளை ஒப்பிட்டுப் பார்க்கப் பயன்படும் தொடர்புடைய செயற்குறிகள் (Relational operators) 'ஒப்பீடு செயற்குறிகள்' (Comparative operators) என்றும் அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "`'elif'` can be considered to be short form of:",
+    "question_text_ta": "`elif` என்பது ________-ன் சுருக்கமாகும்.",
+    "options": [
+      { "key": "A", "text": "`else if`" },
+      { "key": "B", "text": "`nested if`" },
+      { "key": "C", "text": "`if...elif`" },
+      { "key": "D", "text": "`if...else`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python, `elif` is the short form of `else if`, used to check multiple conditions sequentially.",
+    "explanation_ta": "பைத்தானில் `elif` என்பது `else if`-ன் சுருக்கமாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which function is called as anonymous un-named function?",
+    "question_text_ta": "எந்த செயற்கூறு பெயரில்லா செயற்கூறு என்று அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Recursion (தற்சுழற்சி)" },
+      { "key": "B", "text": "Lambda (லாம்டா)" },
+      { "key": "C", "text": "Define (வரையறை)" },
+      { "key": "D", "text": "Built-in (உள்ளிணைந்த)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Python, functions defined using the `lambda` keyword have no name and are therefore called anonymous (un-named) functions.",
+    "explanation_ta": "பைத்தானில் `lambda` சிறப்புச்சொல் மூலம் உருவாக்கப்படும் பெயரில்லா செயற்கூறுகள் 'Anonymous functions' எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "What will be the output of the following code?\n```python\nstr1 = \"Chennai Schools\"\nstr1[7] = \"-\"\n```",
+    "question_text_ta": "பின்வரும் குறியுருக்கான வெளியீடு என்ன?\n```python\nstr1 = \"Chennai Schools\"\nstr1[7] = \"-\"\n```",
+    "options": [
+      { "key": "A", "text": "`TypeError`" },
+      { "key": "B", "text": "`Chennai-Schools`" },
+      { "key": "C", "text": "`Chennai`" },
+      { "key": "D", "text": "`Chenna-School`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because strings in Python are immutable, trying to reassign character `str1[7] = \"-\"` raises a `TypeError`.",
+    "explanation_ta": "பைத்தான் சரங்கள் மாற்ற முடியாதவை (immutable) என்பதால் `str1[7] = \"-\"` என மாற்ற முயற்சிக்கும்போது `TypeError` தோன்றும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If `List = [17, 23, 41, 10]` then, `List.append(32)` will result:",
+    "question_text_ta": "`List = [17, 23, 41, 10]` எனில், `List.append(32)`-ன் விளைவு :",
+    "options": [
+      { "key": "A", "text": "`[10, 17, 23, 32, 41]`" },
+      { "key": "B", "text": "`[32, 17, 23, 41, 10]`" },
+      { "key": "C", "text": "`[41, 32, 23, 17, 10]`" },
+      { "key": "D", "text": "`[17, 23, 41, 10, 32]`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The `append()` method adds a single element (`32`) to the very end of the existing list in place, yielding `[17, 23, 41, 10, 32]`.",
+    "explanation_ta": "`append()` செயற்கூறு புதிய உறுப்பை (`32`) பட்டியலின் இறுதியில் சேர்க்கும்; எனவே விடை `[17, 23, 41, 10, 32]` ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following method is used as destructor?",
+    "question_text_ta": "பின்வரும் வழிமுறைகளில் எது அழிப்பியாகப் (destructor) பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "`__rem__()`" },
+      { "key": "B", "text": "`__init__()`" },
+      { "key": "C", "text": "`__del__()`" },
+      { "key": "D", "text": "`__dest__()`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Python classes, `__del__()` is the special destructor method invoked when an object is destroyed/garbage-collected (`__init__()` is the constructor).",
+    "explanation_ta": "பைத்தானில் ஒரு பொருள் அழிக்கப்படும்போது தானாக இயக்கப்படும் அழிப்பிச் செயற்கூறு `__del__()` ஆகும் (`__init__()` என்பது ஆக்கி)."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A tuple is also known as:",
+    "question_text_ta": "ஒரு tuple என்பது ________ என்றும் அழைக்கப்படுகிறது :",
+    "options": [
+      { "key": "A", "text": "Attribute (பண்புக்கூறு)" },
+      { "key": "B", "text": "Table (அட்டவணை)" },
+      { "key": "C", "text": "Field (புலம்)" },
+      { "key": "D", "text": "Row (நிரை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In a relational database table (relation), each horizontal row representing a single record is called a Tuple (and each vertical column is called an Attribute).",
+    "explanation_ta": "உறவுநிலை தரவுத்தள அட்டவணையில் உள்ள ஒவ்வொரு கிடைமட்ட வரிசையும் (Row) 'Tuple' என அழைக்கப்படுகிறது (நெடுவரிசை 'Attribute' ஆகும்)."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The clause used to sort data in a database:",
+    "question_text_ta": "ஒரு தரவுத்தளத்தில் உள்ள தரவை வரிசையாக்கம் செய்ய பயன்படும் Clause :",
+    "options": [
+      { "key": "A", "text": "`GROUP BY`" },
+      { "key": "B", "text": "`SORT BY`" },
+      { "key": "C", "text": "`SELECT`" },
+      { "key": "D", "text": "`ORDER BY`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "`ORDER BY` sorts query results in ascending or descending order. (Repeated from May 2021).",
+    "explanation_ta": "தரவுகளை வரிசையாக்கம் செய்ய `ORDER BY` clause பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The expansion of CRLF is:",
+    "question_text_ta": "CRLF என்பதன் விரிவாக்கம் :",
+    "options": [
+      { "key": "A", "text": "Control Router and Line Feed" },
+      { "key": "B", "text": "Control Return and Line Feed" },
+      { "key": "C", "text": "Carriage Return and Line Feed" },
+      { "key": "D", "text": "Carriage Return and Form Feed" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In CSV/text file line endings, `CRLF` stands for Carriage Return (`\\r`) and Line Feed (`\\n`).",
+    "explanation_ta": "CRLF என்பதன் விரிவாக்கம் 'Carriage Return and Line Feed' ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A Framework for interfacing Python and C++ is:",
+    "question_text_ta": "பைத்தான் மற்றும் C++ நிரல்களை இடைமுகப்படுத்துவதற்கான கட்டமைப்பு :",
+    "options": [
+      { "key": "A", "text": "Cython" },
+      { "key": "B", "text": "Ctypes" },
+      { "key": "C", "text": "Boost" },
+      { "key": "D", "text": "SWIG" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "SWIG (Simplified Wrapper Interface Generator) is a framework for interfacing C/C++ with Python. (Repeated from April 2020).",
+    "explanation_ta": "பைத்தான் மற்றும் C++ நிரல்களை இணைக்கும் கட்டமைப்பு 'SWIG' ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "SQLite falls under which database system?",
+    "question_text_ta": "SQLite எந்த தரவுத்தள அமைப்பைச் சார்ந்தது?",
+    "options": [
+      { "key": "A", "text": "Hierarchical Database System (படிநிலை தரவுத்தளம்)" },
+      { "key": "B", "text": "Flat File Database System (ஒற்றைக் கோப்பு தரவுத்தளம்)" },
+      { "key": "C", "text": "Object Oriented Database System (பொருள்நோக்கு தரவுத்தளம்)" },
+      { "key": "D", "text": "Relational Database System (உறவுநிலை தரவுத்தளம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "SQLite is a relational database system (RDBMS). (Repeated from May 2021).",
+    "explanation_ta": "SQLite ஒரு உறவுநிலை தரவுத்தள அமைப்பாகும் (Relational Database System)."
+  }
+]

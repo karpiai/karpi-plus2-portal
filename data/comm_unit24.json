@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Clarence Danhof classified entrepreneurs into four types based on a study of which sector?",
+    "question_text_ta": "கிளாரன்ஸ் டான்ஹோஃப் எந்தத் துறையை ஆய்வு செய்ததன் அடிப்படையில் தொழில் முனைவோரை நான்கு வகைகளாகப் பிரித்தார்?",
+    "options": [
+      { "key": "A", "text": "American Agriculture (அமெரிக்க விவசாயத் துறை)" },
+      { "key": "B", "text": "British Heavy Industry" },
+      { "key": "C", "text": "Indian Cottage Textile" },
+      { "key": "D", "text": "German Automobile Manufacturing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Clarence Danhof classified entrepreneurs into four categories (Innovating, Imitative, Fabian, and Drone) based on his seminal empirical study of American Agriculture.",
+    "explanation_ta": "கிளாரன்ஸ் டான்ஹோஃப் அமெரிக்க விவசாயத் துறையை ஆய்வு செய்ததன் அடிப்படையிலேயே தொழில் முனைவோரை நான்கு முக்கிய வகைகளாக வகைப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who constantly introduce new goods, inaugurate new methods of production, and discover untried markets are called:",
+    "question_text_ta": "புதிய பொருட்களைத் தொடர்ந்து உருவாக்குபவர், புதிய உற்பத்தி முறைகளைக் கண்டுபிடிப்பவர் மற்றும் புதிய சந்தைகளைத் திறப்பவர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Innovating Entrepreneurs (புதுமை புகுத்தும் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Imitative Entrepreneurs" },
+      { "key": "C", "text": "Fabian Entrepreneurs" },
+      { "key": "D", "text": "Drone Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Innovating entrepreneurs are dynamic industrial leaders who introduce novel product designs, advanced technologies, new supply sources, and reorganize enterprise structures.",
+    "explanation_ta": "புதுமை புகுத்தும் தொழில் முனைவோர் எப்போதும் புதிய தொழில்நுட்பங்கள், புதிய தயாரிப்புகள் மற்றும் புதிய சந்தைகளைக் கண்டறிந்து நடைமுறைப்படுத்துபவர்கள் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who do not invent new techniques themselves, but readily adopt and copy successful innovations created by others, are called:",
+    "question_text_ta": "சுயமாகப் புதிய நுட்பங்களை உருவாக்காமல், பிறரால் வெற்றிகரமாக நிரூபிக்கப்பட்ட தொழில்நுட்பங்களைப் பின்பற்றி தொழில் தொடங்குபவர்கள்:",
+    "options": [
+      { "key": "A", "text": "Imitative / Adoptive Entrepreneurs (சாயல் / பின்பற்றும் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Fabian Entrepreneurs" },
+      { "key": "C", "text": "Drone Entrepreneurs" },
+      { "key": "D", "text": "Spontaneous Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Imitative entrepreneurs adopt proven innovations introduced by innovative entrepreneurs, making them suitable for resource-constrained underdeveloped and developing economies.",
+    "explanation_ta": "பிற தொழில்முனைவோர் வெற்றிகண்ட புதிய உத்திகளையும் தொழில்நுட்பங்களையும் அப்படியே நகலெடுத்துப் பின்பற்றி தொழில் செய்வோர் பின்பற்றும் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs characterized by extreme caution, skepticism, and laziness who imitate others only when failure to do so threatens their survival are called:",
+    "question_text_ta": "அளவுக்கு அதிகமான எச்சரிக்கையுணர்வு, சந்தேகம் மற்றும் சோம்பல் கொண்டவர்களாக இருந்து, தொழில் நலிவடையும் நிலை வரும் போது மட்டுமே மாற்றத்தை ஏற்கும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Fabian Entrepreneurs (ஃபேபியன் தொழில் முனைவோர் / மந்தமான தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Drone Entrepreneurs" },
+      { "key": "C", "text": "Innovative Entrepreneurs" },
+      { "key": "D", "text": "First Generation Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fabian entrepreneurs are cautious, conservative, and skeptical. They resist changes and adopt innovations only when compelled by severe market competition to safeguard their business.",
+    "explanation_ta": "ஃபேபியன் தொழில் முனைவோர் மிகவும் தயக்கத்துடனும் எச்சரிக்கையுடனும் செயல்படுவர்; மாற்றங்களை ஏற்காவிட்டால் தொழிலுக்கே ஆபத்து என்ற கட்டாயச் சூழலில் மட்டுமே மாறுவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who obstinately refuse to adopt new production methods or modern technology even if they suffer heavy operating losses are called:",
+    "question_text_ta": "தொழிலில் கடுமையான இழப்புகள் ஏற்பட்டாலும் கூட, மரபுவழி முறைகளை மாற்ற மறுத்து பிடிவாதமாகப் பழைய முறைகளையே பின்பற்றும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Drone Entrepreneurs (ட்ரோன் / சோம்பல் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Fabian Entrepreneurs" },
+      { "key": "C", "text": "Imitative Entrepreneurs" },
+      { "key": "D", "text": "Technical Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Drone entrepreneurs are ultra-conservative 'laggards' who adamantly cling to traditional manufacturing methods, resisting modernization even when incurring persistent financial losses.",
+    "explanation_ta": "ட்ரோன் தொழில் முனைவோர் பிடிவாதமாக மாற்றங்களை எதிர்க்கும் மரபுவாதிகள் ஆவர்; நஷ்டம் வந்தாலும் தங்களின் பழைய பழக்கவழக்கங்களை மாற்றிக்கொள்ள மாட்டார்கள்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "According to the Type of Business, an entrepreneur who acts as a middleman buying finished merchandise from producers to sell to retail clients is a:",
+    "question_text_ta": "வணிக வகையின் அடிப்படையில், உற்பத்தியாளர்களிடமிருந்து முடிக்கப்பட்ட பொருட்களை வாங்கி சில்லறை வணிகர்களுக்கும் வாடிக்கையாளர்களுக்கும் விற்கும் இடைநிலையாளர்:",
+    "options": [
+      { "key": "A", "text": "Trading Entrepreneur (வர்த்தகத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Manufacturing Entrepreneur" },
+      { "key": "C", "text": "Agricultural Entrepreneur" },
+      { "key": "D", "text": "Corporate Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A trading entrepreneur procures manufactured goods from factories and distributes them through wholesale or retail channels without altering the physical nature of the products.",
+    "explanation_ta": "பொருட்களை உற்பத்தி செய்யாமல், உற்பத்தியாளர்களிடமிருந்து கொள்முதல் செய்து நுகர்வோருக்கு விநியோகம் செய்யும் பணியை மட்டும் மேற்கொள்பவர் வர்த்தகத் தொழில் முனைவோர் ஆவார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who converts raw materials into finished consumer goods by setting up industrial processing units is a:",
+    "question_text_ta": "மூலப்பொருட்களை பதப்படுத்தி முடிவுற்ற நுகர்வுப் பொருட்களாக மாற்றும் தொழிற்சாலைகளை நிறுவும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Manufacturing Entrepreneur (உற்பத்தித் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Trading Entrepreneur" },
+      { "key": "C", "text": "Agricultural Entrepreneur" },
+      { "key": "D", "text": "Pure Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Manufacturing entrepreneurs identify consumer needs, explore technical and physical resources, and convert inputs/raw materials into finished utilities through industrial factories.",
+    "explanation_ta": "தொழிற்சாலைகளை அமைத்து மூலப்பொருட்களைப் பல்வேறு செயல்முறைகள் மூலம் பயன்பாட்டுப் பொருட்களாக மாற்றும் தொழில் முனைவோர் உற்பத்தித் தொழில் முனைவோர் எனப்படுவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who engage in raising crops, horticulture, dairy farming, poultry, and allied farm practices are categorized as:",
+    "question_text_ta": "பயிர்த்தொழில், தோட்டக்கலை, பால் பண்ணை, கோழி வளர்ப்பு போன்ற விவசாயம் சார்ந்த பணிகளை மேற்கொள்ளும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Agricultural Entrepreneurs (விவசாயத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Corporate Entrepreneurs" },
+      { "key": "C", "text": "Non-Technical Entrepreneurs" },
+      { "key": "D", "text": "Trading Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Agricultural entrepreneurs undertake farming, livestock, floriculture, modern irrigation, and marketing of agro-produce to enhance food productivity.",
+    "explanation_ta": "வேளாண்மை, கால்நடை வளர்ப்பு, விதை உற்பத்தி மற்றும் விவசாய விளைபொருட்களைப் பதப்படுத்தி சந்தையிடும் பணிகளைச் செய்வோர் விவசாயத் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Based on Technology adopted, an entrepreneur who uses specialized engineering skills, machinery, and scientific methods in production is a:",
+    "question_text_ta": "தொழில்நுட்பப் பயன்பாட்டின் அடிப்படையில், அறிவியல் கண்டுபிடிப்புகள், இயந்திர நுட்பங்கள் மற்றும் பொறியியல் அறிவைப் பயன்படுத்தி தொழில் நடத்துபவர்:",
+    "options": [
+      { "key": "A", "text": "Technical Entrepreneur (தொழில்நுட்பத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Non-Technical Entrepreneur" },
+      { "key": "C", "text": "Fabian Entrepreneur" },
+      { "key": "D", "text": "Drone Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Technical entrepreneurs are craftsman-oriented specialists who focus on production techniques, machinery operations, product quality, and engineering innovation rather than marketing.",
+    "explanation_ta": "தொழில்நுட்பத் தொழில் முனைவோர் சந்தைப்படுத்தலை விட இயந்திரங்களை இயக்குதல், உற்பத்தி நுணுக்கங்கள் மற்றும் தயாரிப்புத் தரத்தை மேம்படுத்துவதில் அதிக கவனம் செலுத்துபவர்கள்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who focus predominantly on innovative marketing, distribution strategies, and customer reach rather than production mechanics are:",
+    "question_text_ta": "உற்பத்தி தொழில்நுட்பத்தை விட புதுமையான சந்தைப்படுத்தல், விற்பனை மற்றும் விநியோக உத்திகளில் முதன்மையாகக் கவனம் செலுத்தும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Non-Technical Entrepreneurs (தொழில்நுட்பம் சாரா தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Technical Entrepreneurs" },
+      { "key": "C", "text": "Fabian Entrepreneurs" },
+      { "key": "D", "text": "Drone Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Non-technical entrepreneurs concentrate on promotional campaigns, developing alternate distribution channels, and expanding market boundaries rather than technical engineering.",
+    "explanation_ta": "தொழில்நுட்பம் சாரா தொழில் முனைவோர் தயாரிப்பு உத்திகளைக் காட்டிலும், சந்தையை விரிவுபடுத்துதல் மற்றும் விளம்பர உத்திகளுக்கே முதன்மை முக்கியத்துவம் தருவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Based on Motivation, an entrepreneur driven primarily by psychological satisfaction, self-fulfillment, and creative passion is a:",
+    "question_text_ta": "உந்துதலின் அடிப்படையில், வெறும் பண ஆதாயத்திற்காக அன்றி சுய திருப்தி, படைப்பாற்றல் மற்றும் தன்னாட்சி உந்துதலால் தொழில் தொடங்குபவர்:",
+    "options": [
+      { "key": "A", "text": "Pure / Spontaneous Entrepreneur (தூய / தன்னெழுச்சி தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Induced Entrepreneur" },
+      { "key": "C", "text": "Motivated Entrepreneur" },
+      { "key": "D", "text": "Drone Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Pure or spontaneous entrepreneurs possess inherent entrepreneurial instincts and are motivated by ego satisfaction, status, and the creative challenge of building an enterprise.",
+    "explanation_ta": "இயல்பான ஆர்வத்தாலும், தனது சுதந்திரமான படைப்பாற்றலை வெளிப்படுத்தி சமுதாயத்தில் சாதனையாளராகத் திகழ வேண்டும் என்ற உந்துதலாலும் தொழில் தொடங்குபவர் தூய தொழில் முனைவோர் ஆவார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who enters business lured by government subsidies, tax concessions, financial incentives, and low-interest bank loans is an:",
+    "question_text_ta": "அரசாங்கம் வழங்கும் மானியங்கள், வரிச்சலுகைகள் மற்றும் மலிவான வங்கிக் கடன்களால் ஈர்க்கப்பட்டு தொழில் தொடங்கும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Induced Entrepreneur (தூண்டப்பட்ட தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Pure Entrepreneur" },
+      { "key": "C", "text": "Spontaneous Entrepreneur" },
+      { "key": "D", "text": "Fabian Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Induced entrepreneurs are attracted to start ventures because of external incentives provided by the state, such as financial subsidies, tax holidays, and subsidized infrastructure.",
+    "explanation_ta": "அரசின் நிதிச் சலுகைகள், மலிவு விலை நிலம் மற்றும் வரிவிலக்குகளால் தூண்டப்பட்டு தொழில் தொடங்க முன்வருபவர் தூண்டப்பட்ட தொழில் முனைவோர் (Induced Entrepreneur) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who possesses no prior business background and starts an entirely new commercial enterprise through personal initiative is a:",
+    "question_text_ta": "குடும்பத் தொழில் பின்னணி ஏதுமின்றி, தனது சொந்த முயற்சியினால் புதிதாகத் தொழிலைத் தொடங்கும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "First-Generation Entrepreneur (முதல் தலைமுறை தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Second-Generation Entrepreneur" },
+      { "key": "C", "text": "Inherited Entrepreneur" },
+      { "key": "D", "text": "Fabian Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A first-generation entrepreneur is an innovative pioneer who builds an enterprise from scratch without any family history or ancestral roots in commerce.",
+    "explanation_ta": "குடும்பத்தில் எவரும் தொழில் செய்யாத சூழலில், தனது சொந்த உழைப்பாலும் அறிவாலும் முதன்முதலில் தொழிலைத் தொடங்குபவர் முதல் தலைமுறை தொழில் முனைவோர் ஆவார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who take over family business firms inherited from their parents and pass them down generations are called:",
+    "question_text_ta": "பெற்றோரிடமிருந்து வழிவழியாக வந்த குடும்பத் தொழிலைப் பாரம்பரியமாகப் பெற்று அடுத்த தலைமுறைக்குக் கொண்டு செல்லும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Inherited / Second-Generation Entrepreneurs (மரபுவழி / இரண்டாம் தலைமுறை தொழில் முனைவோர்)" },
+      { "key": "B", "text": "First-Generation Entrepreneurs" },
+      { "key": "C", "text": "Pure Entrepreneurs" },
+      { "key": "D", "text": "Spontaneous Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Inherited or second/third-generation entrepreneurs inherit pre-established family business organizations through hereditary succession.",
+    "explanation_ta": "குடும்பத் தொழிலை பரம்பரை உரிமையின் மூலம் ஏற்றுக்கொண்டு அதனைத் தொடர்ந்து நடத்தும் தொழில் முனைவோர் மரபுவழி தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who establishes and operates an industrial venture in villages using local rural raw materials and labour is a:",
+    "question_text_ta": "கிராமப்புறங்களில் உள்ள மூலப்பொருட்களையும் உள்ளூர் மனித வளத்தையும் பயன்படுத்தி கிராமங்களில் தொழில் நடத்தும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Rural Entrepreneur (கிராமப்புறத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Urban Entrepreneur" },
+      { "key": "C", "text": "Corporate Entrepreneur" },
+      { "key": "D", "text": "National Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rural entrepreneurs establish agro-based, cottage, and village industries in rural localities, utilizing indigenous agrarian materials and providing rural employment.",
+    "explanation_ta": "கிராமப்புறங்களில் ஆலைகளை நிறுவி, அங்குள்ள விவசாயக் கழிவுகள், பனை, கரும்பு போன்ற உள்ளூர் வளங்களைக் கொண்டு தொழில் செய்வோர் கிராமப்புறத் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who sets up modern enterprises in metropolitan cities equipped with advanced infrastructure and global technology is an:",
+    "question_text_ta": "பெருநகரங்களில் நவீன உள்கட்டமைப்பு மற்றும் அதிநவீன தொழில்நுட்ப வசதிகளுடன் தொழில்களைத் தொடங்கும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Urban Entrepreneur (நகர்ப்புறத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Rural Entrepreneur" },
+      { "key": "C", "text": "Fabian Entrepreneur" },
+      { "key": "D", "text": "Drone Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Urban entrepreneurs operate in large towns, industrial corridors, and cities, capitalizing on banking amenities, high-speed connectivity, and skilled metropolitan labour.",
+    "explanation_ta": "நகரங்களில் உள்ள சந்தை வாய்ப்புகள், வங்கி வசதிகள் மற்றும் தகவல் தொழில்நுட்பங்களைப் பயன்படுத்தி தொழில் செய்வோர் நகர்ப்புறத் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "When an enterprise is initiated, fully owned, financed, and managed by an individual private person, it is led by a:",
+    "question_text_ta": "ஒரு தனிநபரால் சொந்த முதலீட்டுடன் தொடங்கப்பட்டு நிர்வகிக்கப்படும் தொழில் எவ்வகைத் தொழில் முனைவோரால் நடத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Private Entrepreneur (தனியார் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "State Entrepreneur" },
+      { "key": "C", "text": "Joint Entrepreneur" },
+      { "key": "D", "text": "Public Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A private entrepreneur is an individual who single-handedly conceives a venture, invests personal/borrowed funds, manages the firm, and assumes all financial risks alone.",
+    "explanation_ta": "அரசின் பங்களிப்பின்றி ஒரு தனிமனிதர் தனது சொந்த நிதியைக் கொண்டு தொடங்கி முழு பொறுப்பையும் ஏற்கும் போது அவர் தனியார் தொழில் முனைவோர் எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "When an industrial or commercial enterprise is initiated, owned, and operated by the Central or State Government, it is governed by a:",
+    "question_text_ta": "அரசாங்கத்தால் நேரடியாகத் தொடங்கப்பட்டு முதலீடு செய்யப்பட்டு நிர்வகிக்கப்படும் வர்த்தக நிறுவனம் எவ்வகைத் தொழில் முனைவோரால் இயக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "State / Public Entrepreneur (அரசு / பொதுத்துறை தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Private Entrepreneur" },
+      { "key": "C", "text": "Fabian Entrepreneur" },
+      { "key": "D", "text": "Imitative Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When the State or Government undertakes trading or manufacturing activities through public corporations or departmental undertakings, it acts as a State Entrepreneur.",
+    "explanation_ta": "மக்களின் பொது நலனைக் கருத்தில் கொண்டு மத்திய அல்லது மாநில அரசுகளே நேரடியாக மூலதனமிட்டு நடத்தும் தொழில்கள் அரசுத் தொழில் முனைவு எனப்படும்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "When a business enterprise is jointly owned, financed, and managed by the Government and private entrepreneurs together, it is led by:",
+    "question_text_ta": "அரசாங்கமும் தனியார் தொழில்முனைவோரும் இணைந்து சமபங்கு மூலதனத்துடன் நடத்தும் வணிக அமைப்பு எவ்வகை தொழில் முனைவோரைக் குறிக்கும்?",
+    "options": [
+      { "key": "A", "text": "Joint Entrepreneurs (கூட்டுத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Private Entrepreneurs solely" },
+      { "key": "C", "text": "Drone Entrepreneurs" },
+      { "key": "D", "text": "Spontaneous Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Joint entrepreneurs represent Public-Private Partnerships (PPP) where the state and private entrepreneurs pool capital, technology, and administration.",
+    "explanation_ta": "அரசு மற்றும் தனியார் இரு தரப்பும் இணைந்து மூலதனமிட்டு, இடர்களையும் இலாபங்களையும் பகிர்ந்துகொண்டு செயல்படுவது கூட்டுத் தொழில் முனைவு (Joint Entrepreneurs) ஆகும்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who operate solely within the domestic borders of a single nation are termed:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட நாட்டின் புவியியல் எல்லைகளுக்குள் மட்டுமே தொழில் நடவடிக்கைகளை மேற்கொள்ளும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "National Entrepreneurs (தேசியத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "International Entrepreneurs" },
+      { "key": "C", "text": "Technical Entrepreneurs" },
+      { "key": "D", "text": "Drone Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "National (or domestic) entrepreneurs confine their production, marketing, and distribution strictly within the sovereign borders of their mother country.",
+    "explanation_ta": "தனது சொந்த நாட்டின் உள்நாட்டுச் சந்தையை மட்டுமே குறிவைத்து எல்லைக்குள் செயல்படுபவர் தேசியத் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Entrepreneurs who extend business operations across national boundaries through exports, imports, and global offices are termed:",
+    "question_text_ta": "ஏற்றுமதி, இறக்குமதி மற்றும் வெளிநாட்டுக் கிளைகள் மூலம் உலகளாவிய சந்தைகளில் தொழில் நடத்தும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "International / Global Entrepreneurs (சர்வதேச / உலகளாவிய தொழில் முனைவோர்)" },
+      { "key": "B", "text": "National Entrepreneurs" },
+      { "key": "C", "text": "Rural Entrepreneurs" },
+      { "key": "D", "text": "Non-Technical Entrepreneurs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "International entrepreneurs conduct business globally, engaging in cross-border trade, joint ventures, and international logistics.",
+    "explanation_ta": "நாட்டின் எல்லைகளைத் தாண்டி சர்வதேச அளவில் பொருட்களை ஏற்றுமதி செய்தும் பன்னாட்டுச் சந்தைகளில் இயங்குபவர் சர்வதேசத் தொழில் முனைவோர் ஆவர்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "An entrepreneur who demonstrates innovative management skills in organizing and managing a corporate corporate-body registered under Company Law is a:",
+    "question_text_ta": "நிறுவனச் சட்டத்தின் கீழ் பதிவு செய்யப்பட்ட ஒரு கூட்டுப்பங்கு நிறுவனத்தை உருவாக்கி நிர்வகிக்கும் தொழில் முனைவோர்:",
+    "options": [
+      { "key": "A", "text": "Corporate Entrepreneur (நிறுவனத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Agricultural Entrepreneur" },
+      { "key": "C", "text": "Drone Entrepreneur" },
+      { "key": "D", "text": "Fabian Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A corporate entrepreneur conceives, promotes, and manages joint-stock companies, delegating operational controls to managerial boards.",
+    "explanation_ta": "நிறுவனச் சட்டப்படி தனித்த சட்ட அமைப்புடைய ஒரு பெரிய கூட்டுப்பங்கு நிறுவனத்தைத் தொடங்கி மேலாண்மை செய்பவர் நிறுவனத் தொழில் முனைவோர் ஆவார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Which classic Tamil couplet (Kural 595) introduces Chapter 24 to emphasize that the stature of an enterprise corresponds directly to the height of one's ambition?",
+    "question_text_ta": "'வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் உள்ளத் தனையது உயர்வு' (குறள் 595) உணர்த்தும் முதன்மை உண்மை என்ன?",
+    "options": [
+      { "key": "A", "text": "Water-flowers rise to the water's height; an enterprise's stature rises to the height of the entrepreneur's mental aspiration (நீரின் உயரத்திற்கு ஏற்ப தாமரை மலர்வது போல், ஒருவரின் உள்ளத்தின் ஊக்கத்திற்கு ஏற்பவே உயர்வு அமையும்)" },
+      { "key": "B", "text": "Commercial ventures should always remain small" },
+      { "key": "C", "text": "Entrepreneurs must avoid expanding ventures" },
+      { "key": "D", "text": "Natural factors have no connection with human effort" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 595 states that just as water flowers adjust their stems to the water depth, human achievements and business ventures rise directly in proportion to the depth and greatness of their entrepreneurial ambition.",
+    "explanation_ta": "தண்ணீரின் உயரத்திற்கு ஏற்ப தாமரை மலர் நீள்வது போல, தொழில் முனைவோரின் உள்ளத்து ஊக்கத்தின் அளவே தொழிலின் வெற்றியைத் தீர்மானிக்கிறது என இக்குறள் கூறுகிறது."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "Why are 'Imitative Entrepreneurs' considered particularly suitable for underdeveloped and developing nations like India?",
+    "question_text_ta": "வளரும் மற்றும் பின்தங்கிய நாடுகளுக்கு 'பின்பற்றும் தொழில் முனைவோர்' (Imitative Entrepreneurs) ஏன் மிகவும் ஏற்றவர்களாகக் கருதப்படுகின்றனர்?",
+    "options": [
+      { "key": "A", "text": "They adapt expensive foreign innovations locally at lower research costs, saving capital and minimizing R&D failure risks (அதிக ஆராய்ச்சிச் செலவின்றி, ஏற்கனவே வெற்றிபெற்ற வெளிநாட்டு நுட்பங்களை குறைந்த செலவில் சுலபமாக நடைமுறைப்படுத்துவதால்)" },
+      { "key": "B", "text": "They never purchase any raw materials" },
+      { "key": "C", "text": "They operate without employing any domestic workers" },
+      { "key": "D", "text": "They guarantee zero price competition" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Underdeveloped economies lack heavy R&D budgets. Imitative entrepreneurs adapt proven foreign technologies to local constraints at low cost and lower risk, accelerating industrialization.",
+    "explanation_ta": "வளரும் நாடுகளில் புதிய கண்டுபிடிப்புகளுக்கான ஆராய்ச்சி நிதி குறைவாக இருக்கும் போது, பிற நாடுகளில் வெற்றிபெற்ற உத்திகளை நகலெடுத்து நடைமுறைப்படுத்துவது செலவையும் இடரையும் குறைக்கிறது."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "question_text_en": "What is the primary danger faced by an economy dominated exclusively by 'Drone Entrepreneurs'?",
+    "question_text_ta": "'ட்ரோன் தொழில் முனைவோர்' மட்டுமே ஆதிக்கம் செலுத்தும் ஒரு நாட்டின் பொருளாதாரத்திற்கு ஏற்படும் முதன்மை ஆபத்து என்ன?",
+    "options": [
+      { "key": "A", "text": "Industrial backwardness, obsolete production, loss of global competitiveness, and eventual economic stagnation (தொழில் பின்தங்குதல், வழக்கொழிந்த தயாரிப்புகள், மற்றும் உலகப் போட்டியை எதிர்கொள்ள முடியாமல் தேக்கமடைதல்)" },
+      { "key": "B", "text": "Instant doubling of national export profits" },
+      { "key": "C", "text": "Excess inflow of modern foreign technologies" },
+      { "key": "D", "text": "Complete elimination of factory pollution" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because drone entrepreneurs adamantly resist technological innovation and efficiency improvements, an economy dominated by them suffers industrial decay, outdated goods, and market obsolescence.",
+    "explanation_ta": "ட்ரோன் தொழில் முனைவோர் புதிய மாற்றங்களை பிடிவாதமாக ஏற்க மறுப்பதால், அவர்களின் தொழில் வழக்கொழிந்து போய் நாட்டின் ஒட்டுமொத்த உற்பத்தித்திறனும் தொழில் வளர்ச்சியும் முடங்கிவிடும்."
+  }
+]

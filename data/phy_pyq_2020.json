@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Two identical conducting balls having positive charges $q_1$ and $q_2$ are separated by a centre to centre distance $r$. If they are made to touch each other and then separated to the same distance, the force between them will be:",
+    "question_text_ta": "$q_1$ மற்றும் $q_2$ ஆகிய நேர் மின்னூட்ட அளவு கொண்ட இரு ஒரே மாதிரியான மின் கடத்துப் பந்துகளின் மையங்கள் $r$ இடைவெளியில் பிரிக்கப்பட்டு உள்ளன. அவற்றை ஒன்றோடொன்று தொடச் செய்துவிட்டு பின்னர் அதே இடைவெளியில் பிரித்து வைக்கப்படுகின்றன எனில், அவற்றிற்கு இடையேயான விசை :",
+    "options": [
+      { "key": "A", "text": "less than before (முன்பை விடக் குறைவாக இருக்கும்)" },
+      { "key": "B", "text": "same as before (அதேயளவு இருக்கும்)" },
+      { "key": "C", "text": "more than before (முன்பை விட அதிகமாக இருக்கும்)" },
+      { "key": "D", "text": "zero (சுழி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Initially, $F_1 \\propto q_1 q_2$. When touched and separated, each ball acquires an equal charge $q = \\frac{q_1 + q_2}{2}$, so $F_2 \\propto \\left(\\frac{q_1 + q_2}{2}\\right)^2$. Since the arithmetic mean squared is always greater than the geometric mean squared for unequal positive charges, $F_2 > F_1$ (more than before).",
+    "explanation_ta": "தொடக்கத்தில் விசை $F_1 \\propto q_1 q_2$. ஒன்றையொன்று தொட்டபின் ஒவ்வொரு பந்திலும் உள்ள மின்னூட்டம் $\\frac{q_1+q_2}{2}$ ஆகும். கணிதச் சராசரியின் இருமடி பெருக்கல் சராசரியை விட அதிகம் என்பதால், விசை முன்பை விட அதிகமாக இருக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "In an ac circuit voltage and current are given by $V = 50 \\sin 50t$ Volt and $I = 100 \\sin\\left(50t + \\frac{\\pi}{3}\\right)$ A. The power dissipated in the circuit will be:",
+    "question_text_ta": "ac சுற்றிற்கு மின்னழுத்தம் மற்றும் மின்னோட்டம் $V = 50 \\sin 50t$ (Volt) மற்றும் $I = 100 \\sin\\left(50t + \\frac{\\pi}{3}\\right)$ A கொடுக்கப்படுகிறது. அந்த சுற்றில் இழக்கப்பட்ட திறன் :",
+    "options": [
+      { "key": "A", "text": "2.5 kW" },
+      { "key": "B", "text": "1.25 kW" },
+      { "key": "C", "text": "5 kW" },
+      { "key": "D", "text": "500 W" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Average power $P_{av} = V_{rms} I_{rms} \\cos\\phi = \\frac{V_m I_m}{2} \\cos\\phi$. Here $V_m = 50\\text{ V}$, $I_m = 100\\text{ A}$, and $\\phi = \\frac{\\pi}{3}$. Thus, $P_{av} = \\frac{50 \\times 100}{2} \\cos 60^\\circ = 2500 \\times 0.5 = 1250\\text{ W} = 1.25\\text{ kW}$.",
+    "explanation_ta": "சராசரித் திறன் $P_{av} = \\frac{V_m I_m}{2} \\cos\\phi = \\frac{50 \\times 100}{2} \\cos(\\frac{\\pi}{3}) = 2500 \\times \\frac{1}{2} = 1250\\text{ W} = 1.25\\text{ kW}$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The nucleus is approximately spherical in shape. Then the volume of nucleus having mass number $A$ varies as:",
+    "question_text_ta": "அணுக்கரு கிட்டத்தட்ட கோள வடிவம் கொண்டது எனில், நிறை எண் $A$ கொண்ட அணுக்கரு ஒன்றின் கனஅளவு எவ்வாறு மாறுபடும்?",
+    "options": [
+      { "key": "A", "text": "$A$" },
+      { "key": "B", "text": "$A^{\\frac{4}{3}}$" },
+      { "key": "C", "text": "$A^{\\frac{1}{3}}$" },
+      { "key": "D", "text": "$A^{\\frac{5}{3}}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The radius of a nucleus is $R = R_0 A^{1/3}$. Since the nucleus is spherical, its volume $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A$, so $V \\propto A$.",
+    "explanation_ta": "அணுக்கருவின் ஆரம் $R = R_0 A^{1/3}$. கோள வடிவ அணுக்கருவின் கனஅளவு $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A$ என்பதால் கனஅளவு நிறை எண் $A$-க்கு நேர்த்தகவில் இருக்கும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "If the wavelength $\\lambda_e$ of an electron and $\\lambda_p$ of photon of same energy, then $\\lambda_e$ and $\\lambda_p$ is related by:",
+    "question_text_ta": "$\\lambda_e$ அலைநீளம் கொண்ட எலக்ட்ரான் மற்றும் $\\lambda_p$ கொண்ட ஃபோட்டான் ஆகியவை ஒரே ஆற்றலைப் பெற்று இருப்பின், அலைநீளங்கள் $\\lambda_e$ மற்றும் $\\lambda_p$ இடையிலான தொடர்பு :",
+    "options": [
+      { "key": "A", "text": "$\\lambda_p \\propto \\lambda_e$" },
+      { "key": "B", "text": "$\\lambda_p \\propto \\sqrt{\\lambda_e}$" },
+      { "key": "C", "text": "$\\lambda_p \\propto \\frac{1}{\\sqrt{\\lambda_e}}$" },
+      { "key": "D", "text": "$\\lambda_p \\propto \\lambda_e^2$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For a photon of energy $E$, $\\lambda_p = \\frac{hc}{E} \\Rightarrow E \\propto \\frac{1}{\\lambda_p}$. For an electron of energy $E$, $\\lambda_e = \\frac{h}{\\sqrt{2mE}} \\Rightarrow E \\propto \\frac{1}{\\lambda_e^2}$. Equating energy $E$, we get $\\lambda_p \\propto \\lambda_e^2$.",
+    "explanation_ta": "ஃபோட்டானுக்கு $\\lambda_p = \\frac{hc}{E} \\Rightarrow E \\propto \\frac{1}{\\lambda_p}$. எலக்ட்ரானுக்கு $\\lambda_e = \\frac{h}{\\sqrt{2mE}} \\Rightarrow E \\propto \\frac{1}{\\lambda_e^2}$. இரண்டும் ஒரே ஆற்றல் $E$ கொண்டிருப்பதால் $\\lambda_p \\propto \\lambda_e^2$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The resistance of a uniform wire of length $l$ and cross-sectional area $A$, is $R$. The resistance of wire of the same material having length $2l$ and cross-sectional area $2A$ is:",
+    "question_text_ta": "$l$ நீளமும் $A$ குறுக்கு வெட்டு பரப்பும் கொண்ட சீரான கம்பியின் மின்தடை $R$. அதே பொருளால் ஆன $2l$ நீளமும் $2A$ குறுக்கு வெட்டு பரப்பும் கொண்ட கம்பியின் மின்தடையானது :",
+    "options": [
+      { "key": "A", "text": "$R$" },
+      { "key": "B", "text": "$2R$" },
+      { "key": "C", "text": "$\\frac{R}{2}$" },
+      { "key": "D", "text": "$\\frac{R}{4}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Resistance is given by $R = \\rho \\frac{l}{A}$. For the new wire of the same material ($\\rho$ constant), $R' = \\rho \\frac{2l}{2A} = \\rho \\frac{l}{A} = R$.",
+    "explanation_ta": "மின்தடை $R = \\rho \\frac{l}{A}$. புதிய கம்பியின் மின்தடை $R' = \\rho \\frac{2l}{2A} = \\rho \\frac{l}{A} = R$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Two polaroids $P_1$ and $P_2$ are placed with their optic axes perpendicular to each other. If an unpolarised light of intensity $I_0$ is incident on the first polaroid $P_1$ then the intensity of transmitted light through the second polaroid $P_2$ will be:",
+    "question_text_ta": "$P_1$ மற்றும் $P_2$ என்ற இரண்டு போலராய்டுகள் அவற்றின் ஒளியியல் அச்சுக்கள் ஒன்றுக்கொன்று செங்குத்தாக அமையுமாறு வைக்கப்படுகிறது. $I_0$ செறிவு கொண்ட தளவிளைவற்ற ஒளியானது $P_1$ என்ற முதல் போலராய்டின் மீது விழுந்தால், இரண்டாவது போலராய்டு $P_2$ வழியாக வெளியேறும் ஒளியின் செறிவு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{I_0}{2}$" },
+      { "key": "B", "text": "$\\frac{I_0}{4}$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$\\frac{I_0}{8}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Intensity emerging from $P_1$ is $I_1 = \\frac{I_0}{2}$. By Malus's law, intensity emerging from $P_2$ is $I_2 = I_1 \\cos^2 90^\\circ = \\frac{I_0}{2} \\times 0 = 0$.",
+    "explanation_ta": "முதல் போலராய்டு $P_1$ வழியே வெளியேறும் ஒளியின் செறிவு $\\frac{I_0}{2}$. மாலஸ் விதிப்படி $90^\\circ$ கோணத்தில் உள்ள $P_2$ வழியே வெளியேறும் செறிவு $I_2 = \\frac{I_0}{2} \\cos^2 90^\\circ = 0$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "A parallel plate capacitor stores a charge $Q$ at a voltage $V$. Suppose the area of the parallel plate capacitor and the distance between the plates are each doubled then which is the quantity that will change?",
+    "question_text_ta": "இணைத்தட்டு மின்தேக்கி ஒன்று $V$ மின்னழுத்த வேறுபாட்டில் $Q$ அளவு மின்னூட்டம் கொண்ட மின்துகள்களை சேமிக்கிறது. தட்டுகளின் பரப்பளவும் தட்டுகளுக்கு இடையேயான தொலைவும் இருமடங்கானால் பின்வருவனவற்றுள் எந்த அளவு மாறுபடும்?",
+    "options": [
+      { "key": "A", "text": "Capacitance (மின் தேக்கு திறன்)" },
+      { "key": "B", "text": "Charge (மின்துகள்)" },
+      { "key": "C", "text": "Voltage (மின்னழுத்த வேறுபாடு)" },
+      { "key": "D", "text": "Energy density (ஆற்றல் அடர்த்தி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Capacitance $C' = \\frac{\\epsilon_0 (2A)}{2d} = C$ remains unchanged. With $Q$ and $C$ unchanged, $V = Q/C$ also remains unchanged. However, electric field $E = \\frac{V}{2d}$ halves, so energy density $u = \\frac{1}{2}\\epsilon_0 E^2$ becomes one-fourth (changes).",
+    "explanation_ta": "பரப்பளவும் தொலைவும் இருமடங்கானால் மின்தேக்குத்திறன் $C' = \\frac{\\epsilon_0(2A)}{2d} = C$ மாறாது. எனவே $Q$ மற்றும் $V$ மாறாது. ஆனால் மின்புலம் $E = \\frac{V}{2d}$ பாதியாகக் குறைவதால் ஆற்றல் அடர்த்தி $u = \\frac{1}{2}\\epsilon_0 E^2$ மாறுபடும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The value of Bohr magneton $\\mu_B$ is:",
+    "question_text_ta": "போர் மேக்னெட்டான் $\\mu_B$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$9.27 \\times 10^{-24}\\text{ Am}$" },
+      { "key": "B", "text": "$9.27 \\times 10^{24}\\text{ Am}^{-1}$" },
+      { "key": "C", "text": "$9.27 \\times 10^{24}\\text{ Am}^{-2}$" },
+      { "key": "D", "text": "$9.27 \\times 10^{-24}\\text{ Am}^2$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Bohr magneton is defined as $\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ Am}^2$ (or $\\text{J T}^{-1}$).",
+    "explanation_ta": "போர் மேக்னெட்டானின் மதிப்பு $\\mu_B = \\frac{eh}{4\\pi m_e} = 9.27 \\times 10^{-24}\\text{ Am}^2$ ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The variation of frequency of carrier wave with respect to the amplitude of the modulating signal is called:",
+    "question_text_ta": "பண்பேற்றும் சைகையின் கணநேர வீச்சிற்கு ஏற்ப ஊர்தி அலையின் அதிர்வெண் மாற்றப்படுவது ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "amplitude modulation (வீச்சுப் பண்பேற்றம்)" },
+      { "key": "B", "text": "phase modulation (கட்டப் பண்பேற்றம்)" },
+      { "key": "C", "text": "frequency modulation (அதிர்வெண் பண்பேற்றம்)" },
+      { "key": "D", "text": "pulse width modulation (துடிப்பு அகல பண்பேற்றம்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Frequency Modulation (FM), the frequency of the high-frequency carrier wave is varied in accordance with the instantaneous amplitude of the baseband modulating signal.",
+    "explanation_ta": "பண்பேற்றும் சைகையின் கணநேர வீச்சிற்கு ஏற்ப ஊர்தி அலையின் அதிர்வெண் மாற்றப்படுவது 'அதிர்வெண் பண்பேற்றம்' (Frequency Modulation) எனப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "A system consists of $N_0$ nucleus at $t = 0$. The number of nuclei remaining after half of half-life (that is, at $t = \\frac{1}{2}T_{1/2}$) is:",
+    "question_text_ta": "$t = 0$ நேரத்தில் அமைப்பு ஒன்றிலுள்ள அணுக்கருக்களின் எண்ணிக்கை $N_0$. அரை ஆயுட்காலத்தில் பாதியளவு காலம் ($t = \\frac{1}{2}T_{1/2}$) ஆகும் போது உள்ள அணுக்கருக்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$\\frac{N_0}{2}$" },
+      { "key": "B", "text": "$\\frac{N_0}{\\sqrt{2}}$" },
+      { "key": "C", "text": "$\\frac{N_0}{4}$" },
+      { "key": "D", "text": "$\\frac{N_0}{8}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Using $N = N_0 \\left(\\frac{1}{2}\\right)^n$, where $n = \\frac{t}{T_{1/2}} = \\frac{1}{2}$. Therefore, $N = N_0 \\left(\\frac{1}{2}\\right)^{1/2} = \\frac{N_0}{\\sqrt{2}}$.",
+    "explanation_ta": "கதிரியக்கச் சிதைவு விதிப்படி $N = N_0 \\left(\\frac{1}{2}\\right)^{t / T_{1/2}}$. இங்கு $t = \\frac{1}{2}T_{1/2}$ என்பதால் $N = N_0 \\left(\\frac{1}{2}\\right)^{1/2} = \\frac{N_0}{\\sqrt{2}}$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "When the current changes from $+2\\text{ A}$ to $-2\\text{ A}$ in $0.05\\text{ s}$, an emf of $8\\text{ V}$ is induced in a coil. The coefficient of self-induction of the coil is:",
+    "question_text_ta": "மின்னோட்டமானது $0.05\\text{ s}$ நேரத்தில் $+2\\text{ A}$-லிருந்து $-2\\text{ A}$ ஆக மாறினால், சுருளில் $8\\text{ V}$ மின்னியக்கு விசை தூண்டப்படுகிறது. சுருளின் தன் மின் தூண்டல் எண் :",
+    "options": [
+      { "key": "A", "text": "$0.2\\text{ H}$" },
+      { "key": "B", "text": "$0.4\\text{ H}$" },
+      { "key": "C", "text": "$0.8\\text{ H}$" },
+      { "key": "D", "text": "$0.1\\text{ H}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Induced emf $|e| = L \\frac{|\\Delta I|}{\\Delta t}$. Here $|\\Delta I| = |-2 - 2| = 4\\text{ A}$, $\\Delta t = 0.05\\text{ s}$, and $|e| = 8\\text{ V}$. So $L = \\frac{8 \\times 0.05}{4} = \\frac{0.4}{4} = 0.1\\text{ H}$. (Note: In the DGE printed paper, '+2 A to -2 A' had a sign print glitch as '2 A to 2 A').",
+    "explanation_ta": "தூண்டப்பட்ட மின்னியக்கு விசை $|e| = L \\frac{|\\Delta I|}{\\Delta t}$. இங்கு $|\\Delta I| = 4\\text{ A}$, $\\Delta t = 0.05\\text{ s}$, $|e| = 8\\text{ V}$. எனவே $L = \\frac{8 \\times 0.05}{4} = 0.1\\text{ H}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The average energy density of an electromagnetic wave is:",
+    "question_text_ta": "மின் காந்த அலையின் சராசரி ஆற்றல் அடர்த்தி :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{2}\\epsilon_0 E$" },
+      { "key": "B", "text": "$\\frac{1}{2}\\epsilon_0 E^2$" },
+      { "key": "C", "text": "$\\frac{1}{4}\\epsilon_0 E^2$" },
+      { "key": "D", "text": "$\\frac{1}{4}\\epsilon_0 E$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Physics Samacheer Kalvi textbook (Chapter 5, Book Back Q4), the total average energy density of an electromagnetic wave in terms of peak electric field $E_0$ (written as $E$) is $\\langle u \\rangle = \\frac{1}{2}\\epsilon_0 E^2$ (sum of equal electric and magnetic contributions $\\frac{1}{4}\\epsilon_0 E^2 + \\frac{1}{4}\\epsilon_0 E^2$).",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு இயற்பியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 5), மின்காந்த அலையின் சராசரி ஆற்றல் அடர்த்தி $\\langle u \\rangle = \\frac{1}{4}\\epsilon_0 E^2 + \\frac{1}{4}\\epsilon_0 E^2 = \\frac{1}{2}\\epsilon_0 E^2$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The threshold wavelength for a metal surface whose photoelectric work function is $3.313\\text{ eV}$ is:",
+    "question_text_ta": "ஒளிமின் வெளியேற்று ஆற்றல் $3.313\\text{ eV}$ கொண்ட ஒரு உலோகப் பரப்பின் பயன் தொடக்க அலை நீளம் :",
+    "options": [
+      { "key": "A", "text": "$4125\\text{ \\AA}$" },
+      { "key": "B", "text": "$3750\\text{ \\AA}$" },
+      { "key": "C", "text": "$6000\\text{ \\AA}$" },
+      { "key": "D", "text": "$2062.5\\text{ \\AA}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Threshold wavelength $\\lambda_0 = \\frac{hc}{\\phi_0} = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{3.313 \\times 1.6 \\times 10^{-19}} = \\frac{2 \\times 10^{-26} \\times 3 \\times 10^8}{1.6 \\times 10^{-19}} = 3.75 \\times 10^{-7}\\text{ m} = 3750\\text{ \\AA}$.",
+    "explanation_ta": "பயன் தொடக்க அலைநீளம் $\\lambda_0 = \\frac{hc}{\\phi_0} = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{3.313 \\times 1.6 \\times 10^{-19}} = 3.75 \\times 10^{-7}\\text{ m} = 3750\\text{ \\AA}$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The dopant to be added with a pure Germanium Crystal to form n-type semiconductor is:",
+    "question_text_ta": "n-வகை குறைக்கடத்தியை உருவாக்க தூய ஜெர்மானியம் படிகத்துடன் சேர்க்கப்படும் மாசூட்டி :",
+    "options": [
+      { "key": "A", "text": "Boron (போரான்)" },
+      { "key": "B", "text": "Phosphorus (பாஸ்பரஸ்)" },
+      { "key": "C", "text": "Aluminium (அலுமினியம்)" },
+      { "key": "D", "text": "Indium (இண்டியம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "To form an n-type semiconductor, a pentavalent impurity (Group 15 element such as Phosphorus, Arsenic, or Antimony) is added. Boron, Aluminium, and Indium are trivalent impurities used for p-type semiconductors.",
+    "explanation_ta": "n-வகை குறைக்கடத்தியை உருவாக்க ஐந்து இணைதிறன் கொண்ட பாஸ்பரஸ் (Phosphorus) மாசூட்டியாகச் சேர்க்கப்படுகிறது. போரான், அலுமினியம் மற்றும் இண்டியம் ஆகியவை மூன்று இணைதிறன் கொண்டவை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "If a beam of unpolarised light is incident on a reflecting glass surface at an angle of $57.5^\\circ$, then the angle between the reflected and refracted beam will be:",
+    "question_text_ta": "தளவிளைவற்ற ஒளிக்கற்றை ஒன்று எதிரொளிக்கும் கண்ணாடிப்பரப்பின் மீது $57.5^\\circ$ என்ற கோணத்தில் விழுந்தால், எதிரொளித்த மற்றும் விலகல் அடைந்த ஒளி கற்றைகளுக்கு இடையேயான கோணமானது :",
+    "options": [
+      { "key": "A", "text": "$45^\\circ$" },
+      { "key": "B", "text": "$60^\\circ$" },
+      { "key": "C", "text": "$90^\\circ$" },
+      { "key": "D", "text": "$30^\\circ$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "For glass ($n \\approx 1.57$), the polarising (Brewster's) angle is $i_p = \\tan^{-1}(1.57) \\approx 57.5^\\circ$. By Brewster's law, when light is incident at the polarising angle, the reflected and refracted rays are perpendicular ($90^\\circ$) to each other.",
+    "explanation_ta": "கண்ணாடியின் தளவிளைவுக் கோணம் (Brewster angle) $i_p = 57.5^\\circ$. புரூஸ்டர் விதிப்படி, ஒளிக்கற்றை தளவிளைவுக் கோணத்தில் விழும்போது எதிரொளித்த மற்றும் விலகலடைந்த கதிர்களுக்கு இடையேயான கோணம் $90^\\circ$ ஆகும்."
+  }
+]

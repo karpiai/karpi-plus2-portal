@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "According to Newton's corpuscular theory of light, the speed of light in a denser medium is:",
+    "question_text_ta": "நியூட்டனின் துகள்கொள்கைப்படி, அடர்மிகு ஊடகத்தில் ஒளியின் வேகம்:",
+    "options": [
+      { "key": "A", "text": "Less than in a rarer medium" },
+      { "key": "B", "text": "Greater than in a rarer medium (அடர்குறை ஊடகத்தை விட அதிகம்)" },
+      { "key": "C", "text": "Equal to that in a rarer medium" },
+      { "key": "D", "text": "Zero" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Newton's corpuscular theory incorrectly predicted that light travels faster in a denser medium due to corpuscular attraction. Foucault later disproved this experimentally.",
+    "explanation_ta": "நியூட்டனின் துகள்கொள்கை துகள்களின் ஈர்ப்பு காரணமாக அடர்மிகு ஊடகத்தில் ஒளி வேகமாகச் செல்லும் எனத் தவறாகக் கணித்தது (ஃபூக்கோ இதனைப் பின்னர் தவறு என நிரூபித்தார்)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "Who proposed the wave theory of light assuming that light propagates as mechanical waves through an all-pervading hypothetical medium called luminiferous ether?",
+    "question_text_ta": "ஈதர் என்ற கற்பனை ஊடகத்தின் வழியே ஒளி இயந்திர அலைகளாகப் பரவுகிறது என்ற அலைக்கொள்கையை முன்மொழிந்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Sir Isaac Newton" },
+      { "key": "B", "text": "Christian Huygens (கிறிஸ்டியன் ஹைகன்ஸ்)" },
+      { "key": "C", "text": "Thomas Young" },
+      { "key": "D", "text": "James Clerk Maxwell" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Christian Huygens proposed the wave theory of light in 1678, proposing that light propagates as mechanical longitudinal disturbances through ether.",
+    "explanation_ta": "1678-இல் கிறிஸ்டியன் ஹைகன்ஸ் ஒளி அலைக்கொள்கையை முன்மொழிந்தார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "What is the shape of the wavefront originating from a line source (such as a slit illuminated by light)?",
+    "question_text_ta": "ஒரு நேர்கோட்டு ஒளி மூலத்திலிருந்து (பிளவு) தோன்றும் அலைமுகப்பின் வடிவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Spherical wavefront" },
+      { "key": "B", "text": "Cylindrical wavefront (உருளை வடிவ அலைமுகப்பு)" },
+      { "key": "C", "text": "Plane wavefront" },
+      { "key": "D", "text": "Elliptical wavefront" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A linear source of light radiates cylindrical wavelets, producing a cylindrical wavefront at finite distances.",
+    "explanation_ta": "நேர்கோட்டு ஒளி மூலத்திலிருந்து குறிப்பிட்ட தொலைவில் வெளிவரும் அலைமுகப்பு உருளை வடிவம் (Cylindrical wavefront) கொண்டதாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "When a plane wavefront from a distant source strikes a plane reflecting surface at angle of incidence i, the angle of reflection r satisfies:",
+    "question_text_ta": "சமதள எதிரொளிப்புப் பரப்பில் i படுகோணத்தில் படும் சமதள அலைமுகப்பின் எதிரொளிப்புக் கோணம் r எதனை நிறைவு செய்யும்?",
+    "options": [
+      { "key": "A", "text": "i = r (படுகோணம் = எதிரொளிப்புக் கோணம்)" },
+      { "key": "B", "text": "i > r" },
+      { "key": "C", "text": "i < r" },
+      { "key": "D", "text": "i + r = 90°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to the wave theory proof of reflection using Huygens' construction, the angle of incidence equals the angle of reflection: i = r.",
+    "explanation_ta": "ஹைகன்ஸ் கொள்கையின்படி எதிரொளிப்பு விதியை நிறுவும் போது படுகோணமும் எதிரொளிப்புக் கோணமும் சமம் (i = r) என நிரூபிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "When light travels from air into a medium of refractive index n, which property of light remains completely unchanged?",
+    "question_text_ta": "காற்றிலிருந்து n ஒளிவிலகல் எண் கொண்ட ஊடகத்திற்குள் ஒளி செல்லும்போது மாறாமல் இருக்கும் பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "Velocity" },
+      { "key": "B", "text": "Wavelength" },
+      { "key": "C", "text": "Frequency (அதிர்வெண்)" },
+      { "key": "D", "text": "Amplitude" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Frequency is a characteristic property of the source producing the wave; it remains strictly invariant across medium boundaries, while speed and wavelength decrease by factor n.",
+    "explanation_ta": "அதிர்வெண் என்பது மூலத்தின் பண்பாகும்; ஊடகம் மாறினாலும் அதிர்வெண் மாறாது, ஆனால் வேகம் மற்றும் அலைநீளம் குறையும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "Two light sources are defined as 'coherent' if they emit light waves having:",
+    "question_text_ta": "இரண்டு ஒளி மூலங்கள் 'ஓரியல் மூலங்கள்' (Coherent sources) என அழைக்கப்பட வேண்டுமானால் அவை எத்தகைய அலைகளை உமிழ வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Same frequency, same wavelength, and constant phase difference (ஒரே அதிர்வெண் மற்றும் மாறா கட்ட வேறுபாடு)" },
+      { "key": "B", "text": "Same intensity only" },
+      { "key": "C", "text": "Different frequencies but same speed" },
+      { "key": "D", "text": "Varying random phase differences" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Coherent sources produce light waves having identical wavelengths/frequencies and maintain a constant, time-invariant phase difference.",
+    "explanation_ta": "ஓரியல் மூலங்கள் என்பவை சமமான அதிர்வெண்ணும், காலத்தைப் பொறுத்து மாறாத நிலையான கட்ட வேறுபாடும் கொண்ட அலைகளை உமிழும் மூலங்கள் ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "If two coherent light waves of intensities I₁ and I₂ interfere, the ratio of maximum to minimum intensity in the interference pattern is:",
+    "question_text_ta": "I₁ மற்றும் I₂ செறிவு கொண்ட இரு ஓரியல் அலைகள் குறுக்கீட்டு விளைவை ஏற்படுத்தும்போது பெரும மற்றும் சிறும செறிவுகளின் விகிதம்:",
+    "options": [
+      { "key": "A", "text": "(√I₁ + √I₂)² / (√I₁ - √I₂)²" },
+      { "key": "B", "text": "(I₁ + I₂) / (I₁ - I₂)" },
+      { "key": "C", "text": "(I₁² + I₂²) / (I₁² - I₂²)" },
+      { "key": "D", "text": "(√I₁ - √I₂)² / (√I₁ + √I₂)²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "I_max = (a₁ + a₂)² = (√I₁ + √I₂)² and I_min = (a₁ - a₂)² = (√I₁ - √I₂)², giving I_max / I_min = (√I₁ + √I₂)² / (√I₁ - √I₂)². ",
+    "explanation_ta": "I_max / I_min = (a₁ + a₂)² / (a₁ - a₂)² = (√I₁ + √I₂)² / (√I₁ - √I₂)² ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "In Young's double-slit experiment, what happens to the fringe width β if the distance D between the slits and the screen is doubled?",
+    "question_text_ta": "யங் இரட்டைப் பிளவு சோதனையில் பிளவுகளுக்கும் திரைக்கும் இடைப்பட்ட தொலைவு D இருமடங்கானால் பட்டை அகலம் β:",
+    "options": [
+      { "key": "A", "text": "Halved" },
+      { "key": "B", "text": "Doubled (இருமடங்காகும்)" },
+      { "key": "C", "text": "Quadrupled" },
+      { "key": "D", "text": "Unchanged" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Fringe width β = λ D / d. Since β is directly proportional to D, doubling D doubles the fringe width β.",
+    "explanation_ta": "பட்டை அகலம் β = λ D / d ஆகும்; β ஆனது D-க்கு நேர்த்தகவில் இருப்பதால் D இருமடங்காகும்போது பட்டை அகலமும் இருமடங்காகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "In Young's double-slit experiment, if monochromatic light is replaced by white light, what will be observed at the center of the screen?",
+    "question_text_ta": "யங் இரட்டைப் பிளவு சோதனையில் ஒற்றை நிற ஒளிக்கு பதிலாக வெள்ளை ஒளியைப் பயன்படுத்தினால் திரையின் மையத்தில் என்ன தோன்றும்?",
+    "options": [
+      { "key": "A", "text": "Central white fringe with a few colored fringes on either side (மையத்தில் வெண்மைப் பட்டையும் இருபுறமும் வண்ணப் பட்டைகளும்)" },
+      { "key": "B", "text": "Completely dark central fringe" },
+      { "key": "C", "text": "Uniform continuous yellow illumination" },
+      { "key": "D", "text": "No interference pattern at all" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At the central point, the path difference is zero for all wavelengths, so all colors interfere constructively to yield a white central fringe surrounded by a few colored fringes.",
+    "explanation_ta": "மையப் புள்ளியில் அனைத்து அலைநீளங்களுக்கும் பாதை வேறுபாடு சுழியாக இருப்பதால் அனைத்து வண்ணங்களும் இணைந்து மையத்தில் வெண்மைப் பட்டையை உருவாக்குகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "When light traveling in a rarer medium reflects from the surface of a denser optical medium, what phase change does it undergo?",
+    "question_text_ta": "அடர்குறை ஊடகத்திலிருந்து வரும் ஒளி அடர்மிகு ஊடகத்தின் பரப்பில் பட்டு எதிரொளிக்கும்போது அடையும் கட்ட மாற்றம் என்ன?",
+    "options": [
+      { "key": "A", "text": "0 radians" },
+      { "key": "B", "text": "π/2 radians (90°)" },
+      { "key": "C", "text": "π radians (180° / π கட்ட மாற்றம் அல்லது λ/2 பாதை வேறுபாடு)" },
+      { "key": "D", "text": "2π radians (360°)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Reflection at a boundary with a denser optical medium introduces an intrinsic phase reversal of π radians (equivalent to a path difference of λ/2) by Stokes' law.",
+    "explanation_ta": "அடர்மிகு ஊடகத்தின் பரப்பில் எதிரொளிக்கும் போது ஒளி அலை π ரேடியன் (180°) கட்ட மாற்றத்திற்கு அல்லது λ/2 கூடுதல் பாதை வேறுபாட்டிற்கு உட்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "What is the condition for constructive interference (bright fringe) in light reflected from a thin transparent film of refractive index μ and thickness d under normal incidence?",
+    "question_text_ta": "செங்குத்துப் படுகோணத்தில் μ ஒளிவிலகல் எண் மற்றும் d தடிமன் கொண்ட மெல்லிய ஏட்டின் எதிரொளிப்பு ஒளியில் ஆக்கக் குறுக்கீட்டு விளைவிற்கான (பொலிவு) நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "2μd = (2n - 1) λ / 2 (or 2μd + λ/2 = nλ)" },
+      { "key": "B", "text": "2μd = nλ" },
+      { "key": "C", "text": "2μd = (2n + 1) λ" },
+      { "key": "D", "text": "μd = nλ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Due to the phase change of π (path difference of λ/2) at the upper surface reflection, the condition for constructive interference in reflected light is 2μd = (2n - 1) λ/2.",
+    "explanation_ta": "மேற்பரப்பு எதிரொளிப்பில் ஏற்படும் λ/2 கூடுதல் பாதை வேறுபாட்டின் காரணமாக எதிரொளிப்பு ஒளியில் பொலிவுப் பட்டைக்கான நிபந்தனை 2μd = (2n - 1) λ/2 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The brilliant colors seen in soap bubbles and thin films of oil floating on water are caused by:",
+    "question_text_ta": "சோப்புக் குமிழ்கள் மற்றும் நீரின் மேல் உள்ள எண்ணெய் படலங்களில் பல வண்ணங்கள் தோன்றுவதற்குக் காரணம்:",
+    "options": [
+      { "key": "A", "text": "Dispersion" },
+      { "key": "B", "text": "Interference in thin films (மெல்லிய ஏடுகளில் குறுக்கீட்டு விளைவு)" },
+      { "key": "C", "text": "Diffraction" },
+      { "key": "D", "text": "Polarization" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Light reflected from the upper and lower surfaces of a thin soap or oil film interferes constructively for specific wavelengths depending on viewing angle and film thickness.",
+    "explanation_ta": "மெல்லிய ஏட்டின் மேற்புற மற்றும் கீழ்ப்புற பரப்புகளில் எதிரொளிக்கும் அலைகளுக்கு இடையே ஏற்படும் குறுக்கீட்டு விளைவே இந்த வண்ணங்களுக்குக் காரணமாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "In Fraunhofer diffraction, the incident wavefront and the diffracted wavefront are both:",
+    "question_text_ta": "ஃபிரான்ஹோஃபர் விளிம்பு விளைவில் படும் அலைமுகப்பும் விளிம்பு விளைவு அடையும் அலைமுகப்பும் எத்தகையவை?",
+    "options": [
+      { "key": "A", "text": "Spherical wavefronts" },
+      { "key": "B", "text": "Cylindrical wavefronts" },
+      { "key": "C", "text": "Plane wavefronts (சமதள அலைமுகப்புகள்)" },
+      { "key": "D", "text": "Hyperbolic wavefronts" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Fraunhofer diffraction, the source of light and the observation screen are effectively placed at infinity, meaning all wavefronts involved are plane wavefronts.",
+    "explanation_ta": "ஃபிரான்ஹோஃபர் விளிம்பு விளைவில் ஒளி மூலமும் திரையும் முடிவிலா தொலைவில் வைக்கப்படுவதால் சமதள அலைமுகப்புகள் (Plane wavefronts) பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "In Fresnel diffraction:",
+    "question_text_ta": "பிரெனல் விளிம்பு விளைவில் (Fresnel diffraction):",
+    "options": [
+      { "key": "A", "text": "Light source and screen are at finite distances from obstacle (ஒளி மூலமும் திரையும் குறிப்பிட்ட தொலைவில் இருக்கும்)" },
+      { "key": "B", "text": "Light source is at infinity" },
+      { "key": "C", "text": "Convex lenses are strictly required" },
+      { "key": "D", "text": "Wavefronts are strictly plane" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Fresnel diffraction, the source and screen are at finite distances from the diffracting aperture, and lenses are not used.",
+    "explanation_ta": "பிரெனல் விளிம்பு விளைவில் ஒளி மூலமும் திரையும் பிளவிலிருந்து குறிப்பிட்ட குறைந்த தொலைவில் வைக்கப்படுகின்றன; இதில் லென்ஸ்கள் பயன்படுத்தப்படுவதில்லை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "What is the angular width of the central maximum in single-slit Fraunhofer diffraction of slit width a?",
+    "question_text_ta": "a அகலம் கொண்ட ஒற்றைப் பிளவு ஃபிரான்ஹோஃபர் விளிம்பு விளைவில் மையப் பெருமத்தின் கோண அகலம் 2θ என்ன?",
+    "options": [
+      { "key": "A", "text": "2θ = 2λ / a" },
+      { "key": "B", "text": "2θ = λ / a" },
+      { "key": "C", "text": "2θ = λ / (2a)" },
+      { "key": "D", "text": "2θ = 4λ / a" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The first minimum on either side occurs at sin θ ≈ θ = λ/a. The total angular spread of central maximum spanning both sides is 2θ = 2λ / a.",
+    "explanation_ta": "முதல் சிறுமத்தின் கோணம் θ = λ/a என்பதால் மையப் பெருமத்தின் இருபுறமும் பரவியுள்ள மொத்தக் கோண அகலம் 2θ = 2λ / a ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "How does the intensity of successive secondary maxima compare with the central maximum in single-slit diffraction?",
+    "question_text_ta": "ஒற்றைப் பிளவு விளிம்பு விளைவில் மையப் பெருமத்துடன் ஒப்பிடும்போது அடுத்தடுத்த இரண்டாம் நிலை பெருமங்களின் செறிவு எவ்வாறு அமைகிறது?",
+    "options": [
+      { "key": "A", "text": "Remains constant for all fringes" },
+      { "key": "B", "text": "Decreases rapidly with increasing order (வரிசை அதிகரிக்கும் போது செறிவு மிக வேகமாக குறைகிறது)" },
+      { "key": "C", "text": "Increases continuously" },
+      { "key": "D", "text": "Becomes zero immediately" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Unlike interference where fringes have uniform intensity, in diffraction the central maximum carries the bulk of intensity (~95%), and secondary maxima fade rapidly (I₁ ≈ 4.5% of I₀, I₂ ≈ 1.6% of I₀).",
+    "explanation_ta": "விளிம்பு விளைவில் மையப் பெருமம் மட்டுமே அதிக செறிவைக் கொண்டிருக்கும்; அடுத்தடுத்த இரண்டாம் நிலை பெருமங்களின் செறிவு மிக வேகமாக குறைந்து கொண்டே செல்லும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The distance up to which ray optics is a valid approximation before diffraction spreading becomes dominant is called the Fresnel distance (z_R), given by:",
+    "question_text_ta": "விளிம்பு விளைவு மேலோங்குவதற்கு முன்பு கதிர் ஒளியியல் தோராயமாகப் பொருந்தும் எல்லை தூரமான பிரெனல் தொலைவு z_R:",
+    "options": [
+      { "key": "A", "text": "z_R = a² / λ" },
+      { "key": "B", "text": "z_R = a / λ" },
+      { "key": "C", "text": "z_R = λ / a²" },
+      { "key": "D", "text": "z_R = a² λ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fresnel distance z_R = a² / (2λ) ≈ a² / λ defines the transition boundary between ray optics and wave diffraction spreading.",
+    "explanation_ta": "பிரெனல் தொலைவு சமன்பாடு z_R = a² / λ ஆகும்; இந்த எல்லை வரை மட்டுமே கதிர் ஒளியியல் கோட்பாடு செல்லுபடியாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The grating equation for principal maxima observed in a plane transmission diffraction grating with N lines per meter is:",
+    "question_text_ta": "ஓரலகு நீளத்தில் N கோடுகள் கொண்ட விளிம்பு விளைவுக் கீற்றணியின் முதன்மைப் பெருமத்திற்கான சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "sin θ = N m λ" },
+      { "key": "B", "text": "N sin θ = m λ" },
+      { "key": "C", "text": "sin θ = m λ / N" },
+      { "key": "D", "text": "sin θ = N / (m λ)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Grating element is (a + b) = 1/N. The condition for principal maximum is (a + b) sin θ = m λ => sin θ = N m λ, where m is spectral order.",
+    "explanation_ta": "கீற்றணி உறுப்பு (a + b) = 1/N என்பதால், (a + b) sin θ = m λ சமன்பாடு sin θ = N m λ என மாறுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "According to Airy's disc diffraction formula for a circular aperture of diameter a, the angular radius of the central bright disc is:",
+    "question_text_ta": "a விட்டம் கொண்ட வட்டத் துளையின் ஏரி வட்டத்தட்டு (Airy's disc) விளிம்பு விளைவில் மைய வட்டத்தின் கோண ஆரம் θ:",
+    "options": [
+      { "key": "A", "text": "θ = 1.22 λ / a" },
+      { "key": "B", "text": "θ = λ / a" },
+      { "key": "C", "text": "θ = 0.61 λ / a" },
+      { "key": "D", "text": "θ = 2.44 λ / a" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diffraction through a circular lens aperture produces Airy's disc where the first dark ring subtends an angular radius θ = 1.22 λ / a.",
+    "explanation_ta": "வட்டத் துளையின் வழியே ஏற்படும் விளிம்பு விளைவில் முதல் இருண்ட வளையத்தின் கோண ஆரம் θ = 1.22 λ / a ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The resolving power of an astronomical telescope can be increased by:",
+    "question_text_ta": "வானியல் தொலைநோக்கியின் பிரிதிறனை (Resolving power) அதிகரிக்க என்ன செய்ய வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Increasing the diameter (aperture) of objective lens (பொருளருகு லென்சின் விட்டத்தை அதிகரிக்க வேண்டும்)" },
+      { "key": "B", "text": "Decreasing the diameter of objective lens" },
+      { "key": "C", "text": "Increasing the wavelength of light used" },
+      { "key": "D", "text": "Using a smaller focal length eyepiece" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Resolving power of a telescope is R.P. = a / (1.22 λ). Increasing objective aperture diameter 'a' improves resolution.",
+    "explanation_ta": "தொலைநோக்கியின் பிரிதிறன் R.P. = a / (1.22 λ) ஆகும்; எனவே பொருளருகு லென்சின் விட்டம் 'a' அதிகமாகும்போது பிரிதிறன் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "A beam of unpolarized light of intensity I₀ passes through a Polaroid sheet. What is the intensity of the transmitted linearly polarized light?",
+    "question_text_ta": "I₀ செறிவு கொண்ட தளவிளைவற்ற ஒளி ஒரு போலராய்டு வழியே செல்லும்போது வெளிவரும் தளவிளைவுற்ற ஒளியின் செறிவு என்ன?",
+    "options": [
+      { "key": "A", "text": "I₀ / 2 (செறிவு பாதியாகக் குறையும்)" },
+      { "key": "B", "text": "I₀" },
+      { "key": "C", "text": "I₀ / 4" },
+      { "key": "D", "text": "Zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When unpolarized light passes through an ideal polarizer, exactly half of the initial unpolarized intensity is transmitted: I = I₀ / 2.",
+    "explanation_ta": "தளவிளைவற்ற ஒளி முதல் போலராய்டு வழியே கடந்து செல்லும்போது அதன் செறிவு பாதியாகக் குறைகிறது: I = I₀ / 2."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "A Nicol prism is an optical device made of calcite crystal used to produce and analyze polarized light. It operates on the principle of:",
+    "question_text_ta": "நிக்கல் முப்பட்டகம் (Nicol prism) எந்த ஒளியியல் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Double refraction and total internal reflection (இரட்டை ஒளிவிலகல் மற்றும் முழு அக எதிரொளிப்பு)" },
+      { "key": "B", "text": "Diffraction and dispersion" },
+      { "key": "C", "text": "Selective absorption (dichroism)" },
+      { "key": "D", "text": "Scattering of light" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Nicol prism splits incident light into O-ray and E-ray via double refraction in calcite; the ordinary ray (O-ray) undergoes total internal reflection at a Canada balsam layer and is eliminated.",
+    "explanation_ta": "நிக்கல் முப்பட்டகத்தில் கால்சைட் படிகத்தின் இரட்டை ஒளிவிலகல் மூலம் சாதாரணக் கதிர் கனடா பால்சம் அடுக்கில் முழு அக எதிரொளிப்பால் நீக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The phenomenon in which certain crystals absorb one of the two doubly refracted beams much more strongly than the other is known as:",
+    "question_text_ta": "இரட்டை ஒளிவிலகலடைந்த இரு கதிர்களில் ஒன்றை மற்றொன்றை விட தீவிரமாக உறிஞ்சும் படிகங்களின் பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "Dichroism / Selective absorption (இரட்டை வண்ணத்தன்மை / தெரிவு உறிஞ்சுதல்)" },
+      { "key": "B", "text": "Total internal reflection" },
+      { "key": "C", "text": "Dispersion" },
+      { "key": "D", "text": "Fluorescence" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dichroism (selective absorption), seen in tourmaline crystals and polaroid sheets, selectively absorbs one polarized component while transmitting the other.",
+    "explanation_ta": "டூர்மலீன் படிகங்களில் காணப்படும் தெரிவு உறிஞ்சுதல் அல்லது இரட்டை வண்ணத்தன்மை (Dichroism) ஒரு குறிப்பிட்ட தள அதிர்வை மட்டும் கடத்துகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "When blue sky is viewed through a Polaroid sheet at an angle of 90° to the sun's direction, the scattered sunlight is found to be:",
+    "question_text_ta": "சூரியனின் திசைக்கு 90° செங்குத்தான திசையில் வளிமண்டல நீல வானத்தைப் போலராய்டு வழியே நோக்கும் போது சிதறலடைந்த ஒளி:",
+    "options": [
+      { "key": "A", "text": "Completely plane-polarized (முழுமையாக தளவிளைவுற்றது)" },
+      { "key": "B", "text": "Completely unpolarized" },
+      { "key": "C", "text": "Circularly polarized" },
+      { "key": "D", "text": "Elliptically polarized" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sunlight scattered by air molecules at 90° to the incident direction is linearly plane-polarized with electric vector oscillations perpendicular to the scattering plane.",
+    "explanation_ta": "படுகதிரின் திசைக்கு 90° கோணத்தில் சிதறலடையும் சூரிய ஒளி முழுமையாகத் தளவிளைவு அடைந்திருக்கும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "question_text_en": "The ability of certain optically active asymmetric substances (like sugar solutions or quartz) to rotate the plane of vibration of plane-polarized light is called:",
+    "question_text_ta": "தளவிளைவுற்ற ஒளியின் அதிர்வுத் தளத்தைச் சர்க்கரைக் கரைசல் அல்லது குவார்ட்ஸ் போன்ற பொருட்கள் சுழற்றும் பண்பு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Optical activity / Optical rotation (ஒளி சுழற்றும் பண்பு)" },
+      { "key": "B", "text": "Photoelectric effect" },
+      { "key": "C", "text": "Double refraction" },
+      { "key": "D", "text": "Dichroism" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Optical activity is the property of chiral substances to rotate the plane of polarization of linearly polarized light, measured quantitatively using a polarimeter.",
+    "explanation_ta": "தளவிளைவுற்ற ஒளியின் தளத்தைத் திருப்பும் திறன் ஒளி சுழற்றும் பண்பு (Optical activity) எனப்படுகிறது; இது போலரிமீட்டர் மூலம் அளவிடப்படுகிறது."
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "The small sections of code that are used to perform a particular task is called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட செயலைச் செய்வதற்காகப் பயன்படுத்தப்படும் சிறிய நிரல் பகுதி எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Subroutines (துணை நிரல்கள்)" },
+      { "key": "B", "text": "Files (கோப்புகள்)" },
+      { "key": "C", "text": "Pseudo code (போலி குறிமுறை)" },
+      { "key": "D", "text": "Modules (தொகுதிகள்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Subroutines are the basic building blocks of computer programs, used to perform repeated tasks.",
+    "explanation_ta": "துணை நிரல்கள் என்பவை ஒரு குறிப்பிட்ட பணியைச் செய்ய மீண்டும் மீண்டும் பயன்படுத்தக்கூடிய அடிப்படை நிரல் அலகுகள் ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "Which of the following is a unit of code that is often defined within a greater code structure?",
+    "question_text_ta": "பின்வருவனவற்றில் எது ஒரு பெரிய குறிமுறை கட்டமைப்பில் வரையறுக்கப்படும் குறிமுறை அலகு ஆகும்?",
+    "options": [
+      { "key": "A", "text": "Subroutines (துணை நிரல்)" },
+      { "key": "B", "text": "Function (செயற்கூறு)" },
+      { "key": "C", "text": "Files (கோப்புகள்)" },
+      { "key": "D", "text": "Modules (தொகுதிகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A function contains a set of code that works on many kinds of inputs and produces a concrete output.",
+    "explanation_ta": "செயற்கூறு என்பது பல வகையான உள்ளீடுகளில் செயல்பட்டு ஒரு திட்டவட்டமான வெளியீட்டைத் தரும் நிரல் அலகு ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "Which of the following is a distinct syntactic block?",
+    "question_text_ta": "பின்வருவனவற்றில் எது ஒரு தனித்துவமான தொடரியல் தொகுதி (syntactic block) ஆகும்?",
+    "options": [
+      { "key": "A", "text": "Subroutines" },
+      { "key": "B", "text": "Function" },
+      { "key": "C", "text": "Definition (வரையறை)" },
+      { "key": "D", "text": "Modules" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Definitions bind values to names and are distinct syntactic blocks.",
+    "explanation_ta": "வரையறைகள் (Definitions) பெயர்களுடன் மதிப்புகளைப் பிணைக்கின்றன, மேலும் அவை தனித்துவமான தொடரியல் தொகுதிகள் ஆகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "The variables in a function definition are called as:",
+    "question_text_ta": "செயற்கூறு வரையறையில் உள்ள மாறிகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Subroutines" },
+      { "key": "B", "text": "Function" },
+      { "key": "C", "text": "Definition" },
+      { "key": "D", "text": "Parameters (அளபுருக்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Parameters are the variables in a function definition, while arguments are the values passed.",
+    "explanation_ta": "செயற்கூறு வரையறையில் பயன்படுத்தப்படும் மாறிகள் அளபுருக்கள் (Parameters) எனப்படும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "The values which are passed to a function definition are called:",
+    "question_text_ta": "செயற்கூறு வரையறைக்கு அனுப்பப்படும் மதிப்புகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Arguments (செயலுருபுகள்)" },
+      { "key": "B", "text": "Subroutines" },
+      { "key": "C", "text": "Function" },
+      { "key": "D", "text": "Definition" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Arguments are the actual values passed into the function parameters during invocation.",
+    "explanation_ta": "செயற்கூற்றை அழைக்கும் போது அளபுருக்களுக்கு அனுப்பப்படும் மதிப்புகள் செயலுருபுகள் (Arguments) எனப்படும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "Which of the following are mandatory to write the type annotations in the function definition?",
+    "question_text_ta": "செயற்கூறு வரையறையில் தரவு வகை குறிப்புகளை (type annotations) எழுதும்போது எது கட்டாயமானது?",
+    "options": [
+      { "key": "A", "text": "{ }" },
+      { "key": "B", "text": "( )" },
+      { "key": "C", "text": "[ ]" },
+      { "key": "D", "text": "< >" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When explicit type annotations are written for parameters, parentheses () are mandatory.",
+    "explanation_ta": "செயற்கூறு அளபுருக்களுக்குத் தரவு வகையைக் குறிப்பிடும்போது அடைப்புக் குறிகள் () கட்டாயமாகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "Which of the following defines what an object can do?",
+    "question_text_ta": "ஒரு பொருள் என்ன செய்ய முடியும் என்பதை வரையறுப்பது எது?",
+    "options": [
+      { "key": "A", "text": "Operating System" },
+      { "key": "B", "text": "Compiler" },
+      { "key": "C", "text": "Interface (இடைமுகம்)" },
+      { "key": "D", "text": "Interpreter" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "An interface defines what an object can do, but does not actually carry out the action.",
+    "explanation_ta": "இடைமுகம் என்பது ஒரு பொருள் என்ன செய்ய முடியும் என்பதை மட்டுமே வரையறுக்கிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "Which of the following carries out the instructions defined in the interface?",
+    "question_text_ta": "இடைமுகத்தில் வரையறுக்கப்பட்ட வழிமுறைகளைச் செயல்படுத்தி நிறைவேற்றுவது எது?",
+    "options": [
+      { "key": "A", "text": "Operating System" },
+      { "key": "B", "text": "Compiler" },
+      { "key": "C", "text": "Implementation (செயல்படுத்துதல்)" },
+      { "key": "D", "text": "Interpreter" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Implementation carries out the instructions defined in the interface.",
+    "explanation_ta": "இடைமுகத்தில் வரையறுக்கப்பட்ட வழிமுறைகளை முழுமையாகச் செயல்படுத்துவது Implementation ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "The functions which will give exact result when same arguments are passed are called:",
+    "question_text_ta": "ஒரே மாதிரியான செயலுருபுகளை அனுப்பும்போது எப்போதும் ஒரே விடையைத் தரும் செயற்கூறுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Impure functions" },
+      { "key": "B", "text": "Partial Functions" },
+      { "key": "C", "text": "Dynamic Functions" },
+      { "key": "D", "text": "Pure functions (தூய செயற்கூறுகள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Pure functions have no side effects and always return the same output for identical inputs.",
+    "explanation_ta": "தூய செயற்கூறுகள் (Pure functions) பக்க விளைவுகள் இன்றி ஒரே உள்ளீட்டிற்கு எப்போதும் ஒரே முடிவைத் தருகின்றன.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "question_text_en": "The functions which cause side effects to the arguments passed are called:",
+    "question_text_ta": "செயலுருபுகளுக்குப் பக்க விளைவுகளை ஏற்படுத்தும் செயற்கூறுகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Impure function (தூய்மையற்ற செயற்கூறு)" },
+      { "key": "B", "text": "Partial Functions" },
+      { "key": "C", "text": "Dynamic Functions" },
+      { "key": "D", "text": "Pure functions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Impure functions may depend on or modify variables outside their scope, producing side effects.",
+    "explanation_ta": "வெளிப்புற மாறிகளை மாற்றுவதோ அல்லது பக்கவிளைவுகளை ஏற்படுத்துவதோ தூய்மையற்ற செயற்கூறுகள் ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "Which of the following functions build the abstract data type?",
+    "question_text_ta": "அருவமாக்கப்பட்ட தரவு வகையை (ADT) உருவாக்கும் செயற்கூறுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Constructors (ஆக்கிகள்)" },
+      { "key": "B", "text": "Destructors (அழிப்பிகள்)" },
+      { "key": "C", "text": "Recursive" },
+      { "key": "D", "text": "Nested" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Constructors build the abstract data type by bundling different pieces of information.",
+    "explanation_ta": "ஆக்கிகள் (Constructors) பல தரவுத் துண்டுகளை ஒன்றிணைத்து அருவமாக்கப்பட்ட தரவு வகையை உருவாக்குகின்றன.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "Which of the following functions retrieve information from the data type?",
+    "question_text_ta": "தரவு வகையிலிருந்து தகவல்களை மீட்டெடுக்கும் செயற்கூறுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Constructors (ஆக்கிகள்)" },
+      { "key": "B", "text": "Selectors (தெரிவிப்பிகள்)" },
+      { "key": "C", "text": "Recursive" },
+      { "key": "D", "text": "Nested" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Selectors are functions that extract or retrieve information from the ADT.",
+    "explanation_ta": "தெரிவிப்பிகள் (Selectors) தரவுப் பொருளிலிருந்து தேவையான தகவல்களைப் பிரித்தெடுத்து மீட்டெடுக்கின்றன.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "The data structure which is a mutable ordered sequence of elements is called:",
+    "question_text_ta": "மாற்றப்படக்கூடிய உறுப்புகளின் வரிசைப்படுத்தப்பட்ட தரவுக் கட்டமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Built in" },
+      { "key": "B", "text": "List (பட்டியல்)" },
+      { "key": "C", "text": "Tuple (டாப்பிள்)" },
+      { "key": "D", "text": "Derived data" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A List is a mutable, ordered sequence of elements enclosed within square brackets [].",
+    "explanation_ta": "பட்டியல் (List) என்பது சதுர அடைப்புக்குறிக்குள் குறிப்பிடப்படும் மாற்றக்கூடிய தொடர் வரிசையாகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "A sequence of immutable objects is called:",
+    "question_text_ta": "மாற்ற முடியாத உறுப்புகளின் வரிசைப்படுத்தப்பட்ட தொடர் எது?",
+    "options": [
+      { "key": "A", "text": "Built in" },
+      { "key": "B", "text": "List" },
+      { "key": "C", "text": "Tuple (டாப்பிள்)" },
+      { "key": "D", "text": "Derived data" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Tuples are immutable sequences of values surrounded by parentheses ().",
+    "explanation_ta": "டாப்பிள் (Tuple) என்பது மாற்ற முடியாத உறுப்புகளைக் கொண்ட அடைப்புக் குறிக்குள் தரப்படும் தொடராகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "A data type whose representation is known is called:",
+    "question_text_ta": "தரவு வகை எவ்வாறு கட்டமைக்கப்பட்டுள்ளது என்ற விவரம் வெளிப்படையாகத் தெரிந்தால் அது என்ன வகை?",
+    "options": [
+      { "key": "A", "text": "Built in datatype" },
+      { "key": "B", "text": "Derived datatype" },
+      { "key": "C", "text": "Concrete datatype (உறுதியான தரவு வகை)" },
+      { "key": "D", "text": "Abstract datatype" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A concrete data type is one whose underlying representation and implementation is known.",
+    "explanation_ta": "உறுதியான தரவு வகை (Concrete datatype) என்பது அதன் கட்டமைப்பு மற்றும் செயல்பாட்டு விவரம் முழுமையாகத் தெரிந்ததாகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "The data type whose representation is unknown is called:",
+    "question_text_ta": "தரவின் உள் கட்டமைப்பு மற்றும் செயல்படுத்தல் விவரம் மறைக்கப்பட்ட தரவு வகை எது?",
+    "options": [
+      { "key": "A", "text": "Built in datatype" },
+      { "key": "B", "text": "Derived datatype" },
+      { "key": "C", "text": "Concrete datatype" },
+      { "key": "D", "text": "Abstract datatype (அருவமாக்கப்பட்ட தரவு வகை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Abstract Data Types (ADTs), implementation details are hidden behind constructors and selectors.",
+    "explanation_ta": "அருவமாக்கப்பட்ட தரவு வகை (ADT) அதன் உட்புற அமைப்பை மறைத்து செயல்பாடுகளை மட்டுமே காட்டுகிறது.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "Which of the following is a compound structure made of a list or tuple?",
+    "question_text_ta": "பட்டியல் அல்லது டாப்பிள் மூலம் உருவாக்கப்படும் ஒரு கலப்பு கட்டமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Pair (ஜோடி)" },
+      { "key": "B", "text": "Triplet" },
+      { "key": "C", "text": "Single" },
+      { "key": "D", "text": "Quadrat" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Any way of bundling two values together into one is considered a Pair.",
+    "explanation_ta": "இரண்டு மதிப்புகளை ஒன்றாக இணைக்கும் எந்தவொரு முறையும் ஜோடி (Pair) எனக் கருதப்படுகிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "question_text_en": "Which of the following allows us to name the various parts of a multi-item object?",
+    "question_text_ta": "பல பகுதிகளைக் கொண்ட ஒரு பொருளின் ஒவ்வொரு பகுதிக்கும் பெயரிட உதவுவது எது?",
+    "options": [
+      { "key": "A", "text": "Tuples" },
+      { "key": "B", "text": "Lists" },
+      { "key": "C", "text": "Classes (இனக்குழுக்கள்)" },
+      { "key": "D", "text": "Quadrats" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Class/structure constructs allow multi-item objects to have named fields/attributes.",
+    "explanation_ta": "இனக்குழு (Class) அமைப்புகள் பல உறுப்புகளைக் கொண்ட பொருளின் ஒவ்வொரு பகுதிக்கும் தனித்தனிப் பெயர்களை வழங்க அனுமதிக்கின்றன.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Which of the following refers to the visibility of variables in one part of a program to another?",
+    "question_text_ta": "நிரலின் ஒரு பகுதியில் உள்ள மாறிகள் மற்றொரு பகுதியில் காணக்கூடிய தன்மையை (visibility) குறிப்பது எது?",
+    "options": [
+      { "key": "A", "text": "Scope (வரையெல்லை)" },
+      { "key": "B", "text": "Memory" },
+      { "key": "C", "text": "Address" },
+      { "key": "D", "text": "Accessibility" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Scope refers to the accessibility and visibility of a variable throughout a program.",
+    "explanation_ta": "வரையெல்லை (Scope) என்பது நிரலின் ஒரு பகுதியிலிருந்து மற்றொரு பகுதிக்கு ஒரு மாறியின் அணுகலைக் குறிக்கிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "The process of binding a variable name with an object is called:",
+    "question_text_ta": "ஒரு பொருள் மற்றும் மாறியின் பெயரைப் பிணைக்கும் செயல்முறை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Scope" },
+      { "key": "B", "text": "Mapping (தளவமைப்பு)" },
+      { "key": "C", "text": "Late binding" },
+      { "key": "D", "text": "Early binding" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Mapping is the process of binding a variable name with an object in memory using the assignment operator.",
+    "explanation_ta": "மாறியின் பெயரை நினைவகத்தில் உள்ள பொருளுடன் பிணைக்கும் செயல்முறை தளவமைப்பு (Mapping) எனப்படும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Which of the following symbol is used in programming languages to map a variable and object?",
+    "question_text_ta": "நிரலாக்க மொழிகளில் மாறிகளையும் பொருள்களையும் மேப் செய்யப் பயன்படும் குறியீடு எது?",
+    "options": [
+      { "key": "A", "text": "::" },
+      { "key": "B", "text": ":=" },
+      { "key": "C", "text": "=" },
+      { "key": "D", "text": "==" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The equal to sign (=) is used in programming languages to map a variable with an object.",
+    "explanation_ta": "நிரலாக்க மொழிகளில் மாறியை பொருளுடன் இணைக்க சமக்குறி (=) பயன்படுகிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Containers for mapping names of variables to objects are called:",
+    "question_text_ta": "மாறிகளின் பெயர்களைப் பொருட்களுடன் இணைப்பதற்கான கொள்கலன்கள் (Containers) எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Scope" },
+      { "key": "B", "text": "Mapping" },
+      { "key": "C", "text": "Binding" },
+      { "key": "D", "text": "Namespaces (பெயர்வெளிகள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Namespaces are dictionary-like containers that map variable names to memory objects.",
+    "explanation_ta": "பெயர்வெளிகள் (Namespaces) என்பது மாறிகளின் பெயர்களை பொருள்களோடு இணைத்து வைக்கும் கொள்கலன்கள் ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Which scope refers to variables defined in the current executing function?",
+    "question_text_ta": "தற்போது இயங்கும் செயற்கூறின் உள்ளே வரையறுக்கப்படும் மாறிகளைக் குறிக்கும் வரையெல்லை எது?",
+    "options": [
+      { "key": "A", "text": "Local Scope (உள்ளமை வரையெல்லை)" },
+      { "key": "B", "text": "Global scope" },
+      { "key": "C", "text": "Module scope" },
+      { "key": "D", "text": "Function Scope" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Local scope refers to variables defined within the current function body.",
+    "explanation_ta": "செயற்கூறின் உள்ளே அறிவிக்கப்பட்ட மாறிகள் உள்ளமை வரையெல்லையைக் (Local Scope) கொண்டிருக்கும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Which rule is used to decide the order in which scopes are searched for variable resolution?",
+    "question_text_ta": "மாறிகளைத் தேடும் முன்னுரிமை வரிசையைத் தீர்மானிக்க எந்த விதி பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "LEGB rule" },
+      { "key": "B", "text": "BODMAS rule" },
+      { "key": "C", "text": "FIFO rule" },
+      { "key": "D", "text": "LIFO rule" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Python resolves variables hierarchically via LEGB: Local, Enclosed, Global, Built-in.",
+    "explanation_ta": "மாறிகளின் வரையெல்லை LEGB (Local, Enclosed, Global, Built-in) விதியின்படி வரிசையாகத் தேடப்படுகிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "question_text_en": "Which members of a class can be handled only from within the class?",
+    "question_text_ta": "இனக்குழுவின் உள்ளே இருந்து மட்டுமே அணுகக்கூடிய உறுப்பினர்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Public members" },
+      { "key": "B", "text": "Protected members" },
+      { "key": "C", "text": "Secured members" },
+      { "key": "D", "text": "Private members (தனிப்பட்ட உறுப்பினர்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Private class members cannot be accessed from outside the class boundary.",
+    "explanation_ta": "தனிப்பட்ட உறுப்பினர்களை (Private members) இனக்குழுவின் உள்ளே மட்டுமே அணுக முடியும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "The word Algorithm comes from the name of which Persian mathematician?",
+    "question_text_ta": "அல்காரிதம் (Algorithm) என்ற சொல் எந்த பாரசீகக் கணிதவியலாளரின் பெயரிலிருந்து வந்தது?",
+    "options": [
+      { "key": "A", "text": "Abu Jafar Mohammed ibn Musa al Khowarizmi" },
+      { "key": "B", "text": "Al-Biruni" },
+      { "key": "C", "text": "Omar Khayyam" },
+      { "key": "D", "text": "Al-Kindi" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The term Algorithm originates from 9th-century mathematician Abu Jafar Mohammed ibn Musa al Khowarizmi.",
+    "explanation_ta": "பாரசீகக் கணிதவியலாளர் அபு ஜாஃபர் முஹம்மது இப்னு மூசா அல்-குவாரிஸ்மியின் பெயரிலிருந்தே அல்காரிதம் என்ற சொல் உருவானது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "Which of the following sorting algorithms makes only one exchange for every pass through the list?",
+    "question_text_ta": "ஒவ்வொரு சுற்றிலும் (pass) ஒரே ஒரு பரிமாற்றத்தை (exchange) மட்டுமே செய்யும் வரிசையாக்க முறை எது?",
+    "options": [
+      { "key": "A", "text": "Bubble sort" },
+      { "key": "B", "text": "Insertion sort" },
+      { "key": "C", "text": "Selection sort (தேர்ந்தெடுப்பு வரிசையாக்கம்)" },
+      { "key": "D", "text": "Merge sort" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Selection sort improves on bubble sort by executing only one swap per pass.",
+    "explanation_ta": "தேர்ந்தெடுப்பு வரிசையாக்கம் (Selection sort) ஒவ்வொரு சுற்றிலும் மிகச்சிறிய உறுப்பைக் கண்டறிந்து ஒரே ஒரு முறை மட்டுமே இடமாற்றம் செய்கிறது.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "The two primary measures for the efficiency of an algorithm are:",
+    "question_text_ta": "ஒரு நெறிமுறையின் செயல்திறனை அளவிடும் இரண்டு முக்கிய காரணிகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Processor and memory" },
+      { "key": "B", "text": "Complexity and capacity" },
+      { "key": "C", "text": "Time and Space (நேரம் மற்றும் இடம்)" },
+      { "key": "D", "text": "Data and speed" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Time complexity and space complexity are the two pillars defining algorithmic efficiency.",
+    "explanation_ta": "ஒரு நெறிமுறையின் திறனைத் தீர்மானிப்பது அது எடுத்துக்கொள்ளும் நேரமும் (Time) நினைவக இடமும் (Space) ஆகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "Which asymptotic notation is used to describe the worst-case time complexity of an algorithm?",
+    "question_text_ta": "ஒரு நெறிமுறையின் மிக மோசமான நிலையை (Worst case) விவரிக்கப் பயன்படும் குறியீடு எது?",
+    "options": [
+      { "key": "A", "text": "Big O" },
+      { "key": "B", "text": "Big Ω" },
+      { "key": "C", "text": "Big Θ" },
+      { "key": "D", "text": "Big S" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Big O notation describes an algorithm's upper bound (worst-case scenario).",
+    "explanation_ta": "பிக் ஓ (Big O) குறியீடு ஒரு நெறிமுறையின் அதிகபட்ச மேல் எல்லை அல்லது மிக மோசமான நிலையை விவரிக்கிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "Binary search is also called as:",
+    "question_text_ta": "இருbinary search (இருமத் தேடல்) வேறு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Linear search" },
+      { "key": "B", "text": "Sequential search" },
+      { "key": "C", "text": "Random search" },
+      { "key": "D", "text": "Half-interval search (அரை-இடைவெளி தேடல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Binary search divides the sorted array into halves, hence called half-interval search.",
+    "explanation_ta": "இருமத் தேடல் ஒவ்வொரு நிலையிலும் தேடல் பகுதியை பாதியாகப் பிரிப்பதால் அரை-இடைவெளி தேடல் (Half-interval search) என்றும் அழைக்கப்படுகிறது.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "question_text_en": "In dynamic programming, the technique of storing previously computed sub-problem results is called:",
+    "question_text_ta": "டைனமிக் புரோகிராமிங்கில் முன்னர் தீர்க்கப்பட்ட துணைப் பிரச்சனைகளின் முடிவுகளைச் சேமித்து மீண்டும் பயன்படுத்தும் நுட்பம் எது?",
+    "options": [
+      { "key": "A", "text": "Saving value property" },
+      { "key": "B", "text": "Storing value property" },
+      { "key": "C", "text": "Memoization (நினைவிருத்தல்)" },
+      { "key": "D", "text": "Mapping" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Memoization caches results of expensive function calls to avoid recomputing overlapping sub-problems.",
+    "explanation_ta": "மீண்டும் மீண்டும் வரும் துணைப் பிரச்சனைகளைத் திரும்பத் திரும்ப கணக்கிடாமல் சேமித்து வைக்கும் முறை நினைவிருத்தல் (Memoization) ஆகும்.",
+    "difficulty": "easy"
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The money invested in the call money market provides high liquidity with:",
+    "question_text_ta": "அழைப்புப் பணச் சந்தையில் முதலீடு செய்யப்படும் பணம் அதிக நீர்மைத் தன்மையுடன் எதனைத் தருகிறது?",
+    "options": [
+      { "key": "A", "text": "Low Profitability (குறைவான இலாபத்தன்மை)" },
+      { "key": "B", "text": "High Profitability" },
+      { "key": "C", "text": "Limited Profitability" },
+      { "key": "D", "text": "Medium Profitability" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Call money market investments provide immediate day-to-day liquidity to commercial banks, but offer relatively low profitability.",
+    "explanation_ta": "அழைப்புப் பணச் சந்தையானது வங்கிகளுக்கு உடனடி நீர்மைத் தன்மையைத் தந்தாலும், அதிலிருந்து கிடைக்கும் இலாபத்தன்மை மிகக் குறைவாகவே இருக்கும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "A major player and nerve centre in the money market is the:",
+    "question_text_ta": "பணச் சந்தையின் முதன்மையான பங்கேற்பாளராகவும் மைய நரம்பாகவும் விளங்குவது எது?",
+    "options": [
+      { "key": "A", "text": "Commercial Bank (வணிக வங்கி)" },
+      { "key": "B", "text": "Reserve Bank of India" },
+      { "key": "C", "text": "State Bank of India" },
+      { "key": "D", "text": "Central Bank" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commercial banks are the dominant institutions and the nerve centre of the money market, serving as the principal suppliers of short-term loanable funds.",
+    "explanation_ta": "வணிக வங்கிகள் குறுகிய கால நிதியை வழங்குவதில் முதன்மையான பங்களிப்பை வழங்கி பணச் சந்தையின் நரம்பு மையமாகச் செயல்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Debt instruments issued by corporate houses for raising short-term financial resources from the money market are called:",
+    "question_text_ta": "பணச் சந்தையிலிருந்து குறுகிய கால நிதியைப் பெறுவதற்காகத் தொழில் நிறுவனங்களால் வெளியிடப்படும் கடன் ஆவணங்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Commercial Paper (வணிகத்தாள்)" },
+      { "key": "B", "text": "Treasury Bills" },
+      { "key": "C", "text": "Certificate of Deposit" },
+      { "key": "D", "text": "Government Securities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commercial Papers (CPs) are unsecured short-term promissory notes issued by highly rated corporate entities to meet seasonal and working capital requirements.",
+    "explanation_ta": "வணிகத்தாள்கள் என்பது நற்பெயரிலுள்ள பெருநிறுவனங்களால் குறுகிய கால பணத் தேவைகளுக்காக வெளியிடப்படும் பிணையற்ற கடன் ஆவணங்களாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The market for buying and selling of commercial bills of exchange is known as the:",
+    "question_text_ta": "வணிக மாற்றுச் சீட்டுகளை வாங்குவதற்கும் விற்பதற்குமான சந்தை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Commercial Bill Market (வணிகச் சீட்டுச் சந்தை)" },
+      { "key": "B", "text": "Commercial Paper Market" },
+      { "key": "C", "text": "Treasury Bill Market" },
+      { "key": "D", "text": "Capital Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The commercial bill market is a sub-market of the money market that deals with the discounting and trading of trade bills of exchange arising out of commercial transactions.",
+    "explanation_ta": "வணிக நடவடிக்கைகளினால் உருவாகும் மாற்றுச் சீட்டுகளை தள்ளுபடி செய்யவும் வர்த்தகம் செய்யவும் உதவும் சந்தை வணிகச் சீட்டுச் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "A market for short-term loanable funds having a maturity of not exceeding one year is known as:",
+    "question_text_ta": "ஒரு வருடத்திற்கு மிகாமல் முதிர்வுக் காலம் கொண்ட குறுகிய காலக் கடன் நிதிக்கான சந்தை:",
+    "options": [
+      { "key": "A", "text": "Money Market (பணச் சந்தை)" },
+      { "key": "B", "text": "Capital Market" },
+      { "key": "C", "text": "Stock Exchange" },
+      { "key": "D", "text": "Foreign Exchange Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The money market deals exclusively with financial claims and instruments maturing in one year or less.",
+    "explanation_ta": "பணச் சந்தை என்பது ஒரு வருடத்திற்கு உட்பட்ட குறுகிய கால முதிர்வுக் காலத்தைக் கொண்ட நிதி ஆவணங்களை மட்டுமே வர்த்தகம் செய்யும் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "What is the minimum face value amount for which a single Treasury Bill is issued in India?",
+    "question_text_ta": "இந்தியாவில் ஒரு கருவூலப் பட்டியல் வெளியிடப்படும் குறைந்தபட்ச முகமதிப்புத் தொகை என்ன?",
+    "options": [
+      { "key": "A", "text": "₹25,000" },
+      { "key": "B", "text": "₹1,000" },
+      { "key": "C", "text": "₹50,000" },
+      { "key": "D", "text": "₹5,00,000" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Treasury Bills are issued in minimum denominations of ₹25,000 and in multiples of ₹25,000 thereafter.",
+    "explanation_ta": "கருவூலப் பட்டியல்கள் குறைந்தபட்சம் ₹25,000 மற்றும் அதன் மடங்குகளில் மட்டுமே வெளியிடப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "What is the minimum face value amount for an issue of Commercial Paper or Certificate of Deposit?",
+    "question_text_ta": "ஒரு வணிகத்தாள் அல்லது வைப்புச் சான்றிதழின் குறைந்தபட்ச வெளியீட்டுத் தொகை என்ன?",
+    "options": [
+      { "key": "A", "text": "₹5,00,000 (₹5 இலட்சம்)" },
+      { "key": "B", "text": "₹25,000" },
+      { "key": "C", "text": "₹1,00,000" },
+      { "key": "D", "text": "₹10,00,000" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Money market instruments like Certificates of Deposit and Commercial Papers have a minimum transaction denomination of ₹5 lakhs.",
+    "explanation_ta": "வைப்புச் சான்றிதழ் மற்றும் வணிகத்தாள் ஆகியவை குறைந்தபட்சம் ₹5 இலட்சம் மதிப்பிற்கு வெளியிடப்படும் பெருமதிப்பு ஆவணங்களாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Who acts as the supreme statutory regulator of the money market in India?",
+    "question_text_ta": "இந்திய பணச் சந்தையின் தலைமை சட்டபூர்வ ஒழுங்குமுறை ஆணையராகச் செயல்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Reserve Bank of India (RBI / பாரத ரிசர்வ் வங்கி)" },
+      { "key": "B", "text": "SEBI" },
+      { "key": "C", "text": "Ministry of Corporate Affairs" },
+      { "key": "D", "text": "State Bank of India" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Reserve Bank of India (RBI) is the central bank and the apex regulator governing all money market institutions, liquidity, and short-term interest rates in India.",
+    "explanation_ta": "இந்தியாவில் பணச் சந்தையின் நீர்மைத் தன்மை மற்றும் வங்கிகளை வழிநடத்தும் உச்சபட்ச ஒழுங்குமுறை ஆணையமாக ரிசர்வ் வங்கி விளங்குகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Government securities are commonly known as 'Gilt-Edged' securities because:",
+    "question_text_ta": "அரசுப் பத்திரங்கள் 'தங்கமுனைப் பத்திரங்கள்' (Gilt-Edged Securities) என்று அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They carry zero credit risk and guarantee timely payment of interest and principal (அரசு பொறுப்பேற்பதால் கடன் இடரற்றவை மற்றும் பாதுகாப்பானவை)" },
+      { "key": "B", "text": "They are physically printed with pure gold ink" },
+      { "key": "C", "text": "They can be converted directly into gold bullion at banks" },
+      { "key": "D", "text": "They are owned exclusively by wealthy jewelry merchants" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Government securities are called gilt-edged because they represent sovereign debt obligations with virtually zero credit risk regarding principal and interest payments.",
+    "explanation_ta": "அரசின் உத்தரவாதம் இருப்பதால் அசல் மற்றும் வட்டி இழப்புக்கான இடர் பூஜ்ஜியமாக உள்ளதால் இவை தங்கமுனைப் பத்திரங்கள் எனப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which department of the Reserve Bank of India manages and undertakes the issue of government securities?",
+    "question_text_ta": "அரசுப் பத்திரங்களை வெளியிடும் பொறுப்பை ரிசர்வ் வங்கியின் எந்தப் பிரிவு மேற்கொள்கிறது?",
+    "options": [
+      { "key": "A", "text": "Public Debt Office (PDO / பொதுக் கடன் அலுவலகம்)" },
+      { "key": "B", "text": "Department of Currency Management" },
+      { "key": "C", "text": "Exchange Control Department" },
+      { "key": "D", "text": "Foreign Trade Office" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Public Debt Office (PDO) of the RBI manages the public debt of Central and State governments and handles the issuance of government securities.",
+    "explanation_ta": "ரிசர்வ் வங்கியின் பொதுக் கடன் அலுவலகம் (PDO) அரசுப் பத்திரங்களை வெளியிடும் பணிகளையும் நிர்வகிக்கும் பொறுப்பையும் மேற்கொள்கிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The operation by which the RBI gradually acquires government securities nearing maturity through stock exchanges to facilitate smooth redemption is termed:",
+    "question_text_ta": "முதிர்வடையும் நிலையிலுள்ள அரசுப் பத்திரங்களை எளிதாக மீட்டெடுக்க ஏதுவாக ரிசர்வ் வங்கி படிப்படியாக வாங்கும் செயல்முறை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Grooming (தயார்படுத்துதல்)" },
+      { "key": "B", "text": "Switching" },
+      { "key": "C", "text": "Auctioning" },
+      { "key": "D", "text": "Underwriting" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Grooming refers to the gradual acquisition of securities nearing maturity by the RBI through secondary markets to prevent redemption market shocks.",
+    "explanation_ta": "முதிர்வு தேதியை நெருங்கும் பத்திரங்களை சந்தையில் திடீர் பாதிப்பு ஏற்படாத வண்ணம் ரிசர்வ் வங்கி வாங்குவது தயார்படுத்துதல் (Grooming) எனப்படும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The simultaneous purchase of one government security against the sale of another carried out by the RBI as part of its open market operations is called:",
+    "question_text_ta": "வெளிச்சந்தை நடவடிக்கைகளின் ஒரு பகுதியாக ஒரு அரசுப் பத்திரத்தை விற்று மற்றொரு பத்திரத்தை ரிசர்வ் வங்கி வாங்கும் முறை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Switching (மாற்றுச் செயல்பாடு)" },
+      { "key": "B", "text": "Grooming" },
+      { "key": "C", "text": "Factoring" },
+      { "key": "D", "text": "Rigging" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Switching is the operation whereby the central bank purchases one security while simultaneously selling another security in the secondary market to adjust liquidity and yield structures.",
+    "explanation_ta": "ரிசர்வ் வங்கி ஒரு குறிப்பிட்ட அரசுப் பத்திரத்தை விற்றுக்கொண்டு அதே வேளையில் மற்றொன்றை வாங்கும் செயல்பாடு மாற்றுச் செயல்பாடு (Switching) எனப்படும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which of the following is NOT a standard tenor for Treasury Bills issued by the Government of India?",
+    "question_text_ta": "இந்திய அரசால் வெளியிடப்படும் வழக்கமான கருவூலப் பட்டியல் கால அளவு அல்லாதது எது?",
+    "options": [
+      { "key": "A", "text": "5-Year T-Bill (5 வருட கருவூலப் பட்டியல்)" },
+      { "key": "B", "text": "91-Day T-Bill" },
+      { "key": "C", "text": "182-Day T-Bill" },
+      { "key": "D", "text": "364-Day T-Bill" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Treasury bills are strictly short-term instruments issued for 91-day, 182-day, or 364-day durations. Multi-year government borrowings take the form of Dated Government Bonds, not T-Bills.",
+    "explanation_ta": "கருவூலப் பட்டியல்கள் 91 நாட்கள், 182 நாட்கள் மற்றும் 364 நாட்கள் என்ற கால அளவுகளிலேயே வெளியிடப்படும்; 5 வருடப் பத்திரம் பணச் சந்தைக் கருவூலப் பட்டியல் அல்ல."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Treasury Bills are issued at a ______ and redeemed at ______.",
+    "question_text_ta": "கருவூலப் பட்டியல்கள் ______ வெளியிடப்பட்டு, ______ மீட்கப்படுகின்றன.",
+    "options": [
+      { "key": "A", "text": "Discount; Par (face value) (தள்ளுபடியில்; முகமதிப்பில்)" },
+      { "key": "B", "text": "Premium; Par" },
+      { "key": "C", "text": "Par; Discount" },
+      { "key": "D", "text": "Face value; Discount" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Treasury bills are zero-coupon instruments issued at a discount to their face value and redeemed at full par value at maturity, with the difference representing the investor's return.",
+    "explanation_ta": "கருவூலப் பட்டியல்கள் வட்டியில்லா ஆவணங்கள்; இவை முகமதிப்பை விடக் குறைவான தள்ளுபடி விலையில் வெளியிடப்பட்டு, முதிர்வின் போது முழு முகமதிப்பில் திருப்பிச் செலுத்தப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which international money market is recognized as the oldest, most developed, and leading money market in the world?",
+    "question_text_ta": "உலகின் மிகப் பழமையான, மிகவும் வளர்ச்சியடைந்த மற்றும் முதன்மையான பணச் சந்தையாக அங்கீகரிக்கப்பட்டுள்ளது எது?",
+    "options": [
+      { "key": "A", "text": "London Money Market (இலண்டன் பணச் சந்தை)" },
+      { "key": "B", "text": "New York Money Market" },
+      { "key": "C", "text": "Tokyo Money Market" },
+      { "key": "D", "text": "Mumbai Money Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The London Money Market is the oldest, most developed, and leading money market globally, followed by the New York Money Market.",
+    "explanation_ta": "இலண்டன் பணச் சந்தையே உலகின் மிகப் பழமையான மற்றும் முதன்மையான பணச் சந்தையாகும்; இதற்கு அடுத்தபடியாக நியூயார்க் பணச் சந்தை விளங்குகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Money at Call and Short Notice in the inter-bank market typically has a loan duration of:",
+    "question_text_ta": "வங்கிகளுக்கு இடையேயான அழைப்பு மற்றும் குறு அறிவிப்புப் பணச் சந்தையின் கடன் கால அளவு:",
+    "options": [
+      { "key": "A", "text": "1 day to 14 days (1 நாள் முதல் 14 நாட்கள் வரை)" },
+      { "key": "B", "text": "1 year to 5 years" },
+      { "key": "C", "text": "30 days to 90 days" },
+      { "key": "D", "text": "5 years to 10 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Call money is borrowed or lent for a single day (overnight), while notice money extends from 2 days up to 14 days without collateral.",
+    "explanation_ta": "அழைப்புப் பணம் ஒரு நாளுக்கும் (Overnight), குறு அறிவிப்புப் பணம் 2 முதல் 14 நாட்கள் வரையிலும் பிணையங்களின்றி பரிமாறப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "A Certificate of Deposit (CD) is issued primarily by:",
+    "question_text_ta": "வைப்புச் சான்றிதழ்களை (Certificate of Deposit) முதன்மையாக வெளியிடுபவர்கள் யார்?",
+    "options": [
+      { "key": "A", "text": "Commercial Banks and Special Financial Institutions (வணிக வங்கிகள் மற்றும் நிதி நிறுவனங்கள்)" },
+      { "key": "B", "text": "Reserve Bank of India on behalf of Government" },
+      { "key": "C", "text": "Unincorporated sole traders" },
+      { "key": "D", "text": "Local municipalities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Certificates of Deposit are negotiable short-term instruments issued by scheduled commercial banks and select development financial institutions to mobilize bulk deposits.",
+    "explanation_ta": "வைப்புச் சான்றிதழ்கள் வணிக வங்கிகளாலும் பிற நிதி நிறுவனங்களாலும் பெருமளவு நிதியைத் திரட்ட வெளியிடப்படும் ஆவணங்களாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which of the following is a key difference between Money Market and Capital Market regarding place of transaction?",
+    "question_text_ta": "பரிவர்த்தனை நடைபெறும் இடம் குறித்து பணச் சந்தைக்கும் மூலதனச் சந்தைக்கும் இடையே உள்ள வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Money market has no formal place (mostly transacted over phone/screens), while capital market has formal stock exchanges (பணச் சந்தைக்கு முறையான இடமில்லை; மூலதனச் சந்தைக்கு பங்குச்சந்தை உண்டு)" },
+      { "key": "B", "text": "Money market operates only in physical auction halls" },
+      { "key": "C", "text": "Capital market has no location anywhere" },
+      { "key": "D", "text": "Both are legally barred from electronic trading" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The money market has no formal trading exchange floor and transactions are concluded electronically or over telecommunications, whereas the capital market operates through formal stock exchanges.",
+    "explanation_ta": "பணச் சந்தைக்கென குறிப்பிட்ட அமைவிடமில்லை; தொலைபேசி மற்றும் கணினி மூலம் பரிவர்த்தனை நடக்கிறது. ஆனால் மூலதனச் சந்தைக்கு பங்குச்சந்தை என்ற முறையான இடமுண்டு."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "What is the primary function of a commercial bill of exchange?",
+    "question_text_ta": "வணிக மாற்றுச் சீட்டின் முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "To finance the credit purchase and sale of goods in trade (கடன் விற்பனை மற்றும் கொள்முதலுக்கு குறுகிய கால நிதியளிப்பது)" },
+      { "key": "B", "text": "To acquire permanent factory land" },
+      { "key": "C", "text": "To pay annual government corporate taxes" },
+      { "key": "D", "text": "To guarantee lifelong equity ownership in a firm" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commercial bills of exchange are drawn by sellers on buyers to finance trade credit during commercial transactions, and can be discounted with banks for immediate funds.",
+    "explanation_ta": "பொருட்களைக் கடனாக வாங்கும்போதும் விற்கும்போதும் கடன் வணிகத்திற்கு நிதி வசதியளிப்பதே வணிக மாற்றுச் சீட்டின் பணியாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which of the following is a participant operating in the Indian money market?",
+    "question_text_ta": "இந்திய பணச் சந்தையில் செயல்படும் பங்கேற்பாளர் யார்?",
+    "options": [
+      { "key": "A", "text": "All of these (மேற்கண்ட அனைத்தும்)" },
+      { "key": "B", "text": "Reserve Bank of India and State Governments" },
+      { "key": "C", "text": "Commercial Banks and Mutual Funds" },
+      { "key": "D", "text": "Non-Banking Financial Companies (NBFCs)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Participants in the money market include the RBI, Central and State Governments, Commercial Banks, Mutual Funds, and NBFCs.",
+    "explanation_ta": "ரிசர்வ் வங்கி, அரசுகள், வணிக வங்கிகள், பரஸ்பர நிதிகள், மற்றும் NBFC-கள் ஆகியவை பணச் சந்தையின் முக்கியப் பங்கேற்பாளர்களாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Commercial Paper was introduced into the Indian money market based on the recommendations of which committee?",
+    "question_text_ta": "இந்திய பணச் சந்தையில் வணிகத்தாள் எந்தக் குழுவின் பரிந்துரையின் அடிப்படையில் அறிமுகப்படுத்தப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Vaghul Working Group (வாகுல் பணிக்குழு)" },
+      { "key": "B", "text": "Narasimham Committee" },
+      { "key": "C", "text": "Tendulkar Committee" },
+      { "key": "D", "text": "Chakravarty Committee" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commercial Papers were introduced in India in 1990 following the recommendations of the Vaghul Working Group on the Money Market.",
+    "explanation_ta": "வாகுல் பணிக்குழுவின் பரிந்துரைகளின் அடிப்படையில் 1990-ல் வணிகத்தாள்கள் இந்திய பணச் சந்தையில் அறிமுகப்படுத்தப்பட்டன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The secondary market price discovery mechanism is present in:",
+    "question_text_ta": "இரண்டாம் நிலைச் சந்தை விலை கண்டறியும் வழிமுறை எதில் காணப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Capital Market (மூலதனச் சந்தையில் உள்ளது; பணச் சந்தையில் இல்லை)" },
+      { "key": "B", "text": "Money Market only" },
+      { "key": "C", "text": "Neither market" },
+      { "key": "D", "text": "Unorganized market only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A formal, transparent price discovery mechanism exists in the capital market through exchange stock listings, whereas transactions in the money market are customized and predominantly settled over telecommunications without formal open price discovery.",
+    "explanation_ta": "மூலதனச் சந்தையில் தொடர் வர்த்தகம் மூலம் விலையைத் தீர்மானிக்கும் விலை கண்டறிதல் முறை உண்டு; ஆனால் பணச் சந்தையில் இம்முறை அமைந்திருக்கவில்லை."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Financial assets traded in the money market are called 'Near Money' because:",
+    "question_text_ta": "பணச் சந்தையில் வர்த்தகம் செய்யப்படும் நிதிச் சொத்துக்கள் 'அண்மைப் பணம்' (Near Money) என அழைக்கப்படக் காரணம்:",
+    "options": [
+      { "key": "A", "text": "They can be converted into cash readily without loss and with minimal cost (இழப்பின்றி மிகக் குறைந்த செலவில் உடனடியாகப் பணமாக மாற்ற முடியும் என்பதால்)" },
+      { "key": "B", "text": "They are kept physically close to the bank vault" },
+      { "key": "C", "text": "They represent physical gold coins only" },
+      { "key": "D", "text": "They are legal tender cash currencies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Instruments of the money market are termed 'near money' because of their high liquidity and safety, enabling quick conversion into liquid cash with almost zero loss of capital value.",
+    "explanation_ta": "இவ்வாவணங்களை மூலதன இழப்பின்றி மிக எளிதாகவும் விரைவாகவும் ரொக்கமாக மாற்றிக்கொள்ள முடியும் என்பதால் இவை 'அண்மைப் பணம்' எனப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "Which of the following describes the difference in market risk between Money Market and Capital Market instruments?",
+    "question_text_ta": "பணச் சந்தை மற்றும் மூலதனச் சந்தை ஆவணங்களின் சந்தை இடர் குறித்த ஒப்பீடு எது?",
+    "options": [
+      { "key": "A", "text": "Money market instruments have low credit and market risk; capital market instruments have high risk (பணச் சந்தையில் இடர் குறைவு; மூலதனச் சந்தையில் இடர் அதிகம்)" },
+      { "key": "B", "text": "Money market instruments carry infinite default risk" },
+      { "key": "C", "text": "Capital market shares carry guaranteed zero risk" },
+      { "key": "D", "text": "Both markets carry the exact same degree of credit and market risk" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because money market instruments are short-term and backed by governments, banks, and top corporations, they carry low credit and market risk compared to equities and debentures in the capital market.",
+    "explanation_ta": "பணச் சந்தை ஆவணங்கள் குறுகிய கால அளவும் நம்பகமான அமைப்புகளின் ஆதரவும் கொண்டிருப்பதால் சந்தை இடர் குறைவு; ஆனால் மூலதனச் சந்தையில் இடர் அதிகம்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "question_text_en": "The method of trading government securities where participants bid against one another and the securities are sold to the highest bidder is called:",
+    "question_text_ta": "பங்கேற்பாளர்கள் ஒருவருக்கொருவர் போட்டியிட்டு ஏலம் கோரி, அதிக விலைக்கு ஏலம் கேட்பவருக்கு பத்திரங்களை விற்பனை செய்யும் முறை:",
+    "options": [
+      { "key": "A", "text": "Auctioning (ஏலமுறை வர்த்தகம்)" },
+      { "key": "B", "text": "Switching" },
+      { "key": "C", "text": "Grooming" },
+      { "key": "D", "text": "Private placement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Auctioning is the competitive bidding process deployed by the RBI in the primary market whereby government securities are allotted to the highest qualifying bidder.",
+    "explanation_ta": "முதலீட்டாளர்கள் விலையைக் கோரி போட்டியிட்டு அதிக விலைக்குக் கேட்பவருக்கு அரசுப் பத்திரங்களை வழங்கும் முறை ஏலமுறை (Auctioning) ஆகும்."
+  }
+]

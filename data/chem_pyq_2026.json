@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Electrochemical process is used in the extraction of which of the following element?",
+    "question_text_ta": "பின்வருவனவற்றுள் எத்தனிம பிரித்தெடுத்தலில் மின் வேதி முறை பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Sodium (சோடியம்)" },
+      { "key": "B", "text": "Iron (இரும்பு)" },
+      { "key": "C", "text": "Silver (சில்வர்)" },
+      { "key": "D", "text": "Lead (லெட்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Highly electropositive reactive metals like Sodium ($\\text{Na}$) and Aluminium ($\\text{Al}$) cannot be reduced by carbon and are extracted via electrochemical reduction (Downs process for molten $\\text{NaCl}$).",
+    "explanation_ta": "அதிக மின்நேர்தன்மை கொண்ட சோடியம் ($\\text{Na}$) போன்ற வினைதிறன் மிக்க உலோகங்கள் கார்பனால் ஒடுக்க இயலாததால் மின்வேதி முறை (உருகிய $\\text{NaCl}$ மின்னாற்பகுத்தல்) மூலம் பிரித்தெடுக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The stability of $+1$ oxidation state increases in the sequence:",
+    "question_text_ta": "$+1$ ஆக்சிஜனேற்ற நிலையின் நிலைப்புத்தன்மை அதிகரிக்கும் வரிசை :",
+    "options": [
+      { "key": "A", "text": "$\\text{In} < \\text{Tl} < \\text{Ga} < \\text{Al}$" },
+      { "key": "B", "text": "$\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$" },
+      { "key": "C", "text": "$\\text{Ga} < \\text{In} < \\text{Al} < \\text{Tl}$" },
+      { "key": "D", "text": "$\\text{Tl} < \\text{In} < \\text{Ga} < \\text{Al}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Due to the inert pair effect down Group 13, the $ns^2$ valence electrons become increasingly reluctant to participate in bonding, so the stability of the $+1$ oxidation state increases down the group: $\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$.",
+    "explanation_ta": "13-ஆம் தொகுதியில் கீழே செல்லச் செல்ல மந்த இணை விளைவின் காரணமாக $ns^2$ எலக்ட்ரான்கள் பிணைப்பில் ஈடுபடுவது குறைவதால், $+1$ ஆக்சிஜனேற்ற நிலையின் நிலைப்புத்தன்மை $\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$ என்ற வரிசையில் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "$\\text{XeF}_6$ on complete hydrolysis produces:",
+    "question_text_ta": "$\\text{XeF}_6$-ன் முழுமையான நீராற் பகுப்பினால் உருவாவது :",
+    "options": [
+      { "key": "A", "text": "$\\text{XeO}_3$" },
+      { "key": "B", "text": "$\\text{XeOF}_4$" },
+      { "key": "C", "text": "$\\text{XeO}_2$" },
+      { "key": "D", "text": "$\\text{XeO}_2\\text{F}_2$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Complete hydrolysis of Xenon hexafluoride ($\\text{XeF}_6$) yields explosive solid Xenon trioxide ($\\text{XeO}_3$): $\\text{XeF}_6 + 3\\text{H}_2\\text{O} \\rightarrow \\text{XeO}_3 + 6\\text{HF}$ (whereas partial hydrolysis gives $\\text{XeOF}_4$ and $\\text{XeO}_2\\text{F}_2$).",
+    "explanation_ta": "$\\text{XeF}_6$-ன் முழுமையான நீராற்பகுத்தலில் செனான் டிரையாக்சைடு ($\\text{XeO}_3$) உருவாகிறது: $\\text{XeF}_6 + 3\\text{H}_2\\text{O} \\rightarrow \\text{XeO}_3 + 6\\text{HF}$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following statements is incorrect?",
+    "question_text_ta": "பின்வரும் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "$\\text{Co}^{3+}$ and $\\text{Fe}^{2+}$ have same number of unpaired electrons. ($\\text{Co}^{3+}$ மற்றும் $\\text{Fe}^{2+}$ ஆகியவை சம எண்ணிக்கையிலான தனித்த இணையாகாத எலக்ட்ரான்கள் உள்ளன.)" },
+      { "key": "B", "text": "Of all the known elements, Silver has the highest electrical conductivity at room temperature. (இதுவரை அறியப்பட்ட அனைத்து உலோகங்களில், அறை வெப்பநிலையில் வெள்ளியானது அதிக மின்கடத்தும் திறனைப் பெற்றுள்ளது.)" },
+      { "key": "C", "text": "To form a substitutional alloy, the difference between the atomic radii of solvent and solute should be less than $15\\%$. (ஒரு பதிலீடடைந்த உலோகக் கலவை உருவாக, கரைப்பான் மற்றும் கரைபொருள் ஆகியவற்றின் அணு ஆரங்களுக்கிடையேயான வேறுபாடு $15\\%$ விட குறைவாக இருக்க வேண்டும்.)" },
+      { "key": "D", "text": "If the standard electrode potential ($E^\\circ$) of a metal is large and negative, the metal is a powerful oxidising agent. (ஒரு உலோகத்தின் திட்ட மின்முனை மின்னழுத்த மதிப்பானது ($E^\\circ$) அதிக எதிர்க்குறி மதிப்பைப் பெற்றிருப்பின், அந்த உலோகமானது ஒரு வலிமையான ஆக்சிஜனேற்றி.)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A metal with a large negative standard reduction potential ($E^\\circ$) loses electrons very easily, making it a powerful REDUCING agent—not an oxidising agent. Hence statement (D) is incorrect.",
+    "explanation_ta": "அதிக எதிர்க்குறி திட்ட மின்முனை மின்னழுத்த ($E^\\circ$) மதிப்பைப் பெற்ற உலோகம் எளிதில் எலக்ட்ரானை இழந்து வலிமையான 'ஒடுக்கியாக' (reducing agent) செயல்படும்; ஆக்சிஜனேற்றியாக அல்ல. எனவே (D) தவறான கூற்றாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "How many geometrical isomers are possible for $[\\text{Pt}(\\text{Py})(\\text{NH}_3)(\\text{Br})(\\text{Cl})]$?",
+    "question_text_ta": "$[\\text{Pt}(\\text{Py})(\\text{NH}_3)(\\text{Br})(\\text{Cl})]$ என்ற அணைவுச் சேர்மத்திற்கு சாத்தியமான வடிவ மாற்றியங்கள் எத்தனை?",
+    "options": [
+      { "key": "A", "text": "$0$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$15$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A square planar complex of the type $[\\text{Mabcd}]$ with four different monodentate ligands exhibits $3$ geometrical isomers (obtained by fixing one ligand such as $\\text{Py}$ and placing each of the other three ligands $\\text{NH}_3$, $\\text{Br}$, or $\\text{Cl}$ trans to it).",
+    "explanation_ta": "$[\\text{Mabcd}]$ வகை தளச்சதுர அணைவுச் சேர்மமான $[\\text{Pt}(\\text{Py})(\\text{NH}_3)(\\text{Br})(\\text{Cl})]$-க்கு $3$ வடிவ மாற்றியங்கள் சாத்தியமாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Assertion: Due to Frenkel defect, density of the crystalline solid decreases.\nReason: In Frenkel defect, cation and anion leaves the crystal.",
+    "question_text_ta": "கூற்று : ஃபிரங்கல் குறைபாட்டின் காரணமாக, படிக திண்மத்தின் அடர்த்தி குறைகிறது.\nகாரணம் : ஃபிரங்கல் குறைபாட்டில் நேர் மற்றும் எதிர் அயனிகள் படிகத்தை விட்டு வெளியேறுகின்றன.",
+    "options": [
+      { "key": "A", "text": "Assertion is true but Reason is false. (கூற்று சரி ஆனால் காரணம் தவறு.)" },
+      { "key": "B", "text": "Both Assertion and Reason are true and Reason is the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி, மேலும் காரணமானது கூற்றிற்கான சரியான விளக்கமாகும்.)" },
+      { "key": "C", "text": "Both Assertion and Reason are false. (கூற்று மற்றும் காரணம் இரண்டும் தவறு.)" },
+      { "key": "D", "text": "Both Assertion and Reason are true but Reason is not the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி, ஆனால் காரணமானது கூற்றிற்கு சரியான விளக்கமல்ல.)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Both Assertion and Reason are false: In a Frenkel defect, a smaller cation leaves its normal lattice site and occupies an interstitial position within the same crystal; no ions leave the crystal, so the density remains unchanged.",
+    "explanation_ta": "கூற்று மற்றும் காரணம் இரண்டும் தவறு: ஃபிரங்கல் குறைபாட்டில் நேர் அயனியானது தன் அணிக்கோவைப் புள்ளியை விட்டு விலகி படிகத்தின் இடைச்செருகல் பகுதியில் இடம்பெறுவதால் எந்த அயனியும் படிகத்தை விட்டு வெளியேறுவதில்லை; எனவே படிகத்தின் அடர்த்தி மாறுவதில்லை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The half life period of a radioactive element is $140\\text{ days}$. After $560\\text{ days}$ $1\\text{ g}$ of element will be reduced to:",
+    "question_text_ta": "ஒரு கதிரியக்கத் தனிமத்தின் அரை வாழ் காலம் $140$ நாட்கள் எனில், $560$ நாட்களுக்குப் பின்னர், $1\\text{ g}$ தனிமமானது பின்வருமாறு குறைந்திருக்கும் :",
+    "options": [
+      { "key": "A", "text": "$\\left(\\frac{1}{8}\\right)\\text{ g}$" },
+      { "key": "B", "text": "$\\left(\\frac{1}{2}\\right)\\text{ g}$" },
+      { "key": "C", "text": "$\\left(\\frac{1}{16}\\right)\\text{ g}$" },
+      { "key": "D", "text": "$\\left(\\frac{1}{4}\\right)\\text{ g}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Number of half-lives $n = \\frac{t}{t_{1/2}} = \\frac{560}{140} = 4$. Remaining mass $N = N_0 \\left(\\frac{1}{2}\\right)^n = 1\\text{ g} \\times \\left(\\frac{1}{2}\\right)^4 = \\left(\\frac{1}{16}\\right)\\text{ g}$.",
+    "explanation_ta": "அரை வாழ் காலங்களின் எண்ணிக்கை $n = \\frac{560}{140} = 4$. மீதமுள்ள நிறை $N = 1 \\times \\left(\\frac{1}{2}\\right)^4 = \\left(\\frac{1}{16}\\right)\\text{ g}$."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The $\\text{pH}$ of sodium formate solution in terms of $K_a$ and the concentration of the electrolyte is:",
+    "question_text_ta": "$K_a$ மற்றும் மின்பகுளியின் செறிவுகளின் அடிப்படையில் சோடியம் பார்மேட் கரைசலின் $\\text{pH}$ என்பது :",
+    "options": [
+      { "key": "A", "text": "$\\text{pH} = 7 - \\frac{1}{2}\\text{p}K_a - \\frac{1}{2}\\log C$" },
+      { "key": "B", "text": "$\\text{pH} = 7 - \\frac{1}{2}\\text{p}K_a + \\frac{1}{2}\\log C$" },
+      { "key": "C", "text": "$\\text{pH} = 7 + \\frac{1}{2}\\text{p}K_a + \\frac{1}{2}\\log C$" },
+      { "key": "D", "text": "$\\text{pH} = 7 + \\frac{1}{2}\\text{p}K_a - \\frac{1}{2}\\log C$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Sodium formate ($\\text{HCOONa}$) is a salt of a weak acid ($\\text{HCOOH}$) and a strong base ($\\text{NaOH}$). For such a basic salt solution, $\\text{pH} = 7 + \\frac{1}{2}\\text{p}K_a + \\frac{1}{2}\\log C$.",
+    "explanation_ta": "சோடியம் பார்மேட் வலிமை குறைந்த அமிலம் மற்றும் வலிமை மிகு காரத்தால் ஆன உப்பு என்பதால் இதன் நீர்க்கரைசலின் $\\text{pH} = 7 + \\frac{1}{2}\\text{p}K_a + \\frac{1}{2}\\log C$ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The molar conductivity of a $0.5\\text{ mol dm}^{-3}$ solution of $\\text{AgNO}_3$ with specific conductance $5.76 \\times 10^{-3}\\text{ S cm}^{-1}$ at $298\\text{ K}$ is:",
+    "question_text_ta": "$298\\text{ K}$ வெப்பநிலையில் $0.5\\text{ mol dm}^{-3}$ செறிவுடைய $\\text{AgNO}_3$ கரைசலின் நியம கடத்துத்திறன் மதிப்பு $5.76 \\times 10^{-3}\\text{ S cm}^{-1}$ எனில், அதன் மோலார் கடத்துத்திறன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$0.086\\text{ S cm}^2\\text{ mol}^{-1}$" },
+      { "key": "B", "text": "$2.88\\text{ S cm}^2\\text{ mol}^{-1}$" },
+      { "key": "C", "text": "$28.8\\text{ S cm}^2\\text{ mol}^{-1}$" },
+      { "key": "D", "text": "$11.52\\text{ S cm}^2\\text{ mol}^{-1}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Molar conductivity $\\Lambda_m = \\frac{\\kappa \\times 1000}{M} = \\frac{5.76 \\times 10^{-3} \\times 1000}{0.5} = \\frac{5.76}{0.5} = 11.52\\text{ S cm}^2\\text{ mol}^{-1}$.",
+    "explanation_ta": "மோலார் கடத்துத்திறன் $\\Lambda_m = \\frac{\\kappa \\times 1000}{M} = \\frac{5.76 \\times 10^{-3} \\times 1000}{0.5} = 11.52\\text{ S cm}^2\\text{ mol}^{-1}$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "On which of the following properties does the coagulating power of an ion depend?",
+    "question_text_ta": "ஒரு அயனியின் வீழ்படிவாகும் திறன் பின்வரும் பண்புகளில் எதைச் சார்ந்து அமைந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "The magnitude of the charge on the ion alone. (அயனியின் மின்சுமையளவை மட்டும்.)" },
+      { "key": "B", "text": "Both magnitude and sign of the charge on the ion. (அயனியின் மின்சுமையளவு மற்றும் மின்சுமையின் குறி.)" },
+      { "key": "C", "text": "The sign of charge on the ion alone. (அயனியின் மின்சுமையின் குறியை மட்டும்.)" },
+      { "key": "D", "text": "Size of the ion alone. (அயனியின் உருவளவை மட்டும்.)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the Hardy-Schulze rule, coagulation is caused by ions carrying a charge opposite in sign to that of the colloidal particles, and the coagulating power increases with the magnitude (valency) of that charge.",
+    "explanation_ta": "ஹார்டி-ஷுல்ஸ் விதியின்படி, கூழ்மத் துகள்களின் மின்சுமைக்கு எதிர்க்குறி கொண்ட அயனிகளே திரிதலை ஏற்படுத்துகின்றன; மேலும் அயனியின் மின்சுமை அளவு அதிகரிக்க வீழ்படிவாக்கும் திறன் அதிகரிக்கிறது. எனவே மின்சுமையளவு மற்றும் குறி இரண்டையும் சார்ந்துள்ளது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Propan-2-ol on reaction with anhydrous $\\text{ZnCl}_2$ and concentrated $\\text{HCl}$ gives:",
+    "question_text_ta": "புரப்பன்-2-ஆல் நீரற்ற $\\text{ZnCl}_2$ மற்றும் அடர் $\\text{HCl}$ உடன் வினைபுரிந்து தருவது :",
+    "options": [
+      { "key": "A", "text": "1-chloropropane (1-குளோரோ புரப்பேன்)" },
+      { "key": "B", "text": "Ethyl chloride (எத்தில் குளோரைடு)" },
+      { "key": "C", "text": "2-chloro-2-methyl propane (2-குளோரோ-2-மெத்தில் புரப்பேன்)" },
+      { "key": "D", "text": "2-chloropropane (2-குளோரோ புரப்பேன்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "With Lucas reagent (anhydrous $\\text{ZnCl}_2$ + conc. $\\text{HCl}$), the secondary alcohol propan-2-ol ($\\text{CH}_3\\text{CH(OH)CH}_3$) undergoes nucleophilic substitution of $-\\text{OH}$ by $-\\text{Cl}$ to yield 2-chloropropane ($\\text{CH}_3\\text{CH(Cl)CH}_3$).",
+    "explanation_ta": "ஈரிணைய ஆல்கஹாலான புரப்பன்-2-ஆல் லூகாஸ் காரணியுடன் (நீரற்ற $\\text{ZnCl}_2$ + அடர் $\\text{HCl}$) வினைபுரிந்து '2-குளோரோ புரப்பேனை' (2-chloropropane) தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "$\\text{CH}_2=\\text{CH}_2 \\xrightarrow{\\text{(i) } \\text{O}_3,\\; \\text{(ii) } \\text{Zn/H}_2\\text{O}} X \\xrightarrow{\\text{NH}_3} Y$\n'$Y$' is:",
+    "question_text_ta": "$\\text{CH}_2=\\text{CH}_2 \\xrightarrow{\\text{(i) } \\text{O}_3,\\; \\text{(ii) } \\text{Zn/H}_2\\text{O}} X \\xrightarrow{\\text{NH}_3} Y$\n'$Y$' என்பது :",
+    "options": [
+      { "key": "A", "text": "Hexamethylene tetramine (ஹெக்சாமெத்திலீன் டெட்ரமீன்)" },
+      { "key": "B", "text": "Formaldehyde (பார்மால்டிஹைடு)" },
+      { "key": "C", "text": "Oxime (ஆக்சைம்)" },
+      { "key": "D", "text": "Diacetone ammonia (டைஅசிட்டோன் அம்மோனியா)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Reductive ozonolysis of ethene ($\\text{CH}_2=\\text{CH}_2$) gives formaldehyde ($X = \\text{HCHO}$). Formaldehyde reacts with ammonia ($6\\text{HCHO} + 4\\text{NH}_3 \\rightarrow (\\text{CH}_2)_6\\text{N}_4 + 6\\text{H}_2\\text{O}$) to form hexamethylene tetramine (urotropine, $Y$).",
+    "explanation_ta": "ஈத்தீன் ஓசோனேற்றம் அடைந்து பார்மால்டிஹைடு ($X = \\text{HCHO}$)-ஐத் தருகிறது. இது அம்மோனியாவுடன் வினைபுரிந்து 'ஹெக்சாமெத்திலீன் டெட்ரமீன்' (யூரோட்ரோபின், $Y$)-ஐத் தருகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "$\\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow{\\text{Sn/HCl}} A \\xrightarrow{\\text{NaNO}_2/\\text{HCl},\\; 273\\text{ K}} B \\xrightarrow{\\text{H}_2\\text{O},\\; 283\\text{ K}} C$\n'$C$' is:",
+    "question_text_ta": "$\\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow{\\text{Sn/HCl}} A \\xrightarrow{\\text{NaNO}_2/\\text{HCl},\\; 273\\text{ K}} B \\xrightarrow{\\text{H}_2\\text{O},\\; 283\\text{ K}} C$\n'$C$' என்பது :",
+    "options": [
+      { "key": "A", "text": "$\\text{C}_6\\text{H}_5\\text{CHO}$" },
+      { "key": "B", "text": "$\\text{C}_6\\text{H}_5\\text{OH}$" },
+      { "key": "C", "text": "$\\text{C}_6\\text{H}_5\\text{NH}_2$" },
+      { "key": "D", "text": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Nitrobenzene ($\\text{C}_6\\text{H}_5\\text{NO}_2$) reduces with $\\text{Sn/HCl}$ to aniline ($A = \\text{C}_6\\text{H}_5\\text{NH}_2$), which undergoes diazotisation at $273\\text{ K}$ to benzenediazonium chloride ($B = \\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$), and warms with water at $283\\text{ K}$ to form phenol ($C = \\text{C}_6\\text{H}_5\\text{OH}$).",
+    "explanation_ta": "நைட்ரோ பென்சீன் ஒடுக்கமடைந்து அனிலீன் ($A$)-ஐயும், $273\\text{ K}$-இல் டையசோ ஆக்கலில் பென்சீன் டையசோனியம் குளோரைடு ($B$)-ஐயும், $283\\text{ K}$-இல் நீருடன் வினைபுரிந்து பீனால் ($C = \\text{C}_6\\text{H}_5\\text{OH}$)-ஐயும் தருகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "$\\alpha\\text{-D}(+)$ Glucose and $\\beta\\text{-D}(+)$ Glucose are:",
+    "question_text_ta": "$\\alpha\\text{-D}(+)$ குளுக்கோஸ் மற்றும் $\\beta\\text{-D}(+)$ குளுக்கோஸ் ஆகியன :",
+    "options": [
+      { "key": "A", "text": "Enantiomers (இனன்ஷியோமர்கள்)" },
+      { "key": "B", "text": "Epimers (எபிமர்கள்)" },
+      { "key": "C", "text": "Conformational isomers (வச மாற்றியங்கள்)" },
+      { "key": "D", "text": "Anomers (ஆனோமர்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "$\\alpha\\text{-D}(+)$ Glucose and $\\beta\\text{-D}(+)$ Glucose are cyclic stereoisomers (diastereomers) that differ in configuration solely at the anomeric carbon ($\\text{C}_1$), and are therefore called Anomers.",
+    "explanation_ta": "$\\alpha\\text{-D}(+)$ குளுக்கோஸ் மற்றும் $\\beta\\text{-D}(+)$ குளுக்கோஸ் ஆகியவை $\\text{C}_1$ கார்பனில் (ஆனோமெரிக் கார்பன்) மட்டும் இட அமைப்பில் மாறுபடுவதால் அவை 'ஆனோமர்கள்' (Anomers) எனப்படுகின்றன."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Drugs that bind to the receptor site and inhibit its natural function are called:",
+    "question_text_ta": "உணர்வேற்பி மையத்துடன் பிணைந்து அதன் இயல்பான செயல்பாட்டைத் தடுக்கும் மருந்துகள் ________ என்றழைக்கப்படுகின்றன.",
+    "options": [
+      { "key": "A", "text": "enzymes (நொதிகள்)" },
+      { "key": "B", "text": "agonists (முதன்மை இயக்கி)" },
+      { "key": "C", "text": "molecular targets (மூலக்கூறு இலக்குகள்)" },
+      { "key": "D", "text": "antagonists (எதிர்வினையூக்கி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Drugs that bind to a biological receptor site and block or inhibit its natural physiological response are called Antagonists (whereas drugs that mimic the natural messenger are called Agonists).",
+    "explanation_ta": "உணர்வேற்பி மையத்துடன் பிணைந்து அதன் இயல்பான செயல்பாட்டைத் தடுக்கும் மருந்துகள் 'எதிர்வினையூக்கிகள்' (Antagonists) எனப்படும்."
+  }
+]

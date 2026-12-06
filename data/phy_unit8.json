@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The minimum amount of energy required by an electron to escape from the surface of a metal is called:",
+    "question_text_ta": "ஓர் உலோகப் பரப்பிலிருந்து எலக்ட்ரான் வெளியேறுவதற்குத் தேவைப்படும் குறைந்தபட்ச ஆற்றல் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Kinetic energy" },
+      { "key": "B", "text": "Work function (வெளியேற்று ஆற்றல் / Φ₀)" },
+      { "key": "C", "text": "Potential energy" },
+      { "key": "D", "text": "Excitation energy" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Work function (Φ₀ = h ν₀) is the minimum energy required to liberate a conduction electron from the metallic surface with zero kinetic energy.",
+    "explanation_ta": "உலோகப் பரப்பிலிருந்து எலக்ட்ரானை வெளியேற்றத் தேவைப்படும் குறைந்தபட்ச ஆற்றல் வெளியேற்று ஆற்றல் (Work function) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "Which of the following metals has the lowest work function among standard elements?",
+    "question_text_ta": "பின்வரும் தனிமங்களில் மிகக் குறைந்த வெளியேற்று ஆற்றல் கொண்ட உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Platinum (Pt)" },
+      { "key": "B", "text": "Caesium (Cs / சீசியம் ~ 2.14 eV)" },
+      { "key": "C", "text": "Copper (Cu)" },
+      { "key": "D", "text": "Aluminium (Al)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Caesium has the lowest work function (~2.14 eV), making it highly sensitive to visible light in photoelectric cells, whereas Platinum has the highest (~5.65 eV).",
+    "explanation_ta": "சீசியம் (Caesium) மிகக் குறைந்த வெளியேற்று ஆற்றலைக் (~2.14 eV) கொண்டுள்ளதால் ஒளிமின் கலங்களில் அதிகம் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The emission of electrons from a metal surface under the influence of an extremely strong electric field is called:",
+    "question_text_ta": "மிக வலிமையான மின்புலத்தைச் செலுத்துவதன் மூலம் உலோகப் பரப்பிலிருந்து எலக்ட்ரான்களை வெளியேற்றும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Thermionic emission" },
+      { "key": "B", "text": "Field emission / Cold cathode emission (புல உமிழ்வு)" },
+      { "key": "C", "text": "Photoelectric emission" },
+      { "key": "D", "text": "Secondary emission" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When a strong electric field (~10⁸ V m⁻¹) is applied to a metal surface, electrons are pulled out by electrostatic attraction; this is called field emission.",
+    "explanation_ta": "உலோகப் பரப்பில் உயர் மின்புலத்தைச் செலுத்தி எலக்ட்ரான்களை வெளியேற்றுவது புல உமிழ்வு (Field emission) எனப்படும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "In a photoelectric experiment, the stopping potential (V₀) is a direct measure of which quantity of photoelectrons?",
+    "question_text_ta": "ஒளிமின் விளைவு சோதனையில் நிறுத்து மின்னழுத்தம் (Stopping potential V₀) எதனை அளவிட உதவுகிறது?",
+    "options": [
+      { "key": "A", "text": "Total number of photoelectrons emitted" },
+      { "key": "B", "text": "Maximum kinetic energy of photoelectrons (பெரும இயக்க ஆற்றல் K_max)" },
+      { "key": "C", "text": "Average velocity of all electrons" },
+      { "key": "D", "text": "Work function of the anode" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The stopping potential V₀ brings the fastest photoelectrons to rest such that K_max = e V₀.",
+    "explanation_ta": "நிறுத்து மின்னழுத்தமானது வெளியேற்றப்படும் ஒளி எலக்ட்ரான்களின் பெரும இயக்க ஆற்றலை அளவிடப் பயன்படுகிறது: K_max = e V₀."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The stopping potential (V₀) in photoelectric emission depends on:",
+    "question_text_ta": "ஒளிமின் உமிழ்வில் நிறுத்து மின்னழுத்தம் (V₀) எதனைச் சார்ந்தது?",
+    "options": [
+      { "key": "A", "text": "Frequency of incident light and nature of photosensitive material (அதிர்வெண் மற்றும் உலோகத்தின் தன்மை)" },
+      { "key": "B", "text": "Intensity of incident light only" },
+      { "key": "C", "text": "Distance between emitter and collector only" },
+      { "key": "D", "text": "Surface area of the collector" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Stopping potential depends linearly on the frequency of incident radiation (e V₀ = h ν - Φ₀) and the photosensitive metal's work function, and is independent of light intensity.",
+    "explanation_ta": "நிறுத்து மின்னழுத்தம் படுகதிரின் அதிர்வெண் மற்றும் உலோகத்தின் வெளியேற்று ஆற்றலை மட்டுமே சார்ந்தது; இது ஒளிச்செறிவைச் சார்ந்தது அல்ல."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The saturation photoelectric current (I) is directly proportional to:",
+    "question_text_ta": "தெவிட்டிய ஒளிமின் மின்னோட்டம் (I) எதற்கு நேர்த்தகவில் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Frequency of incident light" },
+      { "key": "B", "text": "Intensity of incident light (படுகதிரின் செறிவு)" },
+      { "key": "C", "text": "Stopping potential" },
+      { "key": "D", "text": "Work function of emitter" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The rate of photon arrival is proportional to light intensity. Each photon ejects one electron, so saturation current is directly proportional to intensity.",
+    "explanation_ta": "ஒரு வினாடியில் படும் ஃபோட்டான்களின் எண்ணிக்கை ஒளிச்செறிவுக்கு நேர்த்தகவில் இருப்பதால், தெவிட்டிய மின்னோட்டம் ஒளிச்செறிவுக்கு நேர்த்தகவில் அமையும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The threshold frequency (ν₀) is the minimum frequency of incident light below which:",
+    "question_text_ta": "பயன்தொடக்க அதிர்வெண் (ν₀) என்பது எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Photoelectric emission stops entirely, regardless of intensity (ஒளிமின் உமிழ்வு எக்காரணத்தைக் கொண்டும் நிகழாது)" },
+      { "key": "B", "text": "Velocity of emitted electrons is maximum" },
+      { "key": "C", "text": "Current is maximum" },
+      { "key": "D", "text": "Stopping potential becomes infinite" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For incident radiation with ν < ν₀, photon energy (hν) is strictly less than the work function Φ₀, so no photoelectrons can be ejected regardless of intensity.",
+    "explanation_ta": "படுகதிரின் அதிர்வெண் பயன்தொடக்க அதிர்வெண்ணை (ν₀) விடக் குறைவாக இருந்தால் ஒளிச்செறிவு எவ்வளவு அதிகமாக இருந்தாலும் ஒளிமின் உமிழ்வு நிகழாது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "Einstein's photoelectric equation is mathematically stated as:",
+    "question_text_ta": "ஐன்ஸ்டீனின் ஒளிமின் சமன்பாட்டின் சரியான வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "h ν = Φ₀ + (1/2) m v_max²" },
+      { "key": "B", "text": "h ν = Φ₀ - (1/2) m v_max²" },
+      { "key": "C", "text": "Φ₀ = h ν + (1/2) m v_max²" },
+      { "key": "D", "text": "(1/2) m v_max² = h ν + Φ₀" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Energy of an incident photon (hν) is used partly to overcome work function Φ₀ and the remainder is imparted as maximum kinetic energy K_max.",
+    "explanation_ta": "படும் ஃபோட்டானின் ஆற்றல் hν = Φ₀ + (1/2) m v_max² எனப் பிரிகிறது; இதில் ஒரு பகுதி வெளியேற்று ஆற்றலாகவும் மீதி இயக்க ஆற்றலாகவும் மாறுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "What is the slope of the linear graph plotted between stopping potential (V₀) along the y-axis and frequency (ν) along the x-axis?",
+    "question_text_ta": "y-அச்சில் நிறுத்து மின்னழுத்தம் V₀ மற்றும் x-அச்சில் அதிர்வெண் ν கொண்டு வரையப்படும் நேர்கோட்டு வரைபடத்தின் சாய்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "h / e (பிளாங்க் மாறிலி / எலக்ட்ரான் மின்னூட்டம்)" },
+      { "key": "B", "text": "e / h" },
+      { "key": "C", "text": "h · e" },
+      { "key": "D", "text": "Φ₀ / e" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From e V₀ = h ν - Φ₀ => V₀ = (h/e) ν - (Φ₀/e). Comparing with y = mx + c gives slope m = h / e.",
+    "explanation_ta": "V₀ = (h/e) ν - (Φ₀/e) சமன்பாட்டிலிருந்து வரைபடத்தின் சாய்வு m = h / e ஆகும்; இது அனைத்து உலோகங்களுக்கும் சமமான மாறிலியாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The rest mass of a photon is:",
+    "question_text_ta": "ஒரு ஃபோட்டானின் ஓய்வு நிறை (Rest mass) என்ன?",
+    "options": [
+      { "key": "A", "text": "Zero (சுழி)" },
+      { "key": "B", "text": "9.11 × 10⁻³¹ kg" },
+      { "key": "C", "text": "1.67 × 10⁻²⁷ kg" },
+      { "key": "D", "text": "h / c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A photon moves continuously at speed c in vacuum and cannot exist at rest; its rest mass is identically zero.",
+    "explanation_ta": "ஃபோட்டான் எப்போதும் ஒளியின் திசைவேகத்தில் இயங்குவதால் அதன் ஓய்வு நிறை சுழியாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "What is the linear momentum p of a photon of frequency ν and wavelength λ?",
+    "question_text_ta": "ν அதிர்வெண்ணும் λ அலைநீளமும் கொண்ட ஃபோட்டானின் உந்தம் (p) என்ன?",
+    "options": [
+      { "key": "A", "text": "p = h / λ = h ν / c" },
+      { "key": "B", "text": "p = h λ" },
+      { "key": "C", "text": "p = h c / λ" },
+      { "key": "D", "text": "p = c / (h λ)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By Einstein's mass-energy and quantum relations, E = p c = h ν, so p = h / λ = h ν / c.",
+    "explanation_ta": "ஃபோட்டானின் உந்தத்திற்கான சமன்பாடு p = h / λ = h ν / c ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The time lag between the incidence of radiation on a metal surface and the emission of a photoelectron is approximately:",
+    "question_text_ta": "உலோகப் பரப்பில் ஒளி விழுவதற்கும் எலக்ட்ரான் வெளியேறுவதற்கும் இடைப்பட்ட கால தாமதம் தோராயமாக:",
+    "options": [
+      { "key": "A", "text": "Less than 10⁻⁹ seconds (கிட்டத்தட்ட உடனடியானது / ~10⁻⁹ s)" },
+      { "key": "B", "text": "10⁻³ seconds" },
+      { "key": "C", "text": "Several minutes" },
+      { "key": "D", "text": "1 second" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Photoelectric emission is instantaneous; the process takes place in less than 10⁻⁹ seconds (1 nanosecond), which wave theory failed to explain.",
+    "explanation_ta": "ஒளிமின் உமிழ்வு என்பது உடனடி நிகழ்வாகும்; இதில் கால தாமதம் 10⁻⁹ வினாடிக்கும் குறைவாகவே இருக்கும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "According to Louis de Broglie, the de Broglie wavelength λ associated with a moving particle of mass m and velocity v is:",
+    "question_text_ta": "டி பிராய் அலைக்கொள்கைப்படி, v திசைவேகத்தில் செல்லும் m நிறையுடைய துகளின் பருப்பொருள் அலைநீளம் λ:",
+    "options": [
+      { "key": "A", "text": "λ = h / (m v) = h / p" },
+      { "key": "B", "text": "λ = m v / h" },
+      { "key": "C", "text": "λ = h m v" },
+      { "key": "D", "text": "λ = h / (m v²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "de Broglie proposed that moving matter exhibits wave-like properties with wavelength λ = h / p = h / (m v).",
+    "explanation_ta": "இயங்கும் துகளுடன் தொடர்புடைய அலைநீளம் டி பிராய் சமன்பாட்டினால் தரப்படுகிறது: λ = h / p = h / (m v)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "If a particle of mass m has kinetic energy K, its de Broglie wavelength is expressed as:",
+    "question_text_ta": "K இயக்க ஆற்றல் கொண்ட m நிறையுடைய துகளின் டி பிராய் அலைநீளம்:",
+    "options": [
+      { "key": "A", "text": "λ = h / √(2 m K)" },
+      { "key": "B", "text": "λ = √(2 m K) / h" },
+      { "key": "C", "text": "λ = h / (2 m K)" },
+      { "key": "D", "text": "λ = 2 m K / h" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since kinetic energy K = p² / (2m), momentum is p = √(2mK). Therefore λ = h / p = h / √(2 m K).",
+    "explanation_ta": "உந்தம் p = √(2 m K) என்பதால் டி பிராய் அலைநீளம் λ = h / √(2 m K) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "The de Broglie wavelength of an electron accelerated from rest through a potential difference of V volts is given by:",
+    "question_text_ta": "V வோல்ட் மின்னழுத்த வேறுபாட்டால் முடுக்கப்படும் ஓர் எலக்ட்ரானின் டி பிராய் அலைநீளம்:",
+    "options": [
+      { "key": "A", "text": "λ = 12.27 / √V Å (or 1.227 / √V nm)" },
+      { "key": "B", "text": "λ = 1.227 √V Å" },
+      { "key": "C", "text": "λ = 0.286 / √V Å" },
+      { "key": "D", "text": "λ = 122.7 / V Å" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Substituting constants (h, m_e, e) into λ = h / √(2 m_e e V) yields λ = 12.27 / √V Å = 1.227 / √V nm.",
+    "explanation_ta": "மாறிலிகளைப் பிரதியிட எலக்ட்ரானின் அலைநீளம் λ = 12.27 / √V Å (அல்லது 1.227 / √V nm) எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "What is the de Broglie wavelength of an electron accelerated through an accelerating potential of 100 V?",
+    "question_text_ta": "100 V மின்னழுத்தத்தால் முடுக்கப்படும் எலக்ட்ரானின் டி பிராய் அலைநீளம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1.227 Å (0.1227 nm)" },
+      { "key": "B", "text": "12.27 Å" },
+      { "key": "C", "text": "0.1227 Å" },
+      { "key": "D", "text": "122.7 Å" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "λ = 12.27 / √100 = 12.27 / 10 = 1.227 Å = 0.1227 nm.",
+    "explanation_ta": "λ = 12.27 / √100 = 12.27 / 10 = 1.227 Å ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "Which famous experiment provided the first direct confirmation of the wave nature of electrons by demonstrating electron diffraction?",
+    "question_text_ta": "எலக்ட்ரான்களின் அலைப்பண்பை விளிம்பு விளைவு மூலம் உறுதிப்படுத்திய புகழ்பெற்ற சோதனை எது?",
+    "options": [
+      { "key": "A", "text": "Davisson-Germer experiment (டேவிசன்-ஜெர்மர் சோதனை)" },
+      { "key": "B", "text": "Millikan's oil drop experiment" },
+      { "key": "C", "text": "Rutherford α-scattering experiment" },
+      { "key": "D", "text": "Frank-Hertz experiment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Davisson-Germer experiment (1927) scattered accelerated electrons from a nickel target crystal, observing Bragg diffraction peaks that matched de Broglie's prediction.",
+    "explanation_ta": "1927-இல் டேவிசன் மற்றும் ஜெர்மர் நிக்கல் படிகத்தின் மீது எலக்ட்ரான்களை மோதச் செய்து அவற்றின் விளிம்பு விளைவை நிரூபித்தனர்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "In the Davisson-Germer experiment, maximum diffraction intensity of scattered electrons was observed at what accelerating voltage and scattering angle?",
+    "question_text_ta": "டேவிசன்-ஜெர்மர் சோதனையில் எந்த முடுக்கு மின்னழுத்தத்திலும் சிதறல் கோணத்திலும் பெரும செறிவு காணப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "54 V and θ = 50°" },
+      { "key": "B", "text": "44 V and θ = 60°" },
+      { "key": "C", "text": "64 V and θ = 45°" },
+      { "key": "D", "text": "100 V and θ = 90°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A pronounced constructive interference peak occurs at an accelerating voltage of 54 V and scattering angle φ = 50°.",
+    "explanation_ta": "54 V மின்னழுத்தத்திலும் 50° சிதறல் கோணத்திலும் எலக்ட்ரான்களின் குறுக்கீட்டுப் பெருமம் மிகத் தெளிவாகக் காணப்பட்டது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "Why does an electron microscope achieve significantly higher magnification and resolution than an optical microscope?",
+    "question_text_ta": "ஒளியியல் நுண்ணோக்கியை விட எலக்ட்ரான் நுண்ணோக்கி மிக அதிக உருப்பெருக்கத்தையும் பிரிதிறனையும் கொண்டிருக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Electrons have much shorter de Broglie wavelength than visible photons (எலக்ட்ரான்களின் அலைநீளம் கட்புலனாகும் ஒளியை விட மிகக் குறைவு)" },
+      { "key": "B", "text": "Electrons have zero mass" },
+      { "key": "C", "text": "Electrons are uncharged particles" },
+      { "key": "D", "text": "Glass lenses focus electrons more sharply" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Resolving power is inversely proportional to wavelength (R.P. ∝ 1/λ). The de Broglie wavelength of accelerated electrons (~0.004 nm) is tens of thousands of times smaller than visible light (~500 nm).",
+    "explanation_ta": "பிரிதிறன் அலைநீளத்திற்கு எதிர்த்தகவில் அமையும்; முடுக்கப்பட்ட எலக்ட்ரானின் அலைநீளம் ஒளியின் அலைநீளத்தை விட மிகக் குறைவு என்பதால் அதிக பிரிதிறன் கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "In an electron microscope, what components are used to focus the electron beam instead of optical glass lenses?",
+    "question_text_ta": "எலக்ட்ரான் நுண்ணோக்கியில் கண்ணாடி லென்ஸ்களுக்குப் பதிலாக எலக்ட்ரான் கற்றையைக் குவிக்கப் பயன்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Electrostatic and magnetic lenses (மின் மற்றும் காந்தப்புல லென்ஸ்கள்)" },
+      { "key": "B", "text": "Quartz prisms" },
+      { "key": "C", "text": "Polaroid filters" },
+      { "key": "D", "text": "Diffraction gratings" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Magnetic coils carrying electric currents produce contoured magnetic fields that refract and focus charged electron paths.",
+    "explanation_ta": "மின்னோட்டம் பாயும் சுருள்களால் உருவாக்கப்படும் காந்தப்புலங்கள் மற்றும் மின்புலங்கள் (காந்த லென்ஸ்கள்) எலக்ட்ரான்களைக் குவிக்கப் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "Which of the following devices converts light energy directly into electrical energy based on the photoelectric effect?",
+    "question_text_ta": "ஒளிமின் விளைவின் அடிப்படையில் ஒளி ஆற்றலை மின்னாற்றலாக மாற்றும் சாதனம் எது?",
+    "options": [
+      { "key": "A", "text": "Photoelectric cell / Photocell (ஒளிமின் கலம்)" },
+      { "key": "B", "text": "Transformer" },
+      { "key": "C", "text": "Cyclotron" },
+      { "key": "D", "text": "Galvanometer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A photoelectric cell operates on photoemission to generate electrical currents proportional to incident illumination.",
+    "explanation_ta": "ஒளிமின் கலம் என்பது படும் ஒளியின் தீவிரத்திற்கு ஏற்ப ஒளி ஆற்றலை நேரடியாக மின்னாற்றலாக மாற்றும் சாதனமாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "If the momentum of a moving particle is tripled, its de Broglie wavelength becomes:",
+    "question_text_ta": "இயங்கும் ஒரு துகளின் உந்தம் மூன்று மடங்காக அதிகரிக்கப்பட்டால் அதன் டி பிராய் அலைநீளம்:",
+    "options": [
+      { "key": "A", "text": "One-third (λ / 3 / மூன்றில் ஒரு பங்காகக் குறையும்)" },
+      { "key": "B", "text": "Three times (3 λ)" },
+      { "key": "C", "text": "Nine times (9 λ)" },
+      { "key": "D", "text": "Unchanged" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since λ = h / p, wavelength is inversely proportional to momentum. Tripling p makes λ' = λ / 3.",
+    "explanation_ta": "λ = h / p என்பதால் அலைநீளம் உந்தத்திற்கு எதிர்த்தகவில் இருக்கும்; உந்தம் 3 மடங்காகும்போது அலைநீளம் λ/3 ஆகக் குறையும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "A proton and an alpha particle have the same kinetic energy. What is the ratio of their de Broglie wavelengths (λ_p / λ_α)?",
+    "question_text_ta": "ஒரு புரோட்டானும் ஆல்ஃபா துகளும் சமமான இயக்க ஆற்றலைக் கொண்டிருந்தால் அவற்றின் டி பிராய் அலைநீளங்களின் விகிதம் (λ_p / λ_α) என்ன?",
+    "options": [
+      { "key": "A", "text": "2 : 1" },
+      { "key": "B", "text": "1 : 2" },
+      { "key": "C", "text": "4 : 1" },
+      { "key": "D", "text": "1 : 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "λ = h / √(2 m K). Since K is equal, λ ∝ 1 / √m. Thus λ_p / λ_α = √(m_α / m_p) = √(4m / m) = √4 = 2 : 1.",
+    "explanation_ta": "λ = h / √(2 m K) என்பதால் λ_p / λ_α = √(m_α / m_p) = √(4 / 1) = 2 : 1 ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "What is the slope of the graph plotted between maximum kinetic energy K_max along the y-axis and frequency ν along the x-axis for photoelectrons?",
+    "question_text_ta": "ஒளி எலக்ட்ரான்களின் பெரும இயக்க ஆற்றல் K_max (y-அச்சு) மற்றும் அதிர்வெண் ν (x-அச்சு) வரைபடத்தின் சாய்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "Planck's constant h (பிளாங்க் மாறிலி)" },
+      { "key": "B", "text": "h / e" },
+      { "key": "C", "text": "Work function Φ₀" },
+      { "key": "D", "text": "Threshold frequency ν₀" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Einstein's equation is K_max = h ν - Φ₀. Comparing with y = mx + c gives slope m = h (Planck's constant).",
+    "explanation_ta": "K_max = h ν - Φ₀ சமன்பாட்டின்படி வரைபடத்தின் சாய்வு பிளாங்க் மாறிலிக்கு (h) சமமாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "question_text_en": "In continuous X-ray production, the Duane-Hunt law gives the cut-off minimum wavelength λ_min as:",
+    "question_text_ta": "தொடர் எக்ஸ்-கதிர் உருவாக்கத்தில் டுயான்-ஹன்ட் விதியின்படி வெட்டு அலைநீளம் λ_min சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "λ_min = h c / (e V) = 12400 / V Å" },
+      { "key": "B", "text": "λ_min = e V / (h c)" },
+      { "key": "C", "text": "λ_min = h V / (e c)" },
+      { "key": "D", "text": "λ_min = c / (e V)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Maximum photon energy h c / λ_min equals the electron kinetic energy e V, giving λ_min = h c / (e V) ≈ 12400 / V Å.",
+    "explanation_ta": "எலக்ட்ரானின் முழு இயக்க ஆற்றலும் ஒற்றை ஃபோட்டானாக மாறும்போது λ_min = h c / (e V) சமன்பாடு கிடைக்கிறது."
+  }
+]

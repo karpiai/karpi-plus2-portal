@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What does the scalar triple product [a, b, c] geometrically represent?",
+    "question_text_ta": "திசையிலி முப்பெருக்கம் [a, b, c] வடிவியல் ரீதியாக எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Volume of the parallelepiped with coterminous edges a, b, c (இணைக்கரத் திண்மத்தின் கனஅளவு)" },
+      { "key": "B", "text": "Area of the triangle formed by a and b" },
+      { "key": "C", "text": "Volume of a cylinder" },
+      { "key": "D", "text": "Total surface area of the parallelepiped" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The absolute value of the scalar triple product |[a, b, c]| = |a · (b × c)| equals the volume of the parallelepiped formed by the three coterminous vectors a, b, c.",
+    "explanation_ta": "a, b, c ஆகியவற்றை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கனஅளவு |[a, b, c]| ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "Three vectors a, b, and c are coplanar if and only if:",
+    "question_text_ta": "a, b, c ஆகிய மூன்று வெக்டர்கள் ஒருதள வெக்டர்களாக அமைய தேவையான மற்றும் போதுமான நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "[a, b, c] = 0 (திசையிலி முப்பெருக்கம் பூச்சியமாக இருத்தல்)" },
+      { "key": "B", "text": "a · b · c = 1" },
+      { "key": "C", "text": "a × (b × c) = 0" },
+      { "key": "D", "text": "|a| + |b| = |c|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Three vectors are coplanar if the volume of the parallelepiped formed by them is zero, which means [a, b, c] = a · (b × c) = 0.",
+    "explanation_ta": "மூன்று வெக்டர்கள் ஒரே தளத்தில் அமைந்தால் அவற்றால் உருவாகும் இணைகரத் திண்மத்தின் கனஅளவு பூச்சியமாகும்; எனவே [a, b, c] = 0."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "If a, b, and c are any three vectors, then the vector triple product a × (b × c) is equal to:",
+    "question_text_ta": "a, b, c என்பன ஏதேனும் மூன்று வெக்டர்கள் எனில், வெக்டர் முப்பெருக்கம் a × (b × c) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "(a · c) b - (a · b) c" },
+      { "key": "B", "text": "(a · b) c - (a · c) b" },
+      { "key": "C", "text": "(b · c) a - (a · b) c" },
+      { "key": "D", "text": "(a · c) b + (a · b) c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the standard expansion identity of the vector triple product: a × (b × c) = (a · c)b - (a · b)c.",
+    "explanation_ta": "வெக்டர் முப்பெருக்க விரிவு சமன்பாட்டின்படி a × (b × c) = (a · c)b - (a · b)c ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the value of the cyclic expression a × (b × c) + b × (c × a) + c × (a × b)?",
+    "question_text_ta": "a × (b × c) + b × (c × a) + c × (a × b) என்ற கோவையின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0 (பூச்சிய வெக்டர் - ஜேகோபியின் முற்றொருமை)" },
+      { "key": "B", "text": "3(a × b × c)" },
+      { "key": "C", "text": "[a, b, c]" },
+      { "key": "D", "text": "a + b + c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "This is Jacobi's identity. Expanding each vector triple product: [(a · c)b - (a · b)c] + [(b · a)c - (b · c)a] + [(c · b)a - (c · a)b] = 0.",
+    "explanation_ta": "இது ஜேகோபியின் முற்றொருமை (Jacobi's identity) எனப்படும்; மூன்று உறுப்புகளையும் விரிவாக்கி கூட்டும்போது அனைத்தும் நீங்கி 0 கிடைக்கும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the volume of the tetrahedron whose coterminous edges are given by the vectors a, b, and c?",
+    "question_text_ta": "a, b, c ஆகியவற்றை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட நான்முகியின் (Tetrahedron) கனஅளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "(1/6) |[a, b, c]|" },
+      { "key": "B", "text": "(1/3) |[a, b, c]|" },
+      { "key": "C", "text": "(1/2) |[a, b, c]|" },
+      { "key": "D", "text": "|[a, b, c]|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The volume of a tetrahedron formed by three coterminous vectors a, b, c is one-sixth of the volume of the corresponding parallelepiped: V = (1/6) |[a, b, c]|.",
+    "explanation_ta": "நான்முகியின் கனஅளவானது இணைகரத் திண்மத்தின் கனஅளவில் ஆறில் ஒரு பங்காகும்: V = 1/6 |[a, b, c]|."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the value of the scalar triple product [a + b, b + c, c + a] in terms of [a, b, c]?",
+    "question_text_ta": "[a + b, b + c, c + a]-ன் மதிப்பு [a, b, c]-ன் மடங்காக என்ன?",
+    "options": [
+      { "key": "A", "text": "2 [a, b, c]" },
+      { "key": "B", "text": "[a, b, c]" },
+      { "key": "C", "text": "0" },
+      { "key": "D", "text": "4 [a, b, c]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "[a + b, b + c, c + a] = (a + b) · [(b + c) × (c + a)] = (a + b) · [b × c + b × a + c × a] = [a, b, c] + [b, c, a] = 2 [a, b, c].",
+    "explanation_ta": "விரிவாக்க பண்புகளின்படி [a + b, b + c, c + a] = [a, b, c] + [b, c, a] = 2 [a, b, c] ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the value of [a × b, b × c, c × a]?",
+    "question_text_ta": "[a × b, b × c, c × a]-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "[a, b, c]²" },
+      { "key": "B", "text": "2 [a, b, c]" },
+      { "key": "C", "text": "[a, b, c]" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "[a × b, b × c, c × a] = (a × b) · [(b × c) × (c × a)] = (a × b) · ([b, c, a] c) = [b, c, a] ((a × b) · c) = [a, b, c]².",
+    "explanation_ta": "வெக்டர் முப்பெருக்க விரிவின்படி [a × b, b × c, c × a] = [a, b, c]² ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "A force F = 2i - j + 4k displaces a particle from point A(1, 2, 3) to point B(5, 4, 1). What is the work done by the force?",
+    "question_text_ta": "F = 2i - j + 4k என்ற விசை ஒரு துகளை A(1, 2, 3) என்ற புள்ளியிலிருந்து B(5, 4, 1) என்ற புள்ளிக்கு நகர்த்தினால் விசை செய்த வேலை என்ன?",
+    "options": [
+      { "key": "A", "text": "-2 units" },
+      { "key": "B", "text": "14 units" },
+      { "key": "C", "text": "6 units" },
+      { "key": "D", "text": "10 units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Displacement vector d = AB = OB - OA = (5 - 1)i + (4 - 2)j + (1 - 3)k = 4i + 2j - 2k. Work done W = F · d = (2)(4) + (-1)(2) + (4)(-2) = 8 - 2 - 8 = -2 units.",
+    "explanation_ta": "இடப்பெயர்ச்சி வெக்டர் d = 4i + 2j - 2k; செய்த வேலை W = F · d = (2)(4) + (-1)(2) + (4)(-2) = 8 - 2 - 8 = -2 அலகுகள்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "The torque (moment of a force) vector t about a point A with position vector a produced by a force F acting at point P with position vector r is given by:",
+    "question_text_ta": "நிலை வெக்டர் a கொண்ட புள்ளி A-ஐப் பொறுத்து, நிலை வெக்டர் r கொண்ட புள்ளி P-ல் செயல்படும் விசை F-ன் திருப்புத்திறன் வெக்டர் t சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "t = (r - a) × F" },
+      { "key": "B", "text": "t = F × (r - a)" },
+      { "key": "C", "text": "t = (r - a) · F" },
+      { "key": "D", "text": "t = (r + a) × F" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In vector mechanics, torque (moment of a force about point A) is defined as t = AP × F = (OP - OA) × F = (r - a) × F.",
+    "explanation_ta": "விசையின் திருப்புத்திறன் t = AP × F = (r - a) × F என வரையறுக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the vector equation of a straight line passing through a point with position vector a and parallel to a non-zero vector b?",
+    "question_text_ta": "நிலை வெக்டர் a கொண்ட புள்ளி வழியே செல்வதும், வெக்டர் b-க்கு இணையாகவும் உள்ள நேர்கோட்டின் வெக்டர் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "r = a + t b (where t ∈ ℝ)" },
+      { "key": "B", "text": "r = b + t a" },
+      { "key": "C", "text": "r · b = a · b" },
+      { "key": "D", "text": "(r - b) × a = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A line through a point with position vector a in the direction of vector b has parametric vector equation r = a + tb (t ∈ ℝ), or non-parametric form (r - a) × b = 0.",
+    "explanation_ta": "நிலை வெக்டர் a வழியே சென்று b-க்கு இணையாக உள்ள நேர்கோட்டின் துணை அலகு வெக்டர் சமன்பாடு r = a + tb ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "The Cartesian equation of a straight line passing through the point (x₁, y₁, z₁) with direction ratios (b₁, b₂, b₃) is:",
+    "question_text_ta": "(x₁, y₁, z₁) என்ற புள்ளி வழியே செல்வதும், (b₁, b₂, b₃) என்ற திசை விகிதங்களைக் கொண்டதுமான நேர்கோட்டின் கார்டீசியன் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "(x - x₁) / b₁ = (y - y₁) / b₂ = (z - z₁) / b₃" },
+      { "key": "B", "text": "b₁(x - x₁) + b₂(y - y₁) + b₃(z - z₁) = 0" },
+      { "key": "C", "text": "(x - b₁) / x₁ = (y - b₂) / y₁ = (z - b₃) / z₁" },
+      { "key": "D", "text": "x / b₁ + y / b₂ + z / b₃ = 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The standard symmetric Cartesian form for a line through (x₁, y₁, z₁) with direction ratios b₁, b₂, b₃ is (x - x₁)/b₁ = (y - y₁)/b₂ = (z - z₁)/b₃.",
+    "explanation_ta": "நேர்கோட்டின் திட்ட சமச்சீர் கார்டீசியன் வடிவம் (x - x₁)/b₁ = (y - y₁)/b₂ = (z - z₁)/b₃ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the angle θ between the two straight lines r = a₁ + s b₁ and r = a₂ + t b₂?",
+    "question_text_ta": "r = a₁ + s b₁ மற்றும் r = a₂ + t b₂ ஆகிய இரு நேர்கோடுகளுக்கு இடைப்பட்ட கோணம் θ:",
+    "options": [
+      { "key": "A", "text": "cos θ = |b₁ · b₂| / (|b₁| |b₂|)" },
+      { "key": "B", "text": "sin θ = |b₁ · b₂| / (|b₁| |b₂|)" },
+      { "key": "C", "text": "cos θ = |a₁ · a₂| / (|a₁| |a₂|)" },
+      { "key": "D", "text": "tan θ = |b₁ × b₂| / |b₁ · b₂|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The angle between two lines equals the angle between their parallel direction vectors b₁ and b₂: cos θ = |b₁ · b₂| / (|b₁| |b₂|).",
+    "explanation_ta": "இரு கோடுகளுக்கு இடைப்பட்ட கோணமானது அவற்றின் இணை வெக்டர்களுக்கு இடைப்பட்ட கோணத்திற்குச் சமமாகும்: cos θ = |b₁ · b₂| / (|b₁| |b₂|)."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "Two straight lines in three-dimensional space that are neither parallel nor intersecting are called:",
+    "question_text_ta": "முப்பரிமாண வெளியில் இணையாகவும் அமையாமல் வெட்டிக்கொள்ளாமலும் உள்ள இரு நேர்கோடுகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Skew lines (ஒருதளத்தில் அமையா கோடுகள்)" },
+      { "key": "B", "text": "Coplanar lines" },
+      { "key": "C", "text": "Concurrent lines" },
+      { "key": "D", "text": "Collinear lines" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Skew lines are non-coplanar straight lines in 3D space that do not intersect and are not parallel to each other.",
+    "explanation_ta": "ஒரே தளத்தில் அமையாத, இணையாகவும் இல்லாமல் ஒன்றையொன்று வெட்டிக்கொள்ளாமலும் உள்ள கோடுகள் ஒருதளத்தில் அமையா கோடுகள் (Skew lines) எனப்படும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the shortest distance d between two skew lines r = a₁ + s b₁ and r = a₂ + t b₂?",
+    "question_text_ta": "r = a₁ + s b₁ மற்றும் r = a₂ + t b₂ ஆகிய ஒருதளத்தில் அமையா கோடுகளுக்கு இடைப்பட்ட மிகக் குறைந்த தொலைவு d என்ன?",
+    "options": [
+      { "key": "A", "text": "d = |(a₂ - a₁) · (b₁ × b₂)| / |b₁ × b₂|" },
+      { "key": "B", "text": "d = |(a₂ - a₁) × (b₁ × b₂)| / |b₁ · b₂|" },
+      { "key": "C", "text": "d = |(a₂ - a₁) × b₁| / |b₁|" },
+      { "key": "D", "text": "d = |(a₂ - a₁) · b₁| / |b₁|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The shortest distance between skew lines is the scalar projection of (a₂ - a₁) onto the common perpendicular unit vector n = (b₁ × b₂) / |b₁ × b₂|, giving d = |(a₂ - a₁) · (b₁ × b₂)| / |b₁ × b₂|.",
+    "explanation_ta": "ஒருதளத்தில் அமையா கோடுகளுக்கு இடைப்பட்ட குறைந்த தொலைவு d = |(a₂ - a₁) · (b₁ × b₂)| / |b₁ × b₂| ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the condition for two straight lines r = a₁ + s b₁ and r = a₂ + t b₂ to be coplanar (intersecting or parallel)?",
+    "question_text_ta": "r = a₁ + s b₁ மற்றும் r = a₂ + t b₂ ஆகிய இரு கோடுகள் ஒரே தளத்தில் அமைய தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "(a₂ - a₁) · (b₁ × b₂) = 0 (or [a₂ - a₁, b₁, b₂] = 0)" },
+      { "key": "B", "text": "(a₂ - a₁) × (b₁ · b₂) = 0" },
+      { "key": "C", "text": "b₁ · b₂ = 0" },
+      { "key": "D", "text": "a₁ · a₂ = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Two lines are coplanar if the shortest distance between them is zero, which requires the scalar triple product (a₂ - a₁) · (b₁ × b₂) = 0.",
+    "explanation_ta": "இரு கோடுகள் ஒருதளத்தில் அமைய அவற்றிற்கு இடைப்பட்ட மிகக் குறைந்த தொலைவு பூச்சியமாக வேண்டும்; எனவே [a₂ - a₁, b₁, b₂] = 0."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the vector equation of a plane in normal form, where n is a unit normal vector from the origin to the plane and p is the perpendicular distance from the origin?",
+    "question_text_ta": "ஆதியிலிருந்து தளத்திற்கு உள்ள செங்குத்துத் தொலைவு p மற்றும் செங்குத்து அலகு வெக்டர் n எனில், செங்குத்து வடிவில் தளத்தின் வெக்டர் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "r · n = p" },
+      { "key": "B", "text": "r × n = p" },
+      { "key": "C", "text": "r · N = p" },
+      { "key": "D", "text": "r + n = p" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The vector equation of a plane at a distance p from the origin with unit normal n is r · n = p.",
+    "explanation_ta": "செங்குத்து வடிவில் தளத்தின் வெக்டர் சமன்பாடு r · n = p ஆகும்; இங்கு p என்பது ஆதியிலிருந்து உள்ள செங்குத்துத் தொலைவு."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "The vector equation of a plane passing through a point with position vector a and perpendicular to a normal vector n is:",
+    "question_text_ta": "நிலை வெக்டர் a கொண்ட புள்ளி வழியே செல்வதும், வெக்டர் n-க்கு செங்குத்தாகவும் உள்ள தளத்தின் வெக்டர் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "(r - a) · n = 0 (or r · n = a · n)" },
+      { "key": "B", "text": "(r - a) × n = 0" },
+      { "key": "C", "text": "r · a = n · a" },
+      { "key": "D", "text": "r · n = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Any line segment connecting point a to a variable point r lies in the plane and is orthogonal to normal n, giving (r - a) · n = 0 => r · n = a · n.",
+    "explanation_ta": "தளத்தின் மீதுள்ள எந்தவொரு வெக்டரும் (r - a) செங்குத்து வெக்டர் n-க்கு செங்குத்தாக இருக்கும்; எனவே (r - a) · n = 0 அல்லது r · n = a · n."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the angle θ between two planes r · n₁ = p₁ and r · n₂ = p₂?",
+    "question_text_ta": "r · n₁ = p₁ மற்றும் r · n₂ = p₂ ஆகிய இரு தளங்களுக்கு இடைப்பட்ட கோணம் θ:",
+    "options": [
+      { "key": "A", "text": "cos θ = |n₁ · n₂| / (|n₁| |n₂|)" },
+      { "key": "B", "text": "sin θ = |n₁ · n₂| / (|n₁| |n₂|)" },
+      { "key": "C", "text": "cos θ = |n₁ × n₂| / (|n₁| |n₂|)" },
+      { "key": "D", "text": "tan θ = |n₁ · n₂|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The angle between two planes is equal to the angle between their normal vectors n₁ and n₂: cos θ = |n₁ · n₂| / (|n₁| |n₂|).",
+    "explanation_ta": "இரு தளங்களுக்கு இடைப்பட்ட கோணமானது அவற்றின் செங்குத்து வெக்டர்களுக்கு (n₁, n₂) இடைப்பட்ட கோணத்திற்குச் சமம்: cos θ = |n₁ · n₂| / (|n₁| |n₂|)."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the angle θ between a straight line r = a + t b and a plane r · n = d?",
+    "question_text_ta": "r = a + t b என்ற நேர்கோடு மற்றும் r · n = d என்ற தளம் ஆகியவற்றிற்கு இடைப்பட்ட கோணம் θ:",
+    "options": [
+      { "key": "A", "text": "sin θ = |b · n| / (|b| |n|)" },
+      { "key": "B", "text": "cos θ = |b · n| / (|b| |n|)" },
+      { "key": "C", "text": "tan θ = |b · n| / (|b| |n|)" },
+      { "key": "D", "text": "sin θ = |b × n| / (|b| |n|)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The angle between a line and the plane's normal is 90° - θ. Thus, cos(90° - θ) = sin θ = |b · n| / (|b| |n|).",
+    "explanation_ta": "நேர்கோட்டிற்கும் தளத்தின் செங்குத்து வெக்டருக்கும் இடைப்பட்ட கோணம் 90° - θ என்பதால், கோட்டிற்கும் தளத்திற்கும் இடைப்பட்ட கோணம் sin θ = |b · n| / (|b| |n|) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the perpendicular distance from a point with position vector u to the plane r · n = p?",
+    "question_text_ta": "நிலை வெக்டர் u கொண்ட புள்ளியிலிருந்து r · n = p என்ற தளத்திற்கு உள்ள செங்குத்துத் தொலைவு என்ன?",
+    "options": [
+      { "key": "A", "text": "|u · n - p| / |n|" },
+      { "key": "B", "text": "|u · n + p| / |n|" },
+      { "key": "C", "text": "|u × n - p| / |n|" },
+      { "key": "D", "text": "|u · n| / p" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The perpendicular distance from point u to plane r · n = p is given by the formula d = |u · n - p| / |n|.",
+    "explanation_ta": "நிலை வெக்டர் u கொண்ட புள்ளியிலிருந்து r · n = p என்ற தளத்திற்கு உள்ள செங்குத்துத் தொலைவு d = |u · n - p| / |n| ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the distance between the two parallel planes r · (2i - j - 2k) = 6 and r · (6i - 3j - 6k) = 27?",
+    "question_text_ta": "r · (2i - j - 2k) = 6 மற்றும் r · (6i - 3j - 6k) = 27 ஆகிய இரு இணைத் தளங்களுக்கு இடைப்பட்ட தொலைவு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 unit (1 அலகு)" },
+      { "key": "B", "text": "2 units" },
+      { "key": "C", "text": "3 units" },
+      { "key": "D", "text": "7 units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Divide the second equation by 3: r · (2i - j - 2k) = 9. Now both planes have n = 2i - j - 2k with |n| = √(4 + 1 + 4) = 3. Distance d = |d₁ - d₂| / |n| = |6 - 9| / 3 = 3 / 3 = 1 unit.",
+    "explanation_ta": "இரண்டாவது சமன்பாட்டை 3-ஆல் வகுக்க r · (2i - j - 2k) = 9; தொலைவு d = |d₁ - d₂| / |n| = |6 - 9| / 3 = 3/3 = 1 அலகு."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "Lagrange's identity states that for any four vectors a, b, c, and d, the scalar product (a × b) · (c × d) is equal to:",
+    "question_text_ta": "லக்ராஞ்சியின் முற்றொருமைப்படி (a × b) · (c × d) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "(a · c)(b · d) - (a · d)(b · c)" },
+      { "key": "B", "text": "(a · b)(c · d) - (a · d)(b · c)" },
+      { "key": "C", "text": "(a · d)(b · c) - (a · c)(b · d)" },
+      { "key": "D", "text": "[a, b, c] · d" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By Lagrange's identity, (a × b) · (c × d) can be evaluated as the 2 × 2 determinant with rows [a · c, a · d] and [b · c, b · d], giving (a · c)(b · d) - (a · d)(b · c).",
+    "explanation_ta": "லக்ராஞ்சியின் முற்றொருமையின்படி (a × b) · (c × d) = (a · c)(b · d) - (a · d)(b · c) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "What is the non-parametric vector equation of the plane passing through three non-collinear points with position vectors a, b, and c?",
+    "question_text_ta": "நிலை வெக்டர்கள் a, b, c கொண்ட ஒரு கோடமையா மூன்று புள்ளிகள் வழியே செல்லும் தளத்தின் துணையலகு அல்லாத வெக்டர் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "(r - a) · ((b - a) × (c - a)) = 0 (or [r - a, b - a, c - a] = 0)" },
+      { "key": "B", "text": "(r - a) × ((b - a) · (c - a)) = 0" },
+      { "key": "C", "text": "r · (a × b) = c" },
+      { "key": "D", "text": "[r, a, b] = [r, b, c]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The vectors (r - a), (b - a), and (c - a) all lie in the plane, so their scalar triple product is zero: (r - a) · ((b - a) × (c - a)) = 0.",
+    "explanation_ta": "(r - a), (b - a) மற்றும் (c - a) ஆகிய மூன்றும் ஒரே தளத்தில் அமைவதால் [r - a, b - a, c - a] = 0 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "If a line makes angles α, β, γ with the positive coordinate axes x, y, z respectively, then the value of cos²α + cos²β + cos²γ is:",
+    "question_text_ta": "ஒரு நேர்கோடு ஆய அச்சுகளுடன் α, β, γ என்ற கோணங்களை ஏற்படுத்தினால், cos²α + cos²β + cos²γ-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "0" },
+      { "key": "D", "text": "-1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Direction cosines are l = cos α, m = cos β, n = cos γ. By standard 3D geometry property, the sum of squares of direction cosines is l² + m² + n² = cos²α + cos²β + cos²γ = 1.",
+    "explanation_ta": "திசைக் கொசைன்களின் வர்க்கங்களின் கூடுதல் l² + m² + n² = cos²α + cos²β + cos²γ = 1 ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "question_text_en": "If a straight line makes angles α, β, γ with the coordinate axes, what is the value of sin²α + sin²β + sin²γ?",
+    "question_text_ta": "ஒரு நேர்கோடு ஆய அச்சுகளுடன் α, β, γ என்ற கோணங்களை ஏற்படுத்தினால், sin²α + sin²β + sin²γ-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "2" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using sin²θ = 1 - cos²θ: sin²α + sin²β + sin²γ = (1 - cos²α) + (1 - cos²β) + (1 - cos²γ) = 3 - (cos²α + cos²β + cos²γ) = 3 - 1 = 2.",
+    "explanation_ta": "sin²α + sin²β + sin²γ = 3 - (cos²α + cos²β + cos²γ) = 3 - 1 = 2 ஆகும்."
+  }
+]

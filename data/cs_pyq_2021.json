@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The small sections of code that are used to perform a particular task is called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட செயலைச் செய்வதற்காக பயன்படுத்தப்படும் குறிமுறையின் சிறிய பகுதி :",
+    "options": [
+      { "key": "A", "text": "Pseudo code" },
+      { "key": "B", "text": "Subroutines (துணை நிரல்கள்)" },
+      { "key": "C", "text": "Modules (தொகுதிகள்)" },
+      { "key": "D", "text": "Files (கோப்புகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Subroutines are small, self-contained sections of code designed to perform a specific task repeatedly within a program.",
+    "explanation_ta": "ஒரு குறிப்பிட்ட செயலைச் செய்வதற்காகப் பயன்படுத்தப்படும் குறிமுறையின் சிறிய பகுதி 'துணை நிரல்கள்' (Subroutines) எனப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Let `List = [2, 4, 6, 8, 10]`, then `print(List[-2])` will result in:",
+    "question_text_ta": "`List = [2, 4, 6, 8, 10]` எனில், `print(List[-2])`-ன் வெளியீடு :",
+    "options": [
+      { "key": "A", "text": "$4$" },
+      { "key": "B", "text": "$10$" },
+      { "key": "C", "text": "$6$" },
+      { "key": "D", "text": "$8$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Negative indexing starts from `-1` at the last element (`10`), so `List[-2]` accesses the second-to-last element, which is `8`.",
+    "explanation_ta": "எதிர்குறி சுட்டெண்ணில் `List[-1]` என்பது `10` மற்றும் `List[-2]` என்பது `8` ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "SQLite falls under which database system?",
+    "question_text_ta": "SQLite எந்த தரவுத்தள அமைப்பைச் சார்ந்தது?",
+    "options": [
+      { "key": "A", "text": "Hierarchical database system (படிநிலை தரவுத்தளம்)" },
+      { "key": "B", "text": "Flat file database system (ஒற்றைக் கோப்பு தரவுத்தளம்)" },
+      { "key": "C", "text": "Object oriented database system (பொருள்நோக்கு தரவுத்தளம்)" },
+      { "key": "D", "text": "Relational database system (உறவுநிலை தரவுத்தளம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "SQLite is a lightweight, serverless, self-contained Relational Database Management System (RDBMS) that stores data in tables with rows and columns.",
+    "explanation_ta": "SQLite என்பது அட்டவணைகள் வடிவில் தரவுகளைச் சேமிக்கும் ஒரு 'உறவுநிலை தரவுத்தள அமைப்பாகும்' (Relational database system / RDBMS)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The word comes from the name of a Persian Mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi is called:",
+    "question_text_ta": "எந்த சொல் பெர்ஷிய கணிதமேதை அபுஜாஃபர் முகமது இபின்-ஐமுசா அல் கௌவாரிஸ்மி பெயரில் இருந்து வந்தது?",
+    "options": [
+      { "key": "A", "text": "Algorithm (நெறிமுறை)" },
+      { "key": "B", "text": "Flowchart (பாய்வுபடம்)" },
+      { "key": "C", "text": "Syntax (பொதுவடிவம்)" },
+      { "key": "D", "text": "Flow (பாய்வு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The term 'Algorithm' originates from the Latinized name of the 9th-century Persian mathematician Abu Ja'far Mohammed ibn-i Musa al Khowarizmi.",
+    "explanation_ta": "'Algorithm' (நெறிமுறை) என்ற சொல் பெர்ஷிய கணிதமேதை அல் கௌவாரிஸ்மியின் (al Khowarizmi) பெயரிலிருந்து உருவானதாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which one of the following character is used to give a single line comments in Python program?",
+    "question_text_ta": "பின்வரும் எந்த குறியுரு பைத்தான் நிரலில் குறிப்புகளை ஒரு வரியில் உள்ளீடு செய்ய பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "`@`" },
+      { "key": "B", "text": "`#`" },
+      { "key": "C", "text": "`$`" },
+      { "key": "D", "text": "`&`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Python, the hash symbol (`#`) is used to write single-line comments; everything after `#` on that line is ignored by the interpreter.",
+    "explanation_ta": "பைத்தான் நிரலில் ஒற்றை வரி குறிப்புகளை (single line comments) எழுத `#` குறியீடு பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "What plays a vital role in Python programming?",
+    "question_text_ta": "பைத்தான் நிரலில் எது முக்கிய பங்கு வகிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Structure (அமைப்பு)" },
+      { "key": "B", "text": "Statements (கூற்றுகள்)" },
+      { "key": "C", "text": "Indentation (உள்தள்ளல்)" },
+      { "key": "D", "text": "Control (கட்டுப்பாடு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Indentation (leading whitespace/tabs) plays a vital role in Python because it defines code blocks for loops, conditionals, and functions instead of curly braces `{ }`.",
+    "explanation_ta": "பைத்தானில் குறிமுறைத் தொகுதிகளைக் (blocks) குறிப்பிட 'உள்தள்ளல்' (Indentation) முக்கிய பங்கு வகிக்கிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the following keyword is used to exit a function block?",
+    "question_text_ta": "எந்த சிறப்புச்சொல் செயற்கூறு தொகுதியை முடித்து வைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "`finally`" },
+      { "key": "B", "text": "`define`" },
+      { "key": "C", "text": "`def`" },
+      { "key": "D", "text": "`return`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The `return` statement exits a function block and optionally passes an expression/value back to the caller.",
+    "explanation_ta": "`return` என்ற சிறப்புச்சொல் செயற்கூறின் செயல்பாட்டை முடித்து மதிப்பினைத் திருப்பி அனுப்பப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Strings in Python:",
+    "question_text_ta": "பைத்தானில் சரங்களானது :",
+    "options": [
+      { "key": "A", "text": "Immutable (பரஸ்பரதன்மையற்றது)" },
+      { "key": "B", "text": "Changeable (மாற்றக்கூடியது)" },
+      { "key": "C", "text": "Flexible (நெகிழ்வானது)" },
+      { "key": "D", "text": "Mutable (மாறாத்தன்மையுடையது)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python, strings are Immutable, meaning individual characters inside an existing string cannot be modified in place.",
+    "explanation_ta": "பைத்தானில் சரங்கள் (Strings) மாற்ற முடியாதவை (Immutable) ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the following functions build the abstract data type?",
+    "question_text_ta": "பின்வரும் எந்த செயற்கூறு அருவமாக்கம் தரவு வகையை உருவமைக்கப் பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Recursive" },
+      { "key": "B", "text": "Constructors" },
+      { "key": "C", "text": "Nested" },
+      { "key": "D", "text": "Destructors" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Constructors are functions that build/construct abstract data type representations. (Repeated from September 2020).",
+    "explanation_ta": "அருவமாக்கம் தரவு வகையை (ADT) உருவாக்கும் செயற்கூறுகள் 'Constructors' ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The process of creating an object is called as:",
+    "question_text_ta": "பொருளை உருவாக்கும் செயல்முறை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Initialization (மதிப்பிருத்தல்)" },
+      { "key": "B", "text": "Constructor (ஆக்கி)" },
+      { "key": "C", "text": "Instantiation (சான்ருருவாக்கல்)" },
+      { "key": "D", "text": "Destructor (அழிப்பு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Creating an object (instance) from a class in object-oriented programming is called Instantiation.",
+    "explanation_ta": "இனக்குழுவிலிருந்து (class) ஒரு பொருளை (object) உருவாக்கும் செயல்முறை 'சான்ருருவாக்கல்' (Instantiation) எனப்படும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "What is the acronym of DBMS?",
+    "question_text_ta": "DBMS-ன் விரிவாக்கம் :",
+    "options": [
+      { "key": "A", "text": "DataBase Management System" },
+      { "key": "B", "text": "DataBase Management Symbol" },
+      { "key": "C", "text": "DataBasic Management System" },
+      { "key": "D", "text": "DataBase Managing System" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "DBMS stands for DataBase Management System.",
+    "explanation_ta": "DBMS என்பதன் விரிவாக்கம் 'DataBase Management System' ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The clause used to sort data in a database:",
+    "question_text_ta": "ஒரு தரவுத்தளத்தில் உள்ள தரவை வரிசையாக்கம் செய்ய பயன்படும் Clause :",
+    "options": [
+      { "key": "A", "text": "`GROUP BY`" },
+      { "key": "B", "text": "`SORT BY`" },
+      { "key": "C", "text": "`SELECT`" },
+      { "key": "D", "text": "`ORDER BY`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In SQL, the `ORDER BY` clause sorts query result rows in ascending (`ASC`) or descending (`DESC`) order based on one or more columns.",
+    "explanation_ta": "SQL-இல் தரவுகளை ஏறுவரிசை அல்லது இறங்கு வரிசையில் வரிசையாக்கம் (sort) செய்ய `ORDER BY` clause பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The module which allows interface with the Windows Operating System is:",
+    "question_text_ta": "விண்டோஸ் இயக்க முறைமையுடன் தொடர்பு கொள்ள எந்த கூறுநிலை அனுமதிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "`csv` module (`csv` கூறுநிலை)" },
+      { "key": "B", "text": "`OS` module (`OS` கூறுநிலை)" },
+      { "key": "C", "text": "`getopt` module (`getopt` கூறுநிலை)" },
+      { "key": "D", "text": "`sys` module (`sys` கூறுநிலை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Python's `os` module provides functions for interacting with the operating system (such as Windows), including file paths, environment variables, and system commands.",
+    "explanation_ta": "இயக்க முறைமையுடன் (Operating System) தொடர்பு கொள்ள `os` கூறுநிலை (module) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The process of binding a variable name with an object is called:",
+    "question_text_ta": "மாறியின் பெயரை ஒரு பொருளுடன் பிணைக்கும் செயல்முறை என்னவென்று அழைக்கப்படும்?",
+    "options": [
+      { "key": "A", "text": "Late binding (பின் பிணைத்தல்)" },
+      { "key": "B", "text": "Scope (வரையெல்லை)" },
+      { "key": "C", "text": "Early binding (முன் பிணைத்தல்)" },
+      { "key": "D", "text": "Mapping (மேப்பிங்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Binding a variable name with an object is called Mapping. (Repeated from September 2020).",
+    "explanation_ta": "மாறியின் பெயரை ஒரு பொருளுடன் பிணைக்கும் செயல்முறை 'மேப்பிங்' (Mapping) ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot: Importing, pyplots",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Using Matplotlib from within a Python Script, which method inside the file will display your plot?",
+    "question_text_ta": "பைத்தான் ஸ்கிரிப்டிலிருந்து Matplotlib-ஐ பயன்படுத்தி எந்த முறையைக் கொண்டு வரைபடத்தை காட்டலாம்?",
+    "options": [
+      { "key": "A", "text": "`plot()`" },
+      { "key": "B", "text": "`disp()`" },
+      { "key": "C", "text": "`clear()`" },
+      { "key": "D", "text": "`show()`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "`plt.show()` displays all open figures/plots created with `matplotlib.pyplot` when running a Python script.",
+    "explanation_ta": "பைத்தான் ஸ்கிரிப்டில் உருவாக்கப்பட்ட வரைபடத்தைத் திரையில் காட்ட `show()` செயற்கூறு பயன்படுகிறது."
+  }
+]

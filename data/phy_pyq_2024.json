@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The principle based on which a solar cell operates is:",
+    "question_text_ta": "சூரிய மின்கலன் ________ தத்துவத்தின் அடிப்படையில் செயல்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Photovoltaic action (ஒளி வோல்டா செயல்பாடு)" },
+      { "key": "B", "text": "Diffusion (விரவல்)" },
+      { "key": "C", "text": "Carrier flow (ஊர்தியின் பாய்வு)" },
+      { "key": "D", "text": "Recombination (மறு இணைப்பு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A solar cell operates on the principle of Photovoltaic action—converting light energy (photons) directly into electrical energy (emf) when photons incident on a p-n junction generate electron-hole pairs.",
+    "explanation_ta": "சூரிய மின்கலன் ஒளி ஆற்றலை நேரடியாக மின்னாற்றலாக மாற்றும் 'ஒளி வோல்டா செயல்பாடு' (Photovoltaic action) தத்துவத்தின் அடிப்படையில் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "If the amplitude of the magnetic field is $3 \\times 10^{-6}\\text{ T}$, then the amplitude of the electric field for an electromagnetic wave is:",
+    "question_text_ta": "மின்காந்த அலை ஒன்றின் காந்தப்புலத்தின் எண்மதிப்பு $3 \\times 10^{-6}\\text{ T}$ எனில், அதன் மின்புலத்தின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "$600\\text{ V m}^{-1}$" },
+      { "key": "B", "text": "$100\\text{ V m}^{-1}$" },
+      { "key": "C", "text": "$900\\text{ V m}^{-1}$" },
+      { "key": "D", "text": "$300\\text{ V m}^{-1}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Using $E_0 = c B_0 = (3 \\times 10^8\\text{ m s}^{-1})(3 \\times 10^{-6}\\text{ T}) = 900\\text{ V m}^{-1}$. (Repeated from April 2023).",
+    "explanation_ta": "சமன்பாடு $E_0 = c B_0 = (3 \\times 10^8)(3 \\times 10^{-6}) = 900\\text{ V m}^{-1}$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "A toaster operating at $240\\text{ V}$ has resistance of $120\\,\\Omega$. Its power is:",
+    "question_text_ta": "ஒரு ரொட்டி சுடும் மின்இயந்திரம் $240\\text{ V}$-இல் செயல்படுகிறது. அதன் மின்தடை $120\\,\\Omega$ எனில், அதன் திறன் :",
+    "options": [
+      { "key": "A", "text": "$240\\text{ W}$" },
+      { "key": "B", "text": "$400\\text{ W}$" },
+      { "key": "C", "text": "$480\\text{ W}$" },
+      { "key": "D", "text": "$2\\text{ W}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Electrical power $P = \\frac{V^2}{R} = \\frac{240 \\times 240}{120} = 2 \\times 240 = 480\\text{ W}$.",
+    "explanation_ta": "மின்திறன் $P = \\frac{V^2}{R} = \\frac{240 \\times 240}{120} = 480\\text{ W}$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Atomic number of H-like atom with ionization potential $122.4\\text{ V}$ for $n = 1$ is:",
+    "question_text_ta": "$n = 1$ சுற்றுப்பாதைக்கு அயனியாக்க அழுத்தம் $122.4\\text{ V}$ கொண்ட H-மாதிரி அணுவின் அணு எண் :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$4$" },
+      { "key": "C", "text": "$2$" },
+      { "key": "D", "text": "$1$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ionization energy of a hydrogen-like atom in the ground state ($n = 1$) is $E = 13.6\\,Z^2\\text{ eV}$. Given ionization potential is $122.4\\text{ V}$ ($E = 122.4\\text{ eV}$), so $Z^2 = \\frac{122.4}{13.6} = 9 \\Rightarrow Z = 3$ ($\\text{Li}^{2+}$).",
+    "explanation_ta": "அயனியாக்க ஆற்றல் $E = 13.6\\,Z^2\\text{ eV}$. இங்கு $13.6\\,Z^2 = 122.4 \\Rightarrow Z^2 = \\frac{122.4}{13.6} = 9 \\Rightarrow Z = 3$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The transverse nature of light is shown in:",
+    "question_text_ta": "ஒளியின் குறுக்கலைப் பண்பினை வெளிப்படுத்தும் நிகழ்வு :",
+    "options": [
+      { "key": "A", "text": "scattering (ஒளிச்சிதறல்)" },
+      { "key": "B", "text": "interference (குறுக்கீட்டு விளைவு)" },
+      { "key": "C", "text": "polarisation (தளவிளைவு)" },
+      { "key": "D", "text": "diffraction (விளிம்பு விளைவு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Polarisation occurs only in transverse waves because vibrations can be restricted to a single plane perpendicular to propagation. (Repeated from May 2022).",
+    "explanation_ta": "தளவிளைவு (Polarisation) குறுக்கலைகளில் மட்டுமே நிகழும் என்பதால் இது ஒளியின் குறுக்கலைப் பண்பை வெளிப்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "In an oscillating LC circuit, the maximum charge on the capacitor is $Q$. The charge on the capacitor when the energy is stored equally between the electric and magnetic field is:",
+    "question_text_ta": "ஒரு அலைவுறும் LC சுற்றில் மின்தேக்கியில் உள்ள பெரும மின்னூட்டம் $Q$ ஆகும். ஆற்றலானது மின் மற்றும் காந்தப்புலங்களில் சமமாக சேமிக்கப்படும் போது, மின்னூட்டத்தின் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{Q}{\\sqrt{2}}$" },
+      { "key": "B", "text": "$\\frac{Q}{2}$" },
+      { "key": "C", "text": "$Q$" },
+      { "key": "D", "text": "$\\frac{Q}{\\sqrt{3}}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When electric and magnetic energies are equal, $\\frac{q^2}{2C} = \\frac{1}{2}\\left(\\frac{Q^2}{2C}\\right) \\Rightarrow q = \\frac{Q}{\\sqrt{2}}$. (Repeated from May 2021).",
+    "explanation_ta": "மின் மற்றும் காந்தப்புலங்களில் ஆற்றல் சமமாகப் பகிரப்படும்போது $\\frac{q^2}{2C} = \\frac{1}{2}\\left(\\frac{Q^2}{2C}\\right) \\Rightarrow q = \\frac{Q}{\\sqrt{2}}$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "A bar magnet of length '$l$' and magnetic moment '$p_m$' is bent in the form of an arc subtending an angle $60^\\circ$ at the centre. The new magnetic dipole moment will be:",
+    "question_text_ta": "'$l$' நீளமும் '$p_m$' காந்த திருப்புத்திறனும் கொண்ட சட்டக்காந்தம் ஒன்று மையத்தில் $60^\\circ$ கோணம் தாங்கும் வில் போன்று வளைக்கப்பட்டுள்ளது. சட்டக்காந்தத்தின் புதிய காந்த இருமுனை திருப்புத் திறனின் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{2}{\\pi} p_m$" },
+      { "key": "B", "text": "$p_m$" },
+      { "key": "C", "text": "$\\frac{1}{2} p_m$" },
+      { "key": "D", "text": "$\\frac{3}{\\pi} p_m$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Arc length $l = r\\theta = r\\left(\\frac{\\pi}{3}\\right) \\Rightarrow r = \\frac{3l}{\\pi}$. Since the triangle formed by the two radii and the chord between poles is equilateral ($60^\\circ$), the new magnetic length is $l' = r = \\frac{3l}{\\pi}$. Thus, $p_m' = q_m l' = q_m \\left(\\frac{3l}{\\pi}\\right) = \\frac{3}{\\pi} p_m$.",
+    "explanation_ta": "வில்லின் நீளம் $l = r\\theta = r\\left(\\frac{\\pi}{3}\\right) \\Rightarrow r = \\frac{3l}{\\pi}$. $60^\\circ$ கோணம் கொண்ட சமபக்க முக்கோணம் அமைவதால் புதிய காந்த நீளம் $l' = r = \\frac{3l}{\\pi}$. எனவே $p_m' = \\frac{3}{\\pi} p_m$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The speed of light in an isotropic medium depends on:",
+    "question_text_ta": "திசையொப்பு பண்பினைப் பெற்ற ஊடகத்தின் வழியே செல்லும் ஒளியின் வேகம், பின்வருவனவற்றுள் எதனைச் சார்ந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "the nature of propagation (பரவும் தன்மை)" },
+      { "key": "B", "text": "its intensity (அதன் ஒளிச்செறிவு)" },
+      { "key": "C", "text": "the motion of the source w.r.t. medium (ஊடகத்தைப் பொறுத்து ஒளிமூலத்தின் இயக்கம்)" },
+      { "key": "D", "text": "its wavelength (அதன் அலைநீளம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In a material medium (dispersive/isotropic medium), the refractive index $n$ varies with wavelength $\\lambda$ (Cauchy's relation), so the speed of light $v = \\frac{c}{n}$ depends on its wavelength.",
+    "explanation_ta": "திசையொப்பு ஊடகத்தில் ஒளிவிலகல் எண் $n$ ஒளியின் அலைநீளத்தைப் பொறுத்து மாறுபடுவதால், ஒளியின் வேகம் ($v = c/n$) அதன் அலைநீளத்தைச் (wavelength) சார்ந்துள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "In a series RL circuit, the resistance and inductive reactance are the same. Then the phase difference between voltage and current in the circuit is:",
+    "question_text_ta": "ஒரு தொடர் RL சுற்றில், மின்தடை மற்றும் மின்தூண்டல் மின்மறுப்பு இரண்டும் சமமாக உள்ளன. சுற்றில் மின்னழுத்த வேறுபாடு மற்றும் மின்னோட்டம் இடையே உள்ள கட்ட வேறுபாடு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{\\pi}{6}$" },
+      { "key": "B", "text": "$\\frac{\\pi}{4}$" },
+      { "key": "C", "text": "Zero (சுழி)" },
+      { "key": "D", "text": "$\\frac{\\pi}{2}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In a series RL circuit, $\\tan\\phi = \\frac{X_L}{R}$. Given $X_L = R$, we get $\\tan\\phi = 1 \\Rightarrow \\phi = 45^\\circ = \\frac{\\pi}{4}$.",
+    "explanation_ta": "தொடர் RL சுற்றில் $\\tan\\phi = \\frac{X_L}{R}$. இங்கு $X_L = R$ என்பதால் $\\tan\\phi = 1 \\Rightarrow \\phi = \\frac{\\pi}{4}$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Two identical conducting balls having positive charges $q_1$ and $q_2$ are separated by a center to center distance '$r$'. If they are made to touch each other and then separated to the same distance, the force between them will be:",
+    "question_text_ta": "$q_1$ மற்றும் $q_2$ ஆகிய நேர்மின்னூட்ட அளவு கொண்ட இரு ஒரே மாதிரியான மின்கடத்துப் பந்துகளின் மையங்கள் '$r$' இடைவெளியில் பிரிக்கப்பட்டுள்ளன. அவற்றை ஒன்றோடொன்று தொடச் செய்துவிட்டு பின்னர் அதே இடைவெளியில் பிரித்து வைக்கப்படுகின்றன எனில், அவற்றிற்கு இடையேயான விசை :",
+    "options": [
+      { "key": "A", "text": "more than before (முன்பை விட அதிகமாக இருக்கும்)" },
+      { "key": "B", "text": "less than before (முன்பை விடக் குறைவாக இருக்கும்)" },
+      { "key": "C", "text": "zero (சுழி)" },
+      { "key": "D", "text": "same as before (அதேயளவு இருக்கும்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "After touching, each ball has charge $\\frac{q_1 + q_2}{2}$. Since $\\left(\\frac{q_1 + q_2}{2}\\right)^2 > q_1 q_2$ for distinct positive charges, the electrostatic force increases (more than before). (Repeated from September 2020).",
+    "explanation_ta": "தொட்டபின் ஒவ்வொரு பந்திலும் உள்ள மின்னூட்டம் $\\frac{q_1+q_2}{2}$. $\\left(\\frac{q_1+q_2}{2}\\right)^2 > q_1 q_2$ என்பதால், விசை முன்பை விட அதிகமாக இருக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Three capacitors of $4\\,\\mu\\text{F}$ each are connected in a triangle $ABC$. The equivalent capacitance between the points $A$ and $C$ is:",
+    "question_text_ta": "$4\\,\\mu\\text{F}$ மதிப்புடைய மூன்று மின்தேக்கிகள் முக்கோண வடிவமைப்பில் ($ABC$) இணைக்கப்பட்டுள்ளன. $A$ மற்றும் $C$ ஆகிய புள்ளிகளுக்கிடையே உள்ள இணைமாற்று மின்தேக்குத் திறன் :",
+    "options": [
+      { "key": "A", "text": "$4\\,\\mu\\text{F}$" },
+      { "key": "B", "text": "$2\\,\\mu\\text{F}$" },
+      { "key": "C", "text": "$8\\,\\mu\\text{F}$" },
+      { "key": "D", "text": "$6\\,\\mu\\text{F}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Between $A$ and $C$, the two $4\\,\\mu\\text{F}$ capacitors along path $A-B-C$ are in series, giving $C_s = \\frac{4 \\times 4}{4 + 4} = 2\\,\\mu\\text{F}$. This $2\\,\\mu\\text{F}$ combination is in parallel with the $4\\,\\mu\\text{F}$ capacitor directly across $A-C$: $C_{\\text{eq}} = 2 + 4 = 6\\,\\mu\\text{F}$.",
+    "explanation_ta": "$A$ மற்றும் $C$-க்கு இடையே, $A-B-C$ பாதையில் உள்ள இரு $4\\,\\mu\\text{F}$ மின்தேக்கிகள் தொடரிணைப்பில் உள்ளன: $C_s = \\frac{4}{2} = 2\\,\\mu\\text{F}$. இது நேரடியாக $A-C$ இடையே உள்ள $4\\,\\mu\\text{F}$ மின்தேக்கியுடன் பக்க இணைப்பில் உள்ளதால் $C_{\\text{eq}} = 2 + 4 = 6\\,\\mu\\text{F}$."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The threshold wavelength for a metal surface whose photoelectric work function is $3.313\\text{ eV}$:",
+    "question_text_ta": "ஒளிமின் வெளியேற்று ஆற்றல் $3.313\\text{ eV}$ கொண்ட ஒரு உலோகப்பரப்பின் பயன் தொடக்க அலைநீளம் :",
+    "options": [
+      { "key": "A", "text": "$6000\\text{ \\AA}$" },
+      { "key": "B", "text": "$4125\\text{ \\AA}$" },
+      { "key": "C", "text": "$2062.5\\text{ \\AA}$" },
+      { "key": "D", "text": "$3750\\text{ \\AA}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Threshold wavelength $\\lambda_0 = \\frac{hc}{\\phi_0} = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{3.313 \\times 1.6 \\times 10^{-19}} = 3.75 \\times 10^{-7}\\text{ m} = 3750\\text{ \\AA}$. (Repeated from September 2020).",
+    "explanation_ta": "பயன் தொடக்க அலைநீளம் $\\lambda_0 = \\frac{hc}{\\phi_0} = \\frac{6.626 \\times 10^{-34} \\times 3 \\times 10^8}{3.313 \\times 1.6 \\times 10^{-19}} = 3750\\text{ \\AA}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Light transmitted by Nicol prism is:",
+    "question_text_ta": "நிகோல் பட்டகம் வழியாகச் செல்லும் ஒளி :",
+    "options": [
+      { "key": "A", "text": "plane polarised (முழுவதும் தளவிளைவு அடையும்)" },
+      { "key": "B", "text": "partially polarised (பகுதி தளவிளைவு அடையும்)" },
+      { "key": "C", "text": "elliptically polarised (நீள்வட்டமாகத் தளவிளைவு அடையும்)" },
+      { "key": "D", "text": "unpolarised (தளவிளைவு அடையாது)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Nicol prism eliminates the ordinary ray (O-ray) via total internal reflection at the Canada balsam layer and transmits only the extraordinary ray (E-ray), which is completely plane polarised.",
+    "explanation_ta": "நிகோல் பட்டகம் சாதாரணக் கதிரை (O-ray) முழு அக எதிரொளிப்பு மூலம் நீக்கி, முழுவதுமாகத் தளவிளைவு அடைந்த அசாதாரணக் கதிரை (E-ray) மட்டுமே வெளியேற்றுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The gravitational waves were theoretically proposed by:",
+    "question_text_ta": "ஈர்ப்பு அலைகளை கருத்தியலாக முன்மொழிந்தவர் :",
+    "options": [
+      { "key": "A", "text": "Albert Einstein (ஆல்பர்ட் ஐன்ஸ்டீன்)" },
+      { "key": "B", "text": "Conrad Rontgen (கான்ராட் ரோன்ட்ஜென்)" },
+      { "key": "C", "text": "Edward Purcell (எட்வார்டு பர்செல்)" },
+      { "key": "D", "text": "Marie Curie (மேரி கியூரி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Albert Einstein theoretically predicted the existence of gravitational waves in 1916 as a consequence of his General Theory of Relativity.",
+    "explanation_ta": "ஆல்பர்ட் ஐன்ஸ்டீன் (Albert Einstein) 1916-ஆம் ஆண்டு தனது பொதுச் சார்பியல் கோட்பாட்டின் அடிப்படையில் ஈர்ப்பு அலைகளைக் கருத்தியலாக முன்மொழிந்தார்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The value of forbidden energy gap for Si at room temperature is:",
+    "question_text_ta": "அறை வெப்பநிலையில் சிலிக்கானின் விலக்கப்பட்ட ஆற்றல் இடைவெளி மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1.1\\text{ V}$" },
+      { "key": "B", "text": "$0.7\\text{ eV}$" },
+      { "key": "C", "text": "$1.1\\text{ eV}$" },
+      { "key": "D", "text": "$0.7\\text{ V}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "At room temperature, the forbidden energy gap for Silicon ($\\text{Si}$) is $1.1\\text{ eV}$ (note the unit $\\text{eV}$, not $\\text{V}$). (Repeated from April 2023).",
+    "explanation_ta": "அறை வெப்பநிலையில் சிலிக்கானின் (Si) விலக்கப்பட்ட ஆற்றல் இடைவெளி $1.1\\text{ eV}$ ஆகும்."
+  }
+]

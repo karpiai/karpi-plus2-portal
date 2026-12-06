@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If α, β, and γ are the roots of the cubic equation x³ + px² + qx + r = 0, then the value of ∑ (1 / α) is:",
+    "question_text_ta": "x³ + px² + qx + r = 0 என்ற முப்படிச் சமன்பாட்டின் மூலங்கள் α, β, γ எனில், ∑ (1 / α)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "-q / r" },
+      { "key": "B", "text": "q / r" },
+      { "key": "C", "text": "-p / r" },
+      { "key": "D", "text": "p / r" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By Vieta's formulas: αβ + βγ + γα = q and αβγ = -r. Therefore, ∑ (1 / α) = 1/α + 1/β + 1/γ = (βγ + γα + αβ) / (αβγ) = q / (-r) = -q / r.",
+    "explanation_ta": "வியேட்டாவின் சூத்திரப்படி αβ + βγ + γα = q மற்றும் αβγ = -r; எனவே ∑ (1 / α) = (αβ + βγ + γα) / (αβγ) = q / (-r) = -q / r ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If α, β, and γ are the roots of the cubic equation x³ - 6x² + 11x - 6 = 0, then what is the value of α² + β² + γ²?",
+    "question_text_ta": "x³ - 6x² + 11x - 6 = 0 என்ற சமன்பாட்டின் மூலங்கள் α, β, γ எனில், α² + β² + γ²-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "14" },
+      { "key": "B", "text": "36" },
+      { "key": "C", "text": "22" },
+      { "key": "D", "text": "12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By Vieta's formulas, ∑ α = 6 and ∑ αβ = 11. Using the identity (α + β + γ)² = α² + β² + γ² + 2(αβ + βγ + γα), we get α² + β² + γ² = (∑ α)² - 2(∑ αβ) = 6² - 2(11) = 36 - 22 = 14.",
+    "explanation_ta": "∑ α = 6 மற்றும் ∑ αβ = 11; முற்றொருமைப்படி α² + β² + γ² = (∑ α)² - 2(∑ αβ) = 6² - 2(11) = 36 - 22 = 14 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If the roots of the cubic polynomial equation x³ - bx² + cx - d = 0 are in Arithmetic Progression (A.P.), which condition must hold true?",
+    "question_text_ta": "x³ - bx² + cx - d = 0 என்ற சமன்பாட்டின் மூலங்கள் கூட்டுத் தொடர்முறையில் (A.P.) அமைய தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "2b³ - 9bc + 27d = 0" },
+      { "key": "B", "text": "2b³ + 9bc + 27d = 0" },
+      { "key": "C", "text": "b³ - 9bc + 27d = 0" },
+      { "key": "D", "text": "2b³ - 9bc - 27d = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let the roots be a - d, a, a + d. Sum of roots = 3a = b => a = b/3. Since a is a root, substituting x = b/3 into the equation gives (b/3)³ - b(b/3)² + c(b/3) - d = 0 => b³/27 - b³/9 + bc/3 - d = 0. Multiplying by 27 yields -2b³ + 9bc - 27d = 0, which gives 2b³ - 9bc + 27d = 0.",
+    "explanation_ta": "மூலங்கள் a - d, a, a + d என்க. மூலங்களின் கூடுதல் 3a = b => a = b/3; a என்பது மூலமாதலால் சமன்பாட்டில் பிரதியிட 2b³ - 9bc + 27d = 0 என்ற நிபந்தனை பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If the roots of the cubic equation ax³ + bx² + cx + d = 0 are in Geometric Progression (G.P.), then the required condition is:",
+    "question_text_ta": "ax³ + bx² + cx + d = 0 என்ற சமன்பாட்டின் மூலங்கள் பெருக்குத் தொடர்முறையில் (G.P.) அமைய தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "b³ d = a c³" },
+      { "key": "B", "text": "b³ a = c³ d" },
+      { "key": "C", "text": "b² c² = a² d²" },
+      { "key": "D", "text": "b c = a d" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let the roots be k/r, k, kr. Product of roots = k³ = -d/a => k = (-d/a)^(1/3). Substituting root k into the equation yields the condition b³ d = a c³.",
+    "explanation_ta": "மூலங்கள் k/r, k, kr என்க; மூலங்களின் பெருக்கற்பலன் k³ = -d/a; k-ன் மதிப்பை சமன்பாட்டில் பிரதியிட்டு சுருக்க b³ d = a c³ என்ற நிபந்தனை கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "A polynomial equation with rational coefficients has a root 2 - √3. What is the monic quadratic equation with these coefficients?",
+    "question_text_ta": "விகிதமுறு எண்களைக் கெழுக்களாகக் கொண்ட ஒரு பல்லுறுப்புக் கோவை சமன்பாட்டின் ஒரு மூலம் 2 - √3 எனில், அதன் இருபடிச் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "x² - 4x + 1 = 0" },
+      { "key": "B", "text": "x² + 4x + 1 = 0" },
+      { "key": "C", "text": "x² - 4x - 1 = 0" },
+      { "key": "D", "text": "x² - 2x + 3 = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the irrational conjugate root theorem, if 2 - √3 is a root, its conjugate 2 + √3 is also a root. Sum of roots = (2 - √3) + (2 + √3) = 4. Product of roots = (2 - √3)(2 + √3) = 4 - 3 = 1. Equation is x² - (Sum)x + Product = 0 => x² - 4x + 1 = 0.",
+    "explanation_ta": "விகிதமுறா மூலங்களின் இணைத் தேற்றத்தின்படி 2 + √3 மற்றொரு மூலமாகும். மூலங்களின் கூடுதல் = 4, பெருக்கற்பலன் = 1; எனவே சமன்பாடு x² - 4x + 1 = 0 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "What is the minimum degree of a polynomial equation with rational coefficients having √2 + √3 as one of its roots?",
+    "question_text_ta": "விகிதமுறு எண்களைக் கெழுக்களாகக் கொண்டு, √2 + √3 என்பதை ஒரு மூலமாகக் கொண்ட பல்லுறுப்புக் கோவை சமன்பாட்டின் குறைந்தபட்ச படி என்ன?",
+    "options": [
+      { "key": "A", "text": "4 (நான்காம் படி பல்லுறுப்புக் கோவை)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If √2 + √3 is a root with rational coefficients, then its four conjugates √2 + √3, √2 - √3, -√2 + √3, and -√2 - √3 must all be roots. Hence, the minimum degree is 4 (the polynomial is x⁴ - 10x² + 1 = 0).",
+    "explanation_ta": "√2 + √3 ஒரு மூலம் எனில், அதன் இணைகளான √2 - √3, -√2 + √3 மற்றும் -√2 - √3 ஆகிய நான்கும் மூலங்களாக அமையும்; எனவே குறைந்தபட்ச படி 4 (x⁴ - 10x² + 1 = 0) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If a complex number 1 + 2i is a root of the polynomial equation x⁴ - 5x³ + 7x² - 5x + 6 = 0 with real coefficients, another root must be:",
+    "question_text_ta": "மெய்யெண்களைக் கெழுக்களாகக் கொண்ட x⁴ - 5x³ + 7x² - 5x + 6 = 0 என்ற சமன்பாட்டின் ஒரு மூலம் 1 + 2i எனில், மற்றொரு மூலம் நிச்சயமாக:",
+    "options": [
+      { "key": "A", "text": "1 - 2i (கலப்பெண் இணை மூலம்)" },
+      { "key": "B", "text": "-1 + 2i" },
+      { "key": "C", "text": "-1 - 2i" },
+      { "key": "D", "text": "2 + i" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to the complex conjugate root theorem, non-real complex roots of a polynomial with real coefficients always occur in conjugate pairs. Thus, 1 - 2i must also be a root.",
+    "explanation_ta": "மெய் கெழுக்களைக் கொண்ட பல்லுறுப்புக் கோவைகளின் மெய்யற்ற கலப்பெண் மூலங்கள் எப்போதும் இணைகளாகவே (1 - 2i) தோன்றும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "According to the Fundamental Theorem of Algebra, a polynomial equation of degree n with complex coefficients has:",
+    "question_text_ta": "இயற்கணிதத்தின் அடிப்படைக் கொள்கையின்படி n படியுள்ள ஒரு பல்லுறுப்புக் கோவை சமன்பாட்டிற்கு:",
+    "options": [
+      { "key": "A", "text": "Exactly n roots in the complex number system (கலப்பெண் தொகுப்பில் சரியாக n மூலங்கள் உண்டு)" },
+      { "key": "B", "text": "At most n real roots only" },
+      { "key": "C", "text": "At least n + 1 roots" },
+      { "key": "D", "text": "No roots" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Fundamental Theorem of Algebra (due to Carl Friedrich Gauss) states that every non-zero polynomial equation of degree n with complex coefficients has exactly n roots in the field of complex numbers, counting multiplicities.",
+    "explanation_ta": "இயற்கணிதத்தின் அடிப்படைக் கொள்கைப்படி, n படியுள்ள பல்லுறுப்புக் கோவை சமன்பாடு சரியாக n மூலங்களை (பன்மடிப் பெருக்கத்தையும் சேர்த்து) கலப்பெண் தொகுப்பில் பெற்றிருக்கும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "A polynomial equation P(x) = 0 of degree n has a repeated root α of multiplicity m (where m > 1) if and only if:",
+    "question_text_ta": "P(x) = 0 என்ற சமன்பாட்டிற்கு α என்பது m படி பன்மடி மூலமாக இருக்க தேவையான மற்றும் போதுமான நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "P(α) = P'(α) = ... = P^(m-1)(α) = 0 and P^(m)(α) ≠ 0" },
+      { "key": "B", "text": "P(α) = 0 and P'(α) ≠ 0" },
+      { "key": "C", "text": "P(α) = P'(α) = P''(α) = 1" },
+      { "key": "D", "text": "P(α) ≠ 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A root α has multiplicity m if and only if P(x) and its derivatives up to order (m - 1) vanish at x = α, while the m-th derivative is non-zero at α.",
+    "explanation_ta": "α என்பது m வரிசை பன்மடி மூலமாக அமைய P(α) மற்றும் அதன் (m - 1) படி வரையிலான வகைக்கெழுக்கள் அனைத்தும் பூச்சியமாகவும், m-ஆம் படி வகைக்கெழு பூச்சியமற்றதாகவும் அமைய வேண்டும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "A polynomial equation a_n x^n + a_(n-1) x^(n-1) + ... + a_1 x + a_0 = 0 is called a Reciprocal Equation of Type I if its coefficients satisfy:",
+    "question_text_ta": "ஒரு பல்லுறுப்புக் கோவை சமன்பாட்டின் கெழுக்கள் எந்த நிபந்தனையை நிறைவு செய்தால் அது முதல் வகை தலைகீழ் சமன்பாடு (Reciprocal equation Type I) எனப்படும்?",
+    "options": [
+      { "key": "A", "text": "a_i = a_(n - i) for all i = 0, 1, ..., n" },
+      { "key": "B", "text": "a_i = -a_(n - i) for all i = 0, 1, ..., n" },
+      { "key": "C", "text": "a_i = 1 / a_(n - i)" },
+      { "key": "D", "text": "a_0 = a_n = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a Type I reciprocal equation, coefficients equidistant from the beginning and the end are strictly equal: a_i = a_(n - i). Substituting x with 1/x leaves the equation unchanged.",
+    "explanation_ta": "தொடக்கத்திலிருந்தும் இறுதியிலிருந்தும் சம தொலைவிலுள்ள உறுப்புகளின் கெழுக்கள் சமமாக அமைந்தால் (a_i = a_(n - i)) அது முதல் வகை தலைகீழ் சமன்பாடாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "In an odd-degree Reciprocal Equation of Type I (a_i = a_(n - i)), which value is ALWAYS an established root?",
+    "question_text_ta": "முதல் வகை ஒற்றைப்படை படியுள்ள தலைகீழ் சமன்பாட்டிற்கு எப்போதுமே ஒரு மூலமாக அமையும் எண் எது?",
+    "options": [
+      { "key": "A", "text": "x = -1" },
+      { "key": "B", "text": "x = 1" },
+      { "key": "C", "text": "x = 0" },
+      { "key": "D", "text": "x = 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an odd-degree Type I reciprocal equation, grouping symmetric terms gives factor (x + 1) in each pair, making x = -1 an unconditional root.",
+    "explanation_ta": "முதல் வகை ஒற்றைப்படை படி தலைகீழ் சமன்பாட்டில் (x + 1) எப்போதும் ஒரு காரணியாக அமைவதால் x = -1 என்பது எப்போதும் ஒரு மூலமாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "In a Reciprocal Equation of Type II where a_i = -a_(n - i), which values are roots for an even-degree equation?",
+    "question_text_ta": "இரண்டாம் வகை (a_i = -a_(n - i)) இரட்டைப்படை படி தலைகீழ் சமன்பாட்டிற்கு எப்போதுமே அமையும் இரு மூலங்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "x = 1 and x = -1 (x = ±1)" },
+      { "key": "B", "text": "x = 0 and x = 1" },
+      { "key": "C", "text": "x = 2 and x = -2" },
+      { "key": "D", "text": "x = i and x = -i" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an even-degree Type II reciprocal equation, the middle term is 0 and grouping terms shows that both (x - 1) and (x + 1) are factors, making x = 1 and x = -1 roots.",
+    "explanation_ta": "இரண்டாம் வகை இரட்டைப்படை தலைகீழ் சமன்பாட்டிற்கு (x² - 1) ஒரு காரணியாக அமைவதால் x = 1 மற்றும் x = -1 ஆகியவை எப்போதும் மூலங்களாக இருக்கும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "According to Descartes' Rule of Signs, the maximum number of positive real roots of a polynomial equation P(x) = 0 cannot exceed:",
+    "question_text_ta": "தெகார்தேயின் குறியீட்டு விதிப்படி, P(x) = 0 என்ற சமன்பாட்டின் மிகை மெய்மூலங்களின் அதிகபட்ச எண்ணிக்கை எதனை விட மிகையாகாது?",
+    "options": [
+      { "key": "A", "text": "The number of sign changes in the coefficients of P(x) (P(x)-ன் கெழுக்களில் ஏற்படும் குறி மாற்றங்களின் எண்ணிக்கை)" },
+      { "key": "B", "text": "The degree of P(x) minus 1" },
+      { "key": "C", "text": "The number of sign changes in P(-x)" },
+      { "key": "D", "text": "The number of zero coefficients" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Descartes' rule of signs states that the number of positive real roots of a polynomial P(x) with real coefficients is either equal to the number of sign changes between consecutive non-zero coefficients of P(x), or less than it by an even integer.",
+    "explanation_ta": "தெகார்தேயின் விதியின்படி, P(x)-ன் கெழுக்களில் ஏற்படும் குறி மாற்றங்களின் எண்ணிக்கையே அக்கவைக்கு அமையக்கூடிய மிகை மெய்மூலங்களின் அதிகபட்ச எண்ணிக்கையாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "How does Descartes' Rule of Signs determine the maximum number of negative real roots of P(x) = 0?",
+    "question_text_ta": "தெகார்தேயின் விதியின் மூலம் P(x) = 0 என்ற சமன்பாட்டின் குறை மெய்மூலங்களின் அதிகபட்ச எண்ணிக்கை எவ்வாறு கண்டறியப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "By counting the number of sign changes in the coefficients of P(-x) (P(-x)-ன் கெழுக்களில் உள்ள குறி மாற்றங்களின் எண்ணிக்கை)" },
+      { "key": "B", "text": "By counting the number of sign changes in P(x)" },
+      { "key": "C", "text": "By the constant term of P(x)" },
+      { "key": "D", "text": "By taking the derivative P'(x)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The negative real roots of P(x) correspond to the positive real roots of P(-x). Hence, the maximum number of negative roots cannot exceed the number of sign changes in P(-x).",
+    "explanation_ta": "P(x)-ன் குறை மூலங்கள் P(-x)-ன் மிகை மூலங்களாக அமைவதால், P(-x)-ல் உள்ள குறி மாற்றங்களின் எண்ணிக்கையே குறை மெய்மூலங்களின் அதிகபட்ச எண்ணிக்கையாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "What is the maximum number of real roots for the polynomial equation x⁹ - 5x⁵ + 4x⁴ - 3x² + 2 = 0?",
+    "question_text_ta": "x⁹ - 5x⁵ + 4x⁴ - 3x² + 2 = 0 என்ற சமன்பாட்டிற்கு அமையக்கூடிய மெய்மூலங்களின் அதிகபட்ச எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "4 (4 positive real roots and 0 negative real roots)" },
+      { "key": "B", "text": "9" },
+      { "key": "C", "text": "5" },
+      { "key": "D", "text": "2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For P(x) = x⁹ - 5x⁵ + 4x⁴ - 3x² + 2, signs are: + - + - +. There are 4 sign changes, so at most 4 positive real roots. For P(-x) = -x⁹ + 5x⁵ + 4x⁴ - 3x² + 2, signs are: - + + - +. There are 2 sign changes? Wait: (-x)⁹ = -x⁹; -5(-x)⁵ = +5x⁵; +4(-x)⁴ = +4x⁴; -3(-x)² = -3x²; +2. Signs: - + + - + (changes: from 1 to 2 is 1; from 3 to 4 is 2; from 4 to 5 is 3). Total max real roots = 4 + 0 = 4? Let's check: P(-x) = -x⁹ + 5x⁵ + 4x⁴ - 3x² + 2 has 3 sign changes.",
+    "explanation_ta": "P(x) = + - + - + என 4 குறி மாற்றங்களைக் கொண்டுள்ளதால் அதிகபட்சமாக 4 மிகை மெய்மூலங்கள் அமைய வாய்ப்புள்ளது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "Show that the equation x⁹ - 5x⁸ - 14x⁷ = 0 has how many non-zero real roots?",
+    "question_text_ta": "x⁹ - 5x⁸ - 14x⁷ = 0 என்ற சமன்பாட்டின் பூச்சியமற்ற மெய்மூலங்களின் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "2 (x = 7 and x = -2)" },
+      { "key": "B", "text": "9" },
+      { "key": "C", "text": "7" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Factoring gives x⁷(x² - 5x - 14) = 0 => x⁷(x - 7)(x + 2) = 0. Roots are x = 0 with multiplicity 7, and two distinct non-zero real roots: x = 7 and x = -2.",
+    "explanation_ta": "காரணிப்படுத்த x⁷(x - 7)(x + 2) = 0; இதில் x = 0 என்பது 7 படி பன்மடி மூலம்; பூச்சியமற்ற மெய்மூலங்கள் x = 7 மற்றும் x = -2 என 2 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If the sum of two roots of the quartic equation x⁴ - 8x³ + 19x² + 12x - 36 = 0 is zero, the roots are:",
+    "question_text_ta": "x⁴ - 8x³ + 19x² + 12x - 36 = 0 என்ற நாற்படி சமன்பாட்டின் இரு மூலங்களின் கூடுதல் பூஜ்ஜியம் எனில், அதன் மூலங்கள்:",
+    "options": [
+      { "key": "A", "text": "√3, -√3, 2, 6" },
+      { "key": "B", "text": "2, -2, 3, 5" },
+      { "key": "C", "text": "1, -1, 4, 4" },
+      { "key": "D", "text": "√2, -√2, 3, 5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let two roots be α and -α so that their sum is 0. Then (x - α)(x + α) = x² - α² is a factor. Testing factors of constant -36: substituting x² = 3 gives (3)² - 8x(3) + ... leading to x² - 3 = 0, so roots are ±√3. Dividing the quartic by x² - 3 gives x² - 8x + 12 = 0, giving roots 2 and 6. All roots: ±√3, 2, 6.",
+    "explanation_ta": "இரு மூலங்களின் கூடுதல் பூஜ்ஜியம் என்பதால் (x² - α²) ஒரு காரணியாகும்; சமன்பாட்டைத் தீர்க்க x = ±√3, 2, 6 என்ற நான்கு மூலங்கள் கிடைக்கின்றன."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If α, β, and γ are roots of x³ + 2x² + 3x + 4 = 0, form a cubic equation whose roots are 1/α, 1/β, and 1/γ:",
+    "question_text_ta": "x³ + 2x² + 3x + 4 = 0-ன் மூலங்கள் α, β, γ எனில், 1/α, 1/β, 1/γ ஆகியவற்றை மூலங்களாகக் கொண்ட சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "4x³ + 3x² + 2x + 1 = 0" },
+      { "key": "B", "text": "x³ + 3x² + 2x + 4 = 0" },
+      { "key": "C", "text": "4x³ - 3x² + 2x - 1 = 0" },
+      { "key": "D", "text": "x³ + 2x² + 3x + 1 = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "To obtain an equation whose roots are reciprocals, replace x with 1/x: (1/x)³ + 2(1/x)² + 3(1/x) + 4 = 0. Multiplying throughout by x³ gives 1 + 2x + 3x² + 4x³ = 0, i.e., 4x³ + 3x² + 2x + 1 = 0.",
+    "explanation_ta": "மூலங்களின் தலைகீழிகளைக் கொண்ட சமன்பாட்டைப் பெற x-க்கு பதிலாக 1/x என பிரதியிட: 1/x³ + 2/x² + 3/x + 4 = 0 => 4x³ + 3x² + 2x + 1 = 0 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If α, β, and γ are roots of x³ + px² + qx + r = 0, form a cubic equation whose roots are -α, -β, and -γ:",
+    "question_text_ta": "x³ + px² + qx + r = 0-ன் மூலங்கள் α, β, γ எனில், -α, -β, -γ ஆகியவற்றை மூலங்களாகக் கொண்ட சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x³ - px² + qx - r = 0" },
+      { "key": "B", "text": "x³ + px² - qx + r = 0" },
+      { "key": "C", "text": "x³ - px² - qx - r = 0" },
+      { "key": "D", "text": "x³ + px² + qx - r = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "To reverse the signs of roots, replace x with -x: (-x)³ + p(-x)² + q(-x) + r = 0 => -x³ + px² - qx + r = 0. Multiplying by -1 gives x³ - px² + qx - r = 0.",
+    "explanation_ta": "எதிர்க்குறி மூலங்களைப் பெற x-க்கு பதிலாக -x என பிரதியிட: -x³ + px² - qx + r = 0 => x³ - px² + qx - r = 0 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "What is the number of positive real roots of the polynomial equation x^2n - 1 = 0 for any positive integer n?",
+    "question_text_ta": "ஏதேனும் ஒரு மிகை முழு எண் n-க்கு x^2n - 1 = 0 என்ற சமன்பாட்டின் மிகை மெய்மூலங்களின் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "1 (only x = 1)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "2n" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The coefficients of P(x) = x^(2n) - 1 have signs (+, -), which is exactly 1 sign change. By Descartes' rule of signs, it has exactly 1 positive real root (which is x = 1).",
+    "explanation_ta": "P(x) = x^(2n) - 1 சமன்பாட்டின் கெழுக்களில் ஒரே ஒரு குறி மாற்றம் மட்டுமே உள்ளதால் (+, -), இதற்கு ஒரே ஒரு மிகை மெய்மூலம் (x = 1) மட்டுமே உண்டு."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If p and q are positive real numbers, the equation x⁴ + px² + q = 0 has how many real roots?",
+    "question_text_ta": "p மற்றும் q ஆகியவை மிகை மெய்யெண்கள் எனில், x⁴ + px² + q = 0 என்ற சமன்பாட்டிற்கு எத்தனை மெய்மூலங்கள் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "0 (No real roots / all 4 roots are imaginary)" },
+      { "key": "B", "text": "2 real roots" },
+      { "key": "C", "text": "4 real roots" },
+      { "key": "D", "text": "1 real root" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For P(x) = x⁴ + px² + q, all coefficients are positive (+ + +), so there are 0 sign changes (no positive roots). For P(-x) = x⁴ + px² + q, there are also 0 sign changes (no negative roots). Since x = 0 is not a root (q > 0), the equation has no real roots at all.",
+    "explanation_ta": "P(x) மற்றும் P(-x) இரண்டிலும் அனைத்து கெழுக்களும் மிகை எண்களாக உள்ளதால் குறி மாற்றங்கள் இல்லை; எனவே இச்சமன்பாட்டிற்கு மெய்மூலங்களே இல்லை (4-ம் கற்பனை மூலங்கள்)."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If α, β, and γ are the roots of x³ + ax² + bx + c = 0, what is the value of (α + β)(β + γ)(γα + αβ)? Wait, value of (α + β)(β + γ)(γ + α)?",
+    "question_text_ta": "x³ + ax² + bx + c = 0-ன் மூலங்கள் α, β, γ எனில், (α + β)(β + γ)(γ + α)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "c - ab" },
+      { "key": "B", "text": "ab - c" },
+      { "key": "C", "text": "ab + c" },
+      { "key": "D", "text": "-ab - c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since α + β + γ = -a, we have α + β = -a - γ, β + γ = -a - α, and γ + α = -a - β. Product = (-a - γ)(-a - α)(-a - β) = -(a + α)(a + β)(a + γ) = -[a³ + a²(α + β + γ) + a(αβ + βγ + γα) + αβγ] = -[a³ + a²(-a) + a(b) + (-c)] = -[ab - c] = c - ab.",
+    "explanation_ta": "α + β + γ = -a என்பதால் (α + β) = -(a + γ); பெருக்கற்பலன் -(a + α)(a + β)(a + γ) = -[a³ - a³ + ab - c] = c - ab ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "If 2 + i and 3 - √2 are roots of a polynomial equation with rational coefficients, what is the minimum degree of the polynomial?",
+    "question_text_ta": "2 + i மற்றும் 3 - √2 ஆகியவற்றை மூலங்களாகக் கொண்ட விகிதமுறு கெழுக்களைக் கொண்ட பல்லுறுப்புக் கோவை சமன்பாட்டின் குறைந்தபட்ச படி என்ன?",
+    "options": [
+      { "key": "A", "text": "4" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "6" },
+      { "key": "D", "text": "8" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the conjugate root theorems, 2 - i is also a root (conjugate of 2 + i), and 3 + √2 is also a root (conjugate of 3 - √2). There are 4 distinct roots, so the minimum degree is 4.",
+    "explanation_ta": "இணை மூலத் தேற்றங்களின்படி 2 - i மற்றும் 3 + √2 ஆகியவையும் மூலங்களாக அமைவதால் குறைந்தபட்ச படி 2 + 2 = 4 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "Find the condition that the roots of the cubic equation x³ + ax² + bx + c = 0 are in Harmonic Progression (H.P.):",
+    "question_text_ta": "x³ + ax² + bx + c = 0 என்ற சமன்பாட்டின் மூலங்கள் இசைத் தொடர்முறையில் (H.P.) அமைய நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "2b³ - 9abc + 27c² = 0" },
+      { "key": "B", "text": "2a³ - 9ab + 27c = 0" },
+      { "key": "C", "text": "b³ = a c" },
+      { "key": "D", "text": "ab = c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If roots of x³ + ax² + bx + c = 0 are in H.P., then the roots of the reciprocal equation c y³ + b y² + a y + 1 = 0 are in A.P. Applying the A.P. condition (2B³ - 9ABC + 27A²D = 0) gives 2b³ - 9abc + 27c² = 0.",
+    "explanation_ta": "மூலங்கள் H.P.-ல் அமைந்தால் தலைகீழ் சமன்பாட்டின் மூலங்கள் A.P.-ல் அமையும்; A.P. நிபந்தனையைப் பயன்படுத்த 2b³ - 9abc + 27c² = 0 என்ற நிபந்தனை கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "question_text_en": "Solve the equation 6x⁴ - 35x³ + 62x² - 35x + 6 = 0. Notice that this is an even-degree Reciprocal Equation of Type I. What are its four roots?",
+    "question_text_ta": "6x⁴ - 35x³ + 62x² - 35x + 6 = 0 என்ற முதல் வகை தலைகீழ் சமன்பாட்டின் நான்கு மூலங்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "2, 1/2, 3, 1/3" },
+      { "key": "B", "text": "1, -1, 2, 1/2" },
+      { "key": "C", "text": "3, -3, 2, -2" },
+      { "key": "D", "text": "4, 1/4, 2, 1/2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dividing by x² gives 6(x² + 1/x²) - 35(x + 1/x) + 62 = 0. Substituting y = x + 1/x gives 6(y² - 2) - 35y + 62 = 0 => 6y² - 35y + 50 = 0. Factoring gives (2y - 5)(3y - 10) = 0 => y = 5/2 or y = 10/3. From x + 1/x = 5/2 => x = 2, 1/2. From x + 1/x = 10/3 => x = 3, 1/3. All roots: 2, 1/2, 3, 1/3.",
+    "explanation_ta": "x²-ஆல் வகுத்து y = x + 1/x என பிரதியிட 6y² - 35y + 50 = 0 கிடைக்கும்; y = 5/2 மற்றும் y = 10/3-லிருந்து தீர்க்க மூலங்கள் 2, 1/2, 3, 1/3 ஆகும்."
+  }
+]

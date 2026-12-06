@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following is used to describe the worst case of an algorithm?",
+    "question_text_ta": "ஒரு நெறிமுறையின் மிக மோசமான நிலையைக் குறிக்க பின்வரும் எது பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Big W" },
+      { "key": "B", "text": "Big A" },
+      { "key": "C", "text": "Big O" },
+      { "key": "D", "text": "Big S" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Big O (`O`) notation is used in asymptotic analysis to describe the upper bound—the worst-case time or space complexity of an algorithm.",
+    "explanation_ta": "ஒரு நெறிமுறையின் மிக மோசமான நிலையைக் (worst case) குறிக்க 'Big O' குறியீடு பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The datatype whose representation is unknown are called as:",
+    "question_text_ta": "உருவமைப்பு அறியப்படாத தரவு வகை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Concrete datatype" },
+      { "key": "B", "text": "Built-in datatype" },
+      { "key": "C", "text": "Abstract datatype" },
+      { "key": "D", "text": "Derived datatype" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "An Abstract datatype (ADT) is a type whose internal representation is hidden/unknown to the user, and it is interacted with solely through constructor and selector operations.",
+    "explanation_ta": "உருவமைப்பு (representation) அறியப்படாத தரவு வகை 'Abstract datatype' என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which key is pressed to execute Python Script?",
+    "question_text_ta": "பைத்தான் ஸ்கிரிப்ட்டை இயக்க எந்த விசையை அழுத்த வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "`F1`" },
+      { "key": "B", "text": "`F5`" },
+      { "key": "C", "text": "`F3`" },
+      { "key": "D", "text": "`F2`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Pressing `F5` runs a Python script in IDLE. (Repeated from September 2020).",
+    "explanation_ta": "பைத்தான் ஸ்கிரிப்ட்டை இயக்க `F5` விசையை அழுத்த வேண்டும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following defines what an object can do?",
+    "question_text_ta": "பின்வரும் எது ஒரு பொருள் செய்ய வேண்டியதை தீர்மானிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Interface (இடைமுகம்)" },
+      { "key": "B", "text": "Operating System (இயக்க அமைப்பு)" },
+      { "key": "C", "text": "Interpreter (நிரல் பெயர்ப்பி)" },
+      { "key": "D", "text": "Compiler (தொகுப்பான்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Interface defines the specifications/operations that an object can perform, acting as a contract between the object and external callers.",
+    "explanation_ta": "ஒரு பொருள் செய்ய வேண்டிய செயல்களைத் தீர்மானிப்பது 'இடைமுகம்' (Interface) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following security technique that regulates who can view or use resources in a computing environment?",
+    "question_text_ta": "கணினி சூழலில் உள்ள வளங்களை யார் பார்வையிட மற்றும் பயன்படுத்த முடியும் என்பதை வரைமுறைப்படுத்தும் ஒரு பாதுகாப்பு தொழில் நுட்பம் :",
+    "options": [
+      { "key": "A", "text": "Access control (அணுகல் கட்டுப்பாடு)" },
+      { "key": "B", "text": "Password (கடவுச் சொல்)" },
+      { "key": "C", "text": "Certification (சான்றிதழ்)" },
+      { "key": "D", "text": "Authentication (அங்கீகாரம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Access control is a security mechanism/technique that regulates who or what can view or use resources in a computing environment.",
+    "explanation_ta": "கணினி சூழலில் வளங்களை யார் பார்வையிடவும் பயன்படுத்தவும் முடியும் என்பதைக் கட்டுப்படுத்தும் பாதுகாப்புத் தொழில்நுட்பம் 'அணுகல் கட்டுப்பாடு' (Access control) ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following is the Slicing Operator?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது சரத்தினை துண்டாக்கும் (Slicing) செயற்குறி :",
+    "options": [
+      { "key": "A", "text": "`<>`" },
+      { "key": "B", "text": "`{}`" },
+      { "key": "C", "text": "`()`" },
+      { "key": "D", "text": "`[]` (with `[start:end:step]`)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Square brackets `[]` with colon-separated indices `[start:end:step]` act as the slicing operator in Python to extract a substring, list slice, or tuple slice.",
+    "explanation_ta": "பைத்தானில் சரங்கள் அல்லது பட்டியல்களைத் துண்டாக்க (slicing) சதுர அடைப்புக்குறி `[]` செயற்குறி பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "In Python the process of creating an object is called as:",
+    "question_text_ta": "பைத்தானில் பொருளை உருவாக்கும் செயல்முறை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Initialize (மதிப்பிருத்தல்)" },
+      { "key": "B", "text": "Constructor (ஆக்கி)" },
+      { "key": "C", "text": "Instantiation (சான்றுருவாக்கல்)" },
+      { "key": "D", "text": "Destructor (அழிப்பி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Creating an object from a class is called Instantiation. (Repeated from May 2021).",
+    "explanation_ta": "இனக்குழுவிலிருந்து ஒரு பொருளை உருவாக்கும் செயல்முறை 'சான்றுருவாக்கல்' (Instantiation) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Pick the correct one to execute the given statement successfully:\n```python\nif ________ : print(x, \"is a leap year\")\n```",
+    "question_text_ta": "கொடுக்கப்பட்ட கூற்றை வெற்றிகரமாக இயக்குவதற்கு, பின்வருவனவற்றுள் சரியான ஒன்றைத் தேர்ந்தெடுக்கவும்:\n```python\nif ________ : print(x, \"is a leap year\")\n```",
+    "options": [
+      { "key": "A", "text": "`x / 4 = 0`" },
+      { "key": "B", "text": "`x % 2 = 0`" },
+      { "key": "C", "text": "`x % 4 = 0`" },
+      { "key": "D", "text": "`x % 4 == 0`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Python, modulo `%` gives the remainder, and equality comparison uses `==` (not single `=`). Thus `x % 4 == 0` checks whether `x` is divisible by $4$.",
+    "explanation_ta": "பைத்தானில் சமத்துவ ஒப்பீட்டிற்கு `==` செயற்குறி பயன்படுத்தப்பட வேண்டும்; எனவே `x % 4 == 0` சரியானதாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "What symbol is used for SELECT statement?",
+    "question_text_ta": "SELECT கூற்றுக்கு பயன்படும் சின்னம் எது?",
+    "options": [
+      { "key": "A", "text": "`×`" },
+      { "key": "B", "text": "`σ` (Sigma)" },
+      { "key": "C", "text": "`Ω`" },
+      { "key": "D", "text": "`π` (Pi)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In relational algebra, SELECT is represented by sigma (`σ`). (Repeated from April 2020).",
+    "explanation_ta": "SELECT செயல்பாட்டிற்குப் பயன்படும் குறியீடு சிக்மா (`σ`) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "If `List = [10, 20, 30, 40, 50]` then `List[2] = 35` will result:",
+    "question_text_ta": "`List = [10, 20, 30, 40, 50]` எனில், `List[2] = 35`-ன் விளைவு :",
+    "options": [
+      { "key": "A", "text": "`[10, 20, 35, 40, 50]`" },
+      { "key": "B", "text": "`[35, 10, 20, 30, 40, 50]`" },
+      { "key": "C", "text": "`[10, 35, 30, 40, 50]`" },
+      { "key": "D", "text": "`[10, 20, 30, 40, 50, 35]`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lists are mutable. Index `2` corresponds to the third element (`30`), so assigning `List[2] = 35` updates it in place to `[10, 20, 35, 40, 50]`.",
+    "explanation_ta": "பட்டியல்கள் (Lists) மாற்றத்தக்கவை என்பதால் சுட்டெண் `2`-இல் உள்ள `30` என்பது `35`-ஆக மாறி `[10, 20, 35, 40, 50]` என வெளியிடும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "A CSV file is also known as a:",
+    "question_text_ta": "CSV கோப்பானது ________ எனவும் அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "String File" },
+      { "key": "B", "text": "Flat File" },
+      { "key": "C", "text": "Random File" },
+      { "key": "D", "text": "3D File" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A CSV file is also known as a Flat File. (Repeated from April 2020).",
+    "explanation_ta": "CSV கோப்பு 'Flat File' என்றும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The most commonly used statement in SQL is:",
+    "question_text_ta": "SQL-ல் மிகவும் பொதுவாக பயன்படுத்தப்படும் கூற்று :",
+    "options": [
+      { "key": "A", "text": "`execute`" },
+      { "key": "B", "text": "`cursor`" },
+      { "key": "C", "text": "`commit`" },
+      { "key": "D", "text": "`select`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "`SELECT` is the most commonly used SQL (DML) query statement for retrieving data from database tables.",
+    "explanation_ta": "SQL-இல் அட்டவணைகளிலிருந்து தரவுகளை எடுக்க மிகவும் பொதுவாகப் பயன்படும் கூற்று `SELECT` ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "What is the output of the following snippet in Python?\n```python\nfor x in range(5):\n    if x == 2:\n        continue\n    print(x, end='')\n```",
+    "question_text_ta": "பின்வரும் பைத்தான் குறிமுறையின் வெளியீடு என்ன?\n```python\nfor x in range(5):\n    if x == 2:\n        continue\n    print(x, end='')\n```",
+    "options": [
+      { "key": "A", "text": "`0134`" },
+      { "key": "B", "text": "`012`" },
+      { "key": "C", "text": "`01234`" },
+      { "key": "D", "text": "`0123`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`range(5)` yields `0, 1, 2, 3, 4`. When `x == 2`, `continue` skips `print(2)`, so the loop prints `0`, `1`, `3`, and `4` without spaces (`0134`).",
+    "explanation_ta": "`x == 2` ஆகும்போது `continue` கூற்று `2`-ஐ அச்சிடுவதைத் தவிர்த்துவிடும்; எனவே வெளியீடு `0134` ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot: Importing, pyplots",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "________ is a collection of resources assembled to create a single unified visual display.",
+    "question_text_ta": "________ அனைத்து வளங்களையும் ஒன்றுபட்ட ஒற்றை காட்சி திரையில் காண்பிக்க பயன்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Objects (பொருள்கள்)" },
+      { "key": "B", "text": "Interface (இடைமுகம்)" },
+      { "key": "C", "text": "Graphics (வரைகலை)" },
+      { "key": "D", "text": "Dashboard (டேஷ் போர்ட்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In data visualization, a Dashboard is a collection of charts, metrics, and resources assembled to provide a single unified visual display.",
+    "explanation_ta": "தரவு காட்சிப்படுத்தலில் அனைத்து வளங்களையும் ஒன்றுபட்ட ஒற்றை காட்சித் திரையில் காண்பிப்பது 'Dashboard' (டேஷ் போர்ட்) ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The clause used to sort data in a database:",
+    "question_text_ta": "ஒரு தரவுத்தளத்தில் உள்ள தரவை வரிசையாக்கம் செய்ய பயன்படும் clause :",
+    "options": [
+      { "key": "A", "text": "`GROUP BY`" },
+      { "key": "B", "text": "`SORT BY`" },
+      { "key": "C", "text": "`SELECT`" },
+      { "key": "D", "text": "`ORDER BY`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "`ORDER BY` sorts rows in a database query result. (Repeated from May 2021 and May 2022).",
+    "explanation_ta": "தரவுகளை வரிசையாக்கம் செய்ய `ORDER BY` clause பயன்படுகிறது."
+  }
+]

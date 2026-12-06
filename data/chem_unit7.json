@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "What is the general SI unit of rate constant (k) for an n-th order chemical reaction?",
+    "question_text_ta": "n-ஆம் வகை வேதிவினையின் வினைவேக மாறிலியின் (k) பொதுவான SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "(mol L⁻¹)^(1-n) s⁻¹ (or mol^(1-n) L^(n-1) s⁻¹)" },
+      { "key": "B", "text": "mol L⁻¹ s⁻¹" },
+      { "key": "C", "text": "s⁻¹" },
+      { "key": "D", "text": "(mol L⁻¹)^n s⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since Rate = k [A]^n => k = Rate / [A]^n = (mol L⁻¹ s⁻¹) / (mol L⁻¹)^n = (mol L⁻¹)^(1-n) s⁻¹.",
+    "explanation_ta": "வினைவேக சமன்பாட்டிலிருந்து பெறப்படும் பொது அலகு k = (mol L⁻¹)^(1-n) s⁻¹ ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "What is the SI unit of rate constant (k) for a first-order reaction?",
+    "question_text_ta": "முதல் வகை வினையின் வினைவேக மாறிலியின் (k) அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "s⁻¹ (வினாடி⁻¹ / நேரத்தின் தலைகீழ்)" },
+      { "key": "B", "text": "mol L⁻¹ s⁻¹" },
+      { "key": "C", "text": "L mol⁻¹ s⁻¹" },
+      { "key": "D", "text": "L² mol⁻² s⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For n = 1 in (mol L⁻¹)^(1-n) s⁻¹: (mol L⁻¹)⁰ s⁻¹ = s⁻¹ (independent of concentration).",
+    "explanation_ta": "முதல் வகை வினைக்கு n = 1 எனில் அலகு (mol L⁻¹)⁰ s⁻¹ = s⁻¹ ஆகும்; இது செறிவைச் சார்ந்திருக்காது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For a reaction A + 2B → C, the rate is given by Rate = k [A] [B]². If the concentration of B is doubled keeping [A] constant, the rate of reaction will:",
+    "question_text_ta": "A + 2B → C வினையின் வேகம் Rate = k [A] [B]² ஆகும். [A] மாறாமல் இருக்கும்போது B-ன் செறிவு இருமடங்காக்கப்பட்டால் வினைவேகம் எவ்வாறு மாறும்?",
+    "options": [
+      { "key": "A", "text": "Increase by 4 times (நான்கு மடங்காக அதிகரிக்கும்)" },
+      { "key": "B", "text": "Double" },
+      { "key": "C", "text": "Increase by 8 times" },
+      { "key": "D", "text": "Remain unchanged" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The reaction is second-order with respect to B. Rate' = k [A] (2[B])² = 4 k [A] [B]² = 4 × Rate.",
+    "explanation_ta": "B-ஐப் பொறுத்து வினையின் வகை 2 ஆகும்; எனவே B-ன் செறிவு 2 மடங்காகும்போது வேகம் 2² = 4 மடங்காக அதிகரிக்கும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "Which of the following differences between Order of a reaction and Molecularity is INCORRECT?",
+    "question_text_ta": "வினையின் வகை (Order) மற்றும் மூலக்கூறு எண் (Molecularity) இடையேயான வேறுபாடுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "Order is an experimentally determined quantity" },
+      { "key": "B", "text": "Molecularity is a theoretical concept derived from the reaction mechanism" },
+      { "key": "C", "text": "Order can be zero, fractional, or negative" },
+      { "key": "D", "text": "Molecularity can be zero or a fraction (மூலக்கூறு எண் பூஜ்ஜியமாகவோ பின்னமாகவோ இருக்கலாம் என்பது தவறு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Molecularity represents the actual number of colliding reactant species in an elementary step and can only be an integer (1, 2, or 3). It can never be zero or fractional.",
+    "explanation_ta": "மூலக்கூறு எண் என்பது அடிப்படை வினையில் மோதும் மூலக்கூறுகளின் எண்ணிக்கை என்பதால் அது ஒருபோதும் பூஜ்ஜியமாகவோ பின்னமாகவோ இருக்க முடியாது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The half-life period (t_1/2) of a zero-order reaction is related to the initial reactant concentration [A]₀ by:",
+    "question_text_ta": "பூஜ்ஜிய வகை வினையின் அரை ஆயுட்காலம் (t_1/2) தொடக்கச் செறிவு [A]₀ உடன் எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "t_1/2 = [A]₀ / (2k) (தொடக்கச் செறிவிற்கு நேர்த்தகவு)" },
+      { "key": "B", "text": "t_1/2 = 0.693 / k" },
+      { "key": "C", "text": "t_1/2 = 1 / (k [A]₀)" },
+      { "key": "D", "text": "t_1/2 is independent of [A]₀" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a zero-order reaction, [A] = [A]₀ - kt. When [A] = [A]₀/2, t_1/2 = [A]₀ / (2k). It is directly proportional to initial concentration.",
+    "explanation_ta": "பூஜ்ஜிய வகை வினையின் அரை ஆயுட்காலம் t_1/2 = [A]₀ / (2k) ஆகும்; இது தொடக்கச் செறிவிற்கு நேர்த்தகவில் அமைகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The half-life period (t_1/2) of a first-order reaction is given by:",
+    "question_text_ta": "முதல் வகை வினையின் அரை ஆயுட்காலத்திற்கான (t_1/2) சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "t_1/2 = 0.6932 / k (மற்றும் தொடக்கச் செறிவைச் சார்ந்திராது)" },
+      { "key": "B", "text": "t_1/2 = [A]₀ / (2k)" },
+      { "key": "C", "text": "t_1/2 = 1 / (k [A]₀)" },
+      { "key": "D", "text": "t_1/2 = 2.303 / k" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a first-order reaction, t_1/2 = ln(2) / k = 2.303 log₁₀(2) / k = 0.6932 / k. It is completely independent of initial concentration [A]₀.",
+    "explanation_ta": "முதல் வகை வினையின் அரை ஆயுட்காலம் t_1/2 = 0.6932 / k ஆகும்; இது வினைபடு பொருளின் தொடக்கச் செறிவைச் சார்ந்திருப்பதில்லை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "If a first-order reaction has a rate constant k = 6.932 × 10⁻³ s⁻¹, what is its half-life period?",
+    "question_text_ta": "ஒரு முதல் வகை வினையின் வினைவேக மாறிலி k = 6.932 × 10⁻³ s⁻¹ எனில், அதன் அரை ஆயுட்காலம் என்ன?",
+    "options": [
+      { "key": "A", "text": "100 seconds" },
+      { "key": "B", "text": "10 seconds" },
+      { "key": "C", "text": "1000 seconds" },
+      { "key": "D", "text": "69.32 seconds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "t_1/2 = 0.6932 / k = 0.6932 / (6.932 × 10⁻³) = 100 s.",
+    "explanation_ta": "t_1/2 = 0.6932 / (6.932 × 10⁻³) = 100 வினாடிகள் ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "What is the time required for a first-order reaction to reach 99.9% completion compared to its half-life (t_1/2)?",
+    "question_text_ta": "ஒரு முதல் வகை வினை 99.9% நிறைவடையத் தேவைப்படும் காலம் அதன் அரை ஆயுட்காலத்தை (t_1/2) போல எத்தனை மடங்கு?",
+    "options": [
+      { "key": "A", "text": "10 times t_1/2 (10 மடங்கு t_1/2)" },
+      { "key": "B", "text": "2 times t_1/2" },
+      { "key": "C", "text": "4 times t_1/2" },
+      { "key": "D", "text": "100 times t_1/2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "t_99.9% = (2.303 / k) log(100 / 0.1) = (2.303 / k) log(10³) = 3 × 2.303 / k = 3 × (2.303 / 0.693) t_1/2 ≈ 10 t_1/2.",
+    "explanation_ta": "t_99.9% = (2.303 / k) × log(1000) = 3 × (2.303 / k) ≈ 10 × t_1/2 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The decomposition of ammonia on a hot platinum metal surface at high pressure is an example of:",
+    "question_text_ta": "உயர் அழுத்தத்தில் சூடான பிளாட்டினப் பரப்பின் மீது அம்மோனியா சிதைவடையும் வினை எந்த வகை வினைக்கு எடுத்துக்காட்டாகும்?",
+    "options": [
+      { "key": "A", "text": "Zero-order reaction (பூஜ்ஜிய வகை வினை)" },
+      { "key": "B", "text": "First-order reaction" },
+      { "key": "C", "text": "Second-order reaction" },
+      { "key": "D", "text": "Third-order reaction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At high pressure, the metal catalyst surface becomes completely saturated with adsorbed NH₃ molecules, making the decomposition rate independent of further concentration increases (Rate = k [NH₃]⁰).",
+    "explanation_ta": "உயர் அழுத்தத்தில் பிளாட்டினப் பரப்பு முழுவதும் அம்மோனியா மூலக்கூறுகளால் நிரப்பப்படுவதால் வினைவேகம் செறிவைச் சார்ந்திருக்காமல் பூஜ்ஜிய வகை வினையாகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The acid-catalyzed hydrolysis of ethyl acetate (CH₃COOC₂H₅ + H₂O --H⁺--> CH₃COOH + C₂H₅OH) is classified as a:",
+    "question_text_ta": "அமில முன்னிலையில் எத்தில் அசிட்டேட்டின் நீராற்பகுப்பு வினை எவ்வகை வினையாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Pseudo first-order reaction (போலி முதல் வகை வினை)" },
+      { "key": "B", "text": "True first-order reaction" },
+      { "key": "C", "text": "Second-order reaction" },
+      { "key": "D", "text": "Zero-order reaction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Water is present in large excess such that its concentration remains practically constant throughout. Rate = k' [ester], behaving as a pseudo first-order reaction.",
+    "explanation_ta": "நீரின் அளவு மிக அதிகளவில் இருப்பதால் அதன் செறிவு மாறிலியாகக் கருதப்படுகிறது; எனவே இருமூலக்கூறு வினையானது போலி முதல் வகை வினையாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The slope of the linear plot of ln k vs 1/T for a chemical reaction according to the Arrhenius equation is:",
+    "question_text_ta": "அர்ஹீனியஸ் சமன்பாட்டின்படி ln k மற்றும் 1/T இடையே வரையப்படும் நேர்கோட்டு வரைபடத்தின் சாய்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "-E_a / R" },
+      { "key": "B", "text": "+E_a / R" },
+      { "key": "C", "text": "-E_a / (2.303 R)" },
+      { "key": "D", "text": "E_a / (2.303 R)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The logarithmic Arrhenius equation is ln k = ln A - (E_a / R)(1/T). Comparing with y = mx + c gives slope = -E_a / R (or -E_a / 2.303R if plotting log₁₀ k).",
+    "explanation_ta": "ln k = ln A - (E_a / RT) சமன்பாட்டின்படி, ln k (y-அச்சு) மற்றும் 1/T (x-அச்சு) வரைபடத்தின் சாய்வு -E_a / R ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "According to the Arrhenius equation, by approximately how much does the rate of a chemical reaction increase for every 10 °C rise in temperature?",
+    "question_text_ta": "அர்ஹீனியஸ் சமன்பாட்டின்படி வெப்பநிலை 10 °C உயரும் போது பெரும்பாலான வேதிவினைகளின் வேகம் தோராயமாக எவ்வளவு அதிகரிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Doubles or triples (2 முதல் 3 மடங்கு அதிகரிக்கிறது)" },
+      { "key": "B", "text": "Increases by 10%" },
+      { "key": "C", "text": "Increases by 100 times" },
+      { "key": "D", "text": "Remains constant" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The temperature coefficient (k_(T+10) / k_T) for most ordinary chemical reactions lies between 2 and 3 because a 10 °C rise doubles the fraction of molecules possessing threshold energy.",
+    "explanation_ta": "வெப்பநிலை 10 °C உயரும் போது கிளர்வுறு ஆற்றலைப் பெறும் மூலக்கூறுகளின் பின்னம் இருமடங்காவதால் வினைவேகம் 2 முதல் 3 மடங்கு அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "A positive catalyst increases the rate of a chemical reaction by:",
+    "question_text_ta": "ஒரு நேர்வினை வினையூக்கி வினையின் வேகத்தை எவ்வாறு அதிகரிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Providing an alternative reaction path with lower activation energy (குறைந்த கிளர்வுறு ஆற்றல் கொண்ட மாற்றுப் பாதையை வழங்குவதன் மூலம்)" },
+      { "key": "B", "text": "Increasing the activation energy of the reaction" },
+      { "key": "C", "text": "Altering the overall enthalpy change (ΔH) of the reaction" },
+      { "key": "D", "text": "Shifting the chemical equilibrium position" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A catalyst provides an alternative pathway involving a lower activation energy barrier without affecting equilibrium constants or enthalpy changes.",
+    "explanation_ta": "வினையூக்கி சமநிலையை மாற்றாமல் வினையின் கிளர்வுறு ஆற்றலைக் (Activation energy) குறைத்து குறைந்த ஆற்றல் தடையைக் கொண்ட மாற்றுப் பாதையை அமைத்துத் தருகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "In collision theory of bimolecular gaseous reactions, the steric factor (p) accounts for:",
+    "question_text_ta": "மோதல் கொள்கையில் கொள்ளிடக் காரணி (Steric factor p) எதனைக் கருத்தில் கொள்கிறது?",
+    "options": [
+      { "key": "A", "text": "Proper spatial orientation of colliding molecules during effective collisions (சரியான திசை அமைப்பிலான மோதல்கள்)" },
+      { "key": "B", "text": "Total molecular mass of colliding species" },
+      { "key": "C", "text": "Gravitational attractions between reactants" },
+      { "key": "D", "text": "Volume of the reaction chamber" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a collision to result in product formation, reacting molecules must possess not only sufficient threshold energy but also the correct spatial orientation, accounted for by steric factor p.",
+    "explanation_ta": "பயனுள்ள மோதல்களுக்கு ஆற்றல் மட்டுமின்றி மூலக்கூறுகள் சரியான திசை அமைப்பில் (Proper orientation) மோத வேண்டும்; இதனை கொள்ளிடக் காரணி p குறிக்கிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The threshold energy (E_th) of a chemical reaction is defined as:",
+    "question_text_ta": "ஒரு வேதிவினையின் தொடக்க நிலை ஆற்றல் (Threshold energy) என்பது:",
+    "options": [
+      { "key": "A", "text": "E_th = Activation Energy (E_a) + Average Initial Energy of Reactants (கிளர்வுறு ஆற்றல் + தொடக்க சராசரி ஆற்றல்)" },
+      { "key": "B", "text": "E_th = Activation Energy - Average Initial Energy" },
+      { "key": "C", "text": "E_th = Enthalpy change of reaction" },
+      { "key": "D", "text": "E_th = Kinetic energy of products" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Threshold energy is the minimum total energy colliding molecules must possess to react effectively: E_threshold = E_reactants + E_activation.",
+    "explanation_ta": "தொடர்புடைய மூலக்கூறுகள் பயனுள்ள மோதலை ஏற்படுத்தத் தேவையான மொத்த குறைந்தபட்ச ஆற்றலே தொடக்க நிலை ஆற்றலாகும்: E_th = E_reactants + E_a."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For a reaction 2NO(g) + O₂(g) → 2NO₂(g), the rate law is Rate = k [NO]² [O₂]. What is the overall order of the reaction?",
+    "question_text_ta": "2NO(g) + O₂(g) → 2NO₂(g) வினையின் வேக விதி Rate = k [NO]² [O₂] எனில், இவ்வினையின் ஒட்டுமொத்த வகை என்ன?",
+    "options": [
+      { "key": "A", "text": "3 (Third order / மூன்றாம் வகை வினை)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "1" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Overall order is the sum of powers of concentrations in the experimental rate law: Order = 2 + 1 = 3.",
+    "explanation_ta": "வேக விதியிலுள்ள செறிவுகளின் அடுக்குகளின் கூடுதல் வினையின் வகையாகும்: வகை = 2 + 1 = 3."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For a first-order reaction A → products, a plot of ln[A] against time t gives a straight line with slope equal to:",
+    "question_text_ta": "முதல் வகை வினையான A → விளைபொருள்கள் வினையில், ln[A] மற்றும் காலம் t இடையே வரையப்படும் வரைபடத்தின் சாய்வு:",
+    "options": [
+      { "key": "A", "text": "-k" },
+      { "key": "B", "text": "-k / 2.303" },
+      { "key": "C", "text": "+k" },
+      { "key": "D", "text": "-1 / k" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From the integrated rate equation ln[A] = -kt + ln[A]₀, comparing with y = mx + c gives slope m = -k.",
+    "explanation_ta": "ln[A] = -kt + ln[A]₀ சமன்பாட்டின்படி ln[A] vs t வரைபடத்தின் சாய்வு -k ஆகும் (log₁₀[A] வரைபடத்திற்கு சாய்வு -k/2.303)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "A radioactive decay process follows which reaction kinetics?",
+    "question_text_ta": "அனைத்து இயற்கை மற்றும் செயற்கை கதிரியக்கச் சிதைவு வினைகளும் எந்த வகை வினையின் இயக்கவியலைப் பின்பற்றுகின்றன?",
+    "options": [
+      { "key": "A", "text": "First-order kinetics (முதல் வகை வினை இயக்கவியல்)" },
+      { "key": "B", "text": "Zero-order kinetics" },
+      { "key": "C", "text": "Second-order kinetics" },
+      { "key": "D", "text": "Fractional order kinetics" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "All spontaneous nuclear radioactive disintegrations obey first-order reaction kinetics with a constant fractional decay rate independent of external conditions.",
+    "explanation_ta": "அனைத்து கதிரியக்கச் சிதைவுகளும் முதல் வகை வினை வேகவியல் சமன்பாடுகளையே பின்பற்றுகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "In a reaction A → B, if the concentration of reactant A is increased by 9 times and the rate increases by 3 times, what is the order of the reaction with respect to A?",
+    "question_text_ta": "A → B வினையில் A-ன் செறிவு 9 மடங்காகும் போது வினைவேகம் 3 மடங்காக அதிகரித்தால் A-ஐப் பொறுத்து வினையின் வகை என்ன?",
+    "options": [
+      { "key": "A", "text": "0.5 (or 1/2 / அரை வகை)" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rate ∝ [A]^n => 3 = (9)^n = (3²)^n = 3^(2n) => 2n = 1 => n = 1/2 = 0.5.",
+    "explanation_ta": "Rate ∝ [A]^n என்பதால் 3 = (9)^n => 3 = 3^(2n) => 2n = 1, எனவே n = 1/2 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For the formation of ammonia N₂(g) + 3H₂(g) → 2NH₃(g), how is the rate of consumption of H₂ related to the rate of formation of NH₃?",
+    "question_text_ta": "N₂(g) + 3H₂(g) → 2NH₃(g) வினையில் H₂ அழியும் வேகம் மற்றும் NH₃ உருவாகும் வேகம் இடையே உள்ள சரியான தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "-1/3 d[H₂]/dt = +1/2 d[NH₃]/dt" },
+      { "key": "B", "text": "-d[H₂]/dt = +d[NH₃]/dt" },
+      { "key": "C", "text": "-3 d[H₂]/dt = +2 d[NH₃]/dt" },
+      { "key": "D", "text": "-1/2 d[H₂]/dt = +1/3 d[NH₃]/dt" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rate = -d[N₂]/dt = -1/3 d[H₂]/dt = +1/2 d[NH₃]/dt based on stoichiometric coefficients.",
+    "explanation_ta": "வினைவேக சமன்பாட்டின் சமன்செய்த விகிதப்படி -1/3 d[H₂]/dt = +1/2 d[NH₃]/dt ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The inversion of sucrose (cane sugar) into glucose and fructose in the presence of dilute mineral acid is an example of:",
+    "question_text_ta": "அமில முன்னிலையில் கரும்புச் சர்க்கரை குளுக்கோஸ் மற்றும் பிரக்டோஸாக மாறும் சுக்ரோஸின் சுழற்சி மாற்றம் எவ்வகை வினைக்கு சான்றாகும்?",
+    "options": [
+      { "key": "A", "text": "Pseudo first-order reaction (போலி முதல் வகை வினை)" },
+      { "key": "B", "text": "Second-order reaction" },
+      { "key": "C", "text": "Zero-order reaction" },
+      { "key": "D", "text": "Third-order reaction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "C₁₂H₂₂O₁₁ + H₂O (excess) --H⁺--> C₆H₁₂O₆ + C₆H₁₂O₆. The rate depends only on sucrose concentration because water is in large excess, making it a pseudo first-order reaction.",
+    "explanation_ta": "கரும்புச் சர்க்கரை நீராற்பகுப்பில் நீரின் செறிவு மிக அதிகமாக இருப்பதால் வினைவேகம் சர்க்கரையின் செறிவை மட்டுமே சார்ந்து போலி முதல் வகை வினையாகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For a zero-order reaction, what is the shape of the graph obtained by plotting concentration [A] along y-axis against time t along x-axis?",
+    "question_text_ta": "பூஜ்ஜிய வகை வினையில் செறிவு [A] (y-அச்சு) மற்றும் காலம் t (x-அச்சு) இடையே வரையப்படும் வரைபடத்தின் வடிவம்:",
+    "options": [
+      { "key": "A", "text": "A straight line with negative slope (-k) and y-intercept [A]₀ (எதிர்க்குறி சாய்வுடைய நேர்கோடு)" },
+      { "key": "B", "text": "An exponential decay curve" },
+      { "key": "C", "text": "A straight line passing through the origin" },
+      { "key": "D", "text": "A horizontal straight line" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Integrated zero-order rate equation is [A] = -kt + [A]₀. A plot of [A] versus t gives a straight line with slope = -k and intercept = [A]₀.",
+    "explanation_ta": "[A] = -kt + [A]₀ சமன்பாட்டின்படி வரைபடம் சாய்வு -k கொண்ட ஒரு நேர்கோடாக அமையும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "The rate constant of a reaction is given by k = 2.1 × 10⁻⁴ L mol⁻¹ s⁻¹. What is the order of this reaction?",
+    "question_text_ta": "ஒரு வினையின் வினைவேக மாறிலி k = 2.1 × 10⁻⁴ L mol⁻¹ s⁻¹ எனில், அவ்வினை எந்த வகையைச் சார்ந்தது?",
+    "options": [
+      { "key": "A", "text": "Second order (இரண்டாம் வகை வினை)" },
+      { "key": "B", "text": "First order" },
+      { "key": "C", "text": "Zero order" },
+      { "key": "D", "text": "Third order" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The unit L mol⁻¹ s⁻¹ corresponds to (mol L⁻¹)^(1-n) s⁻¹ when 1 - n = -1 => n = 2 (second-order).",
+    "explanation_ta": "L mol⁻¹ s⁻¹ என்ற அலகு இரண்டாம் வகை வினைக்குரிய (n = 2) வினைவேக மாறிலியின் அலகாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "What is the fraction of total reactant remaining undecayed in a first-order reaction after 4 half-life periods (t = 4 t_1/2)?",
+    "question_text_ta": "ஒரு முதல் வகை வினையில் 4 அரை ஆயுட்காலங்களுக்குப் பிறகு எஞ்சியிருக்கும் வினைபடு பொருளின் பின்னம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 16 (or 6.25%)" },
+      { "key": "B", "text": "1 / 8" },
+      { "key": "C", "text": "1 / 4" },
+      { "key": "D", "text": "1 / 32" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fraction remaining [A] / [A]₀ = (1/2)^n = (1/2)⁴ = 1 / 16 = 0.0625 (6.25%).",
+    "explanation_ta": "எஞ்சியிருக்கும் பின்னம் = (1/2)ⁿ = (1/2)⁴ = 1 / 16 (6.25%) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "question_text_en": "For an endothermic reaction where ΔH is positive, how are the activation energy of the forward reaction (E_a,f) and backward reaction (E_a,b) related?",
+    "question_text_ta": "ஒரு வெப்பம் கொள் வினையில் (ΔH > 0) முன்னோக்கு வினையின் கிளர்வுறு ஆற்றல் (E_a,f) மற்றும் பின்னோக்கு வினையின் கிளர்வுறு ஆற்றல் (E_a,b) இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "E_a,forward > E_a,backward (E_a,f > E_a,b)" },
+      { "key": "B", "text": "E_a,forward < E_a,backward" },
+      { "key": "C", "text": "E_a,forward = E_a,backward" },
+      { "key": "D", "text": "E_a,forward = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since ΔH = E_a,forward - E_a,backward, for an endothermic reaction (ΔH > 0), E_a,forward must be greater than E_a,backward.",
+    "explanation_ta": "வெப்பம் கொள் வினையில் ΔH = E_a,f - E_a,b > 0 என்பதால், முன்னோக்கு வினையின் கிளர்வுறு ஆற்றல் பின்னோக்கு வினையை விட அதிகமாகும் (E_a,f > E_a,b)."
+  }
+]

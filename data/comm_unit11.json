@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "The process of eliminating unsuitable candidates and choosing the most suitable person for the vacant post is called:",
+    "question_text_ta": "தகுதியற்ற விண்ணப்பதாரர்களை நீக்கிவிட்டு, காலியாக உள்ள பணிக்கு மிகவும் பொருத்தமான நபரைத் தேர்ந்தெடுக்கும் செயல்முறை எது?",
+    "options": [
+      { "key": "A", "text": "Selection (தேர்ந்தெடுத்தல்)" },
+      { "key": "B", "text": "Recruitment" },
+      { "key": "C", "text": "Induction" },
+      { "key": "D", "text": "Placement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Selection is the process of differentiating between applicants in order to identify and hire those with a greater likelihood of success in a job[cite: 1.2].",
+    "explanation_ta": "விண்ணப்பதாரர்களிடையே உள்ள வேறுபாடுகளை ஆராய்ந்து, குறிப்பிட்ட பணிக்கு மிகவும் தகுதியான நபரைத் தேர்ந்தெடுப்பதே தேர்ந்தெடுத்தல் (Selection) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Recruitment is considered a ______ process, whereas Selection is considered a ______ process.",
+    "question_text_ta": "ஆள்திரட்டல் என்பது ஒரு ______ செயல்முறையாகும்; ஆனால் தேர்ந்தெடுத்தல் என்பது ஒரு ______ செயல்முறையாகும்.",
+    "options": [
+      { "key": "A", "text": "Positive; Negative (நேர்மறை; எதிர்மறை)" },
+      { "key": "B", "text": "Negative; Positive" },
+      { "key": "C", "text": "Positive; Positive" },
+      { "key": "D", "text": "Negative; Negative" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Recruitment is a positive process because it encourages more candidates to apply, whereas selection is a negative process because it eliminates large numbers of unsuitable candidates[cite: 1.2].",
+    "explanation_ta": "அதிகமானோரை விண்ணப்பிக்க ஊக்குவிப்பதால் ஆள்திரட்டல் ஒரு நேர்மறைச் செயல்; தகுதியற்றோரை நிராகரித்துச் சிலரை மட்டுமே தேர்வு செய்வதால் தேர்ந்தெடுத்தல் எதிர்மறைச் செயலாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Who defined selection as 'a managerial decision-making process to predict which job applicants will be successful if hired'?",
+    "question_text_ta": "'தேர்ந்தெடுத்தல் என்பது வேலைக்கு நியமிக்கப்பட்டால் எந்த விண்ணப்பதாரர் வெற்றிகரமாகச் செயல்படுவார் என்பதைக் கணிக்கும் மேலாண்மை முடிவெடுக்கும் செயல்முறை' என வரையறுத்தவர்கள் யார்?",
+    "options": [
+      { "key": "A", "text": "David & Robbins (டேவிட் & ராபின்ஸ்)" },
+      { "key": "B", "text": "Dale Yoder" },
+      { "key": "C", "text": "Edwin B. Flippo" },
+      { "key": "D", "text": "Peter F. Drucker" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "David & Robbins defined selection as a managerial decision-making process to predict which job applicants will be successful if hired[cite: 1.2].",
+    "explanation_ta": "டேவிட் மற்றும் ராபின்ஸ் ஆகியோர் தேர்ந்தெடுத்தலை 'பணியமர்த்தப்பட்டால் யார் சிறப்பாகச் செயல்படுவார் என்பதைக் கணிக்கும் மேலாண்மை முடிவெடுத்தல்' என வரையறுத்துள்ளனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "The test conducted to measure an individual's capacity, latent potential, and learnability of a new skill is called:",
+    "question_text_ta": "ஒரு தனிநபரின் உள்ளார்ந்த திறன் மற்றும் புதிய திறன்களைக் கற்றுக்கொள்ளும் ஆற்றலை அளவிட நடத்தப்படும் தேர்வு எது?",
+    "options": [
+      { "key": "A", "text": "Aptitude Test (நுண்ணறிவு / நாட்டத் தேர்வு)" },
+      { "key": "B", "text": "Achievement Test" },
+      { "key": "C", "text": "Personality Test" },
+      { "key": "D", "text": "Medical Examination" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An aptitude test measures the latent suitability and capacity of a candidate to acquire specific skills required to perform a job in the future[cite: 1.2].",
+    "explanation_ta": "நாட்டத் தேர்வு (Aptitude test) என்பது எதிர்காலத்தில் ஒரு குறிப்பிட்ட பணியைச் செய்யத் தேவையான திறன்களைக் கற்கும் ஒருவரின் உள்ளாற்றலை அளவிடுவதாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "A test designed to measure what a candidate actually knows or has accomplished in a specific subject or trade is called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட துறையில் விண்ணப்பதாரர் ஏற்கனவே பெற்றுள்ள நடைமுறை அறிவு மற்றும் தேர்ச்சியை அளவிட நடத்தப்படும் தேர்வு:",
+    "options": [
+      { "key": "A", "text": "Achievement / Proficiency Test (அடைவுத் தேர்வு / தேர்ச்சித் தேர்வு)" },
+      { "key": "B", "text": "Aptitude Test" },
+      { "key": "C", "text": "Intelligence Test" },
+      { "key": "D", "text": "Attitude Test" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An achievement (or trade/proficiency) test measures the actual knowledge, claims, and current skill level acquired by a candidate through previous training and experience[cite: 1.2].",
+    "explanation_ta": "அடைவுத் தேர்வு என்பது கல்வி மற்றும் முந்தைய அனுபவத்தின் மூலம் ஒரு குறிப்பிட்ட பணியில் விண்ணப்பதாரர் பெற்றுள்ள தற்போதைய திறனையும் அறிவையும் அளப்பதாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "The term 'Interview' is derived from which French word meaning 'to glimpse' or 'to see each other'?",
+    "question_text_ta": "'நேர்காணல்' (Interview) என்ற சொல் 'ஒன்றையொன்று பார்த்தல்' என்ற பொருள்படும் எந்த பிரெஞ்சு வார்த்தையிலிருந்து பெறப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Enter voir (என்டர் வோயர்)" },
+      { "key": "B", "text": "Entreprendre" },
+      { "key": "C", "text": "Esprit de corps" },
+      { "key": "D", "text": "Voir dire" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The word 'interview' has been derived from the French word 'enter voir', which means to glimpse or to see each other[cite: 1.2].",
+    "explanation_ta": "'நேர்காணல்' என்ற ஆங்கிலச் சொல் 'ஒன்றையொன்று பார்த்தல்' அல்லது 'ஒருவரையொருவர் அறிதல்' என்று பொருள்படும் 'enter voir' என்ற பிரெஞ்சு வார்த்தையிலிருந்து உருவானது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An interview in which an applicant is interviewed by a committee of experts representing various fields is called a:",
+    "question_text_ta": "பல்வேறு துறைசார் நிபுணர்களைக் கொண்ட ஒரு குழுவினால் விண்ணப்பதாரர் நேர்காணல் செய்யப்படும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Panel Interview (குழு நேர்காணல்)" },
+      { "key": "B", "text": "Stress Interview" },
+      { "key": "C", "text": "Telephone Interview" },
+      { "key": "D", "text": "Unstructured Interview" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a panel interview, a board of interviewers comprising subject experts, psychologists, and chairpersons collectively questions the candidate and aggregates marks to eliminate bias[cite: 1.2].",
+    "explanation_ta": "குழு நேர்காணலில் (Panel interview) துறை நிபுணர்கள், உளவியலாளர்கள் உள்ளிட்ட பலரடங்கிய குழு விண்ணப்பதாரரைக் கூர்ந்து கவனித்து மதிப்பெண்களை வழங்கி தேர்வு செய்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An interview deliberately designed to test the emotional balance, patience, and temperament of a candidate by creating irritating or tense conditions is called a:",
+    "question_text_ta": "எரிச்சலூட்டும் மற்றும் பதற்றமான சூழலை வேண்டுமென்றே உருவாக்கி, விண்ணப்பதாரரின் உணர்ச்சி சமநிலையையும் பொறுமையையும் சோதிக்கும் நேர்காணல் எது?",
+    "options": [
+      { "key": "A", "text": "Stress Interview (மன அழுத்த நேர்காணல்)" },
+      { "key": "B", "text": "In-depth Interview" },
+      { "key": "C", "text": "Structured Interview" },
+      { "key": "D", "text": "Preliminary Interview" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A stress interview tests emotional poise and temperament under duress, primarily used for hiring defence officers, law enforcers, and sales personnel[cite: 1.2].",
+    "explanation_ta": "மன அழுத்த நேர்காணலில் பதற்றமான சூழ்நிலைகளை உருவாக்கி, நெருக்கடிகளை எதிர்கொள்ளும் மனப்பக்குவமும் உணர்ச்சி சமநிலையும் உள்ளதா எனச் சோதிக்கப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An interview where a pre-prepared, standardized set of questions is asked to all candidates in the same sequence is called a:",
+    "question_text_ta": "முன்கூட்டியே தயாரிக்கப்பட்ட நிலையான கேள்விகள் மட்டுமே அனைத்து விண்ணப்பதாரர்களிடமும் கேட்கப்படும் நேர்காணல்:",
+    "options": [
+      { "key": "A", "text": "Structured / Guided / Planned Interview (திட்டமிடப்பட்ட / கட்டமைக்கப்பட்ட நேர்காணல்)" },
+      { "key": "B", "text": "Unstructured Interview" },
+      { "key": "C", "text": "Stress Interview" },
+      { "key": "D", "text": "Informal Interview" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a structured interview, the interviewer asks a pre-determined series of questions to ensure uniform evaluation of all candidates[cite: 1.2].",
+    "explanation_ta": "கட்டமைக்கப்பட்ட நேர்காணலில் (Structured interview) முன்னரே தயாரிக்கப்பட்ட கேள்விகள் மட்டுமே அனைத்து விண்ணப்பதாரர்களிடமும் கேட்கப்பட்டு மதிப்பிடப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An interview conducted without any pre-planned questions where candidates interact freely in an informal atmosphere is known as an:",
+    "question_text_ta": "முன்கூட்டியே திட்டமிடப்பட்ட கேள்விகள் ஏதுமின்றி தன்னிச்சையான உரையாடலின் மூலம் மதிப்பீடு செய்யும் நேர்காணல்:",
+    "options": [
+      { "key": "A", "text": "Unstructured Interview (கட்டமைக்கப்படாத நேர்காணல்)" },
+      { "key": "B", "text": "Structured Interview" },
+      { "key": "C", "text": "Panel Interview" },
+      { "key": "D", "text": "Screening Interview" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In an unstructured interview, no fixed questionnaire is maintained; the interviewer engages in an open-ended dialogue to assess suitability based on organic responses[cite: 1.2].",
+    "explanation_ta": "கட்டமைக்கப்படாத நேர்காணலில் குறிப்பிட்ட கேள்விகள் இருப்பதில்லை; இயல்பான கலந்துரையாடலின் மூலம் விண்ணப்பதாரரின் அணுகுமுறையும் சிந்தனைத் திறனும் அறியப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "What is the primary purpose of conducting a physical or medical examination during employee selection?",
+    "question_text_ta": "பணியாளர் தேர்வின் போது உடல் அல்லது மருத்துவப் பரிசோதனை நடத்துவதன் முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "To verify physical fitness for the job, protect existing staff from infectious diseases, and prevent excessive medical costs (பணிக்குரிய உடல் தகுதியை உறுதி செய்யவும், தொற்று நோய்களிலிருந்து மற்ற ஊழியர்களைப் பாதுகாக்கவும்)" },
+      { "key": "B", "text": "To determine the candidate's salary grade" },
+      { "key": "C", "text": "To measure the candidate's IQ score" },
+      { "key": "D", "text": "To check academic degrees" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Medical examination determines physical fitness for the specific role, prevents spread of infectious illnesses, and guards against heavy health insurance liabilities[cite: 1.2].",
+    "explanation_ta": "மருத்துவப் பரிசோதனை மூலம் விண்ணப்பதாரர் அக்குறிப்பிட்ட வேலையைச் செய்ய உடல்தகுதி பெற்றுள்ளாரா என்பதையும், தொற்றுநோயற்றவரா என்பதையும் உறுதிப்படுத்த முடிகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Why does an employer conduct a reference check before finalizing an appointment?",
+    "question_text_ta": "இறுதி நியமனத்திற்கு முன்பாக வேலை வழங்குபவர் சான்றொப்ப சரிபார்ப்பை (Reference check) மேற்கொள்வது ஏன்?",
+    "options": [
+      { "key": "A", "text": "To verify the candidate's character, trustworthiness, conduct, and previous track record (விண்ணப்பதாரரின் நடத்தை, நம்பகத்தன்மை மற்றும் முந்தைய பணி வரலாற்றைச் சரிபார்க்க)" },
+      { "key": "B", "text": "To collect membership fees from referees" },
+      { "key": "C", "text": "To verify family assets" },
+      { "key": "D", "text": "To check physical height and weight" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Reference checks ascertain the character, reliability, integrity, and past employment record of candidates from reliable referees specified in the application[cite: 1.2].",
+    "explanation_ta": "விண்ணப்பத்தில் குறிப்பிடப்பட்டுள்ள தகுதியுள்ள நபர்களிடம் விண்ணப்பதாரரின் நன்னடத்தை, நம்பகத்தன்மை மற்றும் முந்தைய பணி அனுபவங்களைச் சரிபார்க்க இது செய்யப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "The process of assigning a specific job and workstation to a selected candidate is called:",
+    "question_text_ta": "தேர்ந்தெடுக்கப்பட்ட ஒரு பணியாளருக்குரிய குறிப்பிட்ட பணி மற்றும் பணியிடத்தை ஒதுக்கும் செயல்முறை:",
+    "options": [
+      { "key": "A", "text": "Placement (பணி அமர்வு)" },
+      { "key": "B", "text": "Recruitment" },
+      { "key": "C", "text": "Scrutiny" },
+      { "key": "D", "text": "Screening" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Placement is the process of assigning the selected candidate to a specific post or rank matching the person's skills with job requirements[cite: 1.2].",
+    "explanation_ta": "பணி அமர்வு (Placement) என்பது தேர்ந்தெடுக்கப்பட்ட ஒருவருக்கு அவரது தகுதி மற்றும் திறனுக்கேற்ப நிறுவனத்தில் ஒரு குறிப்பிட்ட வேலையை வழங்கும் செயல்முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Which of the following is an important principle of placement?",
+    "question_text_ta": "பணி அமர்வின் முக்கியமான கொள்கை எது?",
+    "options": [
+      { "key": "A", "text": "Job should be offered to the man according to his qualifications and traits (தகுதி மற்றும் பண்புகளுக்கு ஏற்பவே வேலை வழங்கப்பட வேண்டும்)" },
+      { "key": "B", "text": "Job requirements should be continually altered to suit personal habits" },
+      { "key": "C", "text": "Employees must not be informed of job penalties" },
+      { "key": "D", "text": "Every employee must be posted in foreign offices" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A fundamental principle of placement is matching the job requirements with the candidate's qualifications, mental aptitude, and physical traits[cite: 1.2].",
+    "explanation_ta": "பணியாளரின் கல்வித் தகுதி மற்றும் திறமைகளுக்கேற்ப பணி ஒதுக்கப்பட வேண்டுமே தவிர, மனிதருக்கேற்ப பணியின் தன்மையை மாற்றியமைக்கக் கூடாது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "How does proper employee selection reduce the cost of training and development in an organization?",
+    "question_text_ta": "சரியான பணியாளர் தேர்வு எவ்வாறு நிறுவனத்தின் பயிற்சி மற்றும் மேம்பாட்டுச் செலவைக் குறைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Competent candidates have better grasping power and learn job techniques much faster (திறமையானவர்கள் சிறந்த கற்கும் திறன் கொண்டிருப்பதால் வேலை நுணுக்கங்களை விரைவில் புரிந்துகொள்கின்றனர்)" },
+      { "key": "B", "text": "Selected employees completely boycott training" },
+      { "key": "C", "text": "Training centers are permanently shut down" },
+      { "key": "D", "text": "Selected candidates bring their own machinery" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Selecting the right candidate ensures high grasping power and quicker adaptation, considerably shortening the training period and lowering expenditure[cite: 1.2].",
+    "explanation_ta": "பொருத்தமான பணியாளர்களைத் தேர்ந்தெடுக்கும் போது அவர்கள் புதிய தொழில் நுணுக்கங்களை மிக விரைவாகக் கற்றுக்கொள்வதால் பயிற்சி நேரமும் செலவும் குறைகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Which document signed by both the employer and the selected candidate details job title, scale of pay, duties, working hours, and disciplinary rules?",
+    "question_text_ta": "வேலை தலைப்பு, ஊதிய விகிதம், கடமைகள், வேலை நேரம் மற்றும் ஒழுங்கு விதிமுறைகளைக் குறிப்பிட்டு இரு தரப்பினரும் கையொப்பமிடும் ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Contract of Employment (வேலைவாய்ப்பு ஒப்பந்தம்)" },
+      { "key": "B", "text": "Prospectus" },
+      { "key": "C", "text": "Memorandum of Association" },
+      { "key": "D", "text": "Articles of Association" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Contract of Employment sets out legal and operational terms including designation, pay scale, responsibilities, working hours, leave rules, and grievance procedures[cite: 1.2].",
+    "explanation_ta": "வேலைவாய்ப்பு ஒப்பந்தம் என்பது பணி நியமன விவரங்கள், ஊதியம், வேலை நேரம் மற்றும் ஒழுங்கு நடவடிக்கைகளை விவரித்து நிறுவனமும் ஊழியரும் ஏற்கும் சட்ட ஆவணமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Preliminary interview (or screening interview) is conducted mainly to:",
+    "question_text_ta": "தொடக்கநிலை நேர்காணல் (Preliminary interview) முதன்மையாக எதற்காக நடத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Eliminate clearly unfit and unqualified applicants at the earliest stage to save time and costs (தகுதியற்ற விண்ணப்பதாரர்களை ஆரம்ப நிலையிலேயே நீக்கி நேரத்தையும் செலவையும் மிச்சப்படுத்த)" },
+      { "key": "B", "text": "Negotiate the final pension amount" },
+      { "key": "C", "text": "Sign the formal contract of employment" },
+      { "key": "D", "text": "Conduct deep clinical tests" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The preliminary interview weeds out candidates who clearly do not meet minimum physical, educational, or experience benchmarks[cite: 1.2].",
+    "explanation_ta": "தொடக்க நேர்காணல் என்பது அடிப்படைத் தகுதி இல்லாதவர்களை ஆரம்பத்திலேயே நிராகரித்து, தகுதியானவர்களை மட்டும் அடுத்த நிலைக்கு அனுப்ப உதவுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An interview conducted across vast geographies using applications like Skype, Google Duo, and WhatsApp is classified as:",
+    "question_text_ta": "இணையதள செயலிகளைப் பயன்படுத்தி தொலைதூரத்திலுள்ள விண்ணப்பதாரர்களிடம் நடத்தப்படும் நேர்காணல்:",
+    "options": [
+      { "key": "A", "text": "Online / Video Conferencing Interview (இணையவழி / காணொளி காட்சி நேர்காணல்)" },
+      { "key": "B", "text": "Factory Gate Interview" },
+      { "key": "C", "text": "Stress Interview" },
+      { "key": "D", "text": "Informal Walk-in" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Online and video conferencing interviews connect recruiters and candidates across distances via the internet, saving travel cost and time[cite: 1.2].",
+    "explanation_ta": "தொலைதூரத்தில் உள்ளவர்களுடன் ஸ்கைப் அல்லது வாட்ஸ்அப் காணொளி மூலம் நடத்தப்படும் நேர்காணல் இணையவழி நேர்காணல் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Which of the following is NOT an advantage of proper employee selection?",
+    "question_text_ta": "பின்வருவனவற்றுள் சரியான பணியாளர் தேர்வின் நன்மை அல்லாதது எது?",
+    "options": [
+      { "key": "A", "text": "Increased labour turnover and frequent workplace accidents (பணியாளர் வெளியேற்றம் மற்றும் விபத்துகள் அதிகரிப்பது - இது பாதகமாகும்)" },
+      { "key": "B", "text": "Better organizational efficiency" },
+      { "key": "C", "text": "Reduced cost of training" },
+      { "key": "D", "text": "High employee job motivation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Proper selection reduces labour turnover, absenteeism, and accidents; it never increases them[cite: 1.2].",
+    "explanation_ta": "சரியான பணியாளர் தேர்வு விபத்துகளையும் தொழிலாளர் சுழற்சியையும் குறைக்கும்; அவற்றை அதிகப்படுத்துவது என்பது தவறான கூற்றாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Scrutiny of application blanks is done primarily to:",
+    "question_text_ta": "விண்ணப்பப் படிவங்களை கூர்ந்தாய்வு (Scrutiny) செய்வதன் முதன்மை நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Verify eligibility criteria and shortlist candidate applications for the selection test (தகுதிகளைச் சரிபார்த்து தேர்வுக்கான விண்ணப்பதாரர்களைப் பட்டியலிட)" },
+      { "key": "B", "text": "Fix annual company profits" },
+      { "key": "C", "text": "Collect application fees from selected candidates" },
+      { "key": "D", "text": "Issue final pension orders" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Scrutinizing application blanks checks age, experience, qualifications, and marks, shortlisting candidates who fulfill required criteria[cite: 1.2].",
+    "explanation_ta": "விண்ணப்பங்களை கூர்ந்தாய்வு செய்வதன் மூலம் வயது, கல்வி மற்றும் தகுதிகள் சரிபார்க்கப்பட்டு தகுதியானவர்கள் மட்டும் அடுத்த கட்டத்திற்குத் தேர்ந்தெடுக்கப்படுகின்றனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Which selection test measures an individual's tendencies, social responsibility, morale, and values towards situations and people?",
+    "question_text_ta": "சூழ்நிலைகள் மற்றும் மனிதர்கள் மீதான ஒருவரின் எண்ணங்கள், மன உறுதியளவு மற்றும் சமூகப் பொறுப்புணர்வை அளவிடும் தேர்வு எது?",
+    "options": [
+      { "key": "A", "text": "Attitude Test (மனப்பான்மைத் தேர்வு)" },
+      { "key": "B", "text": "Dexterity Test" },
+      { "key": "C", "text": "Trade Test" },
+      { "key": "D", "text": "Typing Test" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An attitude test measures a candidate's orientation and predispositions toward people, workplace morale, situations, and values[cite: 1.2].",
+    "explanation_ta": "மனப்பான்மைத் தேர்வு (Attitude test) என்பது சமூகம், நிறுவனம் மற்றும் சக மனிதர்கள் மீதான பணியாளரின் மனப்பான்மையை அளவிட உதவுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "The final selection list prepared by the selection committee must be formally approved by which authority before issuing appointment offers?",
+    "question_text_ta": "தேர்வுக் குழு தயாரித்த இறுதிப் பட்டியல் பணி நியமன ஆணையை வழங்குவதற்கு முன் யாரிடம் ஒப்புதல் பெறப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Higher Authority (Chairman, CEO, or HR Director) (உயர் நிர்வாக அதிகாரி - தலைவர், முதன்மைச் செயல் அதிகாரி)" },
+      { "key": "B", "text": "Trade Union Secretary" },
+      { "key": "C", "text": "Local Municipal Officer" },
+      { "key": "D", "text": "Factory Security Gate Officer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The selection committee submits its recommended and waiting lists to the competent higher authority (e.g., Board, CEO, Director) for formal authorization[cite: 1.2].",
+    "explanation_ta": "தேர்வு செய்யப்பட்டவர்களின் பட்டியலை நிறுவனத்தின் தலைவர், முதன்மைச் செயல் அதிகாரி அல்லது மனித வள இயக்குநர் போன்ற உயர் அதிகாரிகளே அங்கீகரிப்பர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "Why does a lengthy and rigorous selection process involve higher financial expenditure?",
+    "question_text_ta": "பல கட்டங்களைக் கொண்ட நீண்ட தேர்ந்தெடுக்கும் முறை அதிக நிதிச் செலவை ஏற்படுத்தக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Multiple tests, expert panel honorariums, medical checks, and extensive administration consume substantial budget (தேர்வுகள், நிபுணர் குழு கட்டணம், மருத்துவப் பரிசோதனைகள் மற்றும் நிர்வாகச் செலவுகள் அதிகரிப்பதால்)" },
+      { "key": "B", "text": "Job applicants demand cash advance at every stage" },
+      { "key": "C", "text": "Government charges taxes for every interview conducted" },
+      { "key": "D", "text": "Candidate families must be accommodated in hotels" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Conducting multi-tiered assessments, engaging domain experts, arranging logistics, and performing background checks require considerable financial resources[cite: 1.2].",
+    "explanation_ta": "பல தேர்வுகள், நிபுணர்களின் கட்டணம், தங்குமிடம் மற்றும் மருத்துவப் பரிசோதனைகளுக்கு நிறுவனத்தின் கணிசமான நிதி தேவைப்படுவதால் செலவு கூடுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "An in-depth interview is conducted primarily to test:",
+    "question_text_ta": "ஆழமான நேர்காணல் (In-depth interview) முதன்மையாக எதனைச் சோதிக்க நடத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "The candidate's intensive and extensive specialized knowledge and practical expertise in a particular domain (குறிப்பிட்ட துறையில் விண்ணப்பதாரரின் ஆழமான அறிவையும் நடைமுறை நிபுணத்துவத்தையும் சோதிக்க)" },
+      { "key": "B", "text": "Physical running stamina" },
+      { "key": "C", "text": "Speed of writing with both hands" },
+      { "key": "D", "text": "Financial background of referees" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In-depth interviews probe deeply into a candidate's domain knowledge, analytical capabilities, and practical mastery of their specialization[cite: 1.2].",
+    "explanation_ta": "ஆழமான நேர்காணல் என்பது விண்ணப்பதாரரின் துறைசார்ந்த ஆழ்ந்த அறிவையும், அதில் அவருக்குள்ள அனுபவத்தையும் துல்லியமாக மதிப்பிடுவதாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "question_text_en": "What is the crucial relationship between proper placement and employee absenteeism?",
+    "question_text_ta": "சரியான பணி அமர்விற்கும் பணியாளர்களின் பணிக்கு வராமைக்கும் (Absenteeism) இடையே உள்ள தொடர்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Proper placement matching employee skill with job satisfaction significantly minimizes absenteeism (திறமைக்கேற்ற பணி அமர்வு பணியாளருக்குத் திருப்தியைத் தந்து பணிக்கு வராமையைக் கணிசமாகக் குறைக்கிறது)" },
+      { "key": "B", "text": "Proper placement causes workers to take indefinite leave" },
+      { "key": "C", "text": "Placement has no bearing on work attendance" },
+      { "key": "D", "text": "Proper placement increases sick leaves" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When workers are assigned roles aligned with their competencies and interests, job satisfaction rises and frustration drops, minimizing unexcused absenteeism[cite: 1.2].",
+    "explanation_ta": "தங்களுக்குப் பிடித்த மற்றும் செய்யத் தகுந்த வேலை ஒதுக்கப்படும் போது ஊழியர்கள் மகிழ்ச்சியோடு பணிபுரிவர்; இதனால் காரணமின்றி விடுப்பு எடுப்பது பெருமளவு குறைகிறது[cite: 1.2]."
+  }
+]

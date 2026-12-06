@@ -1,0 +1,398 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020, 2024 & 2026 repeated touching conducting spheres, while 2021 tested electric flux units. Next prime target is electric dipole torque maximum/minimum or permittivity units.",
+    "question_text_en": "An electric dipole of dipole moment $\\vec{p}$ is placed in a uniform electric field $\\vec{E}$. The torque acting on the dipole is maximum when the angle $\\theta$ between $\\vec{p}$ and $\\vec{E}$ is:",
+    "question_text_ta": "$\\vec{p}$ என்ற இருமுனைத் திருப்புத்திறன் கொண்ட மின் இருமுனை ஒன்று சீரான மின்புலம் $\\vec{E}$-இல் வைக்கப்பட்டுள்ளது. $\\vec{p}$ மற்றும் $\\vec{E}$-க்கு இடையேயான கோணம் $\\theta$ எவ்வளவாக இருக்கும்போது மின் இருமுனையின் மீது செயல்படும் திருப்புவிசை பெருமமாக இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "$0^\\circ$" },
+      { "key": "B", "text": "$45^\\circ$" },
+      { "key": "C", "text": "$90^\\circ$" },
+      { "key": "D", "text": "$180^\\circ$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Torque on an electric dipole is $\\tau = pE\\sin\\theta$. Since $\\sin 90^\\circ = 1$ (maximum), the torque is maximum when the dipole is aligned perpendicular ($\\theta = 90^\\circ$) to the electric field.",
+    "explanation_ta": "மின் இருமுனையின் மீது செயல்படும் திருப்புவிசை $\\tau = pE\\sin\\theta$. $\\sin 90^\\circ = 1$ என்பதால், இருமுனை மின்புலத்திற்குச் செங்குத்தாக ($90^\\circ$) இருக்கும்போது திருப்புவிசை பெருமமாக இருக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2023 tested doubling plate area & distance ($C$ unchanged), and 2024 tested delta-connected capacitors. Next logical Book-Back capacitor question tests dielectric insertion with battery disconnected.",
+    "question_text_en": "A parallel plate capacitor is charged by a battery and then disconnected. If a dielectric slab of dielectric constant $\\varepsilon_r > 1$ is introduced between the plates, which of the following quantities increases?",
+    "question_text_ta": "மின்கலனால் மின்னேற்றம் செய்யப்பட்ட இணைத்தட்டு மின்தேக்கி ஒன்று மின்கலனிலிருந்து துண்டிக்கப்படுகிறது. பின்னர் தட்டுகளுக்கு இடையே $\\varepsilon_r > 1$ மின்காப்பு மாறிலி கொண்ட மின்காப்புப் பொருள் புகுத்தப்பட்டால், பின்வருவனவற்றுள் எது அதிகரிக்கும்?",
+    "options": [
+      { "key": "A", "text": "Potential difference (மின்னழுத்த வேறுபாடு)" },
+      { "key": "B", "text": "Electric field (மின்புலம்)" },
+      { "key": "C", "text": "Capacitance (மின்தேக்குத்திறன்)" },
+      { "key": "D", "text": "Stored electrostatic energy (சேமிக்கப்பட்ட நிலைமின்னாற்றல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "With the battery disconnected, charge $Q$ remains constant. Inserting a dielectric increases capacitance $C' = \\varepsilon_r C$, while potential difference ($V' = V/\\varepsilon_r$), electric field ($E' = E/\\varepsilon_r$), and stored energy ($U' = U/\\varepsilon_r$) all decrease.",
+    "explanation_ta": "மின்கலன் துண்டிக்கப்பட்ட நிலையில் மின்னூட்டம் $Q$ மாறாது. மின்காப்புப் பொருள் புகுத்தப்படும்போது மின்தேக்குத்திறன் $C' = \\varepsilon_r C$ அதிகரிக்கிறது; மின்னழுத்தம், மின்புலம் மற்றும் சேமிக்கப்பட்ட ஆற்றல் ஆகியவை குறைகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2026 tested wire stretching/radius scaling ($R \\propto l/A$), and 2023 tested series circuit & colour code. Next high-yield numerical tests wire stretched to $n$ times its length ($R' = n^2 R$).",
+    "question_text_en": "A wire of resistance $2\\,\\Omega$ is stretched uniformly to double its original length without any change in volume. The new resistance of the wire is:",
+    "question_text_ta": "$2\\,\\Omega$ மின்தடை கொண்ட கம்பி ஒன்று அதன் பருமன் மாறாமல் இருமடங்கு நீளத்திற்குச் சீராக நீட்டப்படுகிறது எனில், அக்கம்பியின் புதிய மின்தடை :",
+    "options": [
+      { "key": "A", "text": "$4\\,\\Omega$" },
+      { "key": "B", "text": "$8\\,\\Omega$" },
+      { "key": "C", "text": "$1\\,\\Omega$" },
+      { "key": "D", "text": "$16\\,\\Omega$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When a wire is stretched to $n$ times its length at constant volume ($Al = A'l'$), area becomes $A/n$, so new resistance $R' = n^2 R$. Here $n = 2$ and $R = 2\\,\\Omega$, giving $R' = 2^2 \\times 2 = 8\\,\\Omega$.",
+    "explanation_ta": "பருமன் மாறாமல் கம்பியின் நீளம் $n$ மடங்காக நீட்டப்படும்போது புதிய மின்தடை $R' = n^2 R$. இங்கு $n = 2$ மற்றும் $R = 2\\,\\Omega$ என்பதால் $R' = 2^2 \\times 2 = 8\\,\\Omega$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 tested internal resistance and 2024 tested bulb power rating ($P = V^2/R$). Next untouched Book-Back concept in Chapter 2 is temperature coefficient of resistance or Wheatstone bridge balance.",
+    "question_text_en": "In a balanced Wheatstone's bridge, if the positions of the battery and the galvanometer are interchanged, the null deflection in the galvanometer will:",
+    "question_text_ta": "சமன் செய்யப்பட்ட வீட்ஸ்டோன் சமனச்சுற்றில், மின்கலன் மற்றும் கால்வனாமீட்டரின் இடங்கள் ஒன்றோடொன்று மாற்றப்பட்டால், கால்வனாமீட்டரின் சுழி விலக்கம் :",
+    "options": [
+      { "key": "A", "text": "deflect to the left (இடப்புறம் விலகும்)" },
+      { "key": "B", "text": "deflect to the right (வலப்புறம் விலகும்)" },
+      { "key": "C", "text": "remain unchanged (மாறாமல் இருக்கும்)" },
+      { "key": "D", "text": "become maximum (பெருமமாகும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The balance condition $\\frac{P}{Q} = \\frac{R}{S}$ (or $\\frac{P}{R} = \\frac{Q}{S}$) remains symmetric when the battery and galvanometer are interchanged, so the null point remains unchanged.",
+    "explanation_ta": "வீட்ஸ்டோன் சமனச்சுற்றின் சமன் செய் நிபந்தனை $\\frac{P}{Q} = \\frac{R}{S}$ சமச்சீராக உள்ளதால், மின்கலன் மற்றும் கால்வனாமீட்டரின் இடங்களை மாற்றினாலும் சுழி விலக்கம் மாறாமல் இருக்கும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Bohr magneton, 2024 bent magnet, 2025 susceptibility, and 2026 gyromagnetic ratio & dipole energy. Next prime target is converting a galvanometer into an ammeter/voltmeter.",
+    "question_text_en": "To convert a galvanometer of resistance $G$ into an ammeter of higher range, a ________ resistance is connected in ________ with it.",
+    "question_text_ta": "$G$ மின்தடை கொண்ட கால்வனாமீட்டரை அதிக நெடுக்கம் கொண்ட அம்மீட்டராக மாற்ற, அதனுடன் ________ மின்தடையை ________ இணைப்பில் இணைக்க வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "high, series (அதிக, தொடர்)" },
+      { "key": "B", "text": "low, parallel (குறைந்த, பக்க)" },
+      { "key": "C", "text": "high, parallel (அதிக, பக்க)" },
+      { "key": "D", "text": "low, series (குறைந்த, தொடர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "An ammeter must have very low overall resistance so it does not alter circuit current; therefore, a low shunt resistance $S$ is connected in parallel with the galvanometer.",
+    "explanation_ta": "கால்வனாமீட்டரை அம்மீட்டராக மாற்ற அதனுடன் மிகக் குறைந்த மின்தடையை (இணைத்தடம் - Shunt) பக்க இணைப்பில் (parallel) இணைக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested diamagnetic example (Water). Expect a Curie temperature or paramagnetic/ferromagnetic property question in 2027.",
+    "question_text_en": "The temperature above which a ferromagnetic material becomes paramagnetic is called ________.",
+    "question_text_ta": "எந்த வெப்பநிலைக்கு மேல் ஃபெர்ரோ காந்தப் பொருள் பாரா காந்தப் பொருளாக மாறுகிறதோ அவ்வெப்பநிலை ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Critical temperature (மாறுநிலை வெப்பநிலை)" },
+      { "key": "B", "text": "Curie temperature (கியூரி வெப்பநிலை)" },
+      { "key": "C", "text": "Boyle temperature (பாயில் வெப்பநிலை)" },
+      { "key": "D", "text": "Inversion temperature (புரட்டு வெப்பநிலை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Above the Curie temperature ($T_C$), thermal agitation destroys the spontaneous domain alignment in a ferromagnetic material, converting it into a paramagnetic substance.",
+    "explanation_ta": "கியூரி வெப்பநிலைக்கு (Curie temperature) மேல் வெப்பக் கிளர்ச்சியினால் காந்தப் புலங்கள் சீர்குலைந்து ஃபெர்ரோ காந்தப் பொருள் பாரா காந்தப் பொருளாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2026 repeated self-inductance ($L = 0.1\\text{ H}$), and 2021 & 2025 repeated transformer turns ratio. Next logical Book-Back MCQ in Chapter 4 tests power factor in pure inductive/capacitive AC circuit.",
+    "question_text_en": "In a purely inductive AC circuit, the phase difference between the alternating voltage and alternating current is:",
+    "question_text_ta": "ஒரு தூய மின்தூண்டி கொண்ட மாறுதிசை மின்னோட்டச் சுற்றில், மாறுதிசை மின்னழுத்த வேறுபாடு மற்றும் மாறுதிசை மின்னோட்டம் இடையேயான கட்ட வேறுபாடு :",
+    "options": [
+      { "key": "A", "text": "$0$" },
+      { "key": "B", "text": "$\\frac{\\pi}{4}$" },
+      { "key": "C", "text": "$\\frac{\\pi}{2}$" },
+      { "key": "D", "text": "$\\pi$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In a pure inductive AC circuit, the applied alternating voltage leads the alternating current by a phase angle of $\\frac{\\pi}{2}$ ($90^\\circ$), making the average power consumed zero.",
+    "explanation_ta": "தூய மின்தூண்டிச் சுற்றில் மாறுதிசை மின்னழுத்த வேறுபாடானது மின்னோட்டத்தை விட $\\frac{\\pi}{2}$ ($90^\\circ$) கட்டம் முந்தியிருக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 tested Q-factor formulas. Expect a resonant frequency formula or Lenz's law conservation principle question.",
+    "question_text_en": "Lenz's law is a direct consequence of the law of conservation of ________.",
+    "question_text_ta": "லென்ஸ் விதி ________ அழிவின்மை விதியின் அடிப்படையில் அமைந்துள்ளது.",
+    "options": [
+      { "key": "A", "text": "Charge (மின்னூட்ட)" },
+      { "key": "B", "text": "Momentum (உந்த)" },
+      { "key": "C", "text": "Energy (ஆற்றல்)" },
+      { "key": "D", "text": "Mass (நிறை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Lenz's law states that the induced current opposes the cause producing it; mechanical work done against this opposing force is converted into electrical energy, obeying the law of conservation of energy.",
+    "explanation_ta": "தூண்டப்பட்ட மின்னோட்டம் தன்னை உருவாக்கிய காரணியை எதிர்க்கும் என்ற லென்ஸ் விதி 'ஆற்றல் அழிவின்மை விதியின்' (Conservation of Energy) அடிப்படையில் அமைந்துள்ளது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested energy density, 2021 & 2026 tested transverse/accelerating charge, 2023 & 2024 tested $E_0 = c B_0$, and 2025 tested dimension of $1/(\\mu_0\\epsilon_0)$. Next untouched Book-Back item is displacement current or EM spectrum order.",
+    "question_text_en": "Which of the following electromagnetic radiations has the shortest wavelength?",
+    "question_text_ta": "பின்வரும் மின்காந்தக் கதிர்வீச்சுகளில் மிகக் குறைந்த அலைநீளம் கொண்டது எது?",
+    "options": [
+      { "key": "A", "text": "X-rays (X-கதிர்கள்)" },
+      { "key": "B", "text": "Ultraviolet rays (புற ஊதாக் கதிர்கள்)" },
+      { "key": "C", "text": "Gamma rays (காமா கதிர்கள்)" },
+      { "key": "D", "text": "Microwaves (மைக்ரோ அலைகள்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In the electromagnetic spectrum, Gamma rays ($\\gamma$-rays) have the highest frequency and the shortest wavelength ($< 10^{-12}\\text{ m}$).",
+    "explanation_ta": "மின்காந்த நிறமாலையில் காமா கதிர்கள் (Gamma rays) மிக அதிக அதிர்வெண்ணும் மிகக் குறைந்த அலைநீளமும் கொண்டவை."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested propagation direction $\\vec{E} \\times \\vec{B}$. Expect a direct question on refractive index of a medium in terms of $\\varepsilon_r$ and $\\mu_r$.",
+    "question_text_en": "If $\\varepsilon_r$ and $\\mu_r$ are the relative permittivity and relative permeability of a medium, then the refractive index $n$ of the medium is:",
+    "question_text_ta": "ஒரு ஊடகத்தின் ஒப்புமை மின்விடுதிறன் $\\varepsilon_r$ மற்றும் ஒப்புமை காந்த உட்புகுதிறன் $\\mu_r$ எனில், அவ்வூடகத்தின் ஒளிவிலகல் எண் $n$ :",
+    "options": [
+      { "key": "A", "text": "$\\varepsilon_r \\mu_r$" },
+      { "key": "B", "text": "$\\sqrt{\\varepsilon_r \\mu_r}$" },
+      { "key": "C", "text": "$\\frac{1}{\\sqrt{\\varepsilon_r \\mu_r}}$" },
+      { "key": "D", "text": "$\\sqrt{\\frac{\\varepsilon_r}{\\mu_r}}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Speed of light in a medium is $v = \\frac{1}{\\sqrt{\\mu\\varepsilon}} = \\frac{c}{\\sqrt{\\mu_r \\varepsilon_r}}$. Therefore, refractive index $n = \\frac{c}{v} = \\sqrt{\\varepsilon_r \\mu_r}$.",
+    "explanation_ta": "ஊடகத்தில் ஒளியின் வேகம் $v = \\frac{c}{\\sqrt{\\mu_r \\varepsilon_r}}$ என்பதால், ஊடகத்தின் ஒளிவிலகல் எண் $n = \\frac{c}{v} = \\sqrt{\\varepsilon_r \\mu_r}$ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 tested apparent depth, 2023 & 2025 tested max refraction angle, and 2024 & 2026 tested speed in isotropic medium. Next prime target is critical angle or lens power combination.",
+    "question_text_en": "If the critical angle for total internal reflection from a medium to vacuum is $30^\\circ$, then the velocity of light in the medium is:",
+    "question_text_ta": "ஒரு ஊடகத்திலிருந்து வெற்றிடத்திற்கு முழு அக எதிரொளிப்பு ஏற்படுவதற்கான மாறுநிலைக் கோணம் $30^\\circ$ எனில், அவ்வூடகத்தில் ஒளியின் திசைவேகம் :",
+    "options": [
+      { "key": "A", "text": "$3 \\times 10^8\\text{ m s}^{-1}$" },
+      { "key": "B", "text": "$1.5 \\times 10^8\\text{ m s}^{-1}$" },
+      { "key": "C", "text": "$6 \\times 10^8\\text{ m s}^{-1}$" },
+      { "key": "D", "text": "$2 \\times 10^8\\text{ m s}^{-1}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Refractive index $n = \\frac{1}{\\sin i_c} = \\frac{1}{\\sin 30^\\circ} = 2$. Velocity in the medium $v = \\frac{c}{n} = \\frac{3 \\times 10^8}{2} = 1.5 \\times 10^8\\text{ m s}^{-1}$.",
+    "explanation_ta": "ஒளிவிலகல் எண் $n = \\frac{1}{\\sin i_c} = \\frac{1}{\\sin 30^\\circ} = 2$. ஊடகத்தில் ஒளியின் திசைவேகம் $v = \\frac{c}{n} = \\frac{3 \\times 10^8}{2} = 1.5 \\times 10^8\\text{ m s}^{-1}$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Rayleigh scattering ($I \\propto 1/\\lambda^4$) is a classic Samacheer Kalvi Book-Back MCQ not yet asked in 1-marks.",
+    "question_text_en": "According to Rayleigh's scattering law, the intensity of scattered light is inversely proportional to the ________ power of its wavelength.",
+    "question_text_ta": "ராலே ஒளிச்சிதறல் விதியின்படி, சிதறலடைந்த ஒளியின் செறிவு அதன் அலைநீளத்தின் ________ மடிக்கு எதிர்த்தகவில் இருக்கும்.",
+    "options": [
+      { "key": "A", "text": "second (இரண்டாம்)" },
+      { "key": "B", "text": "third (மூன்றாம்)" },
+      { "key": "C", "text": "fourth (நான்காம்)" },
+      { "key": "D", "text": "first (முதல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Rayleigh's scattering law states that the intensity of light scattered by particles much smaller than the wavelength is $I \\propto \\frac{1}{\\lambda^4}$ (inversely proportional to the fourth power of wavelength).",
+    "explanation_ta": "ராலே ஒளிச்சிதறல் விதிப்படி, சிதறலடைந்த ஒளியின் செறிவு அலைநீளத்தின் நான்காம் மடிக்கு எதிர்த்தகவில் ($I \\propto \\frac{1}{\\lambda^4}$) இருக்கும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Unit 7 is the #1 highest-yield unit in Physics (11 questions in 6 years). 2021, 2023 & 2026 repeated YDSE fringe width; 2027 is primed for YDSE immersed in water or Brewster's law.",
+    "question_text_en": "If Young's double-slit experiment is performed in water (refractive index $n = \\frac{4}{3}$) instead of air, the fringe width will:",
+    "question_text_ta": "யங் இரட்டைப் பிளவு ஆய்வு காற்றிற்குப் பதிலாக நீரில் (ஒளிவிலகல் எண் $n = \\frac{4}{3}$) நிகழ்த்தப்பட்டால், பட்டை அகலம் :",
+    "options": [
+      { "key": "A", "text": "increase by $\\frac{4}{3}$ times ($\\frac{4}{3}$ மடங்கு அதிகரிக்கும்)" },
+      { "key": "B", "text": "decrease to $\\frac{3}{4}$ times ($\\frac{3}{4}$ மடங்காகக் குறையும்)" },
+      { "key": "C", "text": "remain unchanged (மாறாமல் இருக்கும்)" },
+      { "key": "D", "text": "become zero (சுழியாகும்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In a medium of refractive index $n$, wavelength becomes $\\lambda' = \\frac{\\lambda}{n}$, so fringe width becomes $\\beta' = \\frac{\\beta}{n} = \\frac{\\beta}{4/3} = \\frac{3}{4}\\beta$.",
+    "explanation_ta": "ஒளிவிலகல் எண் $n$ கொண்ட ஊடகத்தில் அலைநீளம் $\\lambda' = \\frac{\\lambda}{n}$ ஆகக் குறைவதால், பட்டை அகலமும் $\\beta' = \\frac{\\beta}{n} = \\frac{3}{4}\\beta$ ஆகக் குறையும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Brewster angle $57.5^\\circ$, 2024 Nicol prism, and 2026 calcite crystal. Expect a direct Brewster's law relation ($n = \\tan i_p$) question.",
+    "question_text_en": "When unpolarised light is incident on a transparent medium of refractive index $n = \\sqrt{3}$ at the polarising angle, the angle of incidence is:",
+    "question_text_ta": "$n = \\sqrt{3}$ ஒளிவிலகல் எண் கொண்ட ஒளிபுகும் ஊடகத்தின் மீது தளவிளைவற்ற ஒளி தளவிளைவுக் கோணத்தில் விழுந்தால், படுகோணத்தின் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$30^\\circ$" },
+      { "key": "B", "text": "$45^\\circ$" },
+      { "key": "C", "text": "$60^\\circ$" },
+      { "key": "D", "text": "$90^\\circ$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "By Brewster's law, $\\tan i_p = n = \\sqrt{3} \\Rightarrow i_p = 60^\\circ$.",
+    "explanation_ta": "புரூஸ்டர் விதிப்படி $\\tan i_p = n = \\sqrt{3} \\Rightarrow i_p = 60^\\circ$."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2024 repeated threshold wavelength, 2020 & 2023 repeated $\\lambda_p \\propto \\lambda_e^2$, and 2021, 2022 & 2026 repeated thermionic emission. Next prime target is de-Broglie wavelength of an electron accelerated through $V$ volts.",
+    "question_text_en": "The de-Broglie wavelength $\\lambda$ of an electron accelerated through a potential difference $V$ (in volts) is approximately given by:",
+    "question_text_ta": "$V$ வோல்ட் மின்னழுத்த வேறுபாட்டால் முடுக்கப்படும் எலக்ட்ரானின் டி-ப்ராய் அலைநீளம் $\\lambda$ :",
+    "options": [
+      { "key": "A", "text": "$\\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$" },
+      { "key": "B", "text": "$\\frac{12.27}{V}\\text{ \\AA}$" },
+      { "key": "C", "text": "$12.27\\sqrt{V}\\text{ \\AA}$" },
+      { "key": "D", "text": "$\\frac{1.227}{\\sqrt{V}}\\text{ \\AA}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Substituting constants into $\\lambda = \\frac{h}{\\sqrt{2meV}}$ gives $\\lambda = \\frac{1.227 \\times 10^{-9}}{\\sqrt{V}}\\text{ m} = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$.",
+    "explanation_ta": "$V$ வோல்ட் மின்னழுத்த வேறுபாட்டால் முடுக்கப்படும் எலக்ட்ரானின் டி-ப்ராய் அலைநீளம் $\\lambda = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2025 tested $v_{\\max}$ when $\\nu = 4\\nu_0$. Expect a stopping potential vs. intensity/frequency conceptual question.",
+    "question_text_en": "In photoelectric effect, if the intensity of incident light (of frequency greater than threshold frequency) is doubled, the stopping potential will:",
+    "question_text_ta": "ஒளிமின் விளைவில், பயன்தொடக்க அதிர்வெண்ணை விட அதிக அதிர்வெண் கொண்ட படுகதிரின் செறிவு இருமடங்கானால், நிறுத்து மின்னழுத்தம் :",
+    "options": [
+      { "key": "A", "text": "be doubled (இருமடங்காகும்)" },
+      { "key": "B", "text": "be halved (பாதியாகக் குறையும்)" },
+      { "key": "C", "text": "remain unchanged (மாறாமல் இருக்கும்)" },
+      { "key": "D", "text": "become four times (நான்கு மடங்காகும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Stopping potential $V_0 = \\frac{h(\\nu - \\nu_0)}{e}$ depends only on the frequency of incident light and the work function of the metal, and is completely independent of light intensity.",
+    "explanation_ta": "நிறுத்து மின்னழுத்தம் படுகதிரின் அதிர்வெண்ணை மட்டுமே சார்ந்துள்ளது; படுகதிரின் செறிவைச் சார்ந்ததல்ல என்பதால் அது மாறாமல் இருக்கும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2025 repeated half-life fraction, 2020 & 2021 tested nuclear volume/radius, and 2026 tested $^7_3\\text{Li}$ binding energy. Next prime target is nuclear density independence of mass number $A$.",
+    "question_text_en": "The ratio of nuclear densities of two nuclei having mass numbers in the ratio $1 : 8$ is:",
+    "question_text_ta": "$1 : 8$ என்ற நிறை எண் விகிதத்தைக் கொண்ட இரு அணுக்கருக்களின் அணுக்கரு அடர்த்திகளின் விகிதம் :",
+    "options": [
+      { "key": "A", "text": "$1 : 2$" },
+      { "key": "B", "text": "$1 : 8$" },
+      { "key": "C", "text": "$1 : 1$" },
+      { "key": "D", "text": "$2 : 1$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Nuclear density $\\rho = \\frac{mA}{\\frac{4}{3}\\pi R_0^3 A} = \\frac{3m}{4\\pi R_0^3}$ is independent of mass number $A$ and is nearly constant ($\\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$) for all nuclei. Hence the ratio is $1 : 1$.",
+    "explanation_ta": "அணுக்கரு அடர்த்தி நிறை எண் $A$-ஐச் சார்ந்ததல்ல; அனைத்து அணுக்கருக்களுக்கும் மாறிலியாக இருப்பதால் அவற்றின் அடர்த்திகளின் விகிதம் $1 : 1$ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested angular momentum in 2nd orbit ($h/\\pi$) and 2024 tested $Z$ from ionization potential. Next logical Bohr model MCQ tests radius ratio $r_n \\propto n^2$.",
+    "question_text_en": "According to Bohr's model of the hydrogen atom, the ratio of the radii of the first three orbits ($n = 1, 2, 3$) is:",
+    "question_text_ta": "போர் அணு மாதிரியின்படி, ஹைட்ரஜன் அணுவின் முதல் மூன்று சுற்றுப்பாதைகளின் ($n = 1, 2, 3$) ஆரங்களின் விகிதம் :",
+    "options": [
+      { "key": "A", "text": "$1 : 2 : 3$" },
+      { "key": "B", "text": "$1 : 4 : 9$" },
+      { "key": "C", "text": "$1 : 8 : 27$" },
+      { "key": "D", "text": "$9 : 4 : 1$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Bohr's atom model, the radius of the $n^{\\text{th}}$ stationary orbit is $r_n = r_0 n^2 \\Rightarrow r_n \\propto n^2$. For $n = 1, 2, 3$, the ratio is $1^2 : 2^2 : 3^2 = 1 : 4 : 9$.",
+    "explanation_ta": "போர் அணு மாதிரியில் $n$-வது சுற்றுப்பாதையின் ஆரம் $r_n \\propto n^2$. எனவே $n = 1, 2, 3$ சுற்றுப்பாதைகளின் ஆரங்களின் விகிதம் $1 : 4 : 9$ ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Unit 10 is tied for #2 most tested unit (10 questions). 2021 & 2023 repeated Zener diode, 2023 & 2024 repeated Silicon band gap ($1.1\\text{ eV}$), and 2024 & 2026 repeated Solar cell. Expect De Morgan's theorem or Transistor $\\alpha, \\beta$ relation.",
+    "question_text_en": "In a transistor, if the current gain in common base configuration is $\\alpha = 0.98$, what is the current gain $\\beta$ in common emitter configuration?",
+    "question_text_ta": "ஒரு டிரான்சிஸ்டரில் பொது அடிவாய் அமைப்பின் மின்னோட்டப் பெருக்கம் $\\alpha = 0.98$ எனில், பொது உமிழ்ப்பான் அமைப்பின் மின்னோட்டப் பெருக்கம் $\\beta$ என்ன?",
+    "options": [
+      { "key": "A", "text": "$49$" },
+      { "key": "B", "text": "$50$" },
+      { "key": "C", "text": "$98$" },
+      { "key": "D", "text": "$0.49$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The relation between $\\beta$ and $\\alpha$ is $\\beta = \\frac{\\alpha}{1 - \\alpha} = \\frac{0.98}{1 - 0.98} = \\frac{0.98}{0.02} = 49$.",
+    "explanation_ta": "தொடர்பு $\\beta = \\frac{\\alpha}{1 - \\alpha} = \\frac{0.98}{1 - 0.98} = \\frac{0.98}{0.02} = 49$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2022 repeated Frequency Modulation definition, and 2026 tested antenna range. Expect modulation index or Boolean identity.",
+    "question_text_en": "According to Boolean algebra, the expression $A + A \\cdot B$ simplifies to:",
+    "question_text_ta": "பூலியன் இயற்கணிதத்தின்படி, $A + A \\cdot B$ என்ற கோவையின் சுருங்கிய வடிவம் :",
+    "options": [
+      { "key": "A", "text": "$B$" },
+      { "key": "B", "text": "$A$" },
+      { "key": "C", "text": "$A \\cdot B$" },
+      { "key": "D", "text": "$1$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By the absorption law of Boolean algebra, $A + A \\cdot B = A(1 + B) = A \\cdot 1 = A$.",
+    "explanation_ta": "பூலியன் இயற்கணித உட்கவர் விதிப்படி $A + A \\cdot B = A(1 + B) = A \\cdot 1 = A$."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Every single paper (2021 Parrot fish, 2022 Peacock feather, 2023 Shape memory alloys, 2024 Gravitational waves, 2025 Ski wax, 2026 Higgs particle) included exactly 1 question from Unit 11! Remaining core Book-Back MCQs in Unit 11 are Lotus leaf / Morpho butterfly / Nanoscience scale.",
+    "question_text_en": "The size range of nanomaterials is typically between ________.",
+    "question_text_ta": "நானோ பொருட்களின் அளவு பொதுவாக ________ இடைப்பட்டதாக இருக்கும்.",
+    "options": [
+      { "key": "A", "text": "$1\\text{ nm}$ to $100\\text{ nm}$" },
+      { "key": "B", "text": "$100\\text{ nm}$ to $1000\\text{ nm}$" },
+      { "key": "C", "text": "$1\\,\\mu\\text{m}$ to $100\\,\\mu\\text{m}$" },
+      { "key": "D", "text": "$0.01\\text{ nm}$ to $0.1\\text{ nm}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nanoscience and nanotechnology deal with structures and materials having at least one dimension in the nanoscale range of $1\\text{ nm}$ to $100\\text{ nm}$ ($10^{-9}\\text{ m}$ to $10^{-7}\\text{ m}$).",
+    "explanation_ta": "நானோ பொருட்கள் என்பவை குறைந்தபட்சம் ஒரு பரிமாணத்திலாவது $1\\text{ nm}$ முதல் $100\\text{ nm}$ வரையிலான அளவைக் கொண்ட பொருட்களாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 tested Parrot fish and 2022 tested Peacock feather. The other two biomimicry items in Chapter 11 are Lotus leaf (self-cleaning) and Morpho butterfly (iridescent wings).",
+    "question_text_en": "The method of making self-cleaning surfaces (hydrophobic coatings) is mimicked from:",
+    "question_text_ta": "தானே சுத்தப்படுத்திக் கொள்ளும் பரப்புகளை (நீர் ஒட்டாப் பூச்சுகள்) உருவாக்கும் முறை எதனைப் பின்பற்றியது?",
+    "options": [
+      { "key": "A", "text": "Parrot fish (கிளி மீன்)" },
+      { "key": "B", "text": "Lotus leaf (தாமரை இலை)" },
+      { "key": "C", "text": "Peacock feather (மயிலிறகு)" },
+      { "key": "D", "text": "Morpho butterfly (மார்ஃபோ பட்டாம்பூச்சி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The microscopic papillae and epicuticular wax crystals on a Lotus leaf repel water droplets and carry away dirt—known as the 'Lotus effect'—inspiring self-cleaning hydrophobic surfaces.",
+    "explanation_ta": "தாமரை இலையின் (Lotus leaf) நுண்ணிய மேற்பரப்பு அமைப்பே நீர் ஒட்டாமல் தானே சுத்தப்படுத்திக் கொள்ளும் பரப்புகளை உருவாக்கப் பின்பற்றப்பட்டது."
+  }
+]

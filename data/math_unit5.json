@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the center and radius of the circle given by x² + y² - 6x + 8y - 11 = 0?",
+    "question_text_ta": "x² + y² - 6x + 8y - 11 = 0 என்ற வட்டத்தின் மையம் மற்றும் ஆரம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Center (3, -4) and Radius 6 (மையம் (3, -4) மற்றும் ஆரம் 6)" },
+      { "key": "B", "text": "Center (-3, 4) and Radius 6" },
+      { "key": "C", "text": "Center (3, -4) and Radius √11" },
+      { "key": "D", "text": "Center (-6, 8) and Radius 36" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Comparing with x² + y² + 2gx + 2fy + c = 0 gives 2g = -6 => g = -3, 2f = 8 => f = 4, and c = -11. Center = (-g, -f) = (3, -4). Radius r = √(g² + f² - c) = √(9 + 16 - (-11)) = √36 = 6.",
+    "explanation_ta": "2g = -6 => g = -3, 2f = 8 => f = 4, c = -11; மையம் (-g, -f) = (3, -4); ஆரம் r = √(9 + 16 + 11) = √36 = 6 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "The equation of the circle passing through the points (1, 0) and (0, 1) and having its center on the line x + y = 1 is:",
+    "question_text_ta": "(1, 0) மற்றும் (0, 1) வழியே செல்வதும், x + y = 1 என்ற கோட்டின் மீது மையத்தைக் கொண்டிருப்பதுமான வட்டத்தின் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x² + y² - x - y = 0" },
+      { "key": "B", "text": "x² + y² + x + y = 0" },
+      { "key": "C", "text": "x² + y² - 2x - 2y + 1 = 0" },
+      { "key": "D", "text": "x² + y² - x - y - 1 = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The midpoint of (1, 0) and (0, 1) is (1/2, 1/2), which lies on x + y = 1. Since (1, 0) and (0, 1) are endpoints of a diameter: (x - 1)(x - 0) + (y - 0)(y - 1) = 0 => x² - x + y² - y = 0 => x² + y² - x - y = 0.",
+    "explanation_ta": "(1, 0) மற்றும் (0, 1) விட்டத்தின் முனைகளாக அமைவதால் வட்டத்தின் சமன்பாடு (x - x₁)(x - x₂) + (y - y₁)(y - y₂) = 0 => x² + y² - x - y = 0."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "A conic section is defined by the ratio SP / PM = e. The conic is an ellipse, parabola, or hyperbola when e is respectively:",
+    "question_text_ta": "SP / PM = e என்ற நியமப்பாதையில் e-ன் மதிப்பு முறையே நீள்வட்டம், பரவளையம் மற்றும் அதிபரவளையமாக அமைய நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "e < 1, e = 1, e > 1" },
+      { "key": "B", "text": "e = 1, e < 1, e > 1" },
+      { "key": "C", "text": "e > 1, e = 1, e < 1" },
+      { "key": "D", "text": "e = 0, e = 1, e = 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition of conics: if eccentricity e < 1, it is an ellipse; if e = 1, it is a parabola; if e > 1, it is a hyperbola.",
+    "explanation_ta": "மையத்தொலைத்தகவு e < 1 எனில் நீள்வட்டம், e = 1 எனில் பரவளையம், மற்றும் e > 1 எனில் அதிபரவளையம் ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the length of the latus rectum of the parabola y² = -16x?",
+    "question_text_ta": "y² = -16x என்ற பரவளையத்தின் செவ்வகலத்தின் நீளம் என்ன?",
+    "options": [
+      { "key": "A", "text": "16" },
+      { "key": "B", "text": "4" },
+      { "key": "C", "text": "-16" },
+      { "key": "D", "text": "8" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Comparing with y² = -4ax gives 4a = 16. The length of the latus rectum is always a positive geometric distance equal to 4a = 16.",
+    "explanation_ta": "y² = -4ax சமன்பாட்டுடன் ஒப்பிட 4a = 16; செவ்வகலத்தின் நீளம் எப்போதும் நேர்மதிப்பாகும்; எனவே நீளம் 16."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What are the coordinates of the focus and the equation of the directrix for the parabola x² = 8y?",
+    "question_text_ta": "x² = 8y என்ற பரவளையத்தின் குவியம் மற்றும் இயக்குவரையின் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Focus (0, 2) and Directrix y = -2 (குவியம் (0, 2) மற்றும் இயக்குவரை y = -2)" },
+      { "key": "B", "text": "Focus (2, 0) and Directrix x = -2" },
+      { "key": "C", "text": "Focus (0, -2) and Directrix y = 2" },
+      { "key": "D", "text": "Focus (0, 4) and Directrix y = -4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "x² = 4ay with 4a = 8 => a = 2. This parabola opens upwards with axis along y-axis. Focus is (0, a) = (0, 2) and equation of directrix is y = -a => y = -2.",
+    "explanation_ta": "x² = 4ay சமன்பாட்டில் 4a = 8 => a = 2; மேல்நோக்கி திறப்புடைய பரவளையத்தின் குவியம் (0, a) = (0, 2) மற்றும் இயக்குவரை y = -2 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What are the parametric equations of the parabola y² = 4ax?",
+    "question_text_ta": "y² = 4ax என்ற பரவளையத்தின் துணை அலகுச் சமன்பாடுகள் (Parametric equations) யாவை?",
+    "options": [
+      { "key": "A", "text": "x = a t², y = 2 a t (where -∞ < t < ∞)" },
+      { "key": "B", "text": "x = 2 a t, y = a t²" },
+      { "key": "C", "text": "x = a cos t, y = a sin t" },
+      { "key": "D", "text": "x = a sec t, y = a tan t" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Substituting x = at² and y = 2at gives y² = (2at)² = 4a²t² and 4ax = 4a(at²) = 4a²t², satisfying y² = 4ax for all real parameters t.",
+    "explanation_ta": "x = at² மற்றும் y = 2at எனப் பிரதியிட y² = 4ax சமன்பாடு நிறைவு செய்யப்படுவதால் இவை பரவளையத்தின் துணை அலகுச் சமன்பாடுகளாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the eccentricity of the ellipse x² / 25 + y² / 9 = 1?",
+    "question_text_ta": "x² / 25 + y² / 9 = 1 என்ற நீள்வட்டத்தின் மையத்தொலைத்தகவு (Eccentricity e) என்ன?",
+    "options": [
+      { "key": "A", "text": "4 / 5" },
+      { "key": "B", "text": "3 / 5" },
+      { "key": "C", "text": "16 / 25" },
+      { "key": "D", "text": "5 / 4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here a² = 25 and b² = 9. For an ellipse, e = √(1 - b²/a²) = √(1 - 9/25) = √(16/25) = 4/5.",
+    "explanation_ta": "a² = 25, b² = 9; நீள்வட்டத்தின் மையத்தொலைத்தகவு e = √(1 - b²/a²) = √(1 - 9/25) = √(16/25) = 4/5 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the length of the latus rectum of the ellipse x² / 16 + y² / 9 = 1?",
+    "question_text_ta": "x² / 16 + y² / 9 = 1 என்ற நீள்வட்டத்தின் செவ்வகல நீளம் என்ன?",
+    "options": [
+      { "key": "A", "text": "9 / 2" },
+      { "key": "B", "text": "9 / 4" },
+      { "key": "C", "text": "9" },
+      { "key": "D", "text": "18" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here a² = 16 => a = 4, and b² = 9. The length of the latus rectum of an ellipse is 2b²/a = 2(9)/4 = 18/4 = 9/2.",
+    "explanation_ta": "a = 4 மற்றும் b² = 9; செவ்வகலத்தின் நீளம் = 2b²/a = 2(9)/4 = 9/2 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What are the coordinates of the foci of the ellipse x² / 25 + y² / 16 = 1?",
+    "question_text_ta": "x² / 25 + y² / 16 = 1 என்ற நீள்வட்டத்தின் குவியங்களின் ஆயத்தொலைவுகள் என்ன?",
+    "options": [
+      { "key": "A", "text": "(±3, 0)" },
+      { "key": "B", "text": "(0, ±3)" },
+      { "key": "C", "text": "(±4, 0)" },
+      { "key": "D", "text": "(±5, 0)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "a² = 25, b² = 16 => c² = a² - b² = 25 - 16 = 9 => c = ae = 3. Since the major axis is along the x-axis, the foci are (±ae, 0) = (±3, 0).",
+    "explanation_ta": "c² = a² - b² = 25 - 16 = 9 => c = 3; நெட்டச்சு x-அச்சில் அமைவதால் குவியங்கள் (±3, 0) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the eccentricity of the hyperbola x² / 9 - y² / 16 = 1?",
+    "question_text_ta": "x² / 9 - y² / 16 = 1 என்ற அதிபரவளையத்தின் மையத்தொலைத்தகவு என்ன?",
+    "options": [
+      { "key": "A", "text": "5 / 3" },
+      { "key": "B", "text": "4 / 3" },
+      { "key": "C", "text": "25 / 9" },
+      { "key": "D", "text": "3 / 5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a hyperbola, e = √(1 + b²/a²). Here a² = 9 and b² = 16. e = √(1 + 16/9) = √(25/9) = 5/3.",
+    "explanation_ta": "அதிபரவளையத்தின் மையத்தொலைத்தகவு e = √(1 + b²/a²) = √(1 + 16/9) = 5/3 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What are the equations of the directrices of the hyperbola x² / 16 - y² / 9 = 1?",
+    "question_text_ta": "x² / 16 - y² / 9 = 1 என்ற அதிபரவளையத்தின் இயக்குவரைகளின் சமன்பாடுகள் யாவை?",
+    "options": [
+      { "key": "A", "text": "x = ± 16 / 5" },
+      { "key": "B", "text": "x = ± 5 / 4" },
+      { "key": "C", "text": "x = ± 4" },
+      { "key": "D", "text": "y = ± 16 / 5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "a² = 16 => a = 4, b² = 9 => e = √(1 + 9/16) = 5/4. Directrices are x = ± a/e = ± 4 / (5/4) = ± 16/5.",
+    "explanation_ta": "a = 4 மற்றும் e = 5/4; இயக்குவரைகளின் சமன்பாடு x = ± a/e = ± 4 / (5/4) => x = ± 16/5."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the eccentricity of any rectangular (equilateral) hyperbola x² - y² = a²?",
+    "question_text_ta": "செவ்வக அதிபரவளையத்தின் (Rectangular hyperbola x² - y² = a²) மையத்தொலைத்தகவு e எப்போதும் எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "√2" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "1" },
+      { "key": "D", "text": "√3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a rectangular hyperbola, a = b. Thus, e = √(1 + b²/a²) = √(1 + 1) = √2.",
+    "explanation_ta": "செவ்வக அதிபரவளையத்தில் a = b என்பதால் e = √(1 + a²/a²) = √2 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the angle between the two asymptotes of the rectangular hyperbola xy = c²?",
+    "question_text_ta": "xy = c² என்ற செவ்வக அதிபரவளையத்தின் இரு தொலைத்தொடு கோடுகளுக்கு (Asymptotes) இடைப்பட்ட கோணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "π / 2 (90° / செங்குத்தானவை)" },
+      { "key": "B", "text": "π / 4" },
+      { "key": "C", "text": "π / 3" },
+      { "key": "D", "text": "π" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For xy = c², the asymptotes are the coordinate axes x = 0 and y = 0, which are mutually perpendicular (angle = π/2).",
+    "explanation_ta": "xy = c² என்ற செவ்வக அதிபரவளையத்தின் தொலைத்தொடுகோடுகள் x = 0 மற்றும் y = 0 ஆகும்; இவை ஒன்றுக்கொன்று செங்குத்தானவை (90°)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the condition for the straight line y = mx + c to be a tangent to the parabola y² = 4ax?",
+    "question_text_ta": "y = mx + c என்ற நேர்கோடு y² = 4ax என்ற பரவளையத்திற்கு தொடுகோடாக அமைய தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "c = a / m" },
+      { "key": "B", "text": "c = a m" },
+      { "key": "C", "text": "c = -a / m" },
+      { "key": "D", "text": "c² = a²(1 + m²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Substituting y = mx + c into y² = 4ax yields (mx + c)² = 4ax. Setting the discriminant of this quadratic equation in x to zero gives c = a/m with point of contact (a/m², 2a/m).",
+    "explanation_ta": "இருபடிச் சமன்பாட்டின் தன்மைகாட்டியைப் பூச்சியமாக்க c = a/m என்ற நிபந்தனையும், தொடும் புள்ளி (a/m², 2a/m) எனவும் கிடைக்கின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the condition for the line y = mx + c to be a tangent to the ellipse x² / a² + y² / b² = 1?",
+    "question_text_ta": "y = mx + c என்ற நேர்கோடு x² / a² + y² / b² = 1 என்ற நீள்வட்டத்திற்கு தொடுகோடாக அமைய நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "c² = a² m² + b²" },
+      { "key": "B", "text": "c² = a² m² - b²" },
+      { "key": "C", "text": "c² = a² / m² + b²" },
+      { "key": "D", "text": "c = a m + b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Setting the discriminant of the quadratic formed by substituting y into the ellipse equation to zero yields the tangency condition c² = a²m² + b².",
+    "explanation_ta": "நீள்வட்டத்தின் தொடுகோட்டு நிபந்தனை c² = a² m² + b² ஆகும்; தொடுகோட்டின் சமன்பாடு y = mx ± √(a²m² + b²)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the condition for the line y = mx + c to be a tangent to the hyperbola x² / a² - y² / b² = 1?",
+    "question_text_ta": "y = mx + c என்ற நேர்கோடு x² / a² - y² / b² = 1 என்ற அதிபரவளையத்திற்கு தொடுகோடாக அமைய நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "c² = a² m² - b²" },
+      { "key": "B", "text": "c² = a² m² + b²" },
+      { "key": "C", "text": "c² = b² m² - a²" },
+      { "key": "D", "text": "c = a / m - b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For the hyperbola x²/a² - y²/b² = 1, substituting -b² in place of b² in the ellipse tangency condition gives c² = a²m² - b².",
+    "explanation_ta": "அதிபரவளையத்தின் தொடுகோட்டு நிபந்தனை c² = a² m² - b² ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "The locus of the point of intersection of two perpendicular tangents to the circle x² + y² = a² is called the director circle, having equation:",
+    "question_text_ta": "x² + y² = a² என்ற வட்டத்திற்கு வரையப்படும் செங்குத்துத் தொடுகோடுகள் வெட்டும் புள்ளியின் நியமப்பாதையான இயக்கு வட்டத்தின் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x² + y² = 2a²" },
+      { "key": "B", "text": "x² + y² = a² / 2" },
+      { "key": "C", "text": "x² + y² = 4a²" },
+      { "key": "D", "text": "x² + y² = √2 a²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The director circle is the locus of intersection of perpendicular tangents. For a circle of radius a, the director circle is a concentric circle of radius a√2: x² + y² = 2a².",
+    "explanation_ta": "செங்குத்துத் தொடுகோடுகள் வெட்டிக்கொள்ளும் நியமப்பாதையான இயக்கு வட்டத்தின் சமன்பாடு x² + y² = 2a² ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "The locus of the point of intersection of perpendicular tangents to the parabola y² = 4ax is:",
+    "question_text_ta": "y² = 4ax என்ற பரவளையத்திற்கு வரையப்படும் செங்குத்துத் தொடுகோடுகள் வெட்டும் புள்ளியின் நியமப்பாதை எது?",
+    "options": [
+      { "key": "A", "text": "The directrix: x = -a (or x + a = 0 / இயக்குவரை)" },
+      { "key": "B", "text": "The axis: y = 0" },
+      { "key": "C", "text": "The tangent at the vertex: x = 0" },
+      { "key": "D", "text": "The latus rectum: x = a" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tangents are perpendicular if product of slopes m₁m₂ = -1. For tangents from (h, k), k = mh + a/m => m²h - km + a = 0. Product m₁m₂ = a/h = -1 => h = -a. Locus is x = -a (the directrix).",
+    "explanation_ta": "செங்குத்துத் தொடுகோடுகளின் சாய்வுகளின் பெருக்கற்பலன் -1 என்பதால் a/x = -1 => x = -a (இயக்குவரை) கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "The locus of the point of intersection of perpendicular tangents to the ellipse x² / a² + y² / b² = 1 is its director circle, given by:",
+    "question_text_ta": "x² / a² + y² / b² = 1 என்ற நீள்வட்டத்தின் செங்குத்துத் தொடுகோடுகள் வெட்டும் இயக்கு வட்டத்தின் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x² + y² = a² + b²" },
+      { "key": "B", "text": "x² + y² = a² - b²" },
+      { "key": "C", "text": "x² + y² = 2(a² + b²)" },
+      { "key": "D", "text": "x² + y² = a b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tangent line is y - mx = √(a²m² + b²). Squaring and imposing m₁m₂ = -1 gives the concentric director circle x² + y² = a² + b².",
+    "explanation_ta": "நீள்வட்டத்தின் செங்குத்துத் தொடுகோடுகள் வெட்டும் புள்ளியின் நியமப்பாதையான இயக்கு வட்டம் x² + y² = a² + b² ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "The locus of the point of intersection of perpendicular tangents to the hyperbola x² / a² - y² / b² = 1 (where a > b) is:",
+    "question_text_ta": "x² / a² - y² / b² = 1 என்ற அதிபரவளையத்தின் செங்குத்துத் தொடுகோடுகள் வெட்டும் இயக்கு வட்டத்தின் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x² + y² = a² - b²" },
+      { "key": "B", "text": "x² + y² = a² + b²" },
+      { "key": "C", "text": "x² - y² = a² - b²" },
+      { "key": "D", "text": "x² + y² = 2a²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Replacing b² with -b² in the ellipse director circle yields x² + y² = a² - b² (real circle when a > b).",
+    "explanation_ta": "அதிபரவளையத்தின் இயக்கு வட்டத்தின் சமன்பாடு x² + y² = a² - b² ஆகும் (a > b எனில் மெய் வட்டம்)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "If the line 2x - y + k = 0 is a tangent to the parabola y² = 8x, what is the value of k?",
+    "question_text_ta": "2x - y + k = 0 என்ற நேர்கோடு y² = 8x என்ற பரவளையத்திற்கு தொடுகோடு எனில், k-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "-1" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "-2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rewrite line as y = 2x + k => slope m = 2, intercept c = k. For y² = 8x, 4a = 8 => a = 2. Tangency condition c = a/m => k = 2 / 2 = 1.",
+    "explanation_ta": "y = 2x + k என்பதால் m = 2, c = k; பரவளையத்தில் a = 2; தொடுகோட்டு நிபந்தனை c = a/m => k = 2/2 = 1."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "What is the equation of the normal to the parabola y² = 4ax at the parametric point 't'?",
+    "question_text_ta": "y² = 4ax என்ற பரவளையத்திற்கு 't' என்ற புள்ளியில் வரையப்படும் செங்கோட்டின் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "y + x t = 2 a t + a t³" },
+      { "key": "B", "text": "y t = x + a t²" },
+      { "key": "C", "text": "y - x t = 2 a t - a t³" },
+      { "key": "D", "text": "y + x t = 2 a + a t²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The tangent at (at², 2at) is yt = x + at² with slope 1/t. The normal has perpendicular slope -t: y - 2at = -t(x - at²) => y + xt = 2at + at³.",
+    "explanation_ta": "தொடுகோட்டின் சாய்வு 1/t என்பதால் செங்கோட்டின் சாய்வு -t; சமன்பாடு y - 2at = -t(x - at²) => y + xt = 2at + at³."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "A parabolic reflector of a searchlight has a diameter of 20 cm and a depth of 5 cm. How far from the vertex should the bulb be placed at its focus?",
+    "question_text_ta": "20 செ.மீ விட்டமும் 5 செ.மீ ஆழமும் கொண்ட ஒரு பரவளைய தேடுவிளக்கின் குவியத்தில் பல்பு பொருத்தப்பட வேண்டும் எனில், முனையிலிருந்து குவியத்திற்கான தொலைவு என்ன?",
+    "options": [
+      { "key": "A", "text": "5 cm" },
+      { "key": "B", "text": "10 cm" },
+      { "key": "C", "text": "2.5 cm" },
+      { "key": "D", "text": "4 cm" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let y² = 4ax with vertex at origin. Diameter = 20 cm implies y = 10 at depth x = 5 cm. The point (5, 10) lies on the parabola: 10² = 4a(5) => 100 = 20a => a = 5 cm. Thus, the bulb must be placed 5 cm from the vertex at the focus (5, 0).",
+    "explanation_ta": "y² = 4ax சமன்பாட்டில் (5, 10) என்ற புள்ளியைப் பிரதியிட 100 = 4a(5) => 20a = 100 => a = 5 செ.மீ. எனவே குவியம் முனையிலிருந்து 5 செ.மீ தொலைவில் அமையும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "In a whispering gallery with an elliptical ceiling, sound waves emitted from one focus reflect off the walls and concentrate at:",
+    "question_text_ta": "நீள்வட்ட வடிவ அமைப்பைக் கொண்ட ஒரு ரகசிய கூடம் (Whispering gallery) ஒன்றின் ஒரு குவியத்திலிருந்து புறப்படும் ஒலி அலைகள் சுவரில் பட்டு எதிரொளித்து எங்கு குவியும்?",
+    "options": [
+      { "key": "A", "text": "The other focus of the ellipse (நீள்வட்டத்தின் மற்றொரு குவியத்தில்)" },
+      { "key": "B", "text": "The center of the ellipse" },
+      { "key": "C", "text": "The vertex" },
+      { "key": "D", "text": "Any random boundary point" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the reflective optical property of ellipses, any ray or sound wave emanating from one focus reflects off the ellipse directly toward the second focus.",
+    "explanation_ta": "நீள்வட்டத்தின் எதிரொளிப்புப் பண்பின்படி ஒரு குவியத்திலிருந்து புறப்படும் ஒலி அலைகள் மற்றொரு குவியத்தை நோக்கிச் செலுத்தப்படுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry-II",
+    "question_text_en": "In the LORAN (Long Range Navigation) radio hyperbolic positioning system, a ship determines its position based on the constant difference in:",
+    "question_text_ta": "LORAN ரேடியோ வழிகாட்டுதல் முறையில் கப்பலின் அமைவிடம் எதன் மாறா வேறுபாட்டின் அடிப்படையில் அதிபரவளையப் பாதையாகத் தீர்மானிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Distances from two fixed transmitting stations: |SP - S'P| = 2a (இரு நிலைய நிலையங்களிலிருந்து உள்ள தொலைவுகளின் மாறா வேறுபாடு)" },
+      { "key": "B", "text": "Sum of distances from stations: SP + S'P = 2a" },
+      { "key": "C", "text": "Product of distances from stations" },
+      { "key": "D", "text": "Angles from the north pole" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the focal property of hyperbolas, the difference in distances from two fixed foci (transmitting stations) is constant (|PF₁ - PF₂| = 2a), tracing a hyperbolic position line for the receiver.",
+    "explanation_ta": "அதிபரவளையத்தின் பண்பின்படி இரு குவியங்களிலிருந்து உள்ள தொலைவுகளின் வேறுபாடு மாறிலியாகும் (|SP - S'P| = 2a); இது கப்பலின் அமைவிடத்தைக் கண்டறிய உதவுகிறது."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Dividing the work into small tasks is known as:",
+    "question_text_ta": "வேலையை பல்வேறு சிறு பணிகளாக பிரிப்பதை ________ என்பர்.",
+    "options": [
+      { "key": "A", "text": "Division of work (வேலைப்பகிர்வு)" },
+      { "key": "B", "text": "Discipline (ஒழுங்கு)" },
+      { "key": "C", "text": "Equity (சமத்துவம்)" },
+      { "key": "D", "text": "Unity (ஒற்றுமை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Division of Work is Henry Fayol's first principle of management, which states that dividing the total workload into small specialized tasks increases efficiency and expertise.",
+    "explanation_ta": "வேலைப்பகிர்வு (Division of Work) என்பது ஹென்றி ஃபோயலின் மேலாண்மை கோட்பாடுகளில் ஒன்றாகும்; இது பணியைச் சிறு பிரிவுகளாகப் பிரித்து செயல்திறனை அதிகரிக்க உதவுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Stock Exchanges are:",
+    "question_text_ta": "பங்கு மாற்றகமானது ________",
+    "options": [
+      { "key": "A", "text": "Protection to Investors (முதலீட்டாளர்களுக்கு பாதுகாப்பு)" },
+      { "key": "B", "text": "Facilities for speculation (ஊக வணிகத்திற்கான வசதியைத் தருகிறது)" },
+      { "key": "C", "text": "Ready Market (உடனடி சந்தை)" },
+      { "key": "D", "text": "All of the above (மேற்சொன்ன அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Stock Exchange provides a ready and continuous market for securities, ensures investor protection through strict regulations, and offers facilities for healthy speculation.",
+    "explanation_ta": "பங்கு மாற்றகம் முதலீட்டாளர்களுக்குப் பாதுகாப்பு அளிப்பதோடு, உடனடி சந்தையாகவும் ஊக வணிகத்திற்கான வசதியையும் தருகிறது. எனவே மேற்சொன்ன அனைத்தும் சரி."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Human Resource Management is both ________.",
+    "question_text_ta": "மனிதவள மேலாண்மை என்பது ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Theory and Practice (கோட்பாடு மற்றும் நடைமுறை)" },
+      { "key": "B", "text": "History and Geography (வரலாறு மற்றும் புவியியல்)" },
+      { "key": "C", "text": "Science and Art (அறிவியல் மற்றும் கலை)" },
+      { "key": "D", "text": "None of the above (மேற்கண்ட எதுவுமில்லை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Human Resource Management is both a Science (systematic body of knowledge and principles) and an Art (handling people creatively and tactfully in practice).",
+    "explanation_ta": "மனிதவள மேலாண்மை என்பது முறையான கோட்பாடுகளைக் கொண்ட அறிவியலாகவும், மனிதர்களைத் திறம்பட கையாளும் கலையாகவும் திகழ்கிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Sale of Goods Act was passed in the year:",
+    "question_text_ta": "சரக்கு விற்பனைச் சட்டம் இயற்றப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1930" },
+      { "key": "B", "text": "1940" },
+      { "key": "C", "text": "1960" },
+      { "key": "D", "text": "1997" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Indian Sale of Goods Act was enacted in 1930 (coming into force on 1st July 1930) after separating the provisions relating to sale of goods from the Indian Contract Act, 1872.",
+    "explanation_ta": "இந்திய சரக்கு விற்பனைச் சட்டம் 1930-ஆம் ஆண்டு இயற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "There are ________ stock exchanges in the country.",
+    "question_text_ta": "நாட்டில் ________ பங்கு சந்தைகள் உள்ளன.",
+    "options": [
+      { "key": "A", "text": "20" },
+      { "key": "B", "text": "21" },
+      { "key": "C", "text": "25" },
+      { "key": "D", "text": "24" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 7), there are 24 stock exchanges in India.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 7), இந்தியாவில் 24 பங்குச் சந்தைகள் உள்ளன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the market deals in the purchase and sale of shares and debentures?",
+    "question_text_ta": "கீழ்க்கண்டவற்றுள் எது பங்குகள் மற்றும் பத்திரங்களை வாங்கி, விற்கும் நடவடிக்கையை மேற்கொள்கிறது?",
+    "options": [
+      { "key": "A", "text": "Local market (உள்ளூர் சந்தை)" },
+      { "key": "B", "text": "Stock exchange market (பங்கு சந்தை)" },
+      { "key": "C", "text": "Family market (குடும்ப சந்தை)" },
+      { "key": "D", "text": "Manufactured goods market (தயாரிப்பு பொருள் சந்தை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Stock Exchange Market (Secondary Market) is an organized marketplace where existing shares, debentures, and bonds are bought and sold.",
+    "explanation_ta": "பங்குகள் மற்றும் கடன் பத்திரங்களை வாங்கி விற்கும் அமைப்பு ரீதியான சந்தை பங்கு சந்தை (Stock Exchange Market) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Government securities are issued by agencies such as ________.",
+    "question_text_ta": "அரசுப் பத்திரங்கள் ________ போன்ற நிறுவனங்களால் வழங்கப்படுகின்றன.",
+    "options": [
+      { "key": "A", "text": "State Governments (மாநில அரசுகள்)" },
+      { "key": "B", "text": "Semi-Government authorities (பகுதி அரசு அமைப்புகள்)" },
+      { "key": "C", "text": "Central Government (மத்திய அரசு)" },
+      { "key": "D", "text": "All of the above (மேற்கூறிய அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Government securities (Gilt-edged securities) are issued by the Central Government, State Governments, and Semi-Government authorities such as local bodies and port trusts.",
+    "explanation_ta": "அரசுப் பத்திரங்கள் மத்திய அரசு, மாநில அரசுகள் மற்றும் பகுதி அரசு அமைப்புகள் ஆகிய அனைத்தாலும் வெளியிடப்படுகின்றன."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which meeting will be held once in the lifetime of the company?",
+    "question_text_ta": "________ கூட்டம் நிறுமத்தின் வாழ்நாளில் ஒரு முறை மட்டுமே கூட்டப்படும்.",
+    "options": [
+      { "key": "A", "text": "Extra-ordinary (சிறப்பு)" },
+      { "key": "B", "text": "Statutory (சட்டமுறை)" },
+      { "key": "C", "text": "Class General (வகுப்பு)" },
+      { "key": "D", "text": "Annual General (ஆண்டு பொது)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The Statutory Meeting is the first general meeting of shareholders of a public limited company and is held only once in the entire lifetime of the company.",
+    "explanation_ta": "சட்டமுறைக் கூட்டம் (Statutory Meeting) என்பது ஒரு பொது நிறுமத்தின் வாழ்நாளில் ஒரே ஒரு முறை மட்டுமே கூட்டப்படும் கூட்டமாகும்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Negotiable Instrument is:\n(a) Transferable\n(b) Title of the holder is free from all defects",
+    "question_text_ta": "மாற்றுமுறையாவணமானது :\n(அ) மாற்றித்தரும் தன்மை கொண்டது\n(ஆ) அதன் உரிமையாளரின் உரிமை பழுதற்றது",
+    "options": [
+      { "key": "A", "text": "Transferable (மாற்றித்தரும் தன்மை கொண்டது)" },
+      { "key": "B", "text": "Title of the holder is free from all defects (அதன் உரிமையாளரின் உரிமை பழுதற்றது)" },
+      { "key": "C", "text": "(a) and (b) are correct ((அ) மற்றும் (ஆ) சரியானது)" },
+      { "key": "D", "text": "(a) and (b) are wrong ((அ) மற்றும் (ஆ) தவறானது)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The two primary characteristics of a Negotiable Instrument are easy transferability (by delivery or endorsement and delivery) and the transferee in good faith for value (holder in due course) gets a title free from all defects.",
+    "explanation_ta": "மாற்றுமுறை ஆவணம் எளிதில் மாற்றக்கூடிய தன்மை கொண்டது மற்றும் நல்லெண்ணத்துடன் பெறுபவருக்குப் பழுதற்ற உரிமையை அளிக்கிறது. எனவே (அ) மற்றும் (ஆ) இரண்டும் சரியானவை."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Entrepreneur is not classified as:",
+    "question_text_ta": "தொழில் முனைவோரை கீழ்குறிப்பிட்டபடி எப்படி வகைப்படுத்த முடியாது?",
+    "options": [
+      { "key": "A", "text": "Employee (ஊழியர்)" },
+      { "key": "B", "text": "Risk Bearer (இடர் தாங்கி)" },
+      { "key": "C", "text": "Organizer (அமைப்பாளர்)" },
+      { "key": "D", "text": "Innovator (புதுமைபடைப்பாளர்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An entrepreneur is an innovator, risk-bearer, and organizer who creates and runs an enterprise, not a salaried employee working under someone else.",
+    "explanation_ta": "தொழில் முனைவோர் இடர் தாங்குபவராகவும், அமைப்பாளராகவும், புதுமை படைப்பாளராகவும் செயல்படுகிறார்; அவர் ஒரு ஊழியர் (Employee) அல்ல."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The final aim of modern marketing is ________.",
+    "question_text_ta": "நவீன சந்தையியலின் இறுதியான நோக்கம் ________.",
+    "options": [
+      { "key": "A", "text": "Consumer satisfaction (நுகர்வோர் திருப்தி)" },
+      { "key": "B", "text": "Maximum profit (அதிகமான இலாபம்)" },
+      { "key": "C", "text": "Service to the society (சமுதாயத்திற்கு சேவை)" },
+      { "key": "D", "text": "Minimum profit (குறைவான இலாபம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern marketing is customer-oriented; its ultimate goal is achieving consumer satisfaction while earning reasonable profits.",
+    "explanation_ta": "நவீன சந்தையியலின் இறுதியான மற்றும் முதன்மையான நோக்கம் நுகர்வோர் திருப்தி (Consumer Satisfaction) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Capital market is a market for:",
+    "question_text_ta": "மூலதனச் சந்தை என்பது ________ க்கான ஒரு சந்தை ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Long-term finance (நீண்ட கால நிதி)" },
+      { "key": "B", "text": "Short-term finance (குறுகிய கால நிதி)" },
+      { "key": "C", "text": "Both short-term and medium term finance (குறுகிய மற்றும் நடுத்தர கால நிதி)" },
+      { "key": "D", "text": "Medium term finance (நடுத்தர கால நிதி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Capital Market deals in long-term financial instruments (maturity exceeding one year) such as shares, debentures, and long-term bonds, whereas Money Market deals in short-term finance.",
+    "explanation_ta": "மூலதனச் சந்தை என்பது ஒரு வருடத்திற்கு மேற்பட்ட நீண்ட கால நிதியைப் (Long-term finance) பரிமாற்றம் செய்யும் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Advertisement is a ________ source of recruitment.",
+    "question_text_ta": "விளம்பரம் என்பது ஒரு ________ ஆட்சேர்ப்பு வளமாகும்.",
+    "options": [
+      { "key": "A", "text": "Agent (முகவர்)" },
+      { "key": "B", "text": "Internal (அக வளங்கள்)" },
+      { "key": "C", "text": "Outsourcing (புறத்திறனீட்டல்)" },
+      { "key": "D", "text": "External (புற வளங்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Advertising vacancies in newspapers, journals, or online portals attracts candidates from outside the organization, making it an External source of recruitment.",
+    "explanation_ta": "விளம்பரம் என்பது நிறுவனத்திற்கு வெளியே உள்ள விண்ணப்பதாரர்களை ஈர்க்கும் புற வள (External) ஆட்சேர்ப்பு முறையாகும்."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A private company shall have a minimum of ________ Directors.",
+    "question_text_ta": "ஒரு தனியார் நிறுமத்தில் குறைந்தது ________ இயக்குநர்கள் இருக்க வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "7" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "5" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Under Section 149(1) of the Companies Act, 2013, a Private Limited Company must have a minimum of 2 Directors (whereas a Public Company requires at least 3 Directors and an OPC requires 1).",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி, ஒரு தனியார் நிறுமத்தில் குறைந்தபட்சம் 2 இயக்குநர்கள் இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Who is supreme in the market?",
+    "question_text_ta": "சந்தையில் உயர் நிலையில் இருப்பவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Wholesaler (மொத்த விற்பனையாளர்)" },
+      { "key": "B", "text": "Customer (வாடிக்கையாளர்)" },
+      { "key": "C", "text": "Retailer (சில்லறை விற்பனையாளர்)" },
+      { "key": "D", "text": "Seller (விற்பனையாளர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In modern marketing, 'Customer is the King' and holds the supreme position because all production and marketing decisions revolve around customer needs.",
+    "explanation_ta": "நவீன சந்தையில் 'வாடிக்கையாளரே மன்னர்' (Customer is supreme); அனைத்து வணிக முடிவுகளும் வாடிக்கையாளரின் தேவைகளை அடிப்படையாகக் கொண்டே எடுக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Management is what a ________ does.",
+    "question_text_ta": "மேலாண்மை என்பது ________ ன் செயல் ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Supervisor (மேற்பார்வையாளர்)" },
+      { "key": "B", "text": "Manager (மேலாளர்)" },
+      { "key": "C", "text": "Superior (உயரதிகாரி)" },
+      { "key": "D", "text": "Subordinate (கீழ்பணியாளர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Louis Allen famously defined management with the phrase: 'Management is what a manager does.'",
+    "explanation_ta": "லூயிஸ் ஆலன் என்பவர் 'மேலாண்மை என்பது மேலாளர் செய்வதே' (Management is what a manager does) என வரையறுத்துள்ளார்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following is not a main function of management?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மேலாண்மையின் முக்கிய பணி அல்ல?",
+    "options": [
+      { "key": "A", "text": "Organising (ஒழுங்கமைத்தல்)" },
+      { "key": "B", "text": "Decision-making (முடிவெடுத்தல்)" },
+      { "key": "C", "text": "Staffing (பணியமர்த்தல்)" },
+      { "key": "D", "text": "Planning (திட்டமிடுதல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Planning, Organising, Staffing, Directing, Controlling, Co-ordinating, and Motivating are Main Functions of management, whereas Decision-making, Innovation, Representation, and Communication are Subsidiary Functions.",
+    "explanation_ta": "திட்டமிடுதல், ஒழுங்கமைத்தல், பணியமர்த்தல் ஆகியவை மேலாண்மையின் முதன்மைப் பணிகள்; முடிவெடுத்தல் (Decision-making) என்பது துணைப் பணியாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The process of eliminating unsuitable candidates is called ________.",
+    "question_text_ta": "பொருத்தமற்ற விண்ணப்பதாரரை நீக்குவதற்கான செயல்முறை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Interview (நேர்காணல்)" },
+      { "key": "B", "text": "Selection (தேர்வு)" },
+      { "key": "C", "text": "Induction (தூண்டுதல்)" },
+      { "key": "D", "text": "Recruitment (ஆட்சேர்ப்பு)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Selection is a negative process that screens out unsuitable applicants to identify the right candidate for the job. (Note: This exact question also appeared in April 2020).",
+    "explanation_ta": "தேர்வு (Selection) என்பது பொருத்தமற்ற விண்ணப்பதாரர்களை நீக்கி தகுதியானவர்களைத் தேர்ந்தெடுக்கும் செயல்முறையாகும்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "________ is the result of New Industrial Policy which abolished the 'License System'.",
+    "question_text_ta": "________ புதிய தொழிற்துறைக் கொள்கையின் விளைவாகும், இதனால் உரிமம் முறை அகற்றப்பட்டது.",
+    "options": [
+      { "key": "A", "text": "Privatisation (தனியார்மயமாக்கல்)" },
+      { "key": "B", "text": "Liberalisation (தாராளமயமாக்கல்)" },
+      { "key": "C", "text": "Globalisation (உலகமயமாக்கல்)" },
+      { "key": "D", "text": "None of these (இவற்றில் எதுவும் இல்லை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Liberalisation under the New Industrial Policy of 1991 removed unnecessary government controls, restrictions, and industrial licensing ('License Raj').",
+    "explanation_ta": "1991-ஆம் ஆண்டு புதிய தொழிற்துறைக் கொள்கையின் கீழ் கொண்டுவரப்பட்ட தாராளமயமாக்கல் (Liberalisation) தொழில் உரிமம் முறையை அகற்றியது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The term 'Consumerism' came into existence in the year ________.",
+    "question_text_ta": "‘நுகர்வோரியல்' எனும் சொல் தோன்றிய ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1954" },
+      { "key": "B", "text": "1960" },
+      { "key": "C", "text": "1958" },
+      { "key": "D", "text": "1957" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 16), the term 'Consumerism' came into existence in the year 1960.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 16), 'நுகர்வோரியல்' (Consumerism) என்ற சொல் 1960-ஆம் ஆண்டு தோன்றியது."
+  }
+]

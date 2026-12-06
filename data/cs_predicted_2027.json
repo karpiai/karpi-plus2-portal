@@ -1,0 +1,578 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr & Sep tested pure functions and subroutines, 2021 & 2023 tested subroutines, 2022 & 2025 tested syntactic block for Function, 2024 tested Interface, and 2026 tested Impure functions causing side effects. Next prime target is function parameters/arguments or composition.",
+    "question_text_en": "Variables that are defined in a function definition are called:",
+    "question_text_ta": "செயற்கூறு வரையறையில் (function definition) வரையறுக்கப்படும் மாறிகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Parameters (அளபுருக்கள்)" },
+      { "key": "B", "text": "Arguments (செயலுருபுகள்)" },
+      { "key": "C", "text": "Selectors (செலக்டர்கள்)" },
+      { "key": "D", "text": "Literals (லிட்டரல்கள்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Parameters are the variables listed in a function definition, whereas Arguments are the actual values passed to the function when it is called.",
+    "explanation_ta": "செயற்கூறு வரையறையில் இடம் பெறும் மாறிகள் 'Parameters' (அளபுருக்கள்) எனவும், செயற்கூறு அழைக்கப்படும்போது அனுப்பப்படும் மதிப்புகள் 'Arguments' (செயலுருபுகள்) எனவும் அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Pure vs Impure functions are tested repeatedly in Part-I and Part-III; expect a direct book-back question on pure function properties.",
+    "question_text_en": "Which of the following statements is true about a Pure function?",
+    "question_text_ta": "Pure செயற்கூறு குறித்து பின்வரும் கூற்றுகளில் எது சரியானது?",
+    "options": [
+      { "key": "A", "text": "It modifies global variables (உலகளாவிய மாறிகளை மாற்றும்)" },
+      { "key": "B", "text": "It depends on external mutable state (வெளிப்புற மாற்றத்தக்க நிலையைச் சார்ந்தது)" },
+      { "key": "C", "text": "It has no side effects and returns the same output for same arguments (பக்க விளைவுகள் இல்லாதது; ஒரே அளபுருக்களுக்கு ஒரே விடையைத் தரும்)" },
+      { "key": "D", "text": "It always changes input arguments (உள்ளீட்டு அளபுருக்களை மாற்றும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A pure function depends solely on its input arguments, produces no side effects, and always returns the same output for identical arguments.",
+    "explanation_ta": "Pure செயற்கூறு பக்க விளைவுகள் அற்றதாக இருக்கும் மற்றும் ஒரே அளபுருக்களுக்கு எப்போதும் ஒரே வெளியீட்டைத் தரும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr & Sep tested Tuple/Constructors, 2021 tested Constructors, 2022 & 2026 tested Selectors and Concrete datatype, and 2023–2025 tested Concrete/Abstract datatype and Constructors. Next prime target is pair representation using list or tuple.",
+    "question_text_en": "Which of the following data structures can be used to implement a pair in data abstraction?",
+    "question_text_ta": "தரவு அருவமாக்கத்தில் (data abstraction) ஒரு இணையை (pair) உருவாக்க பின்வரும் எவற்றைப் பயன்படுத்தலாம்?",
+    "options": [
+      { "key": "A", "text": "List or Tuple (List அல்லது Tuple)" },
+      { "key": "B", "text": "Only integer (முழு எண் மட்டும்)" },
+      { "key": "C", "text": "Only boolean (பூலியன் மட்டும்)" },
+      { "key": "D", "text": "Only comment (குறிப்பு மட்டும்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Compound data structures such as List (enclosed in square brackets `[ ]`) or Tuple (enclosed in parentheses `( )`) are used to combine two values into a pair.",
+    "explanation_ta": "தரவு அருவமாக்கத்தில் இரண்டு மதிப்புகளைக் கொண்ட ஒரு இணையை உருவாக்க `List` அல்லது `Tuple` பயன்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a direct distinction question between Abstract Data Type (ADT) and Concrete Data Type.",
+    "question_text_en": "An Abstract Data Type (ADT) is defined by:",
+    "question_text_ta": "அருவமாக்கம் தரவு வகை (ADT) எதனால் வரையறுக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "its low-level hardware memory address only (வன்பொருள் முகவரி மட்டும்)" },
+      { "key": "B", "text": "its behaviour/operations rather than its internal representation (உள் உருவமைப்பை விட அதன் செயல்பாடுகள்/பண்புகள் மூலம்)" },
+      { "key": "C", "text": "compiler keywords only (தொகுப்பான் சிறப்புச் சொற்கள் மட்டும்)" },
+      { "key": "D", "text": "file extensions only (கோப்பு நீட்டிப்புகள் மட்டும்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "An Abstract Data Type specifies a set of operations/behaviour while hiding its underlying concrete representation.",
+    "explanation_ta": "அருவமாக்கம் தரவு வகை (ADT) அதன் உள் உருவமைப்பை மறைத்து, அது செய்யும் செயல்பாடுகள் மூலம் வரையறுக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Sep, 2021 & 2022 tested Mapping and Namespaces, 2024 tested Access control, and 2025 tested LEGB rule. Next prime target is types of variable scope (Local, Enclosing, Global, Built-in) or module scope.",
+    "question_text_en": "Which scope refers to variables defined inside the current function?",
+    "question_text_ta": "தற்போதைய செயற்கூறின் உள்ளே வரையறுக்கப்பட்ட மாறிகளைக் குறிக்கும் வரையெல்லை எது?",
+    "options": [
+      { "key": "A", "text": "Local scope (உள்ளமை வரையெல்லை)" },
+      { "key": "B", "text": "Global scope (முழுதளாவிய வரையெல்லை)" },
+      { "key": "C", "text": "Built-in scope (உள்ளிணைந்த வரையெல்லை)" },
+      { "key": "D", "text": "Module scope (கூறுநிலை வரையெல்லை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Local scope (`L` in `LEGB`) refers to variables defined within the currently executing function and exists only while that function runs.",
+    "explanation_ta": "தற்போதைய செயற்கூறின் உள்ளே வரையறுக்கப்படும் மாறிகள் 'உள்ளமை வரையெல்லையை' (Local scope) சார்ந்தவை."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a built-in scope or global variable access question.",
+    "question_text_en": "Which scope has the widest visibility across a program file?",
+    "question_text_ta": "ஒரு நிரல் கோப்பு முழுவதும் பரவலாகக் காணப்படும் வரையெல்லை எது?",
+    "options": [
+      { "key": "A", "text": "Local scope" },
+      { "key": "B", "text": "Global scope" },
+      { "key": "C", "text": "Block scope" },
+      { "key": "D", "text": "Temporary scope" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Variables declared at the top level of a program/module have Global scope and can be accessed throughout the module (and inside functions unless shadowed).",
+    "explanation_ta": "நிரலின் மேல் மட்டத்தில் வரையறுக்கப்படும் மாறிகள் 'முழுதளாவிய வரையெல்லையை' (Global scope) பெற்று நிரல் முழுவதும் அணுகக்கூடியதாக இருக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr & 2026 tested Time and Space efficiency, 2023 tested Memoization in dynamic programming, 2024 tested Big O worst case, and 2025 tested Binary search as half-interval search. Next prime target is time complexity of Binary Search ($O(\\log n)$) or Linear Search ($O(n)$).",
+    "question_text_en": "What is the worst-case time complexity of Binary Search on a sorted list of $n$ elements?",
+    "question_text_ta": "வரிசைப்படுத்தப்பட்ட $n$ உறுப்புகள் கொண்ட பட்டியலில் இருமத் தேடலின் (Binary Search) மிக மோசமான நேரச் சிக்கல் (worst-case time complexity) என்ன?",
+    "options": [
+      { "key": "A", "text": "$O(n)$" },
+      { "key": "B", "text": "$O(\\log n)$" },
+      { "key": "C", "text": "$O(n^2)$" },
+      { "key": "D", "text": "$O(1)$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Binary search halves the search space at each step on a sorted array, taking at most $O(\\log_2 n)$, written asymptotically as $O(\\log n)$.",
+    "explanation_ta": "இருமத் தேடல் ஒவ்வொரு படியிலும் தேடல் பகுதியைப் பாதியாகக் குறைப்பதால் அதன் மிக மோசமான நேரச் சிக்கல் $O(\\log n)$ ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a precondition or sorting algorithm question (Bubble sort / Insertion sort / Selection sort).",
+    "question_text_en": "A prerequisite for applying Binary Search on a list is that the elements must be:",
+    "question_text_ta": "ஒரு பட்டியலில் இருமத் தேடலைப் (Binary Search) பயன்படுத்த முதலில் அதன் உறுப்புகள் எவ்வாறு இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "in sorted order (வரிசைப்படுத்தப்பட்டதாக)" },
+      { "key": "B", "text": "all prime numbers (பகா எண்களாக)" },
+      { "key": "C", "text": "all negative numbers (எதிர்மறை எண்களாக)" },
+      { "key": "D", "text": "in reverse order only (தலைகீழ் வரிசையில் மட்டும்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Binary search requires the input elements to be sorted (ascending or descending) so it can discard half of the elements based on comparing the middle element.",
+    "explanation_ta": "இருமத் தேடலைச் செயல்படுத்த பட்டியலின் உறுப்புகள் கட்டாயம் வரிசைப்படுத்தப்பட்டிருக்க (sorted order) வேண்டும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr, 2020 Sep, 2024 & 2026 tested IDLE / F5 execution, 2021 tested single-line comment `#`, 2022 tested relational/comparative operator, 2023 tested keyword identification, and 2025 tested ternary operator. Next prime target is floor division `//`, exponentiation `**`, or `input()` return type (`str`).",
+    "question_text_en": "What data type does the `input()` function always return in Python?",
+    "question_text_ta": "பைத்தானில் `input()` செயற்கூறு எப்போதும் எந்தத் தரவு வகையைத் திருப்பி அனுப்பும்?",
+    "options": [
+      { "key": "A", "text": "`int`" },
+      { "key": "B", "text": "`float`" },
+      { "key": "C", "text": "`str` (String / சரம்)" },
+      { "key": "D", "text": "`bool`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Python, `input()` always reads user input and returns it as a string (`str`), requiring explicit type casting like `int(input())` for numeric values.",
+    "explanation_ta": "பைத்தானில் `input()` செயற்கூறு பயனர் உள்ளிடும் தரவை எப்போதும் `str` (String) வகையாகவே திருப்பி அனுப்பும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect an arithmetic/floor-division or assignment operator question.",
+    "question_text_en": "Which operator in Python performs floor division (integer quotient)?",
+    "question_text_ta": "பைத்தானில் முழு எண் வகுத்தலைச் (floor division) செய்யும் செயற்குறி எது?",
+    "options": [
+      { "key": "A", "text": "`/`" },
+      { "key": "B", "text": "`//`" },
+      { "key": "C", "text": "`%`" },
+      { "key": "D", "text": "`**`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The `//` operator performs floor division, dividing two numbers and rounding down to the nearest integer (whereas `/` performs true floating-point division).",
+    "explanation_ta": "பைத்தானில் `//` செயற்குறி முழு எண் வகுத்தலை (floor division) மேற்கொள்ளப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr tested `range(2, 10, 2)`, 2020 Sep & 2024 tested `continue`, 2021 tested indentation, 2022 tested `elif`, 2023 tested number of control structures ($3$), 2025 tested `for` as definite loop, and 2026 tested ternary `if...else`. Next prime target is `pass` statement or `while...else` loop behavior.",
+    "question_text_en": "Which statement in Python acts as a null operation (placeholder) that does nothing when executed?",
+    "question_text_ta": "பைத்தானில் இயங்கும்போது எவ்வித செயலையும் செய்யாத வெற்றுச் செயலாகச் (null operation) செயல்படும் கூற்று எது?",
+    "options": [
+      { "key": "A", "text": "`pass`" },
+      { "key": "B", "text": "`break`" },
+      { "key": "C", "text": "`continue`" },
+      { "key": "D", "text": "`exit`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The `pass` statement is a null statement in Python; it is used as a syntactical placeholder where a statement is required by syntax but no action is needed yet.",
+    "explanation_ta": "பைத்தானில் தொடரியல் தேவைக்காக எவ்விதச் செயலையும் செய்யாமல் கடந்து செல்லப் பயன்படும் வெற்றுக் கூற்று `pass` ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a `range()` output snippet or `while` loop condition question.",
+    "question_text_en": "What is the output of the following Python snippet?\n```python\nfor i in range(1, 6, 2):\n    print(i, end=' ')\n```",
+    "question_text_ta": "பின்வரும் பைத்தான் குறிமுறையின் வெளியீடு என்ன?\n```python\nfor i in range(1, 6, 2):\n    print(i, end=' ')\n```",
+    "options": [
+      { "key": "A", "text": "$1\\; 3\\; 5$" },
+      { "key": "B", "text": "$1\\; 2\\; 3\\; 4\\; 5$" },
+      { "key": "C", "text": "$2\\; 4\\; 6$" },
+      { "key": "D", "text": "$1\\; 3$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`range(1, 6, 2)` starts at $1$, steps by $2$, and stops before $6$, producing `1 3 5`.",
+    "explanation_ta": "`range(1, 6, 2)` என்பது $1$-இல் தொடங்கி $2$ படிவளர்ச்சியுடன் $6$-க்கு முன் நிற்பதால் `1 3 5` என வெளியிடும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr tested `math.floor()`, 2020 Sep, 2021 & 2025 tested `def` and `return`, 2022 tested `lambda` anonymous function, and 2023 & 2026 tested `Recursion`. Next prime target is `math.ceil()` vs `math.floor()` or lambda function syntax.",
+    "question_text_en": "What is the output of `math.ceil(4.2)` in Python?",
+    "question_text_ta": "பைத்தானில் `math.ceil(4.2)`-ன் வெளியீடு என்ன?",
+    "options": [
+      { "key": "A", "text": "$4$" },
+      { "key": "B", "text": "$5$" },
+      { "key": "C", "text": "$4.2$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "`math.ceil(x)` returns the smallest integer greater than or equal to $x$. For $x = 4.2$, `math.ceil(4.2)` returns `5`.",
+    "explanation_ta": "`math.ceil(x)` செயற்கூறு $x$-க்குச் சமமான அல்லது அதற்கும் பெரிய மிகச்சிறிய முழு எண்ணைத் தரும்; எனவே `math.ceil(4.2)` விடை `5` ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a lambda expression or recursion base-case question.",
+    "question_text_en": "Which keyword is used to create an anonymous function in Python?",
+    "question_text_ta": "பைத்தானில் பெயரில்லா செயற்கூறை (anonymous function) உருவாக்கப் பயன்படும் சிறப்புச்சொல் எது?",
+    "options": [
+      { "key": "A", "text": "`def`" },
+      { "key": "B", "text": "`lambda`" },
+      { "key": "C", "text": "`anon`" },
+      { "key": "D", "text": "`func`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The `lambda` keyword is used in Python to create small single-expression anonymous functions.",
+    "explanation_ta": "பைத்தானில் பெயரில்லா செயற்கூறுகளை உருவாக்க `lambda` சிறப்புச்சொல் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr, 2021 & 2022 tested string immutability/`TypeError`, 2020 Sep & 2026 tested `*` repetition and `+` concatenation, 2024 tested slicing operator `[]`, and 2025 tested string subscripts and `str1[::-1]`. Next prime target is string slicing `[start:end]` or built-in string methods (`capitalize()`, `title()`, `swapcase()`).",
+    "question_text_en": "What is the output of the following Python code?\n```python\ns = \"PYTHON\"\nprint(s[1:4])\n```",
+    "question_text_ta": "பின்வரும் பைத்தான் நிரலின் வெளியீடு என்ன?\n```python\ns = \"PYTHON\"\nprint(s[1:4])\n```",
+    "options": [
+      { "key": "A", "text": "`YTH`" },
+      { "key": "B", "text": "`PYT`" },
+      { "key": "C", "text": "`YTHO`" },
+      { "key": "D", "text": "`THO`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In `s = \"PYTHON\"`, indices are `P(0), Y(1), T(2), H(3), O(4), N(5)`. Slice `s[1:4]` includes index `1` through `3` (stopping before `4`), giving `\"YTH\"`.",
+    "explanation_ta": "`s[1:4]` என்பது சுட்டெண் `1` முதல் `3` வரையுள்ள எழுத்துகளைத் (`Y`, `T`, `H`) துண்டாக்கி `YTH` என வெளியிடும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a string method (`capitalize()`, `swapcase()`, or `title()`) question.",
+    "question_text_en": "Which string method in Python converts the first character of a string to uppercase and the rest to lowercase?",
+    "question_text_ta": "சரத்தின் முதல் எழுத்தை மட்டும் பெரிய எழுத்தாகவும் (uppercase), மற்றவற்றைச் சிறிய எழுத்தாகவும் மாற்றும் பைத்தான் சரச் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "`capitalize()`" },
+      { "key": "B", "text": "`upper()`" },
+      { "key": "C", "text": "`swapcase()`" },
+      { "key": "D", "text": "`find()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`str.capitalize()` capitalizes the first character of the string and converts all remaining characters to lowercase.",
+    "explanation_ta": "`capitalize()` செயற்கூறு சரத்தின் முதல் எழுத்தை மட்டும் பெரிய எழுத்தாக மாற்றி அமைக்கும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr tested dictionary keys colon `:`, 2020 Sep & 2021 tested negative list index `[-2]`, 2022 & 2026 tested `list.append()`, 2023 tested set union `|`, and 2024 tested list item modification `List[2] = 35`. Next prime target is set intersection `&` / difference `-` or `pop()` / `remove()` on lists.",
+    "question_text_en": "Let `A = {1, 2, 3, 4}` and `B = {3, 4, 5, 6}`. What does `print(A & B)` output?",
+    "question_text_ta": "`A = {1, 2, 3, 4}` மற்றும் `B = {3, 4, 5, 6}` எனில், `print(A & B)`-ன் வெளியீடு என்ன?",
+    "options": [
+      { "key": "A", "text": "`{1, 2, 3, 4, 5, 6}`" },
+      { "key": "B", "text": "`{3, 4}`" },
+      { "key": "C", "text": "`{1, 2}`" },
+      { "key": "D", "text": "`{5, 6}`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The `&` operator computes the set intersection (`A.intersection(B)`), returning elements common to both sets `A` and `B`: `{3, 4}`.",
+    "explanation_ta": "`&` செயற்குறி இரு கணங்களின் வெட்டுக் கணத்தை (Intersection) உருவாக்கும்; எனவே பொதுவான உறுப்புகளான `{3, 4}` வெளியிடப்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a list removal (`pop()` vs `remove()`) or dictionary/tuple question.",
+    "question_text_en": "Which list method removes and returns the element at a given index (or the last element if no index is given)?",
+    "question_text_ta": "கொடுக்கப்பட்ட சுட்டெண்ணில் உள்ள உறுப்பை (அல்லது சுட்டெண் கொடுக்கப்படாவிட்டால் இறுதி உறுப்பை) நீக்கித் திருப்பி அனுப்பும் பட்டியல் (List) செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "`pop()`" },
+      { "key": "B", "text": "`append()`" },
+      { "key": "C", "text": "`extend()`" },
+      { "key": "D", "text": "`count()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`list.pop([index])` removes the item at the specified index (defaulting to the last item `-1`) and returns that removed element.",
+    "explanation_ta": "`pop()` செயற்கூறு குறிப்பிட்ட சுட்டெண்ணிலுள்ள (அல்லது கடைசி) உறுப்பை நீக்கி அதன் மதிப்பைத் திருப்பி அனுப்பும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr, 2023 & 2025 tested dot operator `.` for class members, 2020 Sep tested `class class_name:` syntax, 2021 & 2024 tested instantiation, 2022 tested `__del__()` destructor, and 2026 tested `__num` private variable. Next prime target is `__init__()` constructor or single underscore `_` protected convention.",
+    "question_text_en": "Which special method acts as a constructor in a Python class?",
+    "question_text_ta": "பைத்தான் இனக்குழுவில் ஆக்கியாகச் (constructor) செயல்படும் சிறப்புச் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "`__init__()`" },
+      { "key": "B", "text": "`__del__()`" },
+      { "key": "C", "text": "`__main__()`" },
+      { "key": "D", "text": "`__str__()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python classes, `__init__()` is the special constructor method automatically called when a new instance/object of the class is created to initialize attributes.",
+    "explanation_ta": "பைத்தானில் ஒரு பொருளை உருவாக்கும்போது அதன் பண்புகளைத் தொடக்கநிலையில் அமைக்கும் ஆக்கிச் செயற்கூறு `__init__()` ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a protected member underscore convention question.",
+    "question_text_en": "In Python classes, a variable prefixed with a single underscore (such as `_var`) is conventionally treated as:",
+    "question_text_ta": "பைத்தான் இனக்குழுவில் ஒற்றை அடிக்கோடு (`_var`) கொண்டு தொடங்கப்படும் மாறி எவ்வாறு கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Protected member (Protected உறுப்பு)" },
+      { "key": "B", "text": "Static constant (நிலையான மாறிலி)" },
+      { "key": "C", "text": "Syntax error (தொடரியல் பிழை)" },
+      { "key": "D", "text": "Global module (முழுதளாவிய கூறுநிலை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python's access-specifier convention, a single leading underscore (`_`) indicates a Protected member, whereas a double leading underscore (`__`) indicates a Private member.",
+    "explanation_ta": "பைத்தானில் ஒற்றை அடிக்கோடு (`_`) கொண்ட மாறிகள் Protected உறுப்புகளாகவும், இரட்டை அடிக்கோடு (`__`) கொண்டவை Private உறுப்புகளாகவும் கருதப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Sep & 2026 tested E.F. Codd, 2021 tested DBMS acronym, 2022 tested Tuple = Row, 2023 tested Hierarchical model parent-child relationship, 2024 tested `σ` SELECT symbol, and 2025 tested Peter Chen's ER model. Next prime target is `π` PROJECT symbol or Primary Key / normalization concept.",
+    "question_text_en": "In relational algebra, which symbol represents the PROJECT operation?",
+    "question_text_ta": "உறவுநிலை இயற்கணிதத்தில் (relational algebra) PROJECT செயல்பாட்டைக் குறிக்கும் சின்னம் எது?",
+    "options": [
+      { "key": "A", "text": "`π` (Pi)" },
+      { "key": "B", "text": "`σ` (Sigma)" },
+      { "key": "C", "text": "`∪` (Union)" },
+      { "key": "D", "text": "`∩` (Intersection)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In relational algebra, `π` (Pi) represents the PROJECT operation (selecting specific columns/attributes), while `σ` (Sigma) represents SELECT (filtering rows).",
+    "explanation_ta": "உறவுநிலை இயற்கணிதத்தில் PROJECT செயல்பாடு பை (`π`) என்ற குறியீட்டாலும், SELECT செயல்பாடு சிக்மா (`σ`) என்ற குறியீட்டாலும் குறிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a Primary Key or RDBMS concept question.",
+    "question_text_en": "Which key uniquely identifies each record (row) in a database table and does not allow `NULL` values?",
+    "question_text_ta": "ஒரு தரவுத்தள அட்டவணையில் உள்ள ஒவ்வொரு பதிவையும் தனித்துவமாக அடையாளம் காண்பதும் `NULL` மதிப்புகளை அனுமதிக்காததுமான திறவுகோல் (key) எது?",
+    "options": [
+      { "key": "A", "text": "Primary Key (முதன்மைத் திறவுகோல்)" },
+      { "key": "B", "text": "Candidate Key (வேட்பாளர் திறவுகோல்)" },
+      { "key": "C", "text": "Alternate Key (மாற்றுத் திறவுகோல்)" },
+      { "key": "D", "text": "Super Key (மீத் திறவுகோல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Primary Key uniquely identifies every row in a relation/table and cannot contain `NULL` or duplicate values.",
+    "explanation_ta": "அட்டவணையின் ஒவ்வொரு பதிவையும் தனித்துவமாக அடையாளம் காணவும் `NULL` மதிப்புகளைத் தவிர்க்கவும் பயன்படுவது 'Primary Key' (முதன்மைத் திறவுகோல்) ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr & 2023 tested `DROP TABLE`, 2020 Sep tested `GRANT` as DCL, 2021, 2022 & 2024 tested `ORDER BY` and `SELECT`, 2025 tested `DISTINCT` and `SELECT` queries, and 2026 tested `ALTER` to modify table structure. Next prime target is DDL vs DML command classification or `DELETE` vs `DROP`.",
+    "question_text_en": "Which of the following is a Data Definition Language (DDL) command in SQL?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது SQL-இல் தரவு வரையறை மொழி (DDL) கட்டளையாகும்?",
+    "options": [
+      { "key": "A", "text": "`CREATE`" },
+      { "key": "B", "text": "`INSERT`" },
+      { "key": "C", "text": "`UPDATE`" },
+      { "key": "D", "text": "`SELECT`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`CREATE`, `ALTER`, `DROP`, and `TRUNCATE` are DDL commands that define or modify database schema/structure, whereas `INSERT`, `UPDATE`, `DELETE`, and `SELECT` are DML commands.",
+    "explanation_ta": "`CREATE`, `ALTER`, `DROP` ஆகியவை DDL கட்டளைகள்; `INSERT`, `UPDATE`, `DELETE`, `SELECT` ஆகியவை DML கட்டளைகளாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a `WHERE` clause or `GROUP BY` clause question.",
+    "question_text_en": "Which SQL clause is used to filter rows based on a specified condition?",
+    "question_text_ta": "கொடுக்கப்பட்ட நிபந்தனையின் அடிப்படையில் வரிசைகளை வடிகட்ட (filter) பயன்படும் SQL clause எது?",
+    "options": [
+      { "key": "A", "text": "`WHERE`" },
+      { "key": "B", "text": "`FROM`" },
+      { "key": "C", "text": "`INTO`" },
+      { "key": "D", "text": "`VALUES`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The `WHERE` clause filters records in `SELECT`, `UPDATE`, and `DELETE` statements so only rows satisfying the condition are affected.",
+    "explanation_ta": "நிபந்தனையின் அடிப்படையில் பதிவுகளைத் தேர்ந்தெடுக்க அல்லது மாற்ற `WHERE` clause பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr & 2024 tested CSV as Flat File, 2020 Sep tested CSV expansion, 2022 & 2026 tested `CRLF`, 2023 tested Binary mode for non-text files, and 2025 tested Appending data. Next prime target is `csv.reader()` vs `csv.DictReader()` or default delimiter in CSV.",
+    "question_text_en": "What is the default delimiter in a standard CSV file?",
+    "question_text_ta": "பொதுவான CSV கோப்பில் கொடாநிலை பிரிப்பான் (default delimiter) எது?",
+    "options": [
+      { "key": "A", "text": "Comma (`,`)" },
+      { "key": "B", "text": "Semicolon (`;`)" },
+      { "key": "C", "text": "Pipe (`|`)" },
+      { "key": "D", "text": "Colon (`:`)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a Comma-Separated Values (CSV) file, fields/columns are separated by a comma (`,`) by default.",
+    "explanation_ta": "CSV கோப்பில் புலங்கள் (fields) கொடாநிலையாகக் காற்புள்ளியால் (Comma `,`) பிரிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a file opening mode (`'r'`, `'w'`, `'a'`) question.",
+    "question_text_en": "Which file mode opens a file for writing and creates a new file if it does not exist (or truncates existing content)?",
+    "question_text_ta": "கோப்பில் எழுதுவதற்காகத் திறக்கவும், கோப்பு இல்லையெனில் புதிதாக உருவாக்கவும் பயன்படும் கோப்பு முறைமை (file mode) எது?",
+    "options": [
+      { "key": "A", "text": "`'w'` (Write mode)" },
+      { "key": "B", "text": "`'r'` (Read mode)" },
+      { "key": "C", "text": "`'x'` (Exclusive only)" },
+      { "key": "D", "text": "`'b'` (Binary flag)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Write mode (`'w'`) opens a file for writing, creating a new file if none exists or overwriting existing contents if it already exists.",
+    "explanation_ta": "எழுதுவதற்காகக் கோப்பைத் திறக்க `'w'` (Write mode) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr, 2022 & 2026 tested SWIG framework, 2020 Sep tested non-scripting language, 2021 & 2025 tested `os` module for OS interface, and 2023 tested Wrapping. Next prime target is `sys.argv` command-line arguments or `MinGW` / C++ compilation command.",
+    "question_text_en": "In Python, which list stores command-line arguments passed to a script when executed from the terminal?",
+    "question_text_ta": "பைத்தானில் கட்டளை வரியிலிருந்து (command line) அனுப்பப்படும் செயலுருபுகளைச் சேமித்து வைக்கும் பட்டியல் எது?",
+    "options": [
+      { "key": "A", "text": "`sys.argv`" },
+      { "key": "B", "text": "`os.args`" },
+      { "key": "C", "text": "`csv.argv`" },
+      { "key": "D", "text": "`math.argv`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`sys.argv` (from the `sys` module) is a list containing the command-line arguments passed to a Python script, where `sys.argv[0]` is the script name.",
+    "explanation_ta": "கட்டளை வரியிலிருந்து அனுப்பப்படும் செயலுருபுகளை `sys` கூறுநிலையின் `sys.argv` பட்டியல் சேமித்து வைக்கும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a `MinGW` or `getopt` module question.",
+    "question_text_en": "What does `MinGW` stand for in the context of compiling C/C++ code on Windows for Python interfacing?",
+    "question_text_ta": "விண்டோஸில் C/C++ நிரல்களைத் தொகுக்கப் பயன்படும் `MinGW`-ன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Minimalist GNU for Windows" },
+      { "key": "B", "text": "Minimum Graphics for Windows" },
+      { "key": "C", "text": "Main GNU Wrapper" },
+      { "key": "D", "text": "Micro GNU Window" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`MinGW` stands for Minimalist GNU for Windows, providing a GNU development environment and `g++` compiler on Windows.",
+    "explanation_ta": "`MinGW` என்பதன் விரிவாக்கம் 'Minimalist GNU for Windows' ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 Apr tested Database definition, 2020 Sep tested `COUNT()`, 2021 & 2022 tested SQLite as relational database, 2023 & 2026 tested `MAX()`, and 2025 tested `DISTINCT`. Next prime target is `AVG()` / `SUM()` / `MIN()` aggregate functions or `fetchone()` / `fetchall()` in Python `sqlite3`.",
+    "question_text_en": "Which SQL aggregate function returns the total sum of numeric values in a specified column?",
+    "question_text_ta": "குறிப்பிட்ட புலத்தில் உள்ள எண் மதிப்புகளின் மொத்தக் கூடுதலைத் திருப்பி அனுப்பும் SQL மதிப்பீட்டுச் சார்பு (aggregate function) எது?",
+    "options": [
+      { "key": "A", "text": "`SUM()`" },
+      { "key": "B", "text": "`AVG()`" },
+      { "key": "C", "text": "`MIN()`" },
+      { "key": "D", "text": "`COUNT()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`SUM(column_name)` calculates and returns the total sum of values in a numeric column (`AVG()` returns average, `MIN()` returns minimum, and `COUNT()` counts rows).",
+    "explanation_ta": "தேர்ந்தெடுக்கப்பட்ட எண் புலத்தின் மொத்தக் கூடுதலைக் கணக்கிட `SUM()` செயற்கூறு பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a cursor fetch method (`fetchall()`, `fetchone()`, `fetchmany()`) question.",
+    "question_text_en": "Which cursor method in Python retrieves all remaining rows of a query result as a list of tuples?",
+    "question_text_ta": "SQL வினவலின் விளைவில் உள்ள மீதமுள்ள அனைத்து வரிசைகளையும் tuple-களின் பட்டியலாகப் பெறப் பயன்படும் cursor செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "`fetchall()`" },
+      { "key": "B", "text": "`fetchone()`" },
+      { "key": "C", "text": "`fetchmany()`" },
+      { "key": "D", "text": "`commit()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`cursor.fetchall()` fetches all remaining rows from the executed SQL query result (`fetchone()` fetches one row, and `fetchmany(n)` fetches `n` rows).",
+    "explanation_ta": "வினவலின் அனைத்து வரிசைகளையும் பெற `fetchall()` செயற்கூறு பயன்படுகிறது (`fetchone()` ஒரு வரியையும், `fetchmany()` குறிப்பிட்ட எண்ணிக்கையிலான வரிசைகளையும் பெறும்)."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot: Importing, pyplots",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 tested `plt.show()`, 2024 tested Dashboard, and Matplotlib visualization types/functions (line chart, bar chart, pie chart, scatter plot, histogram, `plt.xlabel()`, `plt.ylabel()`, `plt.title()`, `plt.legend()`) are core Part-II/III/IV topics primed for 2027 Part-I MCQs.",
+    "question_text_en": "Which `matplotlib.pyplot` function is used to display a legend on a plot?",
+    "question_text_ta": "வரைபடத்தில் புனைவுகளை (legend) காட்சிப்படுத்தப் பயன்படும் `matplotlib.pyplot` செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "`plt.legend()`" },
+      { "key": "B", "text": "`plt.title()`" },
+      { "key": "C", "text": "`plt.xlabel()`" },
+      { "key": "D", "text": "`plt.grid()`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "`plt.legend()` places a legend describing data series on the Matplotlib figure (`plt.title()` sets the title, and `plt.xlabel()` labels the x-axis).",
+    "explanation_ta": "வரைபடத்தில் புனைவுகளைக் (legend) காட்சிப்படுத்த `plt.legend()` செயற்கூறு பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot: Importing, pyplots",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Expect a chart type identification question (Bar graph vs Histogram vs Pie chart).",
+    "question_text_en": "Which type of visualization is best suited for comparing rectangular bars with gaps between categories?",
+    "question_text_ta": "வகைகளுக்கு இடையே இடைவெளியுடன் செவ்வகப் பட்டைகள் மூலம் தரவுகளை ஒப்பிடப் பயன்படும் வரைபட வகை எது?",
+    "options": [
+      { "key": "A", "text": "Bar Graph (பட்டை வரைபடம்)" },
+      { "key": "B", "text": "Histogram (ஹிஸ்டோகிராம்)" },
+      { "key": "C", "text": "Pie Chart (வட்ட வரைபடம்)" },
+      { "key": "D", "text": "Scatter Plot (சிதறல் வரைபடம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Bar Graph displays categorical data with rectangular bars separated by gaps, whereas a Histogram displays continuous numerical frequency distributions with adjacent bars.",
+    "explanation_ta": "வகைப்படுத்தப்பட்ட தரவுகளை இடைவெளியுடன் செவ்வகப் பட்டைகளாகக் காட்டுவது 'பட்டை வரைபடம்' (Bar Graph) ஆகும்."
+  }
+]

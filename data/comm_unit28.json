@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Under Section 203 of the Companies Act, 2013, a Company Secretary is legally recognized as a:",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 பிரிவு 203-ன் கீழ், நிறுமச் செயலாளர் சட்டப்படி எவ்வாறாக அங்கீகரிக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Key Managerial Personnel / KMP (முக்கிய மேலாண்மைப் பணியாளர்)" },
+      { "key": "B", "text": "Subordinate office clerk" },
+      { "key": "C", "text": "External legal consultant" },
+      { "key": "D", "text": "Independent contractor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(51) and Section 203 of the Companies Act 2013 categorize the Company Secretary as one of the Key Managerial Personnel (KMP) of the company alongside the CEO and CFO.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 203-ன் படி, முதன்மைச் செயல் அதிகாரி மற்றும் தலைமை நிதி அதிகாரியைப் போல நிறுமச் செயலாளரும் நிறுமத்தின் 'முக்கிய மேலாண்மைப் பணியாளராக' (KMP) அங்கீகரிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "To be appointed as a whole-time Company Secretary of a company in India, a person must be a member of which professional statutory institute?",
+    "question_text_ta": "இந்தியாவில் முழுநேர நிறுமச் செயலாளராக நியமிக்கப்பட, ஒருவர் எந்த சட்டப்பூர்வ தொழில்முறை அமைப்பில் உறுப்பினராக இருத்தல் வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "ICSI - Institute of Company Secretaries of India (இந்திய நிறுமச் செயலாளர்கள் நிறுவனம்)" },
+      { "key": "B", "text": "ICAI - Institute of Chartered Accountants of India" },
+      { "key": "C", "text": "Bar Council of India" },
+      { "key": "D", "text": "All India Management Association" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 2(24) of the Companies Act 2013 read with the Company Secretaries Act 1980, a company secretary must be a member of the Institute of Company Secretaries of India (ICSI).",
+    "explanation_ta": "நிறுமச் சட்டம் மற்றும் 1980 ஆம் ஆண்டின் நிறுமச் செயலாளர்கள் சட்டத்தின்படி, நிறுமச் செயலாளராகப் பணியாற்றுபவர் ICSI (Institute of Company Secretaries of India) அமைப்பின் தகுதிபெற்ற உறுப்பினராக இருத்தல் வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Who has the legal power and authority to appoint and fix the remuneration of a whole-time Company Secretary?",
+    "question_text_ta": "நிறுமச் செயலாளரை நியமிக்கவும் அவரது ஊதியத்தை நிர்ணயிக்கவும் சட்டப்பூர்வ அதிகாரம் பெற்ற அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Board of Directors by passing a Board Resolution (இயக்குநரவை தீர்மானம் நிறைவேற்றுவதன் மூலம்)" },
+      { "key": "B", "text": "Debenture holders in class meetings" },
+      { "key": "C", "text": "Trade union representatives" },
+      { "key": "D", "text": "Local Municipal Commissioner" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The appointment, terms, and remuneration of a Company Secretary are finalized by the Board of Directors through a resolution passed at a meeting of the Board.",
+    "explanation_ta": "நிறுமச் செயலாளரின் நியமனம், பணி நிபந்தனைகள் மற்றும் ஊதியத்தை நிறுமத்தின் இயக்குநரவைக் கூட்டத்தில் தீர்மானம் நிறைவேற்றி இயக்குநரவையே முடிவு செய்கிறது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Every company holding an Annual General Meeting (AGM) must give notice in writing to all members of not less than how many clear days?",
+    "question_text_ta": "வருடாந்திரப் பொதுக்கூட்டம் (AGM) கூட்டுவதற்கு முன், உறுப்பினர்களுக்குக் குறைந்தபட்சம் எத்தனை முழு நாட்களுக்கு முன்னதாக எழுத்துப்பூர்வ அறிவிப்பு (Notice) அனுப்பப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "21 clear days (21 முழு நாட்கள்)" },
+      { "key": "B", "text": "14 clear days" },
+      { "key": "C", "text": "7 clear days" },
+      { "key": "D", "text": "30 clear days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 101(1) of the Companies Act 2013 mandates that a general meeting of a company may be called by giving not less than 21 clear days' notice in writing or through electronic mode.",
+    "explanation_ta": "பிரிவு 101(1)-ன் படி பொதுக்கூட்டம் நடைபெறுவதற்கு முன்பாக உறுப்பினர்களுக்குக் குறைந்தது 21 முழு நாட்களுக்கு முன்னதாக எழுத்து வடிவிலோ அல்லது மின்னஞ்சல் மூலமாகவோ அறிவிப்பு அனுப்பப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Under Section 96(1), a company must hold its first Annual General Meeting (AGM) within how many months from the closing of its first financial year?",
+    "question_text_ta": "பிரிவு 96(1)-ன் படி, ஒரு நிறுமம் தனது முதல் நிதியாண்டு முடிவடைந்த நாளிலிருந்து எத்தனை மாதங்களுக்குள் முதல் வருடாந்திரப் பொதுக்கூட்டத்தை (AGM) நடத்த வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Within 9 months (9 மாதங்களுக்குள்)" },
+      { "key": "B", "text": "Within 6 months" },
+      { "key": "C", "text": "Within 3 months" },
+      { "key": "D", "text": "Within 12 months" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A company must hold its first AGM within 9 months from the date of closing of its first financial year, and in other cases within 6 months.",
+    "explanation_ta": "நிறுமம் தனது முதல் வருடாந்திரப் பொதுக்கூட்டத்தை (First AGM) முதல் நிதியாண்டு முடிவடைந்த நாளிலிருந்து 9 மாதங்களுக்குள் நடத்த வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "What is the maximum permissible gap between two consecutive Annual General Meetings of a company?",
+    "question_text_ta": "இரு அடுத்தடுத்த வருடாந்திரப் பொதுக்கூட்டங்களுக்கு (AGMs) இடையே இருக்கக்கூடிய அதிகபட்ச கால இடைவெளி என்ன?",
+    "options": [
+      { "key": "A", "text": "15 months (15 மாதங்கள்)" },
+      { "key": "B", "text": "12 months" },
+      { "key": "C", "text": "18 months" },
+      { "key": "D", "text": "6 months" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 96(1) states that not more than 15 months shall intervene between the date of one Annual General Meeting of a company and that of the next.",
+    "explanation_ta": "பிரிவு 96(1)-ன் படி, இரு வருடாந்திரப் பொதுக்கூட்டங்களுக்கு இடையிலான இடைவெளி 15 மாதங்களுக்கு மிகாமல் இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Any general meeting of a company other than the statutory meeting and Annual General Meeting (AGM) is called an:",
+    "question_text_ta": "வருடாந்திரப் பொதுக்கூட்டம் தவிர்த்து அவசரத் தேவைகளுக்காக கூட்டப்படும் பிற பொதுக்கூட்டம் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Extraordinary General Meeting / EGM (அசாதாரணப் பொதுக்கூட்டம்)" },
+      { "key": "B", "text": "Statutory Meeting" },
+      { "key": "C", "text": "Board Meeting" },
+      { "key": "D", "text": "Class Meeting" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 100, any meeting of the general body of shareholders called between two AGMs to transact urgent or special business is an Extraordinary General Meeting (EGM).",
+    "explanation_ta": "அடுத்த வருடாந்திரப் பொதுக்கூட்டம் வரை காத்திருக்க முடியாத அவசர விவகாரங்களை விவாதித்து முடிவெடுக்க கூட்டப்படும் இடைக்காலப் பொதுக்கூட்டம் 'அசாதாரணப் பொதுக்கூட்டம்' (EGM) எனப்படும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Under Section 103, what is the statutory Quorum for a general meeting of a Private Company?",
+    "question_text_ta": "பிரிவு 103-ன் கீழ், ஒரு தனியார் நிறுமத்தின் பொதுக்கூட்டத்திற்குத் தேவையான குறைந்தபட்ச வருகை நிறைவெண் (Quorum) எத்தனை?",
+    "options": [
+      { "key": "A", "text": "2 members personally present (நேரில் வந்திருக்கும் 2 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "5 members personally present" },
+      { "key": "C", "text": "15 members personally present" },
+      { "key": "D", "text": "Only 1 member" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 103(1)(b), unless the articles provide for a larger number, two members personally present constitute the valid quorum for a meeting of a private company.",
+    "explanation_ta": "தனியார் நிறுமத்தின் செயல்முறை விதிகள் அதிகமாகக் குறிப்பிடாத வரை, நேரில் வந்து கலந்து கொள்ளும் 2 உறுப்பினர்களே கூட்டத்திற்கான சட்டப்பூர்வ குறைந்தபட்ச நிறைவெண் (Quorum) ஆவர்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "In a Public Company with not more than 1,000 members, what is the statutory Quorum required for a general meeting under Section 103?",
+    "question_text_ta": "1,000-க்கு மிகாமல் உறுப்பினர்களைக் கொண்ட ஒரு பொது நிறுமத்தின் பொதுக்கூட்டத்திற்குத் தேவையான குறைந்தபட்ச வருகை நிறைவெண் எத்தனை?",
+    "options": [
+      { "key": "A", "text": "5 members personally present (நேரில் வருகை தந்த 5 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "15 members personally present" },
+      { "key": "C", "text": "30 members personally present" },
+      { "key": "D", "text": "2 members personally present" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 103(1)(a)(i) requires 5 members personally present if the number of members as on the date of meeting is not more than 1,000.",
+    "explanation_ta": "1,000 உறுப்பினர்களுக்கு மிகாமல் உள்ள பொது நிறுமத்திற்கு 5 உறுப்பினர்கள் நேரில் வருகை தருவதே கூட்டத்திற்கான குறைந்தபட்ச வருகை நிறைவெண் ஆகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "In a Public Company having more than 5,000 members, what is the statutory Quorum for holding a general meeting?",
+    "question_text_ta": "5,000-க்கும் மேற்பட்ட உறுப்பினர்களைக் கொண்ட பொது நிறுமத்தின் பொதுக்கூட்டத்திற்குத் தேவையான குறைந்தபட்ச வருகை நிறைவெண் எத்தனை?",
+    "options": [
+      { "key": "A", "text": "30 members personally present (நேரில் வருகை தந்த 30 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "15 members personally present" },
+      { "key": "C", "text": "5 members personally present" },
+      { "key": "D", "text": "50 members personally present" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 103(1)(a)(iii), if the number of members as on the date of meeting exceeds 5,000, thirty members personally present constitute the valid quorum.",
+    "explanation_ta": "உறுப்பினர்களின் எண்ணிக்கை 5,000-க்கு மேல் இருக்கும் போது, குறைந்தபட்சம் 30 உறுப்பினர்கள் நேரில் கலந்து கொண்டால் மட்டுமே பொதுக்கூட்டம் செல்லுபடியாகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "An agent appointed by a shareholder to attend a general meeting and vote on their behalf in their absence is called a:",
+    "question_text_ta": "பங்குதாரர் தனக்கு பதிலாக பொதுக்கூட்டத்தில் கலந்துகொண்டு வாக்களிப்பதற்காக நியமிக்கும் பிரதிநிதி யார்?",
+    "options": [
+      { "key": "A", "text": "Proxy (பதிலாள் / பிராக்சி)" },
+      { "key": "B", "text": "Auditor" },
+      { "key": "C", "text": "Secretary" },
+      { "key": "D", "text": "Manager" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 105, any member entitled to attend and vote is entitled to appoint another person as a proxy to attend and vote on their behalf.",
+    "explanation_ta": "பிரிவு 105-ன் படி, கூட்டத்திற்கு வர இயலாத பங்குதாரர் தனக்கு பதிலாக வாக்களிக்க நியமிக்கும் பிரதிநிதி 'பதிலாள்' (Proxy) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "A proxy form signed by the shareholder must be deposited at the registered office of the company at least how many hours before the scheduled meeting?",
+    "question_text_ta": "பதிலாள் நியமனப் படிவம் (Proxy form) கூட்டம் தொடங்குவதற்கு குறைந்தபட்சம் எத்தனை மணி நேரத்திற்கு முன்பாக நிறும அலுவலகத்தில் சமர்ப்பிக்கப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "48 hours before the meeting (கூட்டம் தொடங்குவதற்கு 48 மணி நேரத்திற்கு முன்)" },
+      { "key": "B", "text": "24 hours before the meeting" },
+      { "key": "C", "text": "72 hours before the meeting" },
+      { "key": "D", "text": "12 hours before the meeting" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 105(4) requires that an instrument appointing a proxy must be deposited at the registered office of the company not less than 48 hours before the commencement of the meeting.",
+    "explanation_ta": "பதிலாள் நியமன ஆவணம் பொதுக்கூட்டம் தொடங்குவதற்கு குறைந்தது 48 மணி நேரத்திற்கு முன்பே நிறுமத்தின் பதிவு அலுவலகத்தில் ஒப்படைக்கப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Can a Proxy speak at a general meeting of a company or vote on a show of hands?",
+    "question_text_ta": "நிறுமப் பொதுக்கூட்டத்தில் ஒரு பதிலாள் (Proxy) பேசவோ அல்லது கைதூக்கும் வாக்கெடுப்பில் (Show of hands) வாக்களிக்கவோ முடியுமா?",
+    "options": [
+      { "key": "A", "text": "No, a proxy has no right to speak and can vote only upon a poll (இல்லை, பேசும் உரிமை இல்லை; வாக்கெடுப்பில் (Poll) மட்டுமே வாக்களிக்க முடியும்)" },
+      { "key": "B", "text": "Yes, equal speaking and voting rights like a member" },
+      { "key": "C", "text": "Yes, can speak but cannot vote" },
+      { "key": "D", "text": "Can chair the meeting" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 105(1), a proxy has no statutory right to speak at a meeting and is not entitled to vote except on a poll.",
+    "explanation_ta": "சட்டப்படி பதிலாளுக்கு கூட்டத்தில் பேசுவதற்கோ அல்லது கைதூக்கும் முறையில் வாக்களிப்பதற்கோ உரிமை இல்லை; வாக்குப்பதிவுச் சீட்டு (Poll) முறையில் மட்டுமே வாக்களிக்கலாம்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "A resolution passed at a general meeting by a simple majority where votes cast in favor exceed votes cast against it is an:",
+    "question_text_ta": "ஆதரவாகப் பதிவான வாக்குகள் எதிர்ப்பை விட அதிகமாக இருந்து, எளிய பெரும்பான்மையுடன் (Simple Majority) நிறைவேற்றப்படும் தீர்மானம் எது?",
+    "options": [
+      { "key": "A", "text": "Ordinary Resolution (சாதாரணத் தீர்மானம்)" },
+      { "key": "B", "text": "Special Resolution" },
+      { "key": "C", "text": "Resolution requiring Special Notice" },
+      { "key": "D", "text": "Unanimous Resolution" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 114(1), an Ordinary Resolution is passed when the votes cast in favor of the resolution exceed the votes cast against it by members.",
+    "explanation_ta": "பிரிவு 114(1)-ன் படி, எதிர்த்துப் பதிவான வாக்குகளை விட ஆதரவாகப் பதிவான வாக்குகள் அதிகமாக இருக்கும் போது (50%-க்கும் மேல்) நிறைவேற்றப்படுவது சாதாரணத் தீர்மானம் ஆகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "A resolution where the votes cast in favor must be at least three times the votes cast against it (requiring a 75% majority) is a:",
+    "question_text_ta": "ஆதரவாகப் பதிவான வாக்குகள் எதிர்த்துப் பதிவான வாக்குகளைப் போல் குறைந்தபட்சம் மூன்று மடங்கு அதிகமாக (75% பெரும்பான்மை) இருக்க வேண்டிய தீர்மானம் எது?",
+    "options": [
+      { "key": "A", "text": "Special Resolution (சிறப்புத் தீர்மானம்)" },
+      { "key": "B", "text": "Ordinary Resolution" },
+      { "key": "C", "text": "Board Resolution" },
+      { "key": "D", "text": "Circular Resolution" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 114(2) defines a Special Resolution as one where the intention to propose it is specified in the notice and votes cast in favor are not less than three times the votes cast against it (75% supermajority).",
+    "explanation_ta": "பிரிவு 114(2)-ன் படி, மூன்று மடங்கு ஆதரவு வாக்குகளுடன் (75% பெரும்பான்மையுடன்) சிறப்பு அறிவிப்பு தரப்பட்டு நிறைவேற்றப்படும் தீர்மானம் சிறப்புத் தீர்மானம் ஆகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Which of the following corporate business decisions mandatorily requires the passing of a Special Resolution?",
+    "question_text_ta": "பின்வரும் எந்த முக்கிய முடிவை எடுப்பதற்கு சிறப்புத் தீர்மானம் நிறைவேற்றுவது கட்டாயமாகும்?",
+    "options": [
+      { "key": "A", "text": "Altering the Memorandum of Association (MOA) or Articles of Association (AOA) (அமைப்புச் சாசனம் அல்லது செயல்முறை விதிகளை மாற்றுதல்)" },
+      { "key": "B", "text": "Adoption of annual audited balance sheets" },
+      { "key": "C", "text": "Declaration of standard annual dividends" },
+      { "key": "D", "text": "Appointment of statutory auditors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fundamental structural changes such as altering the Memorandum of Association, changing the registered office, or amending the Articles of Association legally require a Special Resolution.",
+    "explanation_ta": "நிறுமத்தின் அமைப்புச் சாசனம் அல்லது செயல்முறை விதிகளைத் திருத்துதல், மற்றும் பெயரை மாற்றுதல் போன்ற முக்கிய முடிவுகளுக்கு சிறப்புத் தீர்மானம் நிறைவேற்றப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "A copy of every Special Resolution passed by a company must be filed with the Registrar of Companies (ROC) within how many days?",
+    "question_text_ta": "நிறுமத்தால் நிறைவேற்றப்பட்ட ஒவ்வொரு சிறப்புத் தீர்மானத்தின் நகலும் எத்தனை நாட்களுக்குள் நிறுமப் பதிவாளரிடம் (ROC) தாக்கல் செய்யப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Within 30 days (30 நாட்களுக்குள்)" },
+      { "key": "B", "text": "Within 60 days" },
+      { "key": "C", "text": "Within 15 days" },
+      { "key": "D", "text": "Within 90 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 117 mandates that a copy of every special resolution, together with an explanatory statement, must be filed with the Registrar of Companies in Form MGT-14 within 30 days of passing.",
+    "explanation_ta": "பிரிவு 117-ன் படி நிறைவேற்றப்பட்ட சிறப்புத் தீர்மானங்களின் நகலை 30 நாட்களுக்குள் படிவம் MGT-14 மூலம் நிறுமப் பதிவாளரிடம் சமர்ப்பிக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "The written record of all proceedings and decisions taken at a meeting of the company is called the:",
+    "question_text_ta": "நிறுமக் கூட்டத்தில் நடைபெற்ற நிகழ்வுகள் மற்றும் எடுக்கப்பட்ட முடிவுகளின் அதிகாரப்பூர்வ எழுத்துப்பூர்வ பதிவு எது?",
+    "options": [
+      { "key": "A", "text": "Minutes of the Meeting (கூட்ட நடவடிக்கைகள் / மினிட்ஸ்)" },
+      { "key": "B", "text": "Agenda" },
+      { "key": "C", "text": "Prospectus" },
+      { "key": "D", "text": "Notice" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 118 mandates that every company must keep minutes of all proceedings of general meetings and Board meetings, providing official evidence of proceedings.",
+    "explanation_ta": "கூட்ட நடவடிக்கைகள் (Minutes) என்பது கூட்டத்தில் நடைபெற்ற விவாதங்கள் மற்றும் நிறைவேற்றப்பட்ட தீர்மானங்களின் சட்டபூர்வ எழுத்துப்பூர்வ ஆவணமாகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Within how many days from the conclusion of a meeting must the minutes be prepared and entered into the statutory Minutes Book?",
+    "question_text_ta": "கூட்டம் முடிவடைந்த நாளிலிருந்து எத்தனை நாட்களுக்குள் கூட்ட நடவடிக்கைகள் குறிப்புப் புத்தகத்தில் (Minutes Book) பதிவு செய்யப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Within 30 days (30 நாட்களுக்குள்)" },
+      { "key": "B", "text": "Within 15 days" },
+      { "key": "C", "text": "Within 60 days" },
+      { "key": "D", "text": "Within 7 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 118(1), minutes of proceedings of each meeting must be entered in the books kept for that purpose within 30 days of the conclusion of the meeting.",
+    "explanation_ta": "கூட்டம் நிறைவடைந்த 30 நாட்களுக்குள் கூட்ட நடவடிக்கைகள் முறையாகக் கூட்ட நடவடிக்கை புத்தகத்தில் எழுதித் தலைவரால் கையொப்பமிடப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "The list of business matters and topics arranged in order to be transacted at a meeting is called the:",
+    "question_text_ta": "கூட்டத்தில் விவாதிப்பதற்காக வரிசைப்படி தயாரிக்கப்படும் விவாதப் பொருள்களின் பட்டியல் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Agenda (கூட்டப் பொருள் நிரல் / நிகழ்ச்சி நிரல்)" },
+      { "key": "B", "text": "Minutes" },
+      { "key": "C", "text": "Proxy" },
+      { "key": "D", "text": "Quorum" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Agenda is the systematic list of items or business transactions scheduled to be discussed and decided during a company meeting.",
+    "explanation_ta": "கூட்டத்தில் விவாதிக்கப்பட வேண்டிய தலைப்புகள் மற்றும் காரியங்களின் வரிசைப் பட்டியல் நிகழ்ச்சி நிரல் (Agenda) எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Under Section 107, in the first instance, the ordinary voting method used at a general meeting to decide a motion is by:",
+    "question_text_ta": "பிரிவு 107-ன் படி, பொதுக்கூட்டத்தில் முதற்கட்டமாகத் தீர்மானத்தின் மீது வாக்கு எடுப்பதற்குப் பின்பற்றப்படும் பொதுவான முறை எது?",
+    "options": [
+      { "key": "A", "text": "Show of Hands (கைதூக்கும் வாக்கெடுப்பு முறை)" },
+      { "key": "B", "text": "Secret ballot voting" },
+      { "key": "C", "text": "Voice shouting contest" },
+      { "key": "D", "text": "Postal ballot exclusively" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At any general meeting, a resolution put to vote is in the first instance decided on a show of hands unless a poll is demanded under Section 109.",
+    "explanation_ta": "கூட்டத்தில் வாக்கெடுப்பு கோரப்படாத வரை, தொடக்கத்தில் தீர்மானத்தின் மீது முடிவெடுக்க கைதூக்கும் வாக்கெடுப்பு முறையே (Show of Hands) பின்பற்றப்படுகிறது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "When a 'Poll' is demanded at a meeting, voting power is exercised on the principle of:",
+    "question_text_ta": "கூட்டத்தில் வாக்குப்பதிவு முறை (Poll) கோரப்படும் போது வாக்குரிமை எந்த அடிப்படையில் கணக்கிடப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "'One Share, One Vote' according to shareholding value (பங்குகளின் மதிப்பிற்கு ஏற்ப 'ஒரு பங்குக்கு ஒரு வாக்கு')" },
+      { "key": "B", "text": "'One Man, One Vote' regardless of shares held" },
+      { "key": "C", "text": "One vote per registered family" },
+      { "key": "D", "text": "Age and seniority basis" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "While a show of hands follows 'One Man, One Vote', a poll operates on the democratic property principle of 'One Share, One Vote', where voting strength is directly proportional to paid-up share capital.",
+    "explanation_ta": "வாக்குப்பதிவு முறையில் (Poll) ஒருவரிடம் உள்ள பங்குகளின் எண்ணிக்கைக்கு ஏற்ப வாக்குரிமை அமையும் (One Share, One Vote); கைதூக்கும் முறையில் தான் 'ஒரு மனிதனுக்கு ஒரு வாக்கு' பின்பற்றப்படும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "The second or deciding vote cast by the Chairman of a meeting in the event of an equality of votes (tie) is called a:",
+    "question_text_ta": "வாக்கெடுப்பில் இரு தரப்பிலும் சமமான வாக்குகள் பதிவாகி இழுபறி ஏற்படும் போது, கூட்டத்தின் தலைவர் செலுத்தும் முடிவாக்கும் வாக்கு எது?",
+    "options": [
+      { "key": "A", "text": "Casting Vote (முடிவாக்கும் வாக்கு / சமநிலை முறிவு வாக்கு)" },
+      { "key": "B", "text": "Proxy Vote" },
+      { "key": "C", "text": "Secret Vote" },
+      { "key": "D", "text": "Special Vote" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Casting Vote is the additional deciding vote given to the Chairman by the Articles of Association to break a tie when votes for and against a resolution are equally divided.",
+    "explanation_ta": "வாக்குகள் சமமாக இருக்கும் போது இழுபறியைத் தீர்த்து ஒரு முடிவுக்கு வர கூட்டத் தலைவருக்கு செயல்முறை விதிகளால் வழங்கப்படும் கூடுதல் வாக்கு 'முடிவாக்கும் வாக்கு' (Casting Vote) ஆகும்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "Which classic Tamil couplet (Kural 423) is quoted in the textbook regarding discerning truth with wisdom in secretarial governance?",
+    "question_text_ta": "'எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் மெய்ப்பொருள் காண்ப தறிவு' (குறள் 423) நிறுமச் செயலாளருக்கு உணர்த்தும் நிர்வாகப் பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "True wisdom consists in discerning the underlying truth of everything, no matter who spoke it (எந்தவொரு விஷயத்தை யார் கூறினாலும் அதன் உண்மைத் தன்மையை ஆராய்ந்து அறிவதே மெய்யறிவு)" },
+      { "key": "B", "text": "One should believe all gossip without checking records" },
+      { "key": "C", "text": "Minutes should be altered to suit personal needs" },
+      { "key": "D", "text": "Secretaries must blindly follow illegal orders" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 423 establishes that genuine managerial wisdom lies in investigating facts objectively to extract truth from every representation, reflecting the impartial professional duty of a Company Secretary.",
+    "explanation_ta": "யார் எதைச் சொன்னாலும் அதன் உண்மைத் தன்மையை நடுநிலையோடு ஆராய்ந்து உண்மை காண்பதே அறிவு என்று இக்குறள் செயலாளரின் பொறுப்புணர்வை விளக்குகிறது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "question_text_en": "The statutory register containing the names, addresses, folio numbers, and shareholding details of all company members maintained by the Secretary is the:",
+    "question_text_ta": "நிறும உறுப்பினர்களின் பெயர், முகவரி மற்றும் பங்கு விவரங்களைக் கொண்டு செயலாளரால் பராமரிக்கப்படும் சட்டபூர்வ பதிவேடு எது?",
+    "options": [
+      { "key": "A", "text": "Register of Members under Section 88 (உறுப்பினர்கள் பதிவேடு)" },
+      { "key": "B", "text": "Register of Charges" },
+      { "key": "C", "text": "Attendance Slip Register" },
+      { "key": "D", "text": "Visitor Entry Book" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 88 of the Companies Act 2013 mandates every company to maintain a Register of Members containing particulars of equity and preference shareholders, debenture holders, and other security holders.",
+    "explanation_ta": "நிறுமச் சட்டம் பிரிவு 88-ன் கீழ், அனைத்துப் பங்குதாரர்களின் விவரங்கள் மற்றும் பங்குகளின் எண்ணிக்கையைத் துல்லியமாகப் பதிவு செய்து பராமரிக்கும் ஆவணம் உறுப்பினர்கள் பதிவேடு (Register of Members) ஆகும்."
+  }
+]

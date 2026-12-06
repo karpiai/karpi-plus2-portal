@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "The term 'Entrepreneur' is derived from which French verb?",
+    "question_text_ta": "'தொழில் முனைவோர்' (Entrepreneur) என்ற சொல் எந்த பிரெஞ்சு வினைச்சொல்லிலிருந்து பெறப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Entreprendre (ஆன்ட்ரப்ரெண்ட்ரே - முன்னெடுத்தல் / தொடங்குதல்)" },
+      { "key": "B", "text": "Enter voir" },
+      { "key": "C", "text": "Marcatus" },
+      { "key": "D", "text": "Entrepot" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The word 'entrepreneur' originates from the French verb 'entreprendre', which means 'to undertake' or to pursue business opportunities.",
+    "explanation_ta": "'Entrepreneur' என்ற சொல் 'முன்னெடுத்தல்' அல்லது 'ஒரு காரியத்தைத் தொடங்குதல்' எனப் பொருள்படும் 'Entreprendre' என்ற பிரெஞ்சு சொல்லிலிருந்து உருவானது."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Who defined an entrepreneur primarily as an 'Innovator' who introduces new combinations of factors of production?",
+    "question_text_ta": "தொழில் முனைவோரை முதன்மையாக புதிய கண்டுபிடிப்புகளைப் புகுத்தும் ஒரு 'புதுமைப்பித்தன்' (Innovator) என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Joseph A. Schumpeter (ஜோசப் ஏ. சும்பீட்டர்)" },
+      { "key": "B", "text": "Richard Cantillon" },
+      { "key": "C", "text": "Peter F. Drucker" },
+      { "key": "D", "text": "Adam Smith" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Joseph A. Schumpeter characterized the entrepreneur as a dynamic innovator who introduces new products, production methods, new markets, or new supply sources.",
+    "explanation_ta": "ஜோசப் ஏ. சும்பீட்டர் தொழில் முனைவோரை புதிய பொருட்கள், புதிய சந்தைகள் மற்றும் புதிய உற்பத்தி முறைகளை அறிமுகப்படுத்தும் புதுமைப்பித்தனாக விளக்கினார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Who was the earliest economist to define an entrepreneur as an economic agent who buys factors of production at 'certain' prices to sell goods at 'uncertain' prices, bearing risk?",
+    "question_text_ta": "உற்பத்திக் காரணிகளை உறுதியான விலைக்கு வாங்கி, நிச்சயமற்ற எதிர்கால விலைக்கு விற்று இடர்களை ஏற்கும் முகவராக தொழில் முனைவோரை முதலில் விவரித்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Richard Cantillon (ரிச்சர்ட் கேன்டிலான்)" },
+      { "key": "B", "text": "Joseph Schumpeter" },
+      { "key": "C", "text": "J.B. Say" },
+      { "key": "D", "text": "Alfred Marshall" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Richard Cantillon, in the 18th century, first applied the term to an economic agent who purchases at known prices and sells at unknown future prices, bearing operational risks.",
+    "explanation_ta": "18 ஆம் நூற்றாண்டில் ரிச்சர்ட் கேன்டிலான் என்பவர் தான் தொழில் முனைவோரை நிச்சயமற்ற சந்தை இடர்களை ஏற்று வணிகம் செய்யும் நபர் என முதன்முதலில் அடையாளப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "An employee within an established corporate enterprise who acts like an entrepreneur, introducing innovative ideas using company resources, is called an:",
+    "question_text_ta": "ஒரு பெரிய நிறுவனத்திற்குள் இருந்துகொண்டே, நிறுவனத்தின் வளங்களைப் பயன்படுத்தி தொழில்முனைவுச் சிந்தனையோடு செயல்படும் ஊழியர் யார்?",
+    "options": [
+      { "key": "A", "text": "Intrapreneur (உள்-தொழில் முனைவோர் / அகத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Entrepreneur" },
+      { "key": "C", "text": "Salaried Clerk" },
+      { "key": "D", "text": "Jobber" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An intrapreneur is a corporate employee given autonomy to innovate, launch new projects, or develop products from within the existing firm without personal financial risk.",
+    "explanation_ta": "நிறுவனத்திற்குள்ளேயே இருந்து கொண்டு, சொந்த நிதி முதலீட்டு இடரின்றி புதிய தயாரிப்புகளையும் சிந்தனைகளையும் உருவாக்கும் ஊழியர் உள்-தொழில் முனைவோர் (Intrapreneur) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "What is the primary difference in financial risk between an Entrepreneur and an Intrapreneur?",
+    "question_text_ta": "தொழில் முனைவோருக்கும் உள்-தொழில் முனைவோருக்கும் இடையேயான நிதி இடர் சார்ந்த முதன்மை வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "An entrepreneur bears all financial risks personally; an intrapreneur bears no personal financial risk (தொழில் முனைவோர் நிதி இழப்பைத் தாமே ஏற்கிறார்; உள்-தொழில் முனைவோருக்கு சொந்த நிதி இழப்பு இல்லை)" },
+      { "key": "B", "text": "An intrapreneur bears infinite personal debts" },
+      { "key": "C", "text": "Both bear zero risk" },
+      { "key": "D", "text": "An entrepreneur has guaranteed fixed salary" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Entrepreneurs invest their own capital and bear the complete financial risk of business failure, while intrapreneurs utilize corporate capital where failure costs are absorbed by the employer.",
+    "explanation_ta": "தொழில் முனைவோர் தனது சொந்த மூலதனத்தை முதலீடு செய்து வணிக இழப்புகளை முழுமையாகத் தாங்குகிறார்; ஆனால் உள்-தொழில் முனைவோர் நிறுவனத்தின் நிதியையே பயன்படுத்துகிறார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "What is the primary difference in reward between an Entrepreneur and a Manager?",
+    "question_text_ta": "தொழில் முனைவோருக்கும் மேலாளருக்கும் இடையேயான வருவாய் / வெகுமதி சார்ந்த வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "An entrepreneur earns profit (uncertain), whereas a manager receives a fixed salary (தொழில் முனைவோர் இலாபம் பெறுகிறார்; மேலாளர் நிலையான சம்பளம் பெறுகிறார்)" },
+      { "key": "B", "text": "A manager receives all company dividends" },
+      { "key": "C", "text": "An entrepreneur works without any return" },
+      { "key": "D", "text": "Both receive identical daily wages" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The entrepreneur is rewarded through business profits which fluctuate with market performance, whereas a manager receives contractual, fixed salary compensation regardless of profits.",
+    "explanation_ta": "தொழில் முனைவோருக்குக் கிடைக்கும் வெகுமதி நிச்சயமற்ற வணிக இலாபமாகும்; ஆனால் மேலாளர் நிலையான மாத ஊதியத்தைப் பெறுகிறார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which of the following is considered a core psychological trait and characteristic of a successful entrepreneur?",
+    "question_text_ta": "வெற்றிகரமான தொழில் முனைவோரின் அடிப்படை உளவியல் பண்பாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "High Need for Achievement, Self-Confidence, and Calculated Risk-Taking (உயர் சாதனை நோக்கம், தன்னம்பிக்கை மற்றும் கணிக்கப்பட்ட இடர்களை ஏற்கும் துணிவு)" },
+      { "key": "B", "text": "Total avoidance of new business initiatives" },
+      { "key": "C", "text": "Fear of commercial change" },
+      { "key": "D", "text": "Blind reliance on fortune tellers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "David McClelland established that successful entrepreneurs possess an intense 'Need for Achievement' (n-Ach), strong self-confidence, initiative, and the willingness to accept calculated risks.",
+    "explanation_ta": "தன்னம்பிக்கை, விடாமுயற்சி, புதிய வாய்ப்புகளைத் தேடுதல், மற்றும் கணிக்கப்பட்ட இடர்களைத் துணிவுடன் ஏற்பது ஆகியவை தொழில் முனைவோரின் முக்கியப் பண்புகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which classic Tamil couplet (Kural 611) introduces Chapter 23, highlighting that work done without slacking brings triumphant victory?",
+    "question_text_ta": "'அருமையும் எளியதும் எண்ணி வினைசெய் கருமம் முடிக்கும் துணை' (குறள் 611) உணர்த்தும் முதன்மைத் தொழில்முனைவுத் தத்துவம் எது?",
+    "options": [
+      { "key": "A", "text": "Do not give up thinking a task is difficult; persistent determined effort yields success (செய்வதற்கு அரியது என்று சோர்வடையாமல் விடாமுயற்சியுடன் செயல்படுவதே வெற்றியைத் தரும்)" },
+      { "key": "B", "text": "Avoid commercial production completely" },
+      { "key": "C", "text": "Borrow debts without repayment planning" },
+      { "key": "D", "text": "Rely only on inherited ancestral properties" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 611 emphasizes that an entrepreneur must not shrink from undertakings by regarding them as unattainable; diligent and unflagging effort guarantees the completion of the enterprise.",
+    "explanation_ta": "ஒரு வேலையை கடினம் என்று எண்ணி கைவிடாமல், இடைவிடாத முயற்சியுடன் செயல்படுபவனே சிறந்த தொழில் முனைவோனாக வெல்ல முடியும் என இக்குறள் கூறுகிறது."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "How does entrepreneurship foster balanced regional development across a country?",
+    "question_text_ta": "ஒரு நாட்டின் சமச்சீரான பிராந்திய வளர்ச்சிக்கு தொழில் முனைவோர் எவ்வாறு உதவுகின்றனர்?",
+    "options": [
+      { "key": "A", "text": "By setting up industrial ventures in backward, rural, and underdeveloped areas (பின்தங்கிய மற்றும் கிராமப்புறப் பகுதிகளில் தொழில் ஆலைகளைத் தொடங்குவதன் மூலம்)" },
+      { "key": "B", "text": "By concentrating all factories strictly in metropolitan capital cities" },
+      { "key": "C", "text": "By closing village agro-processing units" },
+      { "key": "D", "text": "By forcing rural youth to abandon their homelands" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Entrepreneurs establish manufacturing and commercial plants in backward regions utilizing government tax incentives, creating local jobs, infrastructure, and dispersed economic development.",
+    "explanation_ta": "பின்தங்கிய கிராமப்புறங்களில் புதிய தொழிற்சாலைகளை நிறுவி வேலைவாய்ப்புகளையும் உள்கட்டமைப்பையும் உருவாக்குவதன் மூலம் சமச்சீரான வளர்ச்சியை ஏற்படுத்துகின்றனர்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "The Government of India defines a Women-led enterprise as an enterprise owned and controlled by women having a minimum financial interest of what percentage of capital?",
+    "question_text_ta": "இந்திய அரசாங்கத்தின் வரைவிலக்கணப்படி, மகளிர் தொழில் நிறுவனத்தில் பெண்களின் குறைந்தபட்ச நிதிப் பங்களிப்பு எத்தனை சதவீதமாக இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "51% of capital (மூலதனத்தில் 51% பங்கு)" },
+      { "key": "B", "text": "25% of capital" },
+      { "key": "C", "text": "75% of capital" },
+      { "key": "D", "text": "100% of capital" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A woman enterprise is officially defined as an enterprise where woman or women hold a minimum financial stake of 51% of the capital and give at least 51% of employment generated to women.",
+    "explanation_ta": "அரசின் வரையறைப்படி, பெண்களால் தொடங்கப்பட்டு அவர்களின் மூலதனப் பங்கு குறைந்தது 51% ஆக இருக்கும் நிறுவனமே மகளிர் தொழில் நிறுவனம் எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which of the following is considered a major sociological challenge faced by Women Entrepreneurs in India?",
+    "question_text_ta": "இந்தியாவில் மகளிர் தொழில் முனைவோர் எதிர்கொள்ளும் முதன்மையான சமூகச் சவால் எது?",
+    "options": [
+      { "key": "A", "text": "Patriarchal cultural mindsets, dual family obligations, and limited geographical mobility (ஆணாதிக்க மனப்பான்மை, குடும்பப் பொறுப்புகள் மற்றும் நடமாட்டக் கட்டுப்பாடுகள்)" },
+      { "key": "B", "text": "Complete legal ban on women opening bank accounts" },
+      { "key": "C", "text": "Excess availability of collateral-free bank loans" },
+      { "key": "D", "text": "Immunity from market competition" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Women entrepreneurs frequently encounter socio-cultural barriers such as balancing domestic obligations, patriarchal attitudes, restrictive social norms, and constraints on independent mobility.",
+    "explanation_ta": "குடும்பப் பொறுப்புகளைச் சமாளிப்பது, சமுதாயத் தடைகள், பாதுகாப்புப் பிரச்சனைகள் மற்றும் போதிய குடும்ப ஆதரவின்மை ஆகியவை பெண் தொழில்முனைவோரின் முக்கியச் சவால்களாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Generating new business ideas, conducting feasibility studies, and preparing the detailed Project Report are categorized as which entrepreneurial functions?",
+    "question_text_ta": "புதிய தொழில் யோசனைகளைக் கண்டறிதல், சாத்தியக்கூறு ஆய்வு செய்தல் மற்றும் திட்ட அறிக்கை தயாரித்தல் ஆகியவை எவ்வகைப் பணிகள்?",
+    "options": [
+      { "key": "A", "text": "Promotional Functions (தொடக்க / ஊக்குவிப்புப் பணிகள்)" },
+      { "key": "B", "text": "Routine Managerial Functions" },
+      { "key": "C", "text": "Commercial Accounting Functions" },
+      { "key": "D", "text": "Labour Welfare Functions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Promotional functions encompass all pre-incorporation activities such as identification of business opportunities, market feasibility studies, drafting project reports, and resource mobilization.",
+    "explanation_ta": "தொழில் தொடங்குவதற்கு முந்தைய திட்டங்களை வகுப்பது, சாத்தியக்கூறுகளை ஆராய்வது மற்றும் திட்ட அறிக்கை தயாரிப்பது போன்றவை ஊக்குவிப்புப் பணிகள் எனப்படும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Organising, staffing, directing, motivating, and controlling daily operations represent which set of entrepreneurial functions?",
+    "question_text_ta": "ஒழுங்கமைத்தல், பணியமர்த்தல், வழிநடத்துதல் மற்றும் கட்டுப்படுத்துதல் ஆகியவை தொழில் முனைவோரின் எந்தப் பணிகளில் அடங்கும்?",
+    "options": [
+      { "key": "A", "text": "Managerial Functions (மேலாண்மைப் பணிகள்)" },
+      { "key": "B", "text": "Promotional Functions" },
+      { "key": "C", "text": "Political Functions" },
+      { "key": "D", "text": "Ideological Functions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Managerial functions involve coordinating day-to-day work systems: planning, building an organizational structure, hiring competent personnel, leading, and exercising control.",
+    "explanation_ta": "நிறுவனத்தை அன்றாடம் வழிநடத்துவதற்காகத் திட்டமிடுதல், பணியமர்த்துதல், இயக்குவித்தல் மற்றும் கட்டுப்படுத்துதல் ஆகியவை மேலாண்மைப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Production, marketing, finance, accounting, and human resource management are classified as:",
+    "question_text_ta": "உற்பத்தி, சந்தையியல், நிதி மேலாண்மை, கணக்கியல் மற்றும் பணியாளர் மேலாண்மை ஆகியவை எவ்வகைப் பணிகளாக வகைப்படுத்தப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Commercial Functions (வணிகப் பணிகள்)" },
+      { "key": "B", "text": "Promotional Functions" },
+      { "key": "C", "text": "Statutory Court Functions" },
+      { "key": "D", "text": "Pre-incorporation Functions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commercial functions relate to functional operations essential for product creation, market delivery, cash flow management, and workforce development.",
+    "explanation_ta": "பொருட்களை உற்பத்தி செய்தல், சந்தைப்படுத்துதல், நிதி திரட்டுதல் மற்றும் பணியாளர்களை நிர்வகித்தல் ஆகியவை தொழில் முனைவோரின் வணிகப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "An entrepreneur who undertakes ventures specifically motivated by the desire to implement creative ideas rather than purely seeking wealth is a:",
+    "question_text_ta": "வெறும் பணத்தை விட, தனது புதுமையான படைப்பாற்றலை நடைமுறைப்படுத்துவதை முதன்மை நோக்கமாகக் கொண்டு இயங்கும் தொழில் முனைவோர் யார்?",
+    "options": [
+      { "key": "A", "text": "Pure / Creative Entrepreneur (தூய / படைப்பாற்றல் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Forced Entrepreneur" },
+      { "key": "C", "text": "Spurious Entrepreneur" },
+      { "key": "D", "text": "Imitative Entrepreneur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A pure entrepreneur is driven by psychological fulfillment, independence, and an intrinsic desire to innovate, using business as an outlet for personal creativity.",
+    "explanation_ta": "சுயமரியாதை, படைப்பாற்றல் மற்றும் தன் திறமையை நிரூபிக்கும் உந்துதலால் புதிய தொழில்களைத் தொடங்குபவர் தூய தொழில் முனைவோர் எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which of the following is considered a primary economic function of an entrepreneur?",
+    "question_text_ta": "பின்வருவனவற்றுள் தொழில் முனைவோரின் முதன்மையான பொருளாதாரப் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Assembling land, labour, and capital into a viable productive enterprise (நிலம், உழைப்பு மற்றும் மூலதனத்தை ஒருங்கிணைத்து உற்பத்தி அமைப்பை உருவாக்குதல்)" },
+      { "key": "B", "text": "Printing legal paper tender notes" },
+      { "key": "C", "text": "Conducting criminal court hearings" },
+      { "key": "D", "text": "Fixing mandatory government import duties" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The entrepreneur acts as the fourth factor of production (Organisation), bringing together land, labour, and capital to produce goods and services efficiently.",
+    "explanation_ta": "உயிரற்ற பிற உற்பத்திக் காரணிகளான நிலம், உழைப்பு மற்றும் மூலதனத்தை ஒன்று திரட்டி உற்பத்திப் பணியை முன்னெடுப்பதே தொழில் முனைவோரின் பணியாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "The financial risk undertaken by an entrepreneur is classified as 'Calculated Risk' because:",
+    "question_text_ta": "தொழில் முனைவோர் ஏற்கும் நிதி இடர் 'கணிக்கப்பட்ட இடர்' (Calculated Risk) என அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They evaluate market demand, financial feasibility, and competition before investing (சந்தை தேவை, நிதி சாத்தியம் மற்றும் போட்டியை முன்கூட்டியே ஆராய்ந்து முதலீடு செய்வதால்)" },
+      { "key": "B", "text": "They gamble randomly in casinos" },
+      { "key": "C", "text": "They operate with 100% government guaranteed profits" },
+      { "key": "D", "text": "They never face any commercial loss" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Entrepreneurs are not reckless gamblers; they analyze market parameters, survey potential risks, forecast outcomes, and take calculated, manageable risks.",
+    "explanation_ta": "தொழில் முனைவோர் குருட்டுத்தனமாக சூதாடுவதில்லை; சந்தை நிலவரங்களையும் இழப்புக்கான வாய்ப்புகளையும் நன்கு முன்கணக்கீடு செய்தே முதலீடு செய்கின்றனர்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Self-Help Groups (SHGs) have played a revolutionary role in rural India by promoting:",
+    "question_text_ta": "சுய உதவிக் குழுக்கள் (SHGs) இந்திய கிராமப்புறங்களில் எதனை ஊக்குவிப்பதில் பெரும் புரட்சியை ஏற்படுத்தியுள்ளன?",
+    "options": [
+      { "key": "A", "text": "Micro-finance, collective micro-enterprises, and rural women empowerment (சிறு கடன், கூட்டுத் தொழில் மற்றும் கிராமப்புற மகளிர் அதிகாரம் பெறுதல்)" },
+      { "key": "B", "text": "Commercial jet manufacturing" },
+      { "key": "C", "text": "Stock exchange speculative trading" },
+      { "key": "D", "text": "International foreign exchange hedging" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Self-Help Groups mobilize micro-savings, provide collateral-free micro-credit, and foster rural women's entrepreneurship through cottage and processing units.",
+    "explanation_ta": "சுய உதவிக் குழுக்கள் கிராமப்புற பெண்களிடையே சிறு சேமிப்பை வளர்த்து, வங்கிக் கடன் பெற்று சிறு தொழில்களைத் தொடங்கி பொருளாதார தன்னிறைவு பெற உதவுகின்றன."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Why are entrepreneurs described as 'Catalysts of Economic Development'?",
+    "question_text_ta": "தொழில் முனைவோர் 'பொருளாதார வளர்ச்சியின் வினையூக்கிகள்' என அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They mobilize idle community savings, stimulate investment, and accelerate industrial output (முடங்கிக்கிடக்கும் சேமிப்பை முதலீடாக மாற்றி தொழில் உற்பத்தியை விரைவுபடுத்துவதால்)" },
+      { "key": "B", "text": "They eliminate all forms of competition" },
+      { "key": "C", "text": "They replace the central legislative parliament" },
+      { "key": "D", "text": "They abolish foreign currency usage" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Entrepreneurs trigger rapid economic progress by converting idle domestic savings into industrial capital, introducing technologies, and generating widespread employment.",
+    "explanation_ta": "நாட்டின் முடங்கிக் கிடக்கும் வளங்களைத் திரட்டி, புதிய தொழில்நுட்பங்களைப் புகுத்தி, உற்பத்தியையும் வேலைவாய்ப்பையும் பன்மடங்கு பெருக்குவதால் இவர்கள் வினையூக்கிகள் எனப்படுகின்றனர்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "In a corporate enterprise, the idea of an Intrapreneur was pioneered to prevent which problem?",
+    "question_text_ta": "ஒரு பெருநிறுவனத்தில் உள்-தொழில் முனைவோர் (Intrapreneur) என்ற முறை எந்தப் பிரச்சனையைக் கட்டுப்படுத்த உருவாக்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Brain drain of talented, innovative employees who leave to launch competing startups (திறமை வாய்ந்த ஊழியர்கள் வேலையை விட்டு வெளியேறி போட்டி நிறுவனங்களைத் தொடங்குவதைத் தடுக்க)" },
+      { "key": "B", "text": "Payment of annual employee bonuses" },
+      { "key": "C", "text": "Holding routine board meetings" },
+      { "key": "D", "text": "Use of computers in offices" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Intrapreneurship provides creative corporate staff with freedom and funding internally, retaining visionary employees who might otherwise quit to build rival ventures.",
+    "explanation_ta": "படைப்பாற்றல் மிக்க ஊழியர்களுக்கு நிறுவனத்திற்குள்ளேயே சுயாட்சி வழங்கி, அவர்கள் வெளியேறி போட்டித் தொழில் தொடங்குவதைத் தடுக்க உள்-தொழில் முனைவோர் முறை உதவுகிறது."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which of the following functions of an entrepreneur involves arranging bank loans, equity capital, factory land, machinery, and utilities for a new venture?",
+    "question_text_ta": "தொழில் தொடங்குவதற்குத் தேவையான வங்கி கடன், பங்கு மூலதனம், நிலம், இயந்திரங்கள் ஆகியவற்றைத் திரட்டும் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Assembling of Resources (வளங்களைத் திரட்டுதல் / ஒருங்கிணைத்தல்)" },
+      { "key": "B", "text": "Advertising exclusively" },
+      { "key": "C", "text": "Statutory audit clearance" },
+      { "key": "D", "text": "Payment of excise duties" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Assembling resources is a promotional function where the entrepreneur procures land, capital, technical know-how, machinery, and raw materials to make the business operational.",
+    "explanation_ta": "திட்டத்தை நடைமுறைப்படுத்தத் தேவையான நிதி, ஆட்கள், இயந்திரங்கள், மற்றும் மூலப்பொருட்களைத் தகுந்த இடங்களிலிருந்து திரட்டுவதே வளங்களைத் திரட்டும் பணியாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "A document containing a comprehensive blueprint of the proposed enterprise, covering technical, financial, marketing, and operational viability, is called a:",
+    "question_text_ta": "தொழிலின் தொழில்நுட்ப, நிதி, சந்தை மற்றும் செயல்பாட்டு சாத்தியக்கூறுகளை விவரிக்கும் விரிவான திட்ட அறிக்கை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Project Report (திட்ட அறிக்கை)" },
+      { "key": "B", "text": "Memorandum of Association" },
+      { "key": "C", "text": "Bill of Lading" },
+      { "key": "D", "text": "Cheque book" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Project Report is an operational roadmap and feasibility profile submitted to banks and investors detailing production processes, costs, anticipated revenues, and risk mitigation.",
+    "explanation_ta": "திட்ட அறிக்கை (Project Report) என்பது தொழிலின் மூலதனத் தேவை, உற்பத்தித் திறன், சந்தை வாய்ப்பு, மற்றும் இலாபத் தன்மையை விளக்கும் விரிவான ஆவணமாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Which of the following describes an entrepreneur's approach to failure in business?",
+    "question_text_ta": "தொழிலில் ஏற்படும் தோல்விகளை ஒரு சிறந்த தொழில் முனைவோர் எவ்வாறு எதிர்கொள்கிறார்?",
+    "options": [
+      { "key": "A", "text": "Views failure as a valuable learning experience and makes corrective adaptations (தோல்விகளை ஒரு சிறந்த கற்றல் அனுபவமாகக் கொண்டு திருத்தங்களை மேற்கொள்கிறார்)" },
+      { "key": "B", "text": "Gives up business permanently at the first setback" },
+      { "key": "C", "text": "Blames government authorities entirely" },
+      { "key": "D", "text": "Refuses to adapt modern technologies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Resilient entrepreneurs view setbacks as diagnostic feedback, analyzing operational errors and iterating strategies to bounce back stronger.",
+    "explanation_ta": "தோல்விகளைக் கண்டு அஞ்சாமல், எங்கு தவறு நடந்தது என்பதை ஆராய்ந்து, தன்னைத் திருத்திக்கொண்டு புதிய உத்வேகத்துடன் வெற்றி நோக்கி நகர்வதே தொழில் முனைவோரின் இயல்பாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "What is the primary role of an entrepreneur in employment generation?",
+    "question_text_ta": "வேலைவாய்ப்புகளை உருவாக்குவதில் தொழில் முனைவோரின் முதன்மைப் பங்கு என்ன?",
+    "options": [
+      { "key": "A", "text": "They act as 'Job Providers' rather than 'Job Seekers' for society (அவர்கள் வேலை தேடுபவர்களாக இல்லாமல், சமூகத்திற்கு வேலை வழங்குபவர்களாக மாறுகின்றனர்)" },
+      { "key": "B", "text": "They reduce employment by replacing all workers with computers" },
+      { "key": "C", "text": "They force workers into unpaid labour" },
+      { "key": "D", "text": "They restrict jobs only to family heirs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Entrepreneurs convert unemployed individuals into productive human resources by setting up enterprises, transforming themselves into job creators rather than job seekers.",
+    "explanation_ta": "தொழில் முனைவோர் தாங்கள் சுயமாக வாழ்வதோடு மட்டுமல்லாமல், பிறருக்கு வேலைவாய்ப்புகளை உருவாக்கி சமுதாயத்தில் 'வேலை வழங்குபவர்களாக' (Job Providers) திகழ்கின்றனர்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "question_text_en": "Entrepreneurs improve consumer welfare primarily by:",
+    "question_text_ta": "தொழில் முனைவோர் நுகர்வோர் நலனை எவ்வாறு முதன்மையாக மேம்படுத்துகின்றனர்?",
+    "options": [
+      { "key": "A", "text": "Developing innovative, superior products and services that fulfill unmet consumer desires (நுகர்வோரின் தேவைகளை நிறைவு செய்யும் புதிய மற்றும் தரமான தயாரிப்புகளை உருவாக்குவதன் மூலம்)" },
+      { "key": "B", "text": "Creating artificial market shortages" },
+      { "key": "C", "text": "Forming monopolistic pricing cartels" },
+      { "key": "D", "text": "Selling uncertified sub-standard goods" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Through competitive innovation and customer-centric research, entrepreneurs supply higher quality goods, convenience, and services that elevate societal living standards.",
+    "explanation_ta": "நுகர்வோரின் அன்றாடச் சிக்கல்களைத் தீர்க்கும் வகையில் புதிய, தரமான மற்றும் வசதியான பொருட்களைக் குறைந்த விலையில் வழங்கி வாழ்க்கைத்தரத்தை உயர்த்துகின்றனர்."
+  }
+]

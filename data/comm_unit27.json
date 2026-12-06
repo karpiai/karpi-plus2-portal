@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 149(1) of the Companies Act 2013, what is the minimum number of directors required for a Public Company?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் கீழ், ஒரு பொது நிறுமத்திற்குத் தேவையான குறைந்தபட்ச இயக்குநர்களின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "3 Directors (3 இயக்குநர்கள்)" },
+      { "key": "B", "text": "2 Directors" },
+      { "key": "C", "text": "1 Director" },
+      { "key": "D", "text": "7 Directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 149(1) of the Companies Act 2013 mandates that every public company must have a minimum of 3 directors[cite: 1.2].",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி ஒவ்வொரு பொது நிறுமமும் குறைந்தபட்சம் 3 இயக்குநர்களைக் கொண்டிருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 149(1), what is the minimum number of directors required for a Private Company?",
+    "question_text_ta": "பிரிவு 149(1)-ன் படி, ஒரு தனியார் நிறுமத்திற்குத் தேவையான குறைந்தபட்ச இயக்குநர்களின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "2 Directors (2 இயக்குநர்கள்)" },
+      { "key": "B", "text": "3 Directors" },
+      { "key": "C", "text": "1 Director" },
+      { "key": "D", "text": "5 Directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every private company must have a minimum of 2 directors[cite: 1.2].",
+    "explanation_ta": "ஒவ்வொரு தனியார் நிறுமமும் குறைந்தபட்சம் 2 இயக்குநர்களைக் கொண்டிருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the minimum number of directors required for a One Person Company (OPC)?",
+    "question_text_ta": "ஒரு நபர் நிறுமத்திற்கு (OPC) தேவையான குறைந்தபட்ச இயக்குநர்களின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "1 Director (1 இயக்குநர்)" },
+      { "key": "B", "text": "2 Directors" },
+      { "key": "C", "text": "3 Directors" },
+      { "key": "D", "text": "No director is required" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A One Person Company (OPC) is legally required to have a minimum of 1 director[cite: 1.2].",
+    "explanation_ta": "ஒரு நபர் நிறுமத்திற்கு குறைந்தபட்சம் 1 இயக்குநர் போதுமானது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the statutory maximum limit on the number of directors a company can appoint without passing a special resolution?",
+    "question_text_ta": "சிறப்புத் தீர்மானம் நிறைவேற்றாமல் ஒரு நிறுமம் அதிகபட்சமாக எத்தனை இயக்குநர்களை நியமிக்கலாம்?",
+    "options": [
+      { "key": "A", "text": "15 Directors (15 இயக்குநர்கள்)" },
+      { "key": "B", "text": "10 Directors" },
+      { "key": "C", "text": "20 Directors" },
+      { "key": "D", "text": "12 Directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A company can have a maximum of 15 directors; appointment beyond 15 directors requires approval through a special resolution passed by shareholders[cite: 1.2].",
+    "explanation_ta": "ஒரு நிறுமம் அதிகபட்சமாக 15 இயக்குநர்களைக் கொண்டிருக்கலாம்; 15-க்கும் மேற்பட்ட இயக்குநர்களை நியமிக்க பங்குதாரர்களின் சிறப்புத் தீர்மானம் அவசியமாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under the Companies Act 2013, every prescribed class of public company must appoint at least how many women directors?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013-ன் படி, குறிப்பிட்ட வகை பொது நிறுமங்கள் குறைந்தபட்சம் எத்தனை பெண் இயக்குநர்களை நியமிக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "At least 1 Woman Director (குறைந்தபட்சம் 1 பெண் இயக்குநர்)" },
+      { "key": "B", "text": "At least 2 Women Directors" },
+      { "key": "C", "text": "At least 3 Women Directors" },
+      { "key": "D", "text": "Women directors are strictly optional" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The second proviso to Section 149(1) mandates that every listed company and certain public companies with paid-up capital of ₹100 crore or turnover of ₹300 crore must have at least one woman director[cite: 1.2].",
+    "explanation_ta": "பட்டியலிடப்பட்ட அனைத்து நிறுமங்களும் மற்றும் குறிப்பிட்ட தகுதி வாய்ந்த பொது நிறுமங்களும் குறைந்தபட்சம் ஒரு பெண் இயக்குநரைக் கட்டாயம் நியமிக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A Resident Director under Section 149(3) must stay in India for a total period of not less than how many days during the financial year?",
+    "question_text_ta": "பிரிவு 149(3)-ன் படி, உள்நாட்டு இயக்குநர் (Resident Director) ஒரு நிதியாண்டில் குறைந்தபட்சம் எத்தனை நாட்கள் இந்தியாவில் தங்கியிருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "182 days (182 நாட்கள்)" },
+      { "key": "B", "text": "90 days" },
+      { "key": "C", "text": "120 days" },
+      { "key": "D", "text": "365 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 149(3) requires every company to have at least one director who stays in India for a total period of not less than 182 days during the financial year[cite: 1.2].",
+    "explanation_ta": "ஒவ்வொரு நிறுமத்திலும் குறைந்தபட்சம் ஒரு இயக்குநர் முந்தைய நிதியாண்டில் 182 நாட்களுக்குக் குறையாமல் இந்தியாவில் தங்கியிருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the unique identification number issued by the Central Government to every individual aspiring to be appointed as a director?",
+    "question_text_ta": "இயக்குநராக நியமிக்கப்பட விரும்பும் ஒவ்வொரு தனிநபருக்கும் மத்திய அரசால் வழங்கப்படும் தனித்துவமான அடையாள எண் எது?",
+    "options": [
+      { "key": "A", "text": "DIN - Director Identification Number (இயக்குநர் அடையாள எண்)" },
+      { "key": "B", "text": "PAN" },
+      { "key": "C", "text": "CIN" },
+      { "key": "D", "text": "TIN" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 152(3) mandates that no person can be appointed as a director unless they have been allotted a Director Identification Number (DIN) under Section 154[cite: 1.2].",
+    "explanation_ta": "பிரிவு 154-ன் கீழ் மத்திய அரசால் வழங்கப்படும் 8 இலக்க இயக்குநர் அடையாள எண் (DIN) பெற்றால் மட்டுமே ஒருவர் இயக்குநராக நியமிக்கப்பட முடியும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 165(1), what is the maximum number of companies in which a person can hold office as a director simultaneously?",
+    "question_text_ta": "பிரிவு 165(1)-ன் படி, ஒரு நபர் ஒரே நேரத்தில் அதிகபட்சமாக எத்தனை நிறுமங்களில் இயக்குநராகப் பதவி வகிக்கலாம்?",
+    "options": [
+      { "key": "A", "text": "20 companies (20 நிறுமங்கள்)" },
+      { "key": "B", "text": "10 companies" },
+      { "key": "C", "text": "15 companies" },
+      { "key": "D", "text": "25 companies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A person cannot hold directorships in more than 20 companies simultaneously, out of which directorship in public companies cannot exceed 10[cite: 1.2].",
+    "explanation_ta": "ஒரு நபர் ஒரே நேரத்தில் அதிகபட்சமாக 20 நிறுமங்களில் மட்டுமே இயக்குநராகப் பதவி வகிக்க முடியும் (இதில் பொது நிறுமங்களின் எண்ணிக்கை 10-க்கு மிகாமல் இருக்க வேண்டும்)[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A non-executive director who does not have any pecuniary relationship or transaction with the company, promoters, or management is an:",
+    "question_text_ta": "நிறுமத்துடனோ, அதன் தோற்றுவிப்பாளர்களுடனோ அல்லது நிர்வாகத்துடனோ எந்தவித நிதித் தொடர்பும் இல்லாத நிர்வாகச் சார்பற்ற இயக்குநர் யார்?",
+    "options": [
+      { "key": "A", "text": "Independent Director (சுயாதீன / சார்பற்ற இயக்குநர்)" },
+      { "key": "B", "text": "Managing Director" },
+      { "key": "C", "text": "Whole-time Director" },
+      { "key": "D", "text": "Nominee Director" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 149(6), an Independent Director is a non-executive director who possesses integrity, relevant expertise, and has no material or pecuniary relationship with the firm[cite: 1.2].",
+    "explanation_ta": "நிறுவனத்துடன் எவ்வித நிதித் தொடர்பும் இன்றி பொது முதலீட்டாளர்களின் நலனைக் காக்க நடுநிலையோடு செயல்படும் நிர்வாகச் சார்பற்ற இயக்குநர் சுயாதீன இயக்குநர் ஆவார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the maximum continuous term for which an Independent Director can hold office before a cooling-off period?",
+    "question_text_ta": "ஒரு சுயாதீன இயக்குநர் தொடர்ச்சியாக அதிகபட்சமாக எத்தனை தவணைகள் (Terms) பதவி வகிக்கலாம்?",
+    "options": [
+      { "key": "A", "text": "Two consecutive terms of up to 5 years each (தலா 5 ஆண்டுகள் கொண்ட இரண்டு தொடர் தவணைகள்)" },
+      { "key": "B", "text": "One term of 3 years only" },
+      { "key": "C", "text": "Lifetime appointment" },
+      { "key": "D", "text": "Ten terms of 1 year each" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An independent director can hold office for a term of up to 5 consecutive years and is eligible for reappointment for a second 5-year term with a special resolution, after which a 3-year cooling-off period applies[cite: 1.2].",
+    "explanation_ta": "ஒரு சுயாதீன இயக்குநர் தலா 5 ஆண்டுகள் கொண்ட இரண்டு தவணைகள் வரை (மொத்தம் 10 ஆண்டுகள்) சிறப்புத் தீர்மானம் மூலம் பதவி வகிக்கலாம்; பின்னர் 3 ஆண்டுகள் இடைவெளி தேவைப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A director appointed by the Board of Directors to act in place of an original director during their absence from India for not less than 3 months is an:",
+    "question_text_ta": "ஒரு முதன்மை இயக்குநர் குறைந்தது 3 மாதங்கள் இந்தியாவில் இல்லாத போது, அவருக்குப் பதிலாகப் பணியாற்ற இயக்குநரவையால் நியமிக்கப்படும் இயக்குநர் யார்?",
+    "options": [
+      { "key": "A", "text": "Alternate Director (மாற்று இயக்குநர்)" },
+      { "key": "B", "text": "Additional Director" },
+      { "key": "C", "text": "Casual Director" },
+      { "key": "D", "text": "Shadow Director" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 161(2), the Board of Directors may appoint an Alternate Director to act for a director during his absence from India for a period of not less than 3 months[cite: 1.2].",
+    "explanation_ta": "பிரிவு 161(2)-ன் படி, முதன்மை இயக்குநர் 3 மாதங்களுக்குக் குறையாமல் வெளிநாட்டில் இருக்கும் போது அவருக்குப் பதிலாக மாற்று இயக்குநர் (Alternate Director) நியமிக்கப்படுகிறார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A director appointed by the Board between two Annual General Meetings who holds office only up to the date of the next AGM is an:",
+    "question_text_ta": "இரு வருடாந்திரப் பொதுக்கூட்டங்களுக்கு இடையே இயக்குநரவையால் நியமிக்கப்பட்டு, அடுத்த பொதுக்கூட்டம் வரை மட்டுமே பதவி வகிக்கும் இயக்குநர் யார்?",
+    "options": [
+      { "key": "A", "text": "Additional Director (கூடுதல் இயக்குநர்)" },
+      { "key": "B", "text": "Alternate Director" },
+      { "key": "C", "text": "Independent Director" },
+      { "key": "D", "text": "Managing Director" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 161(1), the Board can appoint an Additional Director who holds office up to the date of the next Annual General Meeting (AGM)[cite: 1.2].",
+    "explanation_ta": "பிரிவு 161(1)-ன் படி அவசரத் தேவைகளுக்காக இரு பொதுக்கூட்டங்களுக்கு இடையில் நியமிக்கப்படும் கூடுதல் இயக்குநர் அடுத்த வருடாந்திரப் பொதுக்கூட்டம் வரை மட்டுமே பதவியில் நீடிப்பார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "If a vacancy arises in the office of an elected director before the expiry of their term due to death, resignation, or disqualification, it is filled as a:",
+    "question_text_ta": "தேர்ந்தெடுக்கப்பட்ட ஒரு இயக்குநர் தனது பதவிக்காலம் முடிவதற்கு முன்பே மரணம் அல்லது பதவி விலகல் காரணமாக விலகினால், அந்த இடத்திற்கு நியமிக்கப்படும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Casual Vacancy Director (எதிர்பாராத காலிப்பணியிட இயக்குநர்)" },
+      { "key": "B", "text": "Alternate Director" },
+      { "key": "C", "text": "Additional Director" },
+      { "key": "D", "text": "Small Shareholders' Director" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 161(4), a casual vacancy caused by death, resignation, or insolvency before term expiry can be filled by the Board, and the appointee holds office only for the remaining unexpired term[cite: 1.2].",
+    "explanation_ta": "பிரிவு 161(4)-ன் படி எதிர்பாராத காரணங்களால் ஏற்படும் காலிப்பணியிடத்திற்கு நியமிக்கப்படும் இயக்குநர், முந்தைய இயக்குநரின் எஞ்சிய பணிக்காலம் வரை மட்டுமே பதவியில் இருப்பார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A listed company may have one director elected by small shareholders upon notice of not less than:",
+    "question_text_ta": "ஒரு பட்டியலிடப்பட்ட நிறுமத்தில் சிறு பங்குதாரர்களால் தேர்ந்தெடுக்கப்படும் இயக்குநர் எத்தனை சிறு பங்குதாரர்களின் அறிவிப்பின் பேரில் நியமிக்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "1,000 small shareholders or one-tenth of total small shareholders (1,000 சிறு பங்குதாரர்கள் அல்லது பத்தில் ஒரு பங்கு)" },
+      { "key": "B", "text": "500 small shareholders" },
+      { "key": "C", "text": "100 small shareholders" },
+      { "key": "D", "text": "5,000 small shareholders" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 151, a listed company may have one Small Shareholders' Director elected by small shareholders (holding shares of nominal value up to ₹20,000) upon notice of at least 1,000 small shareholders or 1/10th of such shareholders[cite: 1.2].",
+    "explanation_ta": "பிரிவு 151-ன் படி, முகமதிப்பு ₹20,000-க்கு மிகாமல் பங்குகளை வைத்துள்ள குறைந்தபட்சம் 1,000 சிறு பங்குதாரர்கள் ஒன்று சேர்ந்து தமக்காக ஒரு இயக்குநரை நியமிக்கக் கோரலாம்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "A director who is entrusted with substantial powers of management of the affairs of the company under an agreement or resolution is a:",
+    "question_text_ta": "ஒப்பந்தம் அல்லது தீர்மானத்தின் மூலம் நிறுமத்தின் முழு நிர்வாக அதிகாரங்கள் ஒப்படைக்கப்பட்டுள்ள இயக்குநர் யார்?",
+    "options": [
+      { "key": "A", "text": "Managing Director (மேலாண்மை இயக்குநர்)" },
+      { "key": "B", "text": "Independent Director" },
+      { "key": "C", "text": "Nominee Director" },
+      { "key": "D", "text": "Alternate Director" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(54) defines a Managing Director as a director who is entrusted with substantial powers of management of the affairs of the company[cite: 1.2].",
+    "explanation_ta": "நிறுமத்தின் அன்றாட முக்கிய நிர்வாக அதிகாரங்களை முழுமையாக ஏற்று நடத்தும் இயக்குநர் மேலாண்மை இயக்குநர் (MD) ஆவார்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the maximum term of appointment for a Managing Director or Whole-time Director at any one time?",
+    "question_text_ta": "ஒரு மேலாண்மை இயக்குநர் அல்லது முழுநேர இயக்குநர் ஒரு முறையில் அதிகபட்சமாக எத்தனை ஆண்டுகளுக்கு மட்டுமே நியமிக்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "5 years at a time (ஒரு முறையில் 5 ஆண்டுகள் மட்டுமே)" },
+      { "key": "B", "text": "10 years at a time" },
+      { "key": "C", "text": "3 years at a time" },
+      { "key": "D", "text": "Permanent lifetime tenure" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 196(2), no company can appoint or re-appoint any person as its managing director, whole-time director, or manager for a term exceeding 5 years at a time[cite: 1.2].",
+    "explanation_ta": "பிரிவு 196(2)-ன் படி மேலாண்மை இயக்குநர் அல்லது முழுநேர இயக்குநரின் ஒரு முறை நியமனக் காலம் 5 ஆண்டுகளுக்கு மிகாமல் இருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 196(3), what is the statutory minimum age and standard retirement age for appointment as Managing Director?",
+    "question_text_ta": "பிரிவு 196(3)-ன் படி, மேலாண்மை இயக்குநராக நியமிக்கப்பட வேண்டிய குறைந்தபட்ச வயது மற்றும் வழக்கமான பணி ஓய்வு வயது என்ன?",
+    "options": [
+      { "key": "A", "text": "Minimum 21 years and below 70 years (குறைந்தபட்சம் 21 வயது; 70 வயதுக்கு மிகாமல்)" },
+      { "key": "B", "text": "Minimum 18 years and below 60 years" },
+      { "key": "C", "text": "Minimum 25 years and below 65 years" },
+      { "key": "D", "text": "Minimum 30 years and below 75 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "No person under the age of 21 years or who has attained the age of 70 years can be appointed as Managing Director or Whole-time Director unless approved by a special resolution[cite: 1.2].",
+    "explanation_ta": "21 வயதுக்குக் குறைந்தவரையோ அல்லது 70 வயதை அடைந்தவரையோ மேலாண்மை இயக்குநராக நியமிக்கக் கூடாது (70 வயதுக்கு மேற்பட்டவருக்கு சிறப்புத் தீர்மானம் தேவை)[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 152(6), in a public company, what proportion of the total number of directors are liable to retire by rotation at each AGM?",
+    "question_text_ta": "பிரிவு 152(6)-ன் படி, பொது நிறுமத்தின் மொத்த இயக்குநர்களில் எத்தனை பங்கு இயக்குநர்கள் சுழற்சி முறையில் ஓய்வுபெற உட்பட்டவர்கள்?",
+    "options": [
+      { "key": "A", "text": "Two-thirds of total directors (மொத்த இயக்குநர்களில் மூன்றில் இரண்டு பங்கு)" },
+      { "key": "B", "text": "One-third of total directors" },
+      { "key": "C", "text": "One-half of total directors" },
+      { "key": "D", "text": "All directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a public company, unless the articles provide otherwise, not less than two-thirds (2/3rds) of the total number of directors must be persons liable to retire by rotation[cite: 1.2].",
+    "explanation_ta": "பொது நிறுமத்தின் மொத்த இயக்குநர்களில் குறைந்தது மூன்றில் இரண்டு பங்கு (2/3) இயக்குநர்கள் சுழற்சி முறையில் ஓய்வுபெறும் பிரிவைச் சேர்ந்தவர்களாக இருத்தல் வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "At each Annual General Meeting, what proportion of the directors who are liable to retire by rotation must actually retire from office?",
+    "question_text_ta": "ஒவ்வொரு வருடாந்திரப் பொதுக்கூட்டத்திலும் சுழற்சி முறைக்குட்பட்ட இயக்குநர்களில் எத்தனை பங்கு இயக்குநர்கள் உண்மையில் பணி ஓய்வு பெற வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "One-third of the rotational directors (சுழற்சிக்குட்பட்டவர்களில் மூன்றில் ஒரு பங்கு)" },
+      { "key": "B", "text": "Two-thirds of all directors" },
+      { "key": "C", "text": "Half of all directors" },
+      { "key": "D", "text": "One-fourth of rotational directors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At every AGM, one-third (1/3rd) of the directors liable to retire by rotation (or if their number is not three or a multiple of three, then the number nearest to one-third) must retire[cite: 1.2].",
+    "explanation_ta": "சுழற்சி முறைக்குட்பட்ட இயக்குநர்களில் (2/3-ல்) மிக நீண்ட காலம் பதவியில் இருந்த மூன்றில் ஒரு பங்கு (1/3) இயக்குநர்கள் ஒவ்வொரு பொதுக்கூட்டத்திலும் ஓய்வுபெற வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the statutory limit on total managerial remuneration payable by a public company to its directors in a financial year without special sanction?",
+    "question_text_ta": "மத்திய அரசின் சிறப்பு அனுமதியின்றி ஒரு பொது நிறுமம் அதன் இயக்குநர்களுக்கு ஒரு நிதியாண்டில் வழங்கக்கூடிய அதிகபட்ச மொத்த ஊதிய வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "11% of net profits (நிகர இலாபத்தில் 11% வரை)" },
+      { "key": "B", "text": "5% of net profits" },
+      { "key": "C", "text": "15% of net profits" },
+      { "key": "D", "text": "20% of net profits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 197(1), the total managerial remuneration payable by a public company to its directors and managers in respect of any financial year cannot exceed 11% of the net profits of the company[cite: 1.2].",
+    "explanation_ta": "பிரிவு 197-ன் படி பொது நிறுமத்தின் அனைத்து இயக்குநர்களுக்கும் வழங்கப்படும் மொத்த மேலாண்மை ஊதியம் நிறுவனத்தின் நிகர இலாபத்தில் 11%-க்கு மிகாமல் இருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 173(1), within how many days of its incorporation must every company hold the first meeting of its Board of Directors?",
+    "question_text_ta": "பிரிவு 173(1)-ன் படி, நிறுமம் பதிவு செய்யப்பட்ட நாளிலிருந்து எத்தனை நாட்களுக்குள் முதல் இயக்குநரவைக் கூட்டம் நடத்தப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Within 30 days (30 நாட்களுக்குள்)" },
+      { "key": "B", "text": "Within 60 days" },
+      { "key": "C", "text": "Within 90 days" },
+      { "key": "D", "text": "Within 180 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every company must hold the first meeting of the Board of Directors within 30 days of the date of its incorporation[cite: 1.2].",
+    "explanation_ta": "நிறுமம் தொடங்கப்பட்ட நாளிலிருந்து 30 நாட்களுக்குள் முதல் இயக்குநரவைக் கூட்டம் கூட்டப்பட வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What is the minimum number of Board of Directors meetings that every company must hold each calendar year?",
+    "question_text_ta": "ஒவ்வொரு நிறுமமும் ஒரு காலண்டர் ஆண்டில் குறைந்தபட்சம் எத்தனை இயக்குநரவைக் கூட்டங்களை நடத்த வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Minimum 4 meetings with gap not exceeding 120 days (குறைந்தது 4 கூட்டங்கள்; இடைவெளி 120 நாட்களுக்கு மிகாமல்)" },
+      { "key": "B", "text": "Minimum 2 meetings" },
+      { "key": "C", "text": "Minimum 1 meeting" },
+      { "key": "D", "text": "Minimum 12 meetings" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A company must hold a minimum of 4 Board meetings every year in such a manner that not more than 120 days intervene between two consecutive meetings[cite: 1.2].",
+    "explanation_ta": "ஆண்டுக்குக் குறைந்தது 4 கூட்டங்கள் நடத்தப்பட வேண்டும்; இரு கூட்டங்களுக்கு இடையேயான கால இடைவெளி 120 நாட்களுக்கு மிகாமல் இருக்க வேண்டும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "What constitutes the statutory Quorum for a meeting of the Board of Directors under Section 174?",
+    "question_text_ta": "பிரிவு 174-ன் படி இயக்குநரவைக் கூட்டத்திற்கான சட்டப்பூர்வ குறைந்தபட்ச வருகை நிறைவெண் (Quorum) என்ன?",
+    "options": [
+      { "key": "A", "text": "One-third of total strength or 2 directors, whichever is higher (மொத்த பலத்தில் மூன்றில் ஒரு பங்கு அல்லது 2 இயக்குநர்கள், இதில் எது அதிகமோ அது)" },
+      { "key": "B", "text": "Half of total strength" },
+      { "key": "C", "text": "5 directors" },
+      { "key": "D", "text": "All directors must attend" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The quorum for a Board meeting is one-third of the total strength of the Board or two directors, whichever is higher[cite: 1.2].",
+    "explanation_ta": "இயக்குநரவைக் கூட்டத்தின் குறைந்தபட்ச வருகை என்பது மொத்த இயக்குநர்களில் 1/3 பங்கு அல்லது 2 இயக்குநர்கள், இதில் எது அதிகமோ அதுவாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Which of the following disqualifies a person from being appointed as a director under Section 164?",
+    "question_text_ta": "பிரிவு 164-ன் கீழ் ஒருவர் இயக்குநராக நியமிக்கப்படுவதற்கான தகுதியிழப்பு எது?",
+    "options": [
+      { "key": "A", "text": "All of these (மேற்கண்ட அனைத்தும்)" },
+      { "key": "B", "text": "Unsound mind declared by a competent court" },
+      { "key": "C", "text": "Undischarged insolvent" },
+      { "key": "D", "text": "Convicted of an offence involving moral turpitude with imprisonment not less than 6 months" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 164, a person cannot be appointed as director if declared of unsound mind, an undischarged insolvent, convicted of an offence involving moral turpitude with 6+ months imprisonment, or disqualified by court/NCLT order[cite: 1.2].",
+    "explanation_ta": "மனநலம் குன்றியவர், திவாலானவர், நீதிமன்றத்தால் 6 மாதங்களுக்கு மேல் சிறைத் தண்டனை பெற்றவர் ஆகியோர் இயக்குநராக நியமிக்கப்பட தகுதியற்றவர்கள் ஆவர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "question_text_en": "Under Section 169, a company may remove a director before the expiration of their tenure by passing an:",
+    "question_text_ta": "பிரிவு 169-ன் கீழ், பதவிக்காலம் முடிவதற்கு முன்பாக ஒரு இயக்குநரைப் பதவியிலிருந்து நீக்கப் பொதுக்கூட்டத்தில் நிறைவேற்றப்பட வேண்டிய தீர்மானம் எது?",
+    "options": [
+      { "key": "A", "text": "Ordinary Resolution with Special Notice (சிறப்பு அறிவிப்புடன் கூடிய சாதாரணத் தீர்மானம்)" },
+      { "key": "B", "text": "Board of Directors Circular" },
+      { "key": "C", "text": "Unanimous Resolution" },
+      { "key": "D", "text": "Court warrant only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 169, shareholders can remove any director (except an NCLT appointee or a director appointed under proportional representation) before tenure expiry by passing an ordinary resolution following special notice[cite: 1.2].",
+    "explanation_ta": "பிரிவு 169-ன் படி, 14 நாட்கள் கொண்ட சிறப்பு அறிவிப்பு கொடுத்து பங்குதாரர்களின் பொதுக்கூட்டத்தில் சாதாரணத் தீர்மானம் நிறைவேற்றி ஓர் இயக்குநரைப் பதவி நீக்கம் செய்யலாம்[cite: 1.2]."
+  }
+]

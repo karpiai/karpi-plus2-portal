@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "The mirror formula relating focal length f, object distance u, and image distance v for a spherical mirror is:",
+    "question_text_ta": "கோளக ஆடியில் குவியத்தொலைவு f, பொருள் தொலைவு u மற்றும் பிம்பத் தொலைவு v ஆகியவற்றைத் தொடர்புபடுத்தும் ஆடிச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "1/f = 1/v + 1/u" },
+      { "key": "B", "text": "1/f = 1/v - 1/u" },
+      { "key": "C", "text": "1/f = 1/u - 1/v" },
+      { "key": "D", "text": "f = u + v" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The spherical mirror formula is 1/f = 1/v + 1/u, derived using Cartesian sign conventions.",
+    "explanation_ta": "கோளக ஆடிக்கான ஆடிச் சமன்பாடு 1/f = 1/v + 1/u ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "What is the critical angle i_c for total internal reflection related to the refractive index n of the denser medium with respect to air?",
+    "question_text_ta": "முழு அக எதிரொளிப்பிற்கான மாறுநிலைக் கோணம் i_c, அடர்மிகு ஊடகத்தின் ஒளிவிலகல் எண் n உடன் எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "sin i_c = 1 / n" },
+      { "key": "B", "text": "cos i_c = 1 / n" },
+      { "key": "C", "text": "tan i_c = n" },
+      { "key": "D", "text": "sin i_c = n" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By Snell's law at the critical angle, n sin(i_c) = 1 · sin(90°), hence sin(i_c) = 1/n.",
+    "explanation_ta": "ஸ்நெல் விதிப்படி n sin(i_c) = sin(90°) = 1, எனவே sin(i_c) = 1/n ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "The radius of the circular horizon (Snell's window) through which an underwater diver or fish sees the outside world is given by:",
+    "question_text_ta": "நீருக்கடியில் உள்ள ஒரு மூழ்காளர் வெளி உலகைக் காண உதவும் வட்ட வடிவ ஒளிரும் பகுதியின் (ஸ்நெல் சாளரம்) ஆரம் r:",
+    "options": [
+      { "key": "A", "text": "r = d / √(n² - 1)" },
+      { "key": "B", "text": "r = d √(n² - 1)" },
+      { "key": "C", "text": "r = d / √(n² + 1)" },
+      { "key": "D", "text": "r = d / n" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From the geometry of the cone of vision formed by total internal reflection at depth d, r = d tan(i_c) = d / √(n² - 1).",
+    "explanation_ta": "d ஆழத்தில் உள்ள பார்வை கூம்பின் ஆரம் r = d tan(i_c) = d / √(n² - 1) சமன்பாட்டால் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "Optical fibres transmit light signals over long distances with negligible loss based on which optical principle?",
+    "question_text_ta": "ஒளியிழைகள் (Optical fibres) மிகக் குறைந்த இழப்புடன் ஒளி சமிக்ஞைகளைக் கடத்துவது எந்தத் தத்துவத்தின் அடிப்படையில்?",
+    "options": [
+      { "key": "A", "text": "Refraction" },
+      { "key": "B", "text": "Total internal reflection (முழு அக எதிரொளிப்பு)" },
+      { "key": "C", "text": "Diffraction" },
+      { "key": "D", "text": "Dispersion" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Light undergoes repeated total internal reflections inside the core because the core refractive index is greater than the cladding refractive index.",
+    "explanation_ta": "உள்ளகத்தின் (core) ஒளிவிலகல் எண் வெளிப்பூச்சின் (cladding) ஒளிவிலகல் எண்ணை விட அதிகம் என்பதால் முழு அக எதிரொளிப்பு மூலம் ஒளி கடத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "The Lens Maker's formula relating the focal length of a thin lens to its radii of curvature R₁ and R₂ is:",
+    "question_text_ta": "மெல்லிய லென்சின் குவியத்தொலைவை அதன் வளைவு ஆரங்கள் R₁ மற்றும் R₂ உடன் தொடர்புபடுத்தும் லென்ஸ் உருவாக்குபவரின் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "1/f = (n - 1) [1/R₁ - 1/R₂]" },
+      { "key": "B", "text": "1/f = (n + 1) [1/R₁ + 1/R₂]" },
+      { "key": "C", "text": "1/f = (n - 1) [1/R₁ + 1/R₂]" },
+      { "key": "D", "text": "1/f = (n) [1/R₁ - 1/R₂]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Lens Maker's formula is 1/f = (n - 1) (1/R₁ - 1/R₂), where n is the relative refractive index of the lens material.",
+    "explanation_ta": "லென்ஸ் உருவாக்குபவரின் சமன்பாடு 1/f = (n - 1) [1/R₁ - 1/R₂] ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "What is the SI unit of power of a lens (P)?",
+    "question_text_ta": "லென்சின் திறனின் (P) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "Dioptre (D / m⁻¹ / டையாப்டர்)" },
+      { "key": "B", "text": "Watt" },
+      { "key": "C", "text": "Meter" },
+      { "key": "D", "text": "Candela" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Power of a lens is the reciprocal of focal length in meters: P = 1 / f (in meters), measured in Dioptres (D or m⁻¹).",
+    "explanation_ta": "லென்சின் திறன் என்பது மீட்டரில் அளக்கப்பட்ட குவியத்தொலைவின் தலைகீழ் மதிப்பு P = 1/f ஆகும்; இதன் அலகு டையாப்டர் (D அல்லது m⁻¹)."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "Two thin lenses of focal lengths f₁ and f₂ are kept in contact. The equivalent focal length F of the combination is:",
+    "question_text_ta": "f₁ மற்றும் f₂ குவியத்தொலைவு கொண்ட இரு மெல்லிய லென்ஸ்கள் தொட்டுக் கொண்டிருக்கும்போது தொகுபயன் குவியத்தொலைவு F:",
+    "options": [
+      { "key": "A", "text": "1/F = 1/f₁ + 1/f₂" },
+      { "key": "B", "text": "F = f₁ + f₂" },
+      { "key": "C", "text": "1/F = 1/f₁ - 1/f₂" },
+      { "key": "D", "text": "F = √(f₁ · f₂)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When lenses are in contact, total power adds: P = P₁ + P₂, meaning 1/F = 1/f₁ + 1/f₂.",
+    "explanation_ta": "லென்ஸ்கள் தொடுதலில் உள்ளபோது மொத்தத் திறன் P = P₁ + P₂ ஆகும், எனவே 1/F = 1/f₁ + 1/f₂."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "The refractive index n of the material of a prism having refracting angle A and angle of minimum deviation D is given by:",
+    "question_text_ta": "A கோணமும், சிறும விலகுக் கோணம் D-யும் கொண்ட முப்பட்டகப் பொருளின் ஒளிவிலகல் எண் n சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "n = sin[(A + D)/2] / sin(A/2)" },
+      { "key": "B", "text": "n = sin(A/2) / sin[(A + D)/2]" },
+      { "key": "C", "text": "n = cos[(A + D)/2] / sin(A/2)" },
+      { "key": "D", "text": "n = sin(A + D) / sin A" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Prism formula is n = sin[(A + D)/2] / sin(A/2).",
+    "explanation_ta": "முப்பட்டகத்தின் ஒளிவிலகல் எண் n = sin[(A + D)/2] / sin(A/2) ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "According to Rayleigh's scattering law, the intensity of scattered light I varies with wavelength λ as:",
+    "question_text_ta": "ராலே ஒளிச்சிதறல் விதிப்படி சிதறலடைந்த ஒளியின் செறிவு I அலைநீளம் λ உடன் எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "I ∝ 1 / λ⁴ (அலைநீளத்தின் நான்குமடிக்கு எதிர்த்தகவு)" },
+      { "key": "B", "text": "I ∝ 1 / λ²" },
+      { "key": "C", "text": "I ∝ λ⁴" },
+      { "key": "D", "text": "I ∝ 1 / λ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rayleigh scattering intensity is inversely proportional to the fourth power of wavelength: I ∝ 1/λ⁴, explaining why blue light scatters much more than red light.",
+    "explanation_ta": "ராலே விதிப்படி ஒளிச்சிதறலின் அளவு அலைநீளத்தின் நான்குமடிக்கு எதிர்த்தகவில் இருக்கும் (I ∝ 1/λ⁴)."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "Why does the sun appear reddish during sunrise and sunset?",
+    "question_text_ta": "சூரிய உதயம் மற்றும் மறைவின் போது சூரியன் செந்நிறமாகக் காட்சியளிக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Red light has longer wavelength and scatters least (நீண்ட அலைநீளம் கொண்ட சிவப்பு நிறம் மிகக் குறைவாகவே சிதறலடைகிறது)" },
+      { "key": "B", "text": "Total internal reflection of red light" },
+      { "key": "C", "text": "Diffraction of red light by dust" },
+      { "key": "D", "text": "Absorption of red light in the ozone layer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Shorter wavelengths (blue/violet) scatter away over the long atmospheric path, allowing the least-scattered longer wavelength (red) to reach the observer.",
+    "explanation_ta": "அதிக அலைநீளம் கொண்ட சிவப்பு நிற ஒளி மிகக் குறைவாகவே சிதறலடைந்து நீண்ட தொலைவு கடந்து நமது கண்களை அடைகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "According to Huygens' principle, every point on a primary wavefront acts as a source of:",
+    "question_text_ta": "ஹைகன்ஸ் கொள்கையின்படி, முதன்மை அலைமுகப்பிலுள்ள ஒவ்வொரு புள்ளியும் எதன் மூலமாகச் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Secondary wavelets (இரண்டாம் நிலை அலைக்குட்டிகள்)" },
+      { "key": "B", "text": "Refracted rays" },
+      { "key": "C", "text": "Longitudinal pulses" },
+      { "key": "D", "text": "Polarized beams" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every point on a wavefront acts as a fresh source of secondary spherical wavelets spreading in all directions with the speed of light.",
+    "explanation_ta": "அலைமுகப்பின் ஒவ்வொரு புள்ளியும் இரண்டாம் நிலை அலைக்குட்டிகளை உருவாக்கும் புதிய ஒளி மூலமாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "What is the shape of the wavefront originating from a point source at a finite distance?",
+    "question_text_ta": "வரையறுக்கப்பட்ட தொலைவில் உள்ள ஒரு புள்ளி ஒளி மூலத்திலிருந்து வெளிவரும் அலைமுகப்பின் வடிவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Spherical wavefront (கோள வடிவ அலைமுகப்பு)" },
+      { "key": "B", "text": "Cylindrical wavefront" },
+      { "key": "C", "text": "Plane wavefront" },
+      { "key": "D", "text": "Hyperbolic wavefront" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A point source radiates light equally in all directions in 3D, creating spherical concentric wavefronts.",
+    "explanation_ta": "புள்ளி மூலத்திலிருந்து அனைத்து திசைகளிலும் சமவேகத்தில் ஒளி பரவுவதால் கோள வடிவ அலைமுகப்பு உருவாகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "What is the condition for constructive interference (bright fringe) in terms of path difference δ in Young's double-slit experiment?",
+    "question_text_ta": "யங் இரட்டைப் பிளவு சோதனையில் ஆக்கக் குறுக்கீட்டு விளைவிற்கான (பொலிவுப் பட்டை) பாதை வேறுபாடு δ நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "δ = n λ (where n = 0, 1, 2...)" },
+      { "key": "B", "text": "δ = (2n - 1) λ / 2" },
+      { "key": "C", "text": "δ = (2n + 1) λ" },
+      { "key": "D", "text": "δ = n λ / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Constructive interference occurs when path difference is an integral multiple of wavelength: δ = n λ.",
+    "explanation_ta": "பாதை வேறுபாடு அலைநீளத்தின் முழு எண் மடங்காக இருக்கும்போது (δ = n λ) ஆக்கக் குறுக்கீட்டு விளைவு (பொலிவுப் பட்டை) ஏற்படும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "In Young's double-slit experiment, the fringe width β is given by which formula?",
+    "question_text_ta": "யங் இரட்டைப் பிளவு சோதனையில் பட்டை அகலம் β-க்கான சரியான சமன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "β = λ D / d" },
+      { "key": "B", "text": "β = λ d / D" },
+      { "key": "C", "text": "β = D d / λ" },
+      { "key": "D", "text": "β = λ / (D d)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fringe width is β = λ D / d, where D is slit-to-screen distance and d is the separation between slits.",
+    "explanation_ta": "பட்டை அகலத்திற்கான சமன்பாடு β = λ D / d ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "If Young's double-slit apparatus is immersed in water of refractive index n, the fringe width will:",
+    "question_text_ta": "யங் இரட்டைப் பிளவு அமைப்பானது n ஒளிவிலகல் எண் கொண்ட நீரில் மூழ்க வைக்கப்பட்டால் பட்டை அகலம் எவ்வாறு மாறும்?",
+    "options": [
+      { "key": "A", "text": "Decrease by a factor of n (β' = β / n / n மடங்கு குறையும்)" },
+      { "key": "B", "text": "Increase by n times" },
+      { "key": "C", "text": "Remain unchanged" },
+      { "key": "D", "text": "Become zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a medium of refractive index n, wavelength decreases to λ' = λ / n. Since β = λ D / d, fringe width becomes β' = β / n.",
+    "explanation_ta": "ஊடகத்தில் ஒளியின் அலைநீளம் λ/n என குறைவதால், பட்டை அகலமும் β' = β / n என குறைகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "The bending of light around the sharp corners of an obstacle into its geometrical shadow is called:",
+    "question_text_ta": "தடைகளின் கூர்மையான விளிம்புகளில் ஒளி வளைந்து அதன் நிழல் பகுதிக்குள் செல்லும் நிகழ்வு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Diffraction (விளிம்பு விளைவு)" },
+      { "key": "B", "text": "Interference" },
+      { "key": "C", "text": "Polarization" },
+      { "key": "D", "text": "Total internal reflection" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diffraction is the bending of waves around edges or openings whose dimensions are comparable to the wavelength.",
+    "explanation_ta": "தடைகளின் விளிம்பில் ஒளி வளைந்து செல்லும் நிகழ்வு விளிம்பு விளைவு (Diffraction) எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "In single-slit Fraunhofer diffraction, the condition for the first minimum to occur is:",
+    "question_text_ta": "ஒற்றைப் பிளவு ஃபிரான்ஹோஃபர் விளிம்பு விளைவில் முதல் சிறுமம் தோன்றுவதற்கான நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "a sin θ = λ" },
+      { "key": "B", "text": "a sin θ = λ / 2" },
+      { "key": "C", "text": "a sin θ = 3λ / 2" },
+      { "key": "D", "text": "a sin θ = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For single-slit diffraction of width a, minima occur at a sin θ = m λ. For m = 1, a sin θ = λ.",
+    "explanation_ta": "ஒற்றைப் பிளவில் சிறுமங்களுக்கான நிபந்தனை a sin θ = m λ; முதல் சிறுமத்திற்கு (m = 1) a sin θ = λ."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "Brewster's law relating the polarizing angle i_p to the refractive index n of a transparent medium is:",
+    "question_text_ta": "தளவிளைவுக் கோணம் i_p மற்றும் ஊடகத்தின் ஒளிவிலகல் எண் n ஆகியவற்றைத் தொடர்புபடுத்தும் ப்ரூஸ்டர் விதி:",
+    "options": [
+      { "key": "A", "text": "tan i_p = n" },
+      { "key": "B", "text": "sin i_p = n" },
+      { "key": "C", "text": "cos i_p = n" },
+      { "key": "D", "text": "cot i_p = n" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Brewster's law states that the tangent of polarizing angle equals the refractive index of the medium: n = tan i_p.",
+    "explanation_ta": "ப்ரூஸ்டர் விதிப்படி தளவிளைவுக் கோணத்தின் டேன்ஜென்ட் மதிப்பு ஒளிவிலகல் எண்ணிற்குச் சமம்: tan i_p = n."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "When unpolarized light is incident on a transparent medium at the polarizing angle i_p, the angle between reflected ray and refracted ray is:",
+    "question_text_ta": "தளவிளைவுக் கோணத்தில் ஒளி படும்போது எதிரொளிப்பு கதிர்க்கும் விலகு கதிர்க்கும் இடைப்பட்ட கோணம்:",
+    "options": [
+      { "key": "A", "text": "90° (செங்குத்தாக இருக்கும்)" },
+      { "key": "B", "text": "0°" },
+      { "key": "C", "text": "45°" },
+      { "key": "D", "text": "180°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At Brewster's angle, the reflected and refracted rays are mutually perpendicular (i_p + r_p = 90°).",
+    "explanation_ta": "ப்ரூஸ்டர் கோணத்தில் படும்போது எதிரொளிப்புக் கதிரும் ஒளிவிலகல் கதிரும் ஒன்றுக்கொன்று செங்குத்தாக (90°) அமையும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "According to Malus' law, the transmitted intensity I through an analyzer oriented at angle θ with a polarizer is:",
+    "question_text_ta": "மாலஸ் விதிப்படி, தளவிளைவாக்கியுடன் θ கோணத்தில் உள்ள பகுப்பாய்வி வழியே வெளிவரும் ஒளியின் செறிவு I:",
+    "options": [
+      { "key": "A", "text": "I = I₀ cos² θ" },
+      { "key": "B", "text": "I = I₀ sin² θ" },
+      { "key": "C", "text": "I = I₀ cos θ" },
+      { "key": "D", "text": "I = I₀ / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Malus' law states that I = I₀ cos² θ, where I₀ is the incident plane-polarized light intensity.",
+    "explanation_ta": "மாலஸ் விதிப்படி பகுப்பாய்வி வழியே வெளிவரும் ஒளியின் செறிவு I = I₀ cos² θ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "What is the magnifying power m of a simple microscope when the image is formed at the near point (least distance of distinct vision D)?",
+    "question_text_ta": "அண்மைப் புள்ளியில் (D தொலைவில்) பிம்பம் உருவாகும்போது எளிய நுண்ணோக்கியின் உருப்பெருக்கம் m என்ன?",
+    "options": [
+      { "key": "A", "text": "m = 1 + D / f" },
+      { "key": "B", "text": "m = D / f" },
+      { "key": "C", "text": "m = 1 - D / f" },
+      { "key": "D", "text": "m = f / D" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At near point adjustment (v = -D), magnification of a simple microscope is m = 1 + D/f.",
+    "explanation_ta": "தெளிவுறு காட்சியின் மீச்சிறு தொலைவில் (D) பிம்பம் உருவாகும்போது எளிய நுண்ணோக்கியின் உருப்பெருக்கம் m = 1 + D/f."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "In a compound microscope, the focal length of the objective lens (f_o) and eyepiece (f_e) satisfy which condition?",
+    "question_text_ta": "கூட்டு நுண்ணோக்கியில் பொருளருகு லென்சின் குவியத்தொலைவு (f_o) மற்றும் விழியருகு லென்சின் குவியத்தொலைவு (f_e) எவ்வாறு அமைய வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "f_o < f_e and both are small (f_o < f_e மற்றும் இரண்டும் சிறியவை)" },
+      { "key": "B", "text": "f_o > f_e" },
+      { "key": "C", "text": "f_o = f_e" },
+      { "key": "D", "text": "f_o is very large" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a compound microscope, the objective lens has a very short focal length and small aperture (f_o < f_e), while the eyepiece has a slightly larger focal length.",
+    "explanation_ta": "கூட்டு நுண்ணோக்கியில் பொருளருகு லென்ஸ் சிறிய குவியத்தொலைவையும் (f_o < f_e), விழியருகு லென்ஸ் சற்றே பெரிய குவியத்தொலைவையும் கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "In an astronomical telescope in normal adjustment, the distance between the objective lens and eyepiece (length of telescope L) is:",
+    "question_text_ta": "இயல்புச் சரிசெய்தலில் உள்ள வானியல் தொலைநோக்கியின் நீளம் L (இரு லென்ஸ்களுக்கு இடைப்பட்ட தொலைவு):",
+    "options": [
+      { "key": "A", "text": "L = f_o + f_e" },
+      { "key": "B", "text": "L = f_o - f_e" },
+      { "key": "C", "text": "L = f_o · f_e" },
+      { "key": "D", "text": "L = f_o / f_e" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In normal adjustment, image is formed at infinity, so tube length equals sum of focal lengths: L = f_o + f_e.",
+    "explanation_ta": "இயல்பு நிலையில் தொலைநோக்கியின் குழாய் நீளம் L = f_o + f_e ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "According to Rayleigh's criterion for resolution, two point objects are just resolved when the central maximum of one falls on:",
+    "question_text_ta": "ராலே பிரிதிறன் நிபந்தனைப்படி, இரு புள்ளிப் பொருட்கள் பிரித்து உணரப்பட வேண்டுமாயின் ஒன்றின் மையப் பெருமம் மற்றொன்றின் எங்கு அமைய வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "First minimum of the other (மற்றொன்றின் முதல் சிறுமத்தின் மீது)" },
+      { "key": "B", "text": "Central maximum of the other" },
+      { "key": "C", "text": "Second maximum of the other" },
+      { "key": "D", "text": "Infinitely far away" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rayleigh's criterion states two images are just resolved when the principal diffraction maximum of one coincides with the first minimum of the other.",
+    "explanation_ta": "ஒரு விளிம்பு விளைவு அமைப்பின் மையப் பெருமம் மற்றொன்றின் முதல் சிறுமத்தின் மீது விழும்போது அவை பிரித்து அறியப்படுகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Optics",
+    "question_text_en": "A person suffering from myopia (near-sightedness) can see nearby objects clearly but cannot focus on distant objects. This defect is corrected using:",
+    "question_text_ta": "கிட்டப்பார்வை (மயோபியா) குறைபாட்டைச் சரிசெய்யப் பயன்படும் லென்ஸ் எது?",
+    "options": [
+      { "key": "A", "text": "Concave lens (குழி லென்ஸ்)" },
+      { "key": "B", "text": "Convex lens (குவி லென்ஸ்)" },
+      { "key": "C", "text": "Cylindrical lens" },
+      { "key": "D", "text": "Bifocal lens" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In myopia, parallel rays focus in front of the retina. A diverging (concave) lens of suitable power diverges incoming rays so they focus onto the retina.",
+    "explanation_ta": "கிட்டப்பார்வைக் குறைபாட்டில் பிம்பம் விழித்திரைக்கு முன்பாகவே குவிக்கப்படுகிறது; இதனைச் சரிசெய்ய விரிக்கும் குழி லென்ஸ் (Concave lens) பயன்படுகிறது."
+  }
+]

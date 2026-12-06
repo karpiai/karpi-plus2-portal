@@ -1,0 +1,162 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "Two identical point charges of magnitude -q are fixed. A third charge +q is placed midway between them at point P. In which direction(s) will +q be stable with respect to a small displacement?",
+    "question_text_ta": "-q அளவு கொண்ட இரு சமமான புள்ளி மின்னூட்டங்கள் நிலையாக வைக்கப்பட்டுள்ளன. அவற்றிற்கு நடுவே P புள்ளியில் +q மின்னூட்டம் வைக்கப்படுகிறது. சிறிய இடப்பெயர்ச்சிக்கு +q எந்த திசையில் சமநிலையில் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Along A1 and A2 (A1 மற்றும் A2 திசையில்)" },
+      { "key": "B", "text": "Along B1 and B2 (B1 மற்றும் B2 திசையில்)" },
+      { "key": "C", "text": "Both directions (இரு திசைகளிலும்)" },
+      { "key": "D", "text": "Not stable in any direction (எந்த திசையிலும் சமநிலை இல்லை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Displacing +q along the perpendicular axis (A1, A2) creates a restoring attractive component towards P, making it a stable equilibrium position along that line.",
+    "explanation_ta": "செங்குத்து அச்சில் (A1, A2) இடப்பெயர்ச்சி செய்யும்போது மீண்டும் P புள்ளியை நோக்கிய மீட்டளிக்கும் விசை செயல்படுவதால் அது சமநிலையில் இருக்கும்.",
+    "difficulty": "hard"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "Which of the following charge configurations produces a uniform electric field?",
+    "question_text_ta": "பின்வரும் எந்த மின்னூட்ட அமைப்பு சீரான மின்புலத்தை உருவாக்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Point charge (புள்ளி மின்னூட்டம்)" },
+      { "key": "B", "text": "Uniformly charged infinite line (சீரான மின்னூட்டம் பெற்ற முடிவிலா நீளக் கம்பி)" },
+      { "key": "C", "text": "Uniformly charged infinite plane (சீரான மின்னூட்டம் பெற்ற முடிவிலா சமதளம்)" },
+      { "key": "D", "text": "Uniformly charged spherical shell (சீரான மின்னூட்டம் பெற்ற கோள வடிவக் கூடு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "For an infinitely large planar charge sheet, E = σ / (2ε₀), which is completely independent of the distance from the plane, yielding a uniform electric field.",
+    "explanation_ta": "முடிவிலா சமதளத் தட்டினால் உருவாகும் மின்புலம் E = σ / (2ε₀) தொலைவைச் சார்ந்திருக்காததால் இது சீரான மின்புலத்தை உருவாக்குகிறது.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "An electric dipole is placed at an angle of 30° with an electric field of 2 × 10⁵ N C⁻¹. It experiences a torque of 8 N m. If the dipole length is 1 cm, what is the charge on the dipole?",
+    "question_text_ta": "2 × 10⁵ N C⁻¹ மின்புலத்தில் 30° கோணத்தில் வைக்கப்பட்டுள்ள மின் இருமுனை 8 N m திருப்புவிசையை உணர்கிறது. இருமுனையின் நீளம் 1 cm எனில், அதன் மின்னூட்டம் என்ன?",
+    "options": [
+      { "key": "A", "text": "4 mC" },
+      { "key": "B", "text": "8 mC" },
+      { "key": "C", "text": "5 mC" },
+      { "key": "D", "text": "7 mC" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "τ = p E sin θ = (q × 2a) E sin θ. Substituting 8 = q × (10⁻²) × (2 × 10⁵) × sin(30°) gives q = 8 × 10⁻³ C = 8 mC.",
+    "explanation_ta": "τ = (q × 2a) E sin θ சமன்பாட்டில் பிரதியிட 8 = q × 10⁻² × 2 × 10⁵ × 0.5, எனவே q = 8 mC.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "Two identical conducting balls with positive charges q₁ and q₂ are separated by distance r. If they are brought into contact and then separated back to the same distance r, the force between them will be:",
+    "question_text_ta": "q₁ மற்றும் q₂ நேர்மின்னூட்டம் கொண்ட இரு கடத்துப் பந்துகள் r தொலைவில் உள்ளன. அவை ஒன்றையொன்று தொட்டுவிட்டு மீண்டும் அதே தொலைவில் வைக்கப்பட்டால், அவற்றிடையேயான விசை:",
+    "options": [
+      { "key": "A", "text": "Less than before (முன்பை விடக் குறைவு)" },
+      { "key": "B", "text": "Same as before (முன்பு இருந்த அதே அளவு)" },
+      { "key": "C", "text": "More than before (முன்பை விட அதிகம்)" },
+      { "key": "D", "text": "Zero (சுழி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "After contact, each sphere carries charge (q₁ + q₂) / 2. By the AM-GM inequality, ((q₁ + q₂) / 2)² > q₁q₂, so the repulsive force increases.",
+    "explanation_ta": "தொடுதலுக்குப் பின் ஒவ்வொன்றிலும் (q₁ + q₂) / 2 மின்னூட்டம் இருக்கும்; ((q₁ + q₂) / 2)² > q₁q₂ என்பதால் அவற்றிடையேயான விசை முன்பை விட அதிகமாகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "An electric field E = 10x î exists in a region. What is the potential difference V = V₀ - V_A, where V₀ is at the origin and V_A is at x = 2 m?",
+    "question_text_ta": "ஒரு பகுதியில் மின்புலம் E = 10x î நிலவுகிறது. ஆதிப்புள்ளியில் மின்னழுத்தம் V₀ மற்றும் x = 2 m தொலைவில் V_A எனில், மின்னழுத்த வேறுபாடு V = V₀ - V_A யாது?",
+    "options": [
+      { "key": "A", "text": "10 V" },
+      { "key": "B", "text": "-20 V" },
+      { "key": "C", "text": "+20 V" },
+      { "key": "D", "text": "-10 V" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "V_A - V₀ = -∫₀² (10x) dx = -[5x²]₀² = -20 V. Therefore, V₀ - V_A = +20 V.",
+    "explanation_ta": "மின்னழுத்த வேறுபாடு V_A - V₀ = -∫ 10x dx = -20 V; எனவே V₀ - V_A = +20 V ஆகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "If the voltage applied across a capacitor is increased from V to 2V, choose the correct conclusion:",
+    "question_text_ta": "ஒரு மின்தேக்கியின் குறுக்கே செலுத்தப்படும் மின்னழுத்தம் V-லிருந்து 2V ஆக அதிகரிக்கப்பட்டால் பின்வருவனவற்றில் எது சரியானது?",
+    "options": [
+      { "key": "A", "text": "Q remains the same, C is doubled" },
+      { "key": "B", "text": "Q is doubled, C is doubled" },
+      { "key": "C", "text": "C remains same, Q is doubled (C மாறாது, Q இருமடங்காகும்)" },
+      { "key": "D", "text": "Both Q and C remain same" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Capacitance C depends solely on physical geometry (shape, area, distance). Since Q = C V, doubling V doubles the stored charge Q while C remains constant.",
+    "explanation_ta": "மின்தேக்குத்திறன் C அதன் வடிவ அமைப்பை மட்டுமே சார்ந்தது (மாறாது); Q = CV என்பதால் மின்னழுத்தம் இருமடங்காகும்போது மின்னூட்டம் Q இருமடங்காகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "A parallel plate capacitor stores a charge Q at voltage V. If the plate area A and the distance d between plates are both doubled, which quantity will change?",
+    "question_text_ta": "இணைத்தட்டு மின்தேக்கி V மின்னழுத்தத்தில் Q மின்னூட்டத்தைச் சேமிக்கிறது. தட்டுகளின் பரப்பும் அவற்றிடையேயான இடைவெளியும் இருமடங்கானால் எந்த அளவு மாறும்?",
+    "options": [
+      { "key": "A", "text": "Capacitance" },
+      { "key": "B", "text": "Charge" },
+      { "key": "C", "text": "Voltage" },
+      { "key": "D", "text": "Energy density (ஆற்றல் அடர்த்தி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "C = ε₀(2A) / (2d) = ε₀A / d (unchanged). Thus Q and V remain the same, but volume (A × d) becomes 4 times larger, decreasing the energy density u = U / Volume.",
+    "explanation_ta": "C = ε₀(2A)/(2d) என்பதால் மின்தேக்குத்திறன் மாறாது; ஆனால் பருமன் (A × d) 4 மடங்காவதால் ஆற்றல் அடர்த்தி (Energy density) குறைகிறது.",
+    "difficulty": "hard"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "Two metallic spheres of radii 1 cm and 3 cm have charges -1 × 10⁻² C and 5 × 10⁻² C. When connected by a conducting wire, what is the final charge on the bigger sphere?",
+    "question_text_ta": "1 cm மற்றும் 3 cm ஆரமுடைய இரு உலோகக் கோளங்கள் முறையே -1 × 10⁻² C மற்றும் 5 × 10⁻² C மின்னூட்டம் கொண்டுள்ளன. அவை கடத்துக் கம்பியால் இணைக்கப்பட்டால் பெரிய கோளத்தின் இறுதி மின்னூட்டம் யாது?",
+    "options": [
+      { "key": "A", "text": "3 × 10⁻² C" },
+      { "key": "B", "text": "4 × 10⁻² C" },
+      { "key": "C", "text": "1 × 10⁻² C" },
+      { "key": "D", "text": "2 × 10⁻² C" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Total charge Q = (-1 + 5) × 10⁻² C = 4 × 10⁻² C. Charge divides in proportion to radii: q₂ = Q × r₂ / (r₁ + r₂) = 4 × 10⁻² × (3 / 4) = 3 × 10⁻² C.",
+    "explanation_ta": "மொத்த மின்னூட்டம் 4 × 10⁻² C ஆரங்களின் விகிதத்தில் (1:3) பங்கிடப்படும்; எனவே பெரிய கோளத்தின் மின்னூட்டம் 3 × 10⁻² C ஆகும்.",
+    "difficulty": "medium"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "What is the electric field inside a uniformly charged conducting spherical shell of radius R?",
+    "question_text_ta": "R ஆரமுடைய சீரான மின்னூட்டம் பெற்ற கடத்தும் கோளக் கூட்டின் உட்புறமுள்ள மின்புலம் என்ன?",
+    "options": [
+      { "key": "A", "text": "E = Q / (4πε₀ R²)" },
+      { "key": "B", "text": "Zero (சுழி)" },
+      { "key": "C", "text": "E = Q / (4πε₀ r)" },
+      { "key": "D", "text": "Infinite" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By Gauss's law, enclosing a Gaussian surface inside the shell contains no net charge (q_enclosed = 0), so the electric field everywhere inside is zero.",
+    "explanation_ta": "காஸ் விதியின்படி கோளக் கூட்டின் உட்புறம் மின்னூட்டம் இல்லாததால் (q = 0) அதன் உட்புற மின்புலம் சுழியாகும்.",
+    "difficulty": "easy"
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "question_text_en": "The electrostatic potential energy stored in a charged capacitor of capacitance C at potential V is given by:",
+    "question_text_ta": "V மின்னழுத்தத்தில் C மின்தேக்குத்திறன் கொண்ட மின்தேக்கியில் சேமிக்கப்படும் நிலைமின்னழுத்த ஆற்றல்:",
+    "options": [
+      { "key": "A", "text": "U = C V" },
+      { "key": "B", "text": "U = (1/2) C V²" },
+      { "key": "C", "text": "U = (1/2) C² V" },
+      { "key": "D", "text": "U = 2 C V²" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The work done in charging a capacitor is stored as electrostatic energy U = (1/2) C V² = Q² / (2C).",
+    "explanation_ta": "மின்தேக்கியில் சேமிக்கப்படும் நிலைமின்னழுத்த ஆற்றலின் சமன்பாடு U = (1/2) C V² ஆகும்.",
+    "difficulty": "easy"
+  }
+]

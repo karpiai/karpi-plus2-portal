@@ -1,0 +1,182 @@
+[
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "question_text_en": "Which of the following interfaces is used to execute C++ programs inside Python scripts?",
+    "question_text_ta": "பைத்தான் ஸ்கிரிப்டுகளுக்குள் C++ நிரல்களை இயக்கப் பயன்படும் இடைமுகம் எது?",
+    "options": [
+      { "key": "A", "text": "MinGW" },
+      { "key": "B", "text": "Ctypes" },
+      { "key": "C", "text": "SWIG" },
+      { "key": "D", "text": "All of these (இவை அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Python provides multiple interfaces including MinGW, Ctypes, Cython, and SWIG to integrate and execute compiled C++ code.",
+    "explanation_ta": "பைத்தானில் C++ குறிமுறைகளை இணைத்து இயக்க MinGW, Ctypes, SWIG போன்ற பல இடைமுகங்கள் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "question_text_en": "Which module in Python is used to access command-line arguments passed into a script via sys.argv?",
+    "question_text_ta": "sys.argv வழியாக அனுப்பப்படும் கட்டளை வரி செயலுருபுகளை அணுக உதவும் பைத்தான் தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "os module" },
+      { "key": "B", "text": "sys module (sys தொகுதி)" },
+      { "key": "C", "text": "getopt module" },
+      { "key": "D", "text": "main module" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The 'sys' module provides access to variables used or maintained by the interpreter, including sys.argv for arguments.",
+    "explanation_ta": "sys.argv மூலமாக கட்டளை வரி செயலுருபுகளைக் கையாள 'sys' தொகுதி பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "question_text_en": "In sys.argv[0], what is stored by default?",
+    "question_text_ta": "sys.argv[0] என்பதில் இயல்பாக என்ன சேமிக்கப்பட்டிருக்கும்?",
+    "options": [
+      { "key": "A", "text": "First argument passed by the user" },
+      { "key": "B", "text": "Total number of arguments" },
+      { "key": "C", "text": "Name of the Python script file (பைத்தான் கோப்பின் பெயர்)" },
+      { "key": "D", "text": "Exit status code" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "sys.argv[0] always stores the script name itself, while user-supplied parameters begin from index 1.",
+    "explanation_ta": "sys.argv[0] என்பது எப்போதும் இயக்கப்படும் பைத்தான் நிரலின் பெயரையே கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "question_text_en": "Which Python module extends command-line argument parsing with options and parameter flags?",
+    "question_text_ta": "கட்டளை வரி செயலுருபுகளை விருப்பத்தேர்வுகள் மற்றும் கொடிகளுடன் பகுப்பாய்வு செய்ய உதவும் தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "getopt module (getopt தொகுதி)" },
+      { "key": "B", "text": "parse module" },
+      { "key": "C", "text": "cmd module" },
+      { "key": "D", "text": "string module" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The 'getopt' module helps scripts parse command-line options and parameter lists in a style similar to C's getopt().",
+    "explanation_ta": "கட்டளை வரியில் வரும் தேர்வுகளையும் அளவுருக்களையும் எளிதில் பிரிக்க 'getopt' தொகுதி பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "question_text_en": "Which standard Python library is used to interact directly with SQLite database engines without separate server installation?",
+    "question_text_ta": "தனி சர்வர் நிறுவல் இன்றி நேரடியாக SQLite தரவுத்தளத்துடன் இணைப்பை ஏற்படுத்த உதவும் பைத்தான் தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "mysql.connector" },
+      { "key": "B", "text": "sqlite3 (sqlite3 தொகுதி)" },
+      { "key": "C", "text": "psycopg2" },
+      { "key": "D", "text": "pyodbc" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The 'sqlite3' module provides a lightweight disk-based relational database interface bundled with standard Python.",
+    "explanation_ta": "பைத்தானில் இயல்பாகவே உள்ளமைந்த 'sqlite3' தொகுதி சர்வர் தேவையின்றி தரவுத்தள செயல்பாடுகளை செய்ய உதவுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "question_text_en": "Which object in sqlite3 is used to execute SQL queries and traverse through result rows?",
+    "question_text_ta": "SQL வினவல்களை இயக்கவும் முடிவுகளின் பதிவுகளை ஒவ்வொன்றாக அணுகவும் பயன்படும் பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Connection object" },
+      { "key": "B", "text": "Cursor object (Cursor பொருள்)" },
+      { "key": "C", "text": "Execute object" },
+      { "key": "D", "text": "Row object" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A Cursor object manages query execution and acts as an iterator over retrieved database records.",
+    "explanation_ta": "Cursor என்ற சுட்டிப் பொருள் மூலம் SQL வினவல்கள் இயக்கப்பட்டு பெறப்பட்ட பதிவுகள் வரிசையாகக் கையாளப்படுகின்றன."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "question_text_en": "Which cursor method retrieves all remaining rows of an SQL query result set at once as a list of tuples?",
+    "question_text_ta": "வினவலின் அனைத்து பதிவுகளையும் ஒரே நேரத்தில் டாப்பிள்களின் பட்டியலாக மீட்டெடுக்க உதவும் முறை எது?",
+    "options": [
+      { "key": "A", "text": "fetchone()" },
+      { "key": "B", "text": "fetchmany()" },
+      { "key": "C", "text": "fetchall() (fetchall முறை)" },
+      { "key": "D", "text": "readall()" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "cursor.fetchall() retrieves all remaining rows of a query result as a list of tuples.",
+    "explanation_ta": "fetchall() செயற்கூறு வினவலின் அனைத்து முடிவுகளையும் டாப்பிள்களின் பட்டியலாகத் திருப்பித் தருகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "question_text_en": "Which method is called on the database connection object to save all pending transactions to disk?",
+    "question_text_ta": "செய்யப்பட்ட அனைத்து தரவுத்தள மாற்றங்களையும் நினைவகத்தில் நிரந்தரமாகச் சேமிக்க எந்த முறை அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "commit() (commit முறை)" },
+      { "key": "B", "text": "save()" },
+      { "key": "C", "text": "write()" },
+      { "key": "D", "text": "push()" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "connection.commit() saves all modifications (INSERT, UPDATE, DELETE) permanently to the database file.",
+    "explanation_ta": "இணைப்புப் பொருளின் commit() முறை மூலமே தரவுத்தளத்தில் செய்யப்பட்ட மாற்றங்கள் நிரந்தரமாகச் சேமிக்கப்படும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot",
+    "question_text_en": "Which package in Python is the foundational plotting library used for 2D data visualization?",
+    "question_text_ta": "இருபரிமாண தரவு காட்சிப்படுத்தலுக்குப் (2D Visualization) பயன்படும் பைத்தானின் அடிப்படை வரைபடத் தொகுதி எது?",
+    "options": [
+      { "key": "A", "text": "NumPy" },
+      { "key": "B", "text": "Matplotlib (Matplotlib தொகுதி)" },
+      { "key": "C", "text": "Pandas" },
+      { "key": "D", "text": "SciPy" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Matplotlib is a comprehensive 2D plotting library, specifically its 'pyplot' interface for data charts.",
+    "explanation_ta": "Matplotlib என்பது பைத்தானில் வரைபடங்களை உருவாக்கப் பயன்படும் முதன்மையான காட்சிப்படுத்தல் நூலகமாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot",
+    "question_text_en": "Which function in matplotlib.pyplot is used to generate a simple line chart?",
+    "question_text_ta": "matplotlib.pyplot தொகுதியில் நேர்க்கோட்டு வரைபடத்தை (Line chart) உருவாக்கப் பயன்படும் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "plt.line()" },
+      { "key": "B", "text": "plt.bar()" },
+      { "key": "C", "text": "plt.plot() (plt.plot செயற்கூறு)" },
+      { "key": "D", "text": "plt.scatter()" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "plt.plot(x, y) renders linear coordinates as connected line segments on the canvas.",
+    "explanation_ta": "plt.plot() செயற்கூறு x மற்றும் y ஆயத்தொலைவுகளைக் கொண்டு நேர்க்கோட்டு வரைபடத்தை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot",
+    "question_text_en": "Which pyplot function renders circular proportion diagrams (pie charts)?",
+    "question_text_ta": "வட்ட விளக்கப்படங்களை (Pie charts) உருவாக்க pyplot-ல் பயன்படும் செயற்கூறு எது?",
+    "options": [
+      { "key": "A", "text": "plt.circle()" },
+      { "key": "B", "text": "plt.pie() (plt.pie செயற்கூறு)" },
+      { "key": "C", "text": "plt.round()" },
+      { "key": "D", "text": "plt.chart()" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "plt.pie() renders proportion wedges representing fractional parts of a whole dataset.",
+    "explanation_ta": "plt.pie() செயற்கூறு சதவீத விகிதாச்சாரங்களைக் காட்டும் வட்ட விளக்கப்படங்களை வரையப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Data Visualization using Pyplot",
+    "question_text_en": "Which command displays the generated chart window onto the screen in matplotlib?",
+    "question_text_ta": "உருவாக்கப்பட்ட வரைபடத்தை கணினித் திரையில் காண்பிக்கப் பயன்படும் கட்டளை எது?",
+    "options": [
+      { "key": "A", "text": "plt.display()" },
+      { "key": "B", "text": "plt.view()" },
+      { "key": "C", "text": "plt.show() (plt.show கட்டளை)" },
+      { "key": "D", "text": "plt.render()" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "plt.show() starts the GUI loop and displays all plotted figures on the monitor.",
+    "explanation_ta": "plt.show() கட்டளையானது வரைபட சாளரத்தைத் திறந்து திரையில் காண்பிக்கிறது."
+  }
+]

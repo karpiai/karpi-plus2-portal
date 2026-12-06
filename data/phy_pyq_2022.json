@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the following is the natural nanomaterial?",
+    "question_text_ta": "கீழ்க்கண்டவற்றுள் இயற்கையான நானோ பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Grain of sand (மணல் துகள்)" },
+      { "key": "B", "text": "Peacock feather (மயிலிறகு)" },
+      { "key": "C", "text": "Skin of the whale (திமிங்கலத்தின் தோல்)" },
+      { "key": "D", "text": "Peacock beak (மயில் அலகு)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The brilliant iridescent colours of a peacock feather arise from naturally occurring nanoscale photonic crystal structures, making it a natural nanomaterial.",
+    "explanation_ta": "மயிலிறகில் இயற்கையாகவே அமைந்துள்ள நானோ அளவிலான ஒளியியல் படிக அமைப்புகளே அதன் வண்ணங்களுக்குக் காரணமாகும்; எனவே மயிலிறகு (Peacock feather) இயற்கையான நானோ பொருளாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "In an electron microscope, the electrons are accelerated by a voltage of $14\\text{ kV}$. If the voltage is changed to $224\\text{ kV}$, then the de-Broglie wavelength associated with the electrons would:",
+    "question_text_ta": "எலக்ட்ரான் நுண்ணோக்கியில் பயன்படும் எலக்ட்ரான்கள் $14\\text{ kV}$ மின்னழுத்த வேறுபாட்டினால் முடுக்கப்படுகின்றன. இந்த மின்னழுத்த வேறுபாடு $224\\text{ kV}$ ஆக அதிகரிக்கும்போது, எலக்ட்ரானின் டி-ப்ராய் அலை நீளமானது :",
+    "options": [
+      { "key": "A", "text": "decrease by $4$ times ($4$ மடங்கு குறையும்)" },
+      { "key": "B", "text": "increase by $2$ times ($2$ மடங்கு அதிகரிக்கும்)" },
+      { "key": "C", "text": "increase by $4$ times ($4$ மடங்கு அதிகரிக்கும்)" },
+      { "key": "D", "text": "decrease by $2$ times ($2$ மடங்கு குறையும்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "de-Broglie wavelength $\\lambda \\propto \\frac{1}{\\sqrt{V}}$. Here $\\frac{V_2}{V_1} = \\frac{224}{14} = 16$, so $\\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{14}{224}} = \\frac{1}{4}$. Thus, the wavelength decreases by $4$ times.",
+    "explanation_ta": "டி-ப்ராய் அலைநீளம் $\\lambda \\propto \\frac{1}{\\sqrt{V}}$. இங்கு $\\frac{V_2}{V_1} = \\frac{224}{14} = 16$ என்பதால் $\\frac{\\lambda_2}{\\lambda_1} = \\frac{1}{\\sqrt{16}} = \\frac{1}{4}$. எனவே அலைநீளம் $4$ மடங்கு குறையும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The variation of frequency of carrier wave with respect to the instantaneous amplitude of the modulating signal is called:",
+    "question_text_ta": "பண்பேற்றும் சைகையின் கணநேர வீச்சிற்கு ஏற்ப ஊர்தி அலையின் அதிர்வெண் மாற்றப்படுவது ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Phase modulation (கட்டப் பண்பேற்றம்)" },
+      { "key": "B", "text": "Amplitude modulation (வீச்சுப் பண்பேற்றம்)" },
+      { "key": "C", "text": "Pulse width modulation (துடிப்பு அகல பண்பேற்றம்)" },
+      { "key": "D", "text": "Frequency modulation (அதிர்வெண் பண்பேற்றம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Frequency Modulation (FM), the frequency of the carrier wave is varied according to the instantaneous amplitude of the modulating signal while amplitude and phase remain constant.",
+    "explanation_ta": "பண்பேற்றும் சைகையின் கணநேர வீச்சிற்கு ஏற்ப ஊர்தி அலையின் அதிர்வெண் மாற்றப்படுவது 'அதிர்வெண் பண்பேற்றம்' (Frequency modulation) எனப்படும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "$Q$ factor is equal to:",
+    "question_text_ta": "$Q$ காரணி என்பது :",
+    "options": [
+      { "key": "A", "text": "$\\frac{\\omega_r L}{R}$" },
+      { "key": "B", "text": "$\\frac{1}{R}\\sqrt{\\frac{L}{C}}$" },
+      { "key": "C", "text": "$\\frac{X_L}{R}$" },
+      { "key": "D", "text": "All the above (இவை அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "At resonance in a series RLC circuit, $Q = \\frac{X_L}{R} = \\frac{\\omega_r L}{R} = \\frac{1}{\\sqrt{LC}} \\cdot \\frac{L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$. Therefore, all three expressions are equal to the Q factor.",
+    "explanation_ta": "ஒத்ததிர்வு நிலையில் $Q = \\frac{X_L}{R} = \\frac{\\omega_r L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ ஆகும். எனவே இவை அனைத்தும் சரியானவை."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Two metallic spheres of radii $1\\text{ cm}$ and $3\\text{ cm}$ are given charges of $-1 \\times 10^{-2}\\text{ C}$ and $5 \\times 10^{-2}\\text{ C}$ respectively. If these are connected by a conducting wire, the final charge on the bigger sphere is:",
+    "question_text_ta": "$1\\text{ செ.மீ.}$ மற்றும் $3\\text{ செ.மீ.}$ ஆரமுள்ள இரு உலோகக் கோளங்களுக்கு முறையே $-1 \\times 10^{-2}\\text{ C}$ மற்றும் $5 \\times 10^{-2}\\text{ C}$ அளவு மின்னூட்டங்கள் கொண்ட மின்துகள்கள் அளிக்கப்படுகின்றன. இவ்விரு கோளங்களும் ஒரு மின் கடத்து கம்பியினால் இணைக்கப்பட்டால் பெரிய கோளத்தில் இறுதியாக இருக்கும் மின்னூட்ட மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1 \\times 10^{-2}\\text{ C}$" },
+      { "key": "B", "text": "$3 \\times 10^{-2}\\text{ C}$" },
+      { "key": "C", "text": "$2 \\times 10^{-2}\\text{ C}$" },
+      { "key": "D", "text": "$4 \\times 10^{-2}\\text{ C}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Total charge $Q = (-1 + 5) \\times 10^{-2}\\text{ C} = 4 \\times 10^{-2}\\text{ C}$. When connected, charge distributes in proportion to radii: $q_2 = Q \\left(\\frac{R_2}{R_1 + R_2}\\right) = 4 \\times 10^{-2} \\times \\frac{3}{1 + 3} = 3 \\times 10^{-2}\\text{ C}$.",
+    "explanation_ta": "மொத்த மின்னூட்டம் $Q = (-1 + 5) \\times 10^{-2}\\text{ C} = 4 \\times 10^{-2}\\text{ C}$. கம்பியால் இணைக்கப்படும்போது மின்னூட்டம் ஆரங்களின் விகிதத்தில் பிரியும்: $q_2 = 4 \\times 10^{-2} \\times \\frac{3}{1 + 3} = 3 \\times 10^{-2}\\text{ C}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which of the following is an electromagnetic wave?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மின் காந்த அலையாகும்?",
+    "options": [
+      { "key": "A", "text": "$\\beta$-rays ($\\beta$-கதிர்கள்)" },
+      { "key": "B", "text": "$\\gamma$-rays ($\\gamma$-கதிர்கள்)" },
+      { "key": "C", "text": "$\\alpha$-rays ($\\alpha$-கதிர்கள்)" },
+      { "key": "D", "text": "All of the above (இவை அனைத்தும்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$\\gamma$-rays (gamma rays) are high-frequency electromagnetic waves, whereas $\\alpha$-rays (helium nuclei) and $\\beta$-rays (fast electrons) are streams of charged particles.",
+    "explanation_ta": "$\\gamma$-கதிர்கள் (காமா கதிர்கள்) மின்காந்த அலைகளாகும்; $\\alpha$ மற்றும் $\\beta$-கதிர்கள் மின்னூட்டம் பெற்ற துகள்களின் கற்றைகளாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "An air bubble in glass slab of refractive index $1.5$ (near normal incidence) is $5\\text{ cm}$ deep when viewed from one surface and $3\\text{ cm}$ deep when viewed from the opposite face. The thickness of the slab is:",
+    "question_text_ta": "ஒளிவிலகல் எண் $1.5$ கொண்ட கண்ணாடிப் பட்டகம் ஒன்றினுள் காற்றுக் குமிழ் ஒன்று உள்ளது. (செங்குத்து படுகதிர் நிலைக்கு அருகில்) ஒரு பக்கத்திலிருந்து பார்க்கும் போது காற்றுக் குமிழ் $5\\text{ செ.மீ.}$ ஆழத்திலும் மற்றொரு பக்கம் வழியாக பார்க்கும் போது $3\\text{ செ.மீ.}$ ஆழத்திலும் உள்ளது எனில், கண்ணாடிப் பட்டகத்தின் தடிமன் என்ன?",
+    "options": [
+      { "key": "A", "text": "$12\\text{ cm}$ ($12\\text{ செ.மீ.}$)" },
+      { "key": "B", "text": "$8\\text{ cm}$ ($8\\text{ செ.மீ.}$)" },
+      { "key": "C", "text": "$16\\text{ cm}$ ($16\\text{ செ.மீ.}$)" },
+      { "key": "D", "text": "$10\\text{ cm}$ ($10\\text{ செ.மீ.}$)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Real depth $= n \\times \\text{apparent depth}$. Total thickness $t = n(d_1 + d_2) = 1.5 \\times (5 + 3) = 1.5 \\times 8 = 12\\text{ cm}$.",
+    "explanation_ta": "உண்மை ஆழம் $= n \\times \\text{தோற்ற ஆழம்}$. எனவே பட்டகத்தின் மொத்தத் தடிமன் $t = 1.5 \\times (5 + 3) = 1.5 \\times 8 = 12\\text{ செ.மீ.}$"
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "In India electricity is supplied for domestic use at $220\\text{ V}$. It is supplied at $110\\text{ V}$ in USA. If the resistance of a $60\\text{ W}$ bulb for use in India is $R$, the resistance of a $60\\text{ W}$ bulb for use in USA will be:",
+    "question_text_ta": "இந்தியாவில் வீடுகளின் பயன்பாட்டிற்கு $220\\text{ V}$ மின்னழுத்த வேறுபாட்டில் மின்சாரம் அளிக்கப்படுகிறது. இது அமெரிக்காவில் $110\\text{ V}$ அளவு என அளிக்கப்படுகிறது. இந்தியாவில் பயன்படுத்தப்படும் $60\\text{ W}$ மின் விளக்கின் மின்தடை $R$ எனில், அமெரிக்காவில் பயன்படுத்தப்படும் $60\\text{ W}$ மின் விளக்கின் மின் தடை :",
+    "options": [
+      { "key": "A", "text": "$\\frac{R}{4}$" },
+      { "key": "B", "text": "$R$" },
+      { "key": "C", "text": "$\\frac{R}{2}$" },
+      { "key": "D", "text": "$2R$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Power $P = \\frac{V^2}{R} \\Rightarrow R = \\frac{V^2}{P}$. For the same power ($60\\text{ W}$), $R \\propto V^2$. Therefore, $\\frac{R_{\\text{USA}}}{R_{\\text{India}}} = \\left(\\frac{110}{220}\\right)^2 = \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4} \\Rightarrow R_{\\text{USA}} = \\frac{R}{4}$.",
+    "explanation_ta": "திறன் $P = \\frac{V^2}{R} \\Rightarrow R \\propto V^2$ (சமத் திறனுக்கு). எனவே $\\frac{R_{\\text{USA}}}{R_{\\text{India}}} = \\left(\\frac{110}{220}\\right)^2 = \\frac{1}{4} \\Rightarrow R_{\\text{USA}} = \\frac{R}{4}$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A wire of length $l$ carrying a current $I$ along the Y direction is kept in a magnetic field given by $\\vec{B} = \\frac{\\beta}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\text{ T}$. The magnitude of Lorentz force acting on the wire is:",
+    "question_text_ta": "$l$ நீளமுள்ள கம்பி ஒன்றின் வழியே Y திசையில் $I$ மின்னோட்டம் பாய்கிறது. இக்கம்பியை $\\vec{B} = \\frac{\\beta}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\text{ T}$ என்ற காந்தபுலத்தில் வைக்கும் போது அக்கம்பியின் மீது செயல்படும் லாரன்ஸ் விசையின் எண்மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\sqrt{2}\\,\\beta I l$" },
+      { "key": "B", "text": "$\\sqrt{\\frac{2}{3}}\\,\\beta I l$" },
+      { "key": "C", "text": "$\\sqrt{\\frac{1}{2}}\\,\\beta I l$" },
+      { "key": "D", "text": "$\\sqrt{\\frac{1}{3}}\\,\\beta I l$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Here $\\vec{l} = l\\hat{j}$. Force $\\vec{F} = I(\\vec{l} \\times \\vec{B}) = \\frac{I l \\beta}{\\sqrt{3}}[\\hat{j} \\times (\\hat{i} + \\hat{j} + \\hat{k})] = \\frac{\\beta I l}{\\sqrt{3}}(-\\hat{k} + \\hat{i})$. Magnitude $|\\vec{F}| = \\frac{\\beta I l}{\\sqrt{3}}\\sqrt{(-1)^2 + 1^2} = \\sqrt{\\frac{2}{3}}\\,\\beta I l$.",
+    "explanation_ta": "விசை $\\vec{F} = I(\\vec{l} \\times \\vec{B}) = \\frac{Il\\beta}{\\sqrt{3}}[\\hat{j} \\times (\\hat{i} + \\hat{j} + \\hat{k})] = \\frac{\\beta I l}{\\sqrt{3}}(\\hat{i} - \\hat{k})$. இதன் எண்மதிப்பு $|\\vec{F}| = \\frac{\\beta I l}{\\sqrt{3}}\\sqrt{1^2 + (-1)^2} = \\sqrt{\\frac{2}{3}}\\,\\beta I l$."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Emission of electrons by the absorption of heat energy is called ________ emission.",
+    "question_text_ta": "வெப்ப ஆற்றலை உட்கவர்வதால் எலக்ட்ரான்கள் உமிழப்படுவது ________ உமிழ்வு எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Thermionic (வெப்ப அயனி)" },
+      { "key": "B", "text": "Photo electric (ஒளிமின்)" },
+      { "key": "C", "text": "Secondary (இரண்டாம் நிலை)" },
+      { "key": "D", "text": "Field (புல)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Emission of free electrons from a heated metal surface by absorbing thermal energy is known as Thermionic emission. (Repeated from May 2021).",
+    "explanation_ta": "வெப்ப ஆற்றலை உட்கவர்ந்து உலோகப் பரப்பிலிருந்து எலக்ட்ரான்கள் உமிழப்படுவது 'வெப்ப அயனி உமிழ்வு' (Thermionic emission) எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If a current of $7.5\\text{ A}$ is maintained in a wire for $45\\text{ seconds}$ then the charge flowing through the wire is:",
+    "question_text_ta": "ஒரு கம்பியில் $45\\text{ வினாடிக்கு}$ $7.5\\text{ A}$ மின்னோட்டமானது பராமரிக்கப்படுகிறது. இந்த நேரத்தில் கம்பியில் உள்ள மின்னூட்டத்தின் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$6\\text{ C}$" },
+      { "key": "B", "text": "$365.5\\text{ C}$" },
+      { "key": "C", "text": "$3\\text{ C}$" },
+      { "key": "D", "text": "$337.5\\text{ C}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Charge $q = I \\times t = 7.5\\text{ A} \\times 45\\text{ s} = 337.5\\text{ C}$.",
+    "explanation_ta": "மின்னூட்டம் $q = I \\times t = 7.5 \\times 45 = 337.5\\text{ C}$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The charge of cathode ray is:",
+    "question_text_ta": "கேதோடு கதிர்களின் மின்னூட்டம் :",
+    "options": [
+      { "key": "A", "text": "neutral (நடுநிலை)" },
+      { "key": "B", "text": "positive (நேர்குறி)" },
+      { "key": "C", "text": "not defined (வரையறுக்கப்படவில்லை)" },
+      { "key": "D", "text": "negative (எதிர்குறி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Cathode rays consist of streams of fast-moving electrons, so they carry a negative charge.",
+    "explanation_ta": "கேதோடு கதிர்கள் வேகமாகச் செல்லும் எலக்ட்ரான்களின் தொகுப்பாகும்; எனவே அவை எதிர்குறி (negative) மின்னூட்டம் கொண்டவை."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "A step-down transformer reduces the supply voltage from $220\\text{ V}$ to $11\\text{ V}$ and increases the current from $6\\text{ A}$ to $100\\text{ A}$. Then its efficiency is:",
+    "question_text_ta": "ஒரு இறக்கு மின்மாற்றி மின்மூலத்தின் மின்னழுத்த வேறுபாட்டை $220\\text{ V}$-இல் இருந்து $11\\text{ V}$ ஆகக் குறைக்கிறது மற்றும் மின்னோட்டத்தை $6\\text{ A}$-இல் இருந்து $100\\text{ A}$ ஆக உயர்த்துகிறது. அதன் பயனுறு திறன் :",
+    "options": [
+      { "key": "A", "text": "$0.12$" },
+      { "key": "B", "text": "$1.2$" },
+      { "key": "C", "text": "$0.9$" },
+      { "key": "D", "text": "$0.83$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Efficiency $\\eta = \\frac{\\text{Output Power}}{\\text{Input Power}} = \\frac{V_s I_s}{V_p I_p} = \\frac{11 \\times 100}{220 \\times 6} = \\frac{1100}{1320} = \\frac{5}{6} \\approx 0.83$.",
+    "explanation_ta": "பயனுறு திறன் $\\eta = \\frac{V_s I_s}{V_p I_p} = \\frac{11 \\times 100}{220 \\times 6} = \\frac{1100}{1320} = \\frac{5}{6} \\approx 0.83$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The electric potential of an electron is given by $V = V_0 \\ln\\left(\\frac{r}{r_0}\\right)$ where $r_0$ is a constant. If Bohr atom model is valid, then variation of radius of $n^{\\text{th}}$ orbit $r_n$ with the principal quantum number $n$ is:",
+    "question_text_ta": "ஒரு எலக்ட்ரானின் மின்னழுத்தம் $V = V_0 \\ln\\left(\\frac{r}{r_0}\\right)$ எனக் கொடுக்கப்பட்டுள்ளது. இங்கு $r_0$ ஒரு மாறிலி. மின்னழுத்தத்திற்கு போர் அணு மாதிரியைப் பயன்படுத்தினால், முதன்மை குவாண்டம் எண் $n$-ஐப் பொறுத்து $n$-வது சுற்றுபாதை $r_n$-இன் மாறுபாட்டின் தன்மை :",
+    "options": [
+      { "key": "A", "text": "$r_n \\propto \\frac{1}{n^2}$" },
+      { "key": "B", "text": "$r_n \\propto \\frac{1}{n}$" },
+      { "key": "C", "text": "$r_n \\propto n^2$" },
+      { "key": "D", "text": "$r_n \\propto n$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Force $F = e\\frac{dV}{dr} = \\frac{eV_0}{r}$. Equating to centripetal force $\\frac{mv^2}{r} = \\frac{eV_0}{r} \\Rightarrow v = \\sqrt{\\frac{eV_0}{m}}$ (independent of $n$). From Bohr's quantization $mvr_n = \\frac{nh}{2\\pi}$, since $v$ is constant, $r_n \\propto n$.",
+    "explanation_ta": "விசை $F = e\\frac{dV}{dr} = \\frac{eV_0}{r} = \\frac{mv^2}{r} \\Rightarrow v = \\sqrt{\\frac{eV_0}{m}}$ (மாறிலி). போர் விதிப்படி $mvr_n = \\frac{nh}{2\\pi}$ என்பதால் $r_n \\propto n$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Transverse nature of light is shown in:",
+    "question_text_ta": "ஒளியின் குறுக்கலை பண்பினை வெளிப்படுத்தும் நிகழ்வு :",
+    "options": [
+      { "key": "A", "text": "scattering (ஒளிச்சிதறல்)" },
+      { "key": "B", "text": "interference (குறுக்கீட்டு விளைவு)" },
+      { "key": "C", "text": "polarisation (தள விளைவு)" },
+      { "key": "D", "text": "diffraction (விளிம்பு விளைவு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Interference and diffraction occur in both longitudinal and transverse waves, whereas Polarisation occurs exclusively in transverse waves, proving the transverse nature of light.",
+    "explanation_ta": "குறுக்கீட்டு விளைவு மற்றும் விளிம்பு விளைவு ஆகியவை நெட்டலை மற்றும் குறுக்கலை இரண்டிலும் நிகழும்; ஆனால் 'தள விளைவு' (Polarisation) குறுக்கலைகளில் மட்டுமே நிகழ்வதால் இது ஒளியின் குறுக்கலைப் பண்பை நிரூபிக்கிறது."
+  }
+]

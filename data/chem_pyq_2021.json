@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The phenomenon observed when a beam of light is passed through a colloidal solution is:",
+    "question_text_ta": "ஒரு கூழ்மக்கரைசல் வழியே ஒளிக்கற்றையை செலுத்தும் போது காணக் கிடைக்கும் நிகழ்வு :",
+    "options": [
+      { "key": "A", "text": "Coagulation (திரிதல்)" },
+      { "key": "B", "text": "Cataphoresis (எதிர்மின்வாய் தொங்கலசைவு)" },
+      { "key": "C", "text": "Tyndall effect (டின்டால் விளைவு)" },
+      { "key": "D", "text": "Electrophoresis (மின்முனைக் கவர்ச்சி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "When a strong beam of light passes through a colloidal solution, the colloidal particles scatter the light and illuminate the path of the beam—a phenomenon known as the Tyndall effect.",
+    "explanation_ta": "ஒரு கூழ்மக் கரைசல் வழியே ஒளிக்கற்றையைச் செலுத்தும்போது கூழ்மத் துகள்கள் ஒளியைச் சிதறடித்து ஒளியின் பாதையைப் புலப்படச் செய்யும் நிகழ்வு 'டின்டால் விளைவு' (Tyndall effect) எனப்படும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The following set of reactions are used in refining Zirconium. This method is called as:\n$$\\text{Zr (impure)} + 2\\text{I}_2 \\xrightarrow{523\\text{ K}} \\text{ZrI}_4$$\n$$\\text{ZrI}_4 \\xrightarrow{1800\\text{ K}} \\text{Zr (pure)} + 2\\text{I}_2$$",
+    "question_text_ta": "சிர்கோனியத்தினை தூய்மையாக்கலில் பின்வரும் வினைகள் பயன்படுகின்றன. இம்முறை ________ என அழைக்கப்படுகிறது.\n$$\\text{Zr (மாசு)} + 2\\text{I}_2 \\xrightarrow{523\\text{ K}} \\text{ZrI}_4$$\n$$\\text{ZrI}_4 \\xrightarrow{1800\\text{ K}} \\text{Zr (தூய)} + 2\\text{I}_2$$",
+    "options": [
+      { "key": "A", "text": "Zone refining (புலத்தூய்மையாக்கல்)" },
+      { "key": "B", "text": "Liquation (உருக்கிப் பிரித்தல்)" },
+      { "key": "C", "text": "Mond's process (மான்ட் முறை)" },
+      { "key": "D", "text": "Van Arkel process (வான் ஆர்கல் முறை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The Van Arkel method (vapour phase refining) refines Zirconium ($\\text{Zr}$) and Titanium ($\\text{Ti}$) by converting the crude metal into volatile tetraiodide ($\\text{ZrI}_4$) at $523\\text{ K}$ and thermally decomposing it on a tungsten filament at $1800\\text{ K}$.",
+    "explanation_ta": "சிர்கோனியம் மற்றும் டைட்டேனியம் ஆகியவற்றை அயோடினுடன் வினைப்படுத்தி ஆவியாகும் டெட்ராஅயோடைடாக மாற்றி, $1800\\text{ K}$ வெப்பநிலையில் சிதைத்துத் தூய உலோகம் பெறும் முறை 'வான் ஆர்கல் முறை' (Van Arkel process) எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Match the following:\n(1) Emulsion — (i) Whipped Cream\n(2) Gel — (ii) Ink\n(3) Foam — (iii) Cream\n(4) Sol — (iv) Butter",
+    "question_text_ta": "பொருத்துக :\n(1) பால்மம் — (i) கலக்கப்பட்ட கிரீம்\n(2) ஜெல் — (ii) இங்க்\n(3) நுரை — (iii) கிரீம்\n(4) கூழ்ம கரைசல் — (iv) வெண்ணெய்",
+    "options": [
+      { "key": "A", "text": "(1) - (iv), (2) - (iii), (3) - (ii), (4) - (i)" },
+      { "key": "B", "text": "(1) - (iii), (2) - (i), (3) - (ii), (4) - (iv)" },
+      { "key": "C", "text": "(1) - (ii), (2) - (i), (3) - (iv), (4) - (iii)" },
+      { "key": "D", "text": "(1) - (iii), (2) - (iv), (3) - (i), (4) - (ii)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Cream is a liquid-in-liquid Emulsion (1-iii); Butter is a liquid-in-solid Gel (2-iv); Whipped cream is a gas-in-liquid Foam (3-i); and Ink is a solid-in-liquid Sol (4-ii).",
+    "explanation_ta": "கிரீம் — பால்மம் (1-iii), வெண்ணெய் — ஜெல் (2-iv), கலக்கப்பட்ட கிரீம் — நுரை (3-i), இங்க் — கூழ்ம கரைசல் (4-ii)."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The pyrimidine bases present in DNA are:",
+    "question_text_ta": "DNA-வில் காணப்படும் பிரிமிடின் காரங்கள் :",
+    "options": [
+      { "key": "A", "text": "Cytosine and Thymine (சைட்டோசின் மற்றும் தையமின்)" },
+      { "key": "B", "text": "Cytosine and Adenine (சைட்டோசின் மற்றும் அடினைன்)" },
+      { "key": "C", "text": "Cytosine and Uracil (சைட்டோசின் மற்றும் யுராசில்)" },
+      { "key": "D", "text": "Cytosine and Guanine (சைட்டோசின் மற்றும் குவானைன்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "DNA contains two purine bases (Adenine and Guanine) and two pyrimidine bases: Cytosine (C) and Thymine (T). (In RNA, Thymine is replaced by Uracil).",
+    "explanation_ta": "DNA-வில் உள்ள பிரிமிடின் காரங்கள் சைட்டோசின் (Cytosine) மற்றும் தையமின் (Thymine) ஆகும் (RNA-வில் தையமினுக்குப் பதிலாக யுராசில் இருக்கும்)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The $\\text{pH}$ of an aqueous solution is zero. The solution is:",
+    "question_text_ta": "ஒரு நீரிய கரைசலின் $\\text{pH}$ மதிப்பு பூஜ்ஜியம் எனில், அந்த கரைசல் :",
+    "options": [
+      { "key": "A", "text": "Neutral (நடுநிலைத்தன்மை கொண்டது)" },
+      { "key": "B", "text": "Slightly acidic (சிறிதளவு அமிலத்தன்மை கொண்டது)" },
+      { "key": "C", "text": "Basic (காரத்தன்மை கொண்டது)" },
+      { "key": "D", "text": "Strongly acidic (அதிக அமிலத்தன்மை கொண்டது)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Since $\\text{pH} = -\\log_{10}[\\text{H}_3\\text{O}^+]$, $\\text{pH} = 0$ corresponds to $[\\text{H}_3\\text{O}^+] = 10^0 = 1\\text{ M}$, which represents a strongly acidic aqueous solution.",
+    "explanation_ta": "$\\text{pH} = -\\log_{10}[\\text{H}_3\\text{O}^+] = 0$ எனில் $[\\text{H}_3\\text{O}^+] = 1\\text{ M}$ ஆகும்; எனவே இக்கரைசல் 'அதிக அமிலத்தன்மை கொண்டது' (Strongly acidic)."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "On reacting with neutral Ferric Chloride, Phenol gives:",
+    "question_text_ta": "பீனால் நடுநிலை பெர்ரிக் குளோரைடுடன் வினைபுரிந்து தரும் நிறம் :",
+    "options": [
+      { "key": "A", "text": "Dark green colour (அடர் பச்சை நிறம்)" },
+      { "key": "B", "text": "Red colour (சிவப்பு நிறம்)" },
+      { "key": "C", "text": "No colouration (எவ்வித நிறமும் உருவாவதில்லை)" },
+      { "key": "D", "text": "Violet colour (ஊதா நிறம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Phenol reacts with neutral Ferric Chloride ($\\text{FeCl}_3$) solution to form a water-soluble violet-coloured complex $[\\text{Fe}(\\text{OC}_6\\text{H}_5)_6]^{3-}$.",
+    "explanation_ta": "பீனால் நடுநிலை பெர்ரிக் குளோரைடு ($\\text{FeCl}_3$) கரைசலுடன் வினைபுரிந்து 'ஊதா நிற' (Violet colour) அணைவுச் சேர்மத்தைத் தருகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "IUPAC name for the amine $\\text{H}_2\\text{N}-\\text{CH}_2-(\\text{CH}_2)_4-\\text{CH}_2-\\text{NH}_2$:",
+    "question_text_ta": "$\\text{H}_2\\text{N}-\\text{CH}_2-(\\text{CH}_2)_4-\\text{CH}_2-\\text{NH}_2$ என்ற சேர்மத்தின் IUPAC பெயர் :",
+    "options": [
+      { "key": "A", "text": "Heptane-1, 7-diamine (ஹெப்டேன்-1, 7-டையமீன்)" },
+      { "key": "B", "text": "Hexamethylene diamine (ஹெக்சாமெத்திலீன் டையமீன்)" },
+      { "key": "C", "text": "Hexane-1, 6-amine (ஹெக்சேன்-1, 6-அமீன்)" },
+      { "key": "D", "text": "Hexane-1, 6-diamine (ஹெக்சேன்-1, 6-டையமீன்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The straight carbon chain contains $1 + 4 + 1 = 6$ carbon atoms (hexane) with two $-\\text{NH}_2$ groups at positions 1 and 6, giving the IUPAC name Hexane-1,6-diamine.",
+    "explanation_ta": "நேர்க்கோட்டுச் சங்கிலியில் $6$ கார்பன் அணுக்கள் (ஹெக்சேன்) மற்றும் 1, 6-ஆவது இடங்களில் இரு $-\\text{NH}_2$ தொகுதிகள் உள்ளதால் இதன் IUPAC பெயர் 'ஹெக்சேன்-1, 6-டையமீன்' (Hexane-1, 6-diamine) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The number of electrons that have a total charge of $9650\\text{ Coulombs}$ is:",
+    "question_text_ta": "மொத்தமாக $9650\\text{ கூலூம்கள்}$ மின்னூட்டத்தைப் பெற்றுள்ள எலக்ட்ரான்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$6.022 \\times 10^{22}$" },
+      { "key": "B", "text": "$6.22 \\times 10^{23}$" },
+      { "key": "C", "text": "$6.022 \\times 10^{-34}$" },
+      { "key": "D", "text": "$6.022 \\times 10^{24}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$1\\text{ Faraday} = 96500\\text{ C}$ corresponds to $1\\text{ mole}$ of electrons ($6.022 \\times 10^{23}$). Therefore, $9650\\text{ C} = 0.1\\text{ Faraday}$, which contains $0.1 \\times 6.022 \\times 10^{23} = 6.022 \\times 10^{22}$ electrons.",
+    "explanation_ta": "$1\\text{ ஃபாரடே} = 96500\\text{ C}$ என்பது $6.022 \\times 10^{23}$ எலக்ட்ரான்களைக் கொண்டது. எனவே $9650\\text{ C} = 0.1\\text{ F}$ மின்னூட்டத்தில் உள்ள எலக்ட்ரான்களின் எண்ணிக்கை $6.022 \\times 10^{22}$ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the following is not $sp^2$ hybridised?",
+    "question_text_ta": "பின்வருவனவற்றுள் $sp^2$ இனக்கலப்பு இல்லாதது எது?",
+    "options": [
+      { "key": "A", "text": "Fullerene (ஃபுல்லரின்)" },
+      { "key": "B", "text": "Graphite (கிராஃபைட்)" },
+      { "key": "C", "text": "Diamond (வைரம்)" },
+      { "key": "D", "text": "Graphene (கிராஃபீன்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Diamond, each carbon atom is tetrahedrally bonded to four other carbon atoms via $\\sigma$-bonds and is $sp^3$ hybridised, whereas Graphite, Graphene, and Fullerene all contain $sp^2$ hybridised carbon atoms.",
+    "explanation_ta": "வைரத்தில் (Diamond) ஒவ்வொரு கார்பன் அணுவும் $sp^3$ இனக்கலப்பில் உள்ளது; கிராஃபைட், கிராஃபீன் மற்றும் ஃபுல்லரின் ஆகியவை $sp^2$ இனக்கலப்பு கொண்டவை."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "$\\text{CH}_3\\text{-OH} + \\text{CO} \\xrightarrow{\\text{Rh/Ir complex}} \\text{?}$",
+    "question_text_ta": "$\\text{CH}_3\\text{-OH} + \\text{CO} \\xrightarrow{\\text{Rh/Ir அணைவு}} \\text{?}$",
+    "options": [
+      { "key": "A", "text": "Poly propylene (பாலி புரப்பிலீன்)" },
+      { "key": "B", "text": "Butan-1-al (பியூட்டன்-1-அல்)" },
+      { "key": "C", "text": "Acetic acid (அசிட்டிக் அமிலம்)" },
+      { "key": "D", "text": "Acetate (அசிட்டேட்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In the Monsanto industrial process, methanol ($\\text{CH}_3\\text{OH}$) reacts with carbon monoxide ($\\text{CO}$) in the presence of a Rhodium or Iridium catalyst complex to form Acetic acid ($\\text{CH}_3\\text{COOH}$). (Note: In the DGE printed paper, '$\\text{CH}_3\\text{-OH}$' had a typo as '$\\text{CH}_3\\text{-CHO}$').",
+    "explanation_ta": "மான்சான்டோ தொகுப்பு முறையில் மெத்தனால் ($\\text{CH}_3\\text{OH}$) மற்றும் கார்பன் மோனாக்சைடு ($\\text{CO}$) ஆகியவை ரோடியம்/இரிடியம் ($\text{Rh/Ir}$) அணைவு வினைவேகமாற்றி முன்னிலையில் வினைபுரிந்து 'அசிட்டிக் அமிலத்தைத்' (Acetic acid) தருகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The crystal with a metal deficiency defect is:",
+    "question_text_ta": "உலோக குறையுள்ள குறைபாடு காணப்படும் படிகம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{ZnO}$" },
+      { "key": "B", "text": "$\\text{NaCl}$" },
+      { "key": "C", "text": "$\\text{KCl}$" },
+      { "key": "D", "text": "$\\text{FeO}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Ferrous oxide ($\\text{FeO}$) exhibits metal deficiency defect because some $\\text{Fe}^{2+}$ ions are missing from the crystal lattice and electrical neutrality is maintained by nearby $\\text{Fe}^{2+}$ ions oxidizing to $\\text{Fe}^{3+}$ (typical composition $\\text{Fe}_{0.95}\\text{O}$).",
+    "explanation_ta": "ஃபெர்ரஸ் ஆக்சைடு ($\\text{FeO}$) படிகத்தில் சில $\\text{Fe}^{2+}$ அயனிகள் அணிக்கோவைப் புள்ளிகளிலிருந்து விடுபட்டு, மின்நடுநிலைத்தன்மையைப் பராமரிக்கச் சில $\\text{Fe}^{2+}$ அயனிகள் $\\text{Fe}^{3+}$ அயனிகளாக மாறுவதால் உலோகக் குறையுள்ள குறைபாடு ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "In the following reaction:\n$$\\text{HC}\\equiv\\text{CH} \\xrightarrow{\\text{H}_2\\text{SO}_4 / \\text{HgSO}_4} X$$\nProduct '$X$' will not give:",
+    "question_text_ta": "பின்வரும் வினையில்,\n$$\\text{HC}\\equiv\\text{CH} \\xrightarrow{\\text{H}_2\\text{SO}_4 / \\text{HgSO}_4} X$$\nவிளைபொருள் '$X$' ஆனது ________ சோதனையைத் தராது.",
+    "options": [
+      { "key": "A", "text": "Iodoform test (அயோடோஃபார்ம் சோதனை)" },
+      { "key": "B", "text": "Tollen's test (டாலன்ஸ் சோதனை)" },
+      { "key": "C", "text": "Fehling solution test (ஃபெலிங் கரைசல் சோதனை)" },
+      { "key": "D", "text": "Victor Meyer test (விக்டர் மேயர் சோதனை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Hydration of acetylene ($\\text{HC}\\equiv\\text{CH}$) in the presence of $\\text{H}_2\\text{SO}_4/\\text{HgSO}_4$ produces acetaldehyde ($\\text{CH}_3\\text{CHO}$). Acetaldehyde gives positive Iodoform, Tollen's, and Fehling's tests, but does NOT give Victor Meyer's test (which is used to distinguish primary, secondary, and tertiary alcohols).",
+    "explanation_ta": "அசிட்டிலீன் $\\text{H}_2\\text{SO}_4/\\text{HgSO}_4$ முன்னிலையில் நீரேற்றம் அடைந்து அசிட்டால்டிஹைடை ($\\text{CH}_3\\text{CHO}$) தருகிறது. அசிட்டால்டிஹைடு அயோடோஃபார்ம், டாலன்ஸ் மற்றும் ஃபெலிங் சோதனைகளைத் தரும்; ஆனால் ஆல்கஹால்களை வேறுபடுத்தும் 'விக்டர் மேயர் சோதனையைத்' (Victor Meyer test) தராது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "According to the Arrhenius equation $k = A e^{-E_a / RT}$, what is the shape of the plot of $\\ln k$ (or $\\log k$) versus $\\frac{1}{T}$ over the entire temperature range?",
+    "question_text_ta": "அர்ஹீனியஸ் சமன்பாடு $k = A e^{-E_a / RT}$-ன் படி, வெப்பநிலை முழுமைக்கும் $\\ln k$ (அல்லது $\\log k$) மற்றும் $\\frac{1}{T}$ ஆகியவற்றிற்கு இடையேயான வரைபடத்தின் வடிவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Exponentially decreasing curve (அடுக்குக்குறி முறையில் குறையும் வளைகோடு)" },
+      { "key": "B", "text": "Straight line with negative slope (எதிர்குறி சாய்வு கொண்ட நேர்க்கோடு)" },
+      { "key": "C", "text": "Straight line with positive slope (நேர்குறி சாய்வு கொண்ட நேர்க்கோடு)" },
+      { "key": "D", "text": "Parabola opening upwards (மேல்நோக்கித் திறந்த பரவளையம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Taking natural logarithm of the Arrhenius equation gives $\\ln k = \\ln A - \\left(\\frac{E_a}{R}\\right)\\frac{1}{T}$ (and $\\log k = \\log A - \\frac{E_a}{2.303 R}\\frac{1}{T}$), which is of the form $y = c - mx$—a straight line with a negative slope (represented by graph (b)).",
+    "explanation_ta": "அர்ஹீனியஸ் சமன்பாட்டிற்கு மடக்கை எடுக்க $\\ln k = \\ln A - \\left(\\frac{E_a}{R}\\right)\\frac{1}{T}$ கிடைக்கிறது. இது $y = c - mx$ வடிவில் உள்ளதால் எதிர்குறி சாய்வு கொண்ட நேர்க்கோடாகும் (வரைபடம் b)."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which one of the following compounds is not formed?",
+    "question_text_ta": "பின்வரும் சேர்மங்களில் உருவாக வாய்ப்பில்லாத சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "$\\text{XeF}_2$" },
+      { "key": "B", "text": "$\\text{XeOF}_4$" },
+      { "key": "C", "text": "$\\text{NeF}_2$" },
+      { "key": "D", "text": "$\\text{XeO}_3$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Neon ($\\text{Ne}$) has a very high first ionization enthalpy and lacks vacant d-orbitals in its valence shell, so it forms no stable chemical compounds such as $\\text{NeF}_2$.",
+    "explanation_ta": "நியான் ($\\text{Ne}$) மிக அதிக அயனியாக்கும் ஆற்றலையும், வெற்றிட d-ஆர்பிட்டால்கள் இல்லாத நிலையையும் பெற்றிருப்பதால் $\\text{NeF}_2$ போன்ற சேர்மங்களை உருவாக்காது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "In $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$, the co-ordination number of $\\text{Fe}^{2+}$ is:",
+    "question_text_ta": "$\\text{K}_4[\\text{Fe}(\\text{CN})_6]$-இல் $\\text{Fe}^{2+}$-ன் அணைவு எண் :",
+    "options": [
+      { "key": "A", "text": "$4$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$3$" },
+      { "key": "D", "text": "$6$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In $[\\text{Fe}(\\text{CN})_6]^{4-}$, the central $\\text{Fe}^{2+}$ ion is bonded to six monodentate cyanide ($\\text{CN}^-$) ligands, so its coordination number is $6$.",
+    "explanation_ta": "$[\\text{Fe}(\\text{CN})_6]^{4-}$ அணைவு அயனியில் மைய உலோக அயனியான $\\text{Fe}^{2+}$ ஆறு ஒருமுனை ஈனிகளுடன் ($\\text{CN}^-$) இணைக்கப்பட்டுள்ளதால் அதன் அணைவு எண் $6$ ஆகும்."
+  }
+]

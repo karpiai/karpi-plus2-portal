@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which of the following is the primary function of management?",
+    "question_text_ta": "மேலாண்மையின் முதன்மைப் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Planning (திட்டமிடுதல்)" },
+      { "key": "B", "text": "Controlling" },
+      { "key": "C", "text": "Innovating" },
+      { "key": "D", "text": "Decision-making" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Planning is the primary and fundamental function of management upon which all other managerial activities depend.",
+    "explanation_ta": "திட்டமிடுதல் என்பது மேலாண்மையின் முதன்மைப் பணியாகும்; திட்டமிடாமல் எந்தவொரு பணியையும் தொடங்கவோ செய்யவோ முடியாது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which of the following is NOT a main function of management?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மேலாண்மையின் முதன்மைப் பணி அல்ல?",
+    "options": [
+      { "key": "A", "text": "Decision-making (முடிவெடுத்தல் - இது துணைப்பணி)" },
+      { "key": "B", "text": "Planning" },
+      { "key": "C", "text": "Organising" },
+      { "key": "D", "text": "Staffing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Decision-making is categorized as a subsidiary function of management, whereas Planning, Organising, and Staffing are main functions.",
+    "explanation_ta": "முடிவெடுத்தல் என்பது மேலாண்மையின் துணைப் பணியாகும் (Subsidiary function); மற்றவை முதன்மைப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which managerial function is included and interwoven in every single managerial function?",
+    "question_text_ta": "ஒவ்வொரு மேலாண்மைப் பணியிலும் உள்ளடங்கிப் பின்னிப்பிணைந்துள்ள பணி எது?",
+    "options": [
+      { "key": "A", "text": "Co-ordinating (ஒருங்கிணைத்தல்)" },
+      { "key": "B", "text": "Controlling" },
+      { "key": "C", "text": "Staffing" },
+      { "key": "D", "text": "Organising" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Co-ordination is considered the essence of management and is inherently included across planning, organising, staffing, directing, motivating, and controlling.",
+    "explanation_ta": "ஒருங்கிணைத்தல் என்பது திட்டமிடுதல், ஒழுங்கமைத்தல், பணியமர்த்தல் உள்ளிட்ட அனைத்து மேலாண்மைப் பணிகளிலும் உள்ளடங்கியுள்ள உயிர்நாடியாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which of the following is known as the verification function of management?",
+    "question_text_ta": "பின்வருவனவற்றுள் மேலாண்மையின் சரிபார்த்தல் பணி (Verification function) என்று அழைக்கப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Controlling (கட்டுப்படுத்துதல்)" },
+      { "key": "B", "text": "Planning" },
+      { "key": "C", "text": "Organising" },
+      { "key": "D", "text": "Staffing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Controlling verifies whether actual performance conforms to predetermined planned standards and identifies deviations for corrective action.",
+    "explanation_ta": "முன்கூட்டியே திட்டமிட்ட தரநிலைகளுடன் உண்மையான செயல்பாடுகளை ஒப்பிட்டு சரிபார்க்கும் பணியாக கட்டுப்படுத்துதல் விளங்குகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Organizational goals are achieved with the willing cooperation and enhanced speed of workers through:",
+    "question_text_ta": "தொழிலாளர்களின் விருப்பத்துடனும் வேகத்துடனும் இலக்குகள் எதன் துணையுடன் அடையப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Motivation (ஊக்கப்படுத்துதல்)" },
+      { "key": "B", "text": "Controlling" },
+      { "key": "C", "text": "Planning" },
+      { "key": "D", "text": "Staffing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Motivation creates willingness on the part of workers, increases the speed of performance, and helps accomplish goals effectively.",
+    "explanation_ta": "பணியாளர்களிடையே விருப்பத்தையும் பணிபுரியும் வேகத்தையும் அதிகரித்து நிறுவன இலக்குகளை அடைய ஊக்கப்படுத்துதல் உதவுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which traditional proverbs provide the logical basis for the planning function?",
+    "question_text_ta": "திட்டமிடுதல் பணிக்கு தர்க்கரீதியான அடிப்படையாக விளங்கும் பழமொழிகள் எவை?",
+    "options": [
+      { "key": "A", "text": "'Look Before you Leap' and 'Think Before you Act' (ஆழம் தெரியாமல் காலை விடாதே / செய்வன திருந்தச் செய்)" },
+      { "key": "B", "text": "'Time and tide wait for no man'" },
+      { "key": "C", "text": "'Make hay while the sun shines'" },
+      { "key": "D", "text": "'A stitch in time saves nine'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Proverbs like 'Think Before you Act' and 'Look Before you Leap' highlight deciding in advance before embarking on any action, forming the foundation of planning.",
+    "explanation_ta": "'செய்வதற்கு முன் சிந்தி' மற்றும் 'பாயும் முன் பார்' போன்ற பழமொழிகள் முன்கூட்டியே திட்டமிடுதலின் முக்கியத்துவத்தை விளக்குகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "The managerial function of placing the right person in the right job is termed as:",
+    "question_text_ta": "'சரியான நபரை சரியான பணிக்கு அமர்த்துவது' என்று அழைக்கப்படும் மேலாண்மைப் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Staffing (பணியமர்த்தல்)" },
+      { "key": "B", "text": "Directing" },
+      { "key": "C", "text": "Organising" },
+      { "key": "D", "text": "Controlling" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Staffing comprises recruitment, selection, placement, training, appraisal, and retaining the right personnel for designated roles.",
+    "explanation_ta": "தகுதியான நபர்களைத் தேர்வு செய்து தகுதிக்கேற்ற சரியான பணிகளில் அமர்த்துவதே பணியமர்த்தல் பணியாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Establishing a network of relationships, assigning work, and delegating authority with accountability is part of:",
+    "question_text_ta": "பணியாளர்களிடையே இணக்கமான உறவை ஏற்படுத்தி, பணிகளைப் பிரித்து, அதிகாரமும் பொறுப்பும் ஒப்படைக்கும் பணி:",
+    "options": [
+      { "key": "A", "text": "Organising (ஒழுங்கமைத்தல்)" },
+      { "key": "B", "text": "Planning" },
+      { "key": "C", "text": "Directing" },
+      { "key": "D", "text": "Controlling" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Organising establishes harmonious working relationships and structural hierarchy by assigning duties, delegating authority, and creating accountability.",
+    "explanation_ta": "நிறுவன உறுப்பினர்களிடையே முறையான உறவை ஏற்படுத்தி, பொறுப்புகளையும் அதிகாரங்களையும் பகிர்ந்தளிப்பது ஒழுங்கமைத்தல் எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which main function denotes guiding, leading, communicating with, and instructing subordinates on an ongoing basis?",
+    "question_text_ta": "கீழ்நிலைப் பணியாளர்களுக்குத் தொடர்ந்து வழிகாட்டுதல், தலைமை தாங்குதல் மற்றும் தொடர்பு கொள்ளுதல் ஆகியவற்றை உள்ளடக்கிய முதன்மைப் பணி:",
+    "options": [
+      { "key": "A", "text": "Directing (இயக்குவித்தல்)" },
+      { "key": "B", "text": "Planning" },
+      { "key": "C", "text": "Staffing" },
+      { "key": "D", "text": "Organising" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Directing guides and oversees subordinates to ensure tasks are completed according to plans through leadership, instruction, and communication.",
+    "explanation_ta": "பணியாளர்களுக்கு அறிவுரைகள் வழங்கி, அவர்களைத் தகுந்த முறையில் வழிநடத்திச் செல்லும் பணி இயக்குவித்தல் ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which of the following is a subsidiary function of management?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மேலாண்மையின் துணைப்பணியாகும்?",
+    "options": [
+      { "key": "A", "text": "Innovation (புதுமைப்படுத்துதல்)" },
+      { "key": "B", "text": "Staffing" },
+      { "key": "C", "text": "Controlling" },
+      { "key": "D", "text": "Directing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The subsidiary functions of management are Innovation, Representation, Decision-making, and Communication.",
+    "explanation_ta": "புதுமைப்படுத்துதல், பிரதிநிதித்துவம், முடிவெடுத்தல், மற்றும் தகவல் தொடர்பு ஆகியவை மேலாண்மையின் துணைப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Preparing personnel and the enterprise to adapt to ongoing technological and market changes is called:",
+    "question_text_ta": "வணிக உலகில் ஏற்படும் தொடர்ச்சியான மாற்றங்களை எதிர்கொள்ள நிறுவனத்தையும் பணியாளர்களையும் தயார்படுத்துவது:",
+    "options": [
+      { "key": "A", "text": "Innovation (புதுமைப்படுத்துதல்)" },
+      { "key": "B", "text": "Representation" },
+      { "key": "C", "text": "Co-ordination" },
+      { "key": "D", "text": "Controlling" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Innovation involves developing new products, production methods, packaging designs, or cost-saving techniques to meet changing consumer and market demands.",
+    "explanation_ta": "புதிய தயாரிப்புகள், நவீன தொழில்நுட்பங்கள் மற்றும் புதிய வடிவமைப்பு மூலம் வாடிக்கையாளர்களைத் திருப்திப்படுத்துவது புதுமைப்படுத்துதலாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "When a manager acts as an ambassador and deals with customers, suppliers, banks, and government authorities, which subsidiary function is being performed?",
+    "question_text_ta": "ஒரு மேலாளர் வாடிக்கையாளர்கள், வங்கிகள், மற்றும் அரசு அதிகாரிகளுடன் தொடர்பு கொள்ளும்போது எந்தத் துணைப் பணியைச் செய்கிறார்?",
+    "options": [
+      { "key": "A", "text": "Representation (பிரதிநிதித்துவம்)" },
+      { "key": "B", "text": "Innovation" },
+      { "key": "C", "text": "Decision-making" },
+      { "key": "D", "text": "Staffing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under the representation function, a manager acts as the official representative and spokesperson of the enterprise with external stakeholders.",
+    "explanation_ta": "வெளி உலகத்துடனும், அரசு, வங்கி மற்றும் பிற அமைப்புகளுடனும் நல்லுறவை பேணி நிறுவனத்தின் முகமாக செயல்படுவது பிரதிநிதித்துவப் பணியாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "The transmission of human thoughts, instructions, and opinions from one person to another in an enterprise is called:",
+    "question_text_ta": "மனித எண்ணங்கள், கருத்துக்கள் மற்றும் உத்தரவுகளை ஒருவரிடமிருந்து மற்றொருவருக்கு கடத்துவது எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Communication (தகவல் தொடர்பு)" },
+      { "key": "B", "text": "Motivation" },
+      { "key": "C", "text": "Staffing" },
+      { "key": "D", "text": "Innovation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Communication transfers instructions and ideas, letting workers know what should be done, where, how, and when.",
+    "explanation_ta": "எதைச் செய்ய வேண்டும், எங்கு, எப்படி, எப்போது செய்ய வேண்டும் என்பதைப் பணியாளர்களுக்குத் தெரியப்படுத்துவது தகவல் தொடர்பாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "As the size of an organization increases, the difficulty of achieving effective co-ordination:",
+    "question_text_ta": "ஒரு நிறுவனத்தின் அளவு விரிவடையும் போது, திறம்பட ஒருங்கிணைப்பை ஏற்படுத்துவதில் உள்ள சிரமம்:",
+    "options": [
+      { "key": "A", "text": "Increases (அதிகரிக்கிறது)" },
+      { "key": "B", "text": "Decreases" },
+      { "key": "C", "text": "Remains unchanged" },
+      { "key": "D", "text": "Becomes zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As an enterprise grows in size and division of labor widens, harmonizing diverse departments and individuals becomes more complex and challenging.",
+    "explanation_ta": "நிறுவனத்தின் அளவு விரிவடையும் போது பல்வேறு பிரிவுகளையும் மனிதர்களையும் ஒன்றிணைப்பது கடினமாகி ஒருங்கிணைப்பின் சிரமம் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "The idiom 'Passing the buck' commonly used in management accountability means:",
+    "question_text_ta": "மேலாண்மையில் 'பொறுப்பைத் தட்டிக்கழித்தல்' (Passing the buck) என்ற தொடரின் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Shifting or reassigning blame and responsibility to another person (பழி அல்லது பொறுப்பை வேறொருவர் மீது சுமத்துதல்)" },
+      { "key": "B", "text": "Sharing profits equally" },
+      { "key": "C", "text": "Paying daily wages to workers" },
+      { "key": "D", "text": "Passing company circulars" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "'Passing the buck' refers to avoiding personal accountability by deflecting blame or duty onto another person or department.",
+    "explanation_ta": "ஒரு தோல்விக்கோ அல்லது பணிக்குமான பொறுப்பையோ பழியையோ வேறொருவர் மீது மாற்றுவதே 'Passing the buck' எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Arranging remedial training for under-performing employees is an outcome of which managerial function?",
+    "question_text_ta": "குறைவாக செயல்படும் ஊழியர்களுக்குத் திருத்தப் பயிற்சி அளிப்பது எந்த மேலாண்மைப் பணியின் விளைவாகும்?",
+    "options": [
+      { "key": "A", "text": "Controlling (கட்டுப்படுத்துதல்)" },
+      { "key": "B", "text": "Staffing" },
+      { "key": "C", "text": "Planning" },
+      { "key": "D", "text": "Innovation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The control function evaluates performance against standards, spots under-performers, and initiates corrective actions such as remedial training.",
+    "explanation_ta": "கட்டுப்படுத்துதல் பணி மூலமே தரநிலையை எட்டாத பணியாளர்கள் கண்டறியப்பட்டு அவர்களுக்கு மறுபயிற்சி அளிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which of the following channels is commonly used by management to direct and inform employees of company policies?",
+    "question_text_ta": "பணியாளர்களுக்குத் தகவல்களையும் வழிகாட்டல்களையும் வழங்க மேலாண்மை பயன்படுத்தும் கருவி எது?",
+    "options": [
+      { "key": "A", "text": "Circulars, notice boards, and instruction manuals (சுற்றறிக்கைகள், தகவல் பலகைகள் மற்றும் கையேடுகள்)" },
+      { "key": "B", "text": "Share capital certificates" },
+      { "key": "C", "text": "Annual dividend warrants" },
+      { "key": "D", "text": "Debenture bonds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management keeps employees informed via operational media like circulars, handbooks, instruction manuals, notice boards, newsletters, and meetings.",
+    "explanation_ta": "சுற்றறிக்கைகள், செய்தி மடல்கள், தகவல் பலகைகள் மற்றும் பயிற்சிக் கையேடுகள் மூலம் வழிகாட்டுதல்கள் வழங்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Decision-making in an enterprise is essential because it:",
+    "question_text_ta": "நிறுவனத்தில் முடிவெடுத்தல் பணி இன்றியமையாததாகக் கருதப்படக் காரணம்:",
+    "options": [
+      { "key": "A", "text": "Facilitates smooth day-to-day functioning and selects optimal alternatives (அன்றாட பணிகள் தடையின்றி நடக்கவும் சிறந்த வழியைத் தேர்ந்தெடுக்கவும் உதவுகிறது)" },
+      { "key": "B", "text": "Eliminates the requirement of subordinates" },
+      { "key": "C", "text": "Replaces the need for planning entirely" },
+      { "key": "D", "text": "Guarantees immediate zero-cost production" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every employee and manager makes daily choices among alternatives, ensuring operational continuity and problem resolution.",
+    "explanation_ta": "பல்வேறு மாற்று வழிகளிலிருந்து சிறந்ததைத் தேர்ந்தெடுத்து பணிகளைச் சீராக நடத்த முடிவெடுத்தல் அவசியமாகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Performance appraisal, promotion of competent staff, and retirement procedures fall under which function?",
+    "question_text_ta": "பணியாளர்களின் பணித்திறன் மதிப்பீடு, பதவி உயர்வு மற்றும் பணி ஓய்வு நடைமுறைகள் எந்தப் பணியின் கீழ் வருகின்றன?",
+    "options": [
+      { "key": "A", "text": "Staffing (பணியமர்த்தல்)" },
+      { "key": "B", "text": "Organising" },
+      { "key": "C", "text": "Controlling" },
+      { "key": "D", "text": "Directing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Staffing covers the full employee lifecycle, from selection and training to appraisal, promotion, and retirement.",
+    "explanation_ta": "பணியாளர் தேர்வு, பயிற்சி, பணித்திறன் மதிப்பாய்வு, பதவி உயர்வு மற்றும் பணி ஓய்வு ஆகியவை பணியமர்த்தல் பணியின் கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Managerial functions are described as 'time specific, institution specific, and country specific' because:",
+    "question_text_ta": "மேலாண்மைப் பணிகள் 'காலம், நிறுவனம் மற்றும் நாடு சார்ந்தவை' எனக் குறிப்பிடக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Managerial practices evolve over time and adapt to socio-economic environments (மேலாண்மைப் பணிகள் காலத்திற்கேற்பவும் சமூகச் சூழலுக்கேற்பவும் மாறுகின்றன)" },
+      { "key": "B", "text": "Management laws are rigid and never change" },
+      { "key": "C", "text": "Management functions apply only in manufacturing units" },
+      { "key": "D", "text": "They operate exclusively in government ministries" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Managerial techniques in the industrial revolution differed from the 19th and 20th centuries and continue to evolve across countries, institutions, and cultures.",
+    "explanation_ta": "தொழிற்புரட்சி காலத்து மேலாண்மை முறைகள் 20-ஆம் நூற்றாண்டிலும் நவீன காலகட்டத்திலும் பல மாறுதல்களைக் கண்டு சூழலுக்கேற்ப தகவமைத்துக் கொண்டுள்ளன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Workers' motivation is enhanced by both monetary and non-monetary incentives. Which of the following is a non-monetary incentive?",
+    "question_text_ta": "பணியாளர்களை ஊக்கப்படுத்தும் பணமில்லா ஊக்குவிப்பு (Non-monetary incentive) எது?",
+    "options": [
+      { "key": "A", "text": "Job recognition, praise, and fair treatment (பாராட்டு, அங்கீகாரம் மற்றும் நியாயமான அணுகுமுறை)" },
+      { "key": "B", "text": "Annual cash bonus" },
+      { "key": "C", "text": "Special sales commission" },
+      { "key": "D", "text": "Salary increment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Non-monetary incentives include recognition, respectful communication, safe working conditions, appreciation, and growth opportunities rather than direct cash payments.",
+    "explanation_ta": "நேரடி பண உதவி அல்லாமல் அங்கீகாரம், நற்பெயர், பாராட்டு மற்றும் பணிப் பாதுகாப்பு ஆகியவை பணமில்லா ஊக்கிகளாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Synchronization of actual performance with predetermined targets is achieved through which two complementary functions?",
+    "question_text_ta": "உண்மையான செயல்பாட்டை திட்டமிட்ட இலக்குகளுடன் ஒப்பிட்டு இணைக்க உதவும் இரு மேலாண்மைப் பணிகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Planning and Controlling (திட்டமிடுதல் மற்றும் கட்டுப்படுத்துதல்)" },
+      { "key": "B", "text": "Staffing and Directing" },
+      { "key": "C", "text": "Innovation and Representation" },
+      { "key": "D", "text": "Organising and Motivating" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Planning sets the targets and standards, while controlling measures actual outputs against those targets to correct deviations.",
+    "explanation_ta": "திட்டமிடுதல் இலக்குகளை நிர்ணயிக்கிறது; கட்டுப்படுத்துதல் உண்மையான சாதனைகளை அளவிட்டு இலக்குகளுடன் ஒப்பிடுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Generation Z workers entering the modern workforce are motivated primarily by:",
+    "question_text_ta": "நவீன பணியிடங்களில் இணையும் ஜெனரேஷன் Z (Gen Z) பணியாளர்களை முதன்மையாக ஈர்க்கும் அம்சம் எது?",
+    "options": [
+      { "key": "A", "text": "Flexible schedules, tech-centered workplaces, and transparent feedback (நெகிழ்வான வேலை நேரம், தொழில்நுட்ப சூழல் மற்றும் வெளிப்படைத்தன்மை)" },
+      { "key": "B", "text": "Rigid military-style commands" },
+      { "key": "C", "text": "Lifetime manual paper filing jobs" },
+      { "key": "D", "text": "Strict bans on internet and communication devices" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Gen Z employees prefer flexible schedules, continuous feedback, technology-driven offices, transparent communications, and professional growth tracks.",
+    "explanation_ta": "நெகிழ்வான பணி நேரம், வெளிப்படையான கருத்துப் பரிமாற்றம் மற்றும் தொழில்நுட்ப வசதியுள்ள சூழல் ஆகியவையே Gen Z பணியாளர்களை ஊக்குவிக்கின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Which Tamil classic couplet (Kural 517) is cited in the textbook to highlight assigning the right work to the right person?",
+    "question_text_ta": "'இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து அதனை அவன்கண் விடல்' (குறள் 517) உணர்த்தும் மேலாண்மைத் தத்துவம் எது?",
+    "options": [
+      { "key": "A", "text": "Staffing and Delegation of Duty (பணியமர்த்தல் மற்றும் தகுதியறிந்து பணி ஒப்படைப்பு)" },
+      { "key": "B", "text": "Financial dividend distribution" },
+      { "key": "C", "text": "Filing court cases" },
+      { "key": "D", "text": "Taking business loans" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 517 advises that after examining who can accomplish a given task by what means, the leader should entrust that duty to that specific capable person.",
+    "explanation_ta": "ஒரு செயலை யார் எப்படி செய்து முடிப்பார் என்பதை ஆராய்ந்து அவரிடம் அப்பொறுப்பை ஒப்படைக்க வேண்டும் என்று இக்குறள் பணியமர்த்தலை வலியுறுத்துகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "question_text_en": "Why is management referred to as a continuous '24-hour non-stop process'?",
+    "question_text_ta": "மேலாண்மை என்பது '24 மணி நேரமும் இடைவிடாது இயங்கும் ஒரு செயல்முறை' என அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Goals are continually evaluated and new plans are created as soon as prior objectives are achieved (ஒரு இலக்கை எட்டியவுடன் அடுத்த இலக்கை நோக்கித் தொடர்ந்து இயங்குவதால்)" },
+      { "key": "B", "text": "Workers must work without sleep" },
+      { "key": "C", "text": "Factories are legally banned from closing" },
+      { "key": "D", "text": "Managers are never allowed to take leave" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management is an ongoing, cyclical process where planning, executing, and controlling recur continually to reach higher milestones.",
+    "explanation_ta": "இலக்குகளை அடைவதும், புதிய இலக்குகளை நிர்ணயிப்பதும் தொடர்ச்சியாக நிகழ்வதால் மேலாண்மை சுழற்சி இடைவிடாது இயங்கும் செயல்முறையாகும்."
+  }
+]

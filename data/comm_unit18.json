@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The Chairman of the National Consumer Disputes Redressal Commission (NCDRC) is a:",
+    "question_text_ta": "தேசிய நுகர்வோர் குறைதீர்க்கும் ஆணையத்தின் (NCDRC) தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Serving or retired Judge of the Supreme Court of India (உச்ச நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வுபெற்ற நீதிபதி)" },
+      { "key": "B", "text": "Prime Minister of India" },
+      { "key": "C", "text": "President of India" },
+      { "key": "D", "text": "Union Law Minister" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Consumer Disputes Redressal Commission is headed by a person who is or has been a Judge of the Supreme Court of India, appointed by the Central Government.",
+    "explanation_ta": "தேசிய நுகர்வோர் குறைதீர்க்கும் ஆணையத்தின் தலைவராக உச்ச நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வுபெற்ற நீதிபதி நியமிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The Chairman of the State Consumer Disputes Redressal Commission is a:",
+    "question_text_ta": "மாநில நுகர்வோர் குறைதீர்க்கும் ஆணையத்தின் தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Serving or retired Judge of a High Court (உயர் நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வுபெற்ற நீதிபதி)" },
+      { "key": "B", "text": "Chief Minister of the State" },
+      { "key": "C", "text": "State Finance Minister" },
+      { "key": "D", "text": "District Collector" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The State Commission is headed by a person who is or has been a Judge of a High Court, appointed by the State Government in consultation with the Chief Justice of the High Court.",
+    "explanation_ta": "மாநில நுகர்வோர் ஆணையத்தின் தலைவராக உயர் நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வுபெற்ற நீதிபதி மாநில அரசால் நியமிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The Chairman of the District Consumer Disputes Redressal Forum is a:",
+    "question_text_ta": "மாவட்ட நுகர்வோர் குறைதீர்க்கும் மன்றத்தின் தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Serving or retired District Judge (பணியிலுள்ள அல்லது ஓய்வுபெற்ற மாவட்ட நீதிபதி)" },
+      { "key": "B", "text": "District Collector" },
+      { "key": "C", "text": "High Court Judge" },
+      { "key": "D", "text": "Member of Legislative Assembly" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The District Forum is headed by a person who is, or has been, or is qualified to be a District Judge.",
+    "explanation_ta": "மாவட்ட நுகர்வோர் மன்றத்தின் தலைவராக பணியிலுள்ள அல்லது ஓய்வுபெற்ற மாவட்ட நீதிபதி பொறுப்பு வகிக்கிறார்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "According to the textbook provisions, the District Forum can entertain consumer complaints where the value of goods or services and compensation claimed does not exceed:",
+    "question_text_ta": "பாடப்புத்தக விதிகளின்படி, மாவட்ட நுகர்வோர் மன்றம் இழப்பீடு மற்றும் பொருட்களின் மதிப்பு எவ்வளவு வரை உள்ள வழக்குகளை விசாரிக்கலாம்?",
+    "options": [
+      { "key": "A", "text": "₹20 Lakhs (ரூ. 20 இலட்சம் வரை)" },
+      { "key": "B", "text": "₹50 Lakhs" },
+      { "key": "C", "text": "₹1 Crore" },
+      { "key": "D", "text": "₹10 Lakhs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under the Consumer Protection Act framework outlined in the syllabus, the District Forum has pecuniary jurisdiction to entertain claims where compensation does not exceed ₹20 lakhs.",
+    "explanation_ta": "பாடத்திட்டத்தின்படி மாவட்ட நுகர்வோர் மன்றம் ரூ. 20 இலட்சத்திற்கு மிகாத மதிப்புள்ள நுகர்வோர் புகார்களை விசாரிக்க நிதி வரம்பினைக் கொண்டுள்ளது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The State Consumer Commission can entertain complaints where the value of goods or services and compensation claimed is:",
+    "question_text_ta": "மாநில நுகர்வோர் ஆணையம் விசாரிக்கக்கூடிய வழக்குகளின் நிதி வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Exceeding ₹20 Lakhs but not exceeding ₹1 Crore (ரூ. 20 இலட்சத்திற்கு மேல் ரூ. 1 கோடி வரை)" },
+      { "key": "B", "text": "Below ₹20 Lakhs" },
+      { "key": "C", "text": "Exceeding ₹1 Crore" },
+      { "key": "D", "text": "Up to ₹50 Lakhs only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The State Commission has original pecuniary jurisdiction to entertain complaints where the claim exceeds ₹20 lakhs but does not exceed ₹1 crore.",
+    "explanation_ta": "பொருட்கள் அல்லது சேவைகளின் மதிப்பு மற்றும் கோரப்படும் இழப்பீடு ரூ. 20 இலட்சத்திற்கு மேல் ரூ. 1 கோடிக்கு உட்பட்டு இருக்கும் போது மாநில ஆணையம் விசாரிக்கிறது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The National Consumer Disputes Redressal Commission (NCDRC) has original jurisdiction to entertain complaints exceeding:",
+    "question_text_ta": "தேசிய நுகர்வோர் குறைதீர்க்கும் ஆணையம் (NCDRC) எந்தத் தொகைக்கு மேற்பட்ட வழக்குகளை நேரடியாக விசாரிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "₹1 Crore (ரூ. 1 கோடிக்கு மேல்)" },
+      { "key": "B", "text": "₹50 Lakhs" },
+      { "key": "C", "text": "₹20 Lakhs" },
+      { "key": "D", "text": "₹5 Crores" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Commission has original jurisdiction to entertain complaints where the value of the goods or services and compensation claimed exceeds ₹1 crore.",
+    "explanation_ta": "கோரப்படும் இழப்பீட்டுத் தொகை மற்றும் பொருட்களின் மதிப்பு ரூ. 1 கோடிக்கு மேல் இருக்கும் போது தேசிய ஆணையம் நேரடியாக விசாரணை செய்கிறது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Any person aggrieved by an order made by the District Forum may prefer an appeal to the State Commission within how many days?",
+    "question_text_ta": "மாவட்ட மன்றத்தின் உத்தரவினால் பாதிக்கப்பட்ட நபர் எத்தனை நாட்களுக்குள் மாநில ஆணையத்தில் மேல்முறையீடு செய்யலாம்?",
+    "options": [
+      { "key": "A", "text": "30 days (30 நாட்களுக்குள்)" },
+      { "key": "B", "text": "60 days" },
+      { "key": "C", "text": "45 days" },
+      { "key": "D", "text": "90 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An appeal against an order of the District Forum must be filed before the State Consumer Disputes Redressal Commission within 30 days from the date of the order.",
+    "explanation_ta": "மாவட்ட மன்றம் பிறப்பித்த உத்தரவு கிடைத்த 30 நாட்களுக்குள் பாதிக்கப்பட்டவர் மாநில நுகர்வோர் ஆணையத்தில் மேல்முறையீடு செய்ய வேண்டும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "An appeal against an order passed by the State Commission can be preferred before the National Commission within:",
+    "question_text_ta": "மாநில ஆணையம் பிறப்பித்த உத்தரவுக்கு எதிராக எத்தனை நாட்களுக்குள் தேசிய ஆணையத்தில் மேல்முறையீடு செய்யப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "30 days (30 நாட்கள்)" },
+      { "key": "B", "text": "15 days" },
+      { "key": "C", "text": "60 days" },
+      { "key": "D", "text": "90 days" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Any party aggrieved by an order of the State Commission can prefer an appeal before the National Commission within 30 days of the order date.",
+    "explanation_ta": "மாநில ஆணையத்தின் தீர்ப்பினால் அதிருப்தியடைந்த தரப்பினர் 30 நாட்களுக்குள் தேசிய ஆணையத்தில் மேல்முறையீடு மனுவைத் தாக்கல் செய்யலாம்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "An appeal against an order passed by the National Consumer Commission lies before which apex judicial body?",
+    "question_text_ta": "தேசிய நுகர்வோர் ஆணையம் பிறப்பித்த உத்தரவுக்கு எதிராக எந்த நீதிமன்றத்தில் மேல்முறையீடு செய்ய முடியும்?",
+    "options": [
+      { "key": "A", "text": "Supreme Court of India (இந்திய உச்ச நீதிமன்றம்)" },
+      { "key": "B", "text": "High Court" },
+      { "key": "C", "text": "District Court" },
+      { "key": "D", "text": "International Court of Justice" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Any person aggrieved by an order of the National Commission may prefer an appeal to the Supreme Court of India within a period of 30 days.",
+    "explanation_ta": "தேசிய ஆணையத்தின் உத்தரவுக்கு எதிராக 30 நாட்களுக்குள் இந்திய உச்ச நீதிமன்றத்தில் மட்டுமே இறுதி மேல்முறையீடு செய்ய இயலும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "What is the time limit (limitation period) within which a consumer complaint must be filed from the date on which the cause of action arose?",
+    "question_text_ta": "பாதிப்பு ஏற்பட்ட நாளிலிருந்து எத்தனை ஆண்டுகளுக்குள் நுகர்வோர் குறைதீர்ப்பு மன்றத்தில் புகார் பதிவு செய்யப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "2 years (2 ஆண்டுகள்)" },
+      { "key": "B", "text": "1 year" },
+      { "key": "C", "text": "3 years" },
+      { "key": "D", "text": "5 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A consumer complaint must be filed within 2 years from the date on which the cause of action (defect in goods or deficiency in service) arose.",
+    "explanation_ta": "பொருளில் குறைபாடு அல்லது சேவையில் குறைபாடு ஏற்பட்ட நாளிலிருந்து 2 ஆண்டுகளுக்குள் நுகர்வோர் நீதிமன்றத்தில் புகார் அளிக்கப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Who can file a consumer complaint before a Consumer Redressal Forum?",
+    "question_text_ta": "நுகர்வோர் குறைதீர்ப்பு மன்றத்தில் புகாரைத் தாக்கல் செய்யக்கூடிய தகுதி வாய்ந்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "All of these (மேற்கண்ட அனைவரும்)" },
+      { "key": "B", "text": "An aggrieved consumer or authorized representative" },
+      { "key": "C", "text": "Any recognized Voluntary Consumer Association" },
+      { "key": "D", "text": "The Central or State Government" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Complaints can be filed by a consumer, any registered voluntary consumer association, the Central Government, or any State Government representing the public interest.",
+    "explanation_ta": "பாதிக்கப்பட்ட நுகர்வோர், பதிவு செய்யப்பட்ட நுகர்வோர் சங்கம், அல்லது மத்திய மற்றும் மாநில அரசுகள் நுகர்வோர் மன்றத்தில் புகாரைத் தாக்கல் செய்யலாம்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Where is the permanent head office of the National Consumer Disputes Redressal Commission (NCDRC) located?",
+    "question_text_ta": "தேசிய நுகர்வோர் குறைதீர்க்கும் ஆணையத்தின் (NCDRC) தலைமையகம் எங்கு அமைந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "New Delhi (புதுடெல்லி)" },
+      { "key": "B", "text": "Mumbai" },
+      { "key": "C", "text": "Chennai" },
+      { "key": "D", "text": "Kolkata" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The head office of the National Consumer Disputes Redressal Commission is located in New Delhi.",
+    "explanation_ta": "தேசிய நுகர்வோர் குறைதீர்க்கும் ஆணையத்தின் தலைமை அலுவலகம் நாட்டின் தலைநகரான புதுடெல்லியில் அமைந்துள்ளது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "How many members, including a woman member, must be appointed to a District Consumer Forum in addition to the President?",
+    "question_text_ta": "மாவட்ட நுகர்வோர் மன்றத்தில் தலைவரைத் தவிர பெண் உறுப்பினர் உட்பட எத்தனை உறுப்பினர்கள் நியமிக்கப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "2 members (2 உறுப்பினர்கள் - ஒருவர் பெண்)" },
+      { "key": "B", "text": "4 members" },
+      { "key": "C", "text": "3 members" },
+      { "key": "D", "text": "5 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every District Forum consists of a President and two other members of ability and standing, one of whom must be a woman.",
+    "explanation_ta": "மாவட்ட மன்றத்தில் தலைவருடன் சேர்த்து இரண்டு உறுப்பினர்கள் இருப்பர்; இதில் கட்டாயம் ஒருவர் பெண்ணாக இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "In addition to the President, how many members, including at least one woman, constitute the State Consumer Disputes Redressal Commission?",
+    "question_text_ta": "மாநில நுகர்வோர் குறைதீர்க்கும் ஆணையத்தில் தலைவரைத் தவிர ஒரு பெண் உட்பட எத்தனை உறுப்பினர்கள் இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Not less than 2 members (குறைந்தது 2 உறுப்பினர்கள் - ஒருவர் பெண்)" },
+      { "key": "B", "text": "Not less than 4 members" },
+      { "key": "C", "text": "Only 1 member" },
+      { "key": "D", "text": "6 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under the textbook provisions, the State Commission consists of a President and not less than two other members of ability and integrity, one of whom must be a woman.",
+    "explanation_ta": "மாநில ஆணையத்தில் தலைவரைத் தவிர குறைந்தபட்சம் இரண்டு உறுப்பினர்கள் நியமிக்கப்பட வேண்டும்; அவர்களில் ஒருவர் பெண் உறுப்பினராக இருத்தல் அவசியம்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The National Consumer Disputes Redressal Commission consists of a President and not less than how many members?",
+    "question_text_ta": "தேசிய நுகர்வோர் ஆணையத்தில் தலைவருடன் சேர்த்து குறைந்தபட்சம் எத்தனை உறுப்பினர்கள் நியமிக்கப்பட வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "4 members (குறைந்தது 4 உறுப்பினர்கள் - ஒருவர் பெண்)" },
+      { "key": "B", "text": "2 members" },
+      { "key": "C", "text": "3 members" },
+      { "key": "D", "text": "6 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Commission consists of a President and not less than four other members of eminence and experience, one of whom must be a woman.",
+    "explanation_ta": "தேசிய ஆணையத்தில் உச்ச நீதிமன்ற நீதிபதியான தலைவருடன் சேர்த்து குறைந்தது நான்கு உறுப்பினர்கள் இருப்பர்; இதில் ஒருவர் பெண்ணாக இருத்தல் வேண்டும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Is the engagement of a practicing advocate or lawyer compulsory for filing and arguing a case in a consumer forum?",
+    "question_text_ta": "நுகர்வோர் மன்றத்தில் வழக்கைத் தாக்கல் செய்து வாதாடுவதற்கு வழக்கறிஞரை நியமிப்பது கட்டாயமா?",
+    "options": [
+      { "key": "A", "text": "No, the consumer or their authorized representative can argue in person on plain paper (கட்டாயமில்லை, நுகர்வோரே எளிய தாளில் சுயமாக வாதாடலாம்)" },
+      { "key": "B", "text": "Yes, only Senior Advocates can argue" },
+      { "key": "C", "text": "Yes, mandatory court stamp papers must be purchased" },
+      { "key": "D", "text": "Yes, government lawyers are strictly compulsory" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumer forums provide simple, speedy, and inexpensive justice; no advocate is mandatory, and complainants can draft petitions on plain paper and represent themselves.",
+    "explanation_ta": "நுகர்வோர் மன்றங்களில் வழக்கறிஞர் தேவையில்லை; எளிய வெள்ளைத்தாளில் புகாரை எழுதி நுகர்வோரே நேரடியாக வாதாடித் தீர்வு பெறலாம்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Which government department operates the Consumer Welfare Fund (CWF) in India to strengthen consumer advocacy?",
+    "question_text_ta": "இந்தியாவில் நுகர்வோர் பாதுகாப்பு மற்றும் விழிப்புணர்வை வலுப்படுத்த நுகர்வோர் நல நிதியை (CWF) நிர்வகிக்கும் அரசுத் துறை எது?",
+    "options": [
+      { "key": "A", "text": "Department of Consumer Affairs (DCA / நுகர்வோர் விவகாரங்கள் துறை)" },
+      { "key": "B", "text": "Department of Heavy Industry" },
+      { "key": "C", "text": "Ministry of Home Affairs" },
+      { "key": "D", "text": "Reserve Bank of India" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Department of Consumer Affairs (DCA) under the Ministry of Consumer Affairs, Food and Public Distribution administers the Consumer Welfare Fund.",
+    "explanation_ta": "மத்திய நுகர்வோர் விவகாரங்கள் துறை (DCA) நுகர்வோர் விழிப்புணர்வு இயக்கங்களை ஆதரிக்க நுகர்வோர் நல நிதியை நிர்வகிக்கிறது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Which of the following relief can be granted by a Consumer Redressal Forum to an aggrieved consumer?",
+    "question_text_ta": "பாதிக்கப்பட்ட நுகர்வோருக்கு நுகர்வோர் மன்றத்தால் பின்வரும் எந்த நிவாரணம் வழங்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "All of these (மேற்கண்ட அனைத்தும்)" },
+      { "key": "B", "text": "Removal of defects in goods or replacement with new goods" },
+      { "key": "C", "text": "Refund of the price paid by the consumer" },
+      { "key": "D", "text": "Award of compensation for loss or injury suffered" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumer courts can direct removal of defects, replacement of defective items, return of the purchase price, and award punitive damages for loss or injury.",
+    "explanation_ta": "பொருளின் குறைகளை நீக்குதல், புதிய பொருளை மாற்றித் தருதல், பணத்தைத் திரும்பத் தருதல், மற்றும் நட்டஈடு வழங்குதல் ஆகிய அனைத்து நிவாரணங்களையும் நுகர்வோர் மன்றம் வழங்கலாம்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "What is the primary role played by Voluntary Consumer Organizations (VCOs) in grievance redressal?",
+    "question_text_ta": "குறைதீர்க்கும் நடைமுறையில் தன்னார்வ நுகர்வோர் அமைப்புகளின் (VCOs) முக்கியப் பங்கு என்ன?",
+    "options": [
+      { "key": "A", "text": "Testing product samples, raising awareness, and filing suits on behalf of consumers (பொருட்களைப் பரிசோதித்தல், விழிப்புணர்வு ஏற்படுத்துதல், மற்றும் நுகர்வோர் சார்பாக வழக்குத் தொடுத்தல்)" },
+      { "key": "B", "text": "Fixing the daily prices of retail groceries" },
+      { "key": "C", "text": "Arresting corrupt traders directly" },
+      { "key": "D", "text": "Running manufacturing units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Voluntary Consumer Organizations collect and test product samples, conduct awareness workshops, and file legal complaints on behalf of illiterate or unorganized consumers.",
+    "explanation_ta": "தன்னார்வ நுகர்வோர் அமைப்புகள் ஆய்வகங்கள் மூலம் தயாரிப்புகளைச் சோதித்து, மக்களிடையே விழிப்புணர்வு ஏற்படுத்தி பாதிக்கப்பட்டோர் சார்பாக வழக்காடுகின்றன."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "The three-tier consumer quasi-judicial machinery in India operates at which three administrative levels?",
+    "question_text_ta": "இந்தியாவில் உள்ள மூன்றடுக்கு நுகர்வோர் நீதிமன்ற அமைப்புகள் எந்த மூன்று நிலைகளில் செயல்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "District, State, and National levels (மாவட்ட, மாநில, மற்றும் தேசிய நிலைகள்)" },
+      { "key": "B", "text": "Village, Taluk, and Block levels" },
+      { "key": "C", "text": "Municipal, City, and State levels" },
+      { "key": "D", "text": "Zonal, Continental, and Global levels" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Consumer Protection Act establishes a three-tier quasi-judicial redressal mechanism: District Forum at the district level, State Commission at the state level, and National Commission at the national level.",
+    "explanation_ta": "நுகர்வோர் பாதுகாப்புச் சட்டம் மாவட்ட அளவில் மாவட்ட மன்றம், மாநில அளவில் மாநில ஆணையம், தேசிய அளவில் தேசிய ஆணையம் என மூன்றடுக்கு முறையை அமைத்துள்ளது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "A consumer purchased a television worth ₹45,000 which caught fire due to a manufacturing defect. In which forum should the complaint be filed?",
+    "question_text_ta": "ரூ. 45,000 மதிப்புள்ள தொலைக்காட்சிப் பெட்டி தயாரிப்புக் குறைபாட்டால் தீப்பற்றி சேதமடைந்தால், நுகர்வோர் எங்கு புகார் அளிக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "District Consumer Forum (மாவட்ட நுகர்வோர் மன்றம்)" },
+      { "key": "B", "text": "State Commission" },
+      { "key": "C", "text": "National Commission" },
+      { "key": "D", "text": "Supreme Court of India" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since the value of the claim is below ₹20 lakhs, it falls directly within the pecuniary jurisdiction of the District Consumer Forum.",
+    "explanation_ta": "கோரப்படும் இழப்பீட்டுத் தொகை ரூ. 20 இலட்சத்திற்குள் இருப்பதால் இது மாவட்ட நுகர்வோர் மன்றத்தின் எல்லைக்குட்பட்ட புகாராகும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "If a consumer in Coimbatore claims ₹45 lakhs as compensation against a medical hospital for medical negligence, which redressal agency has jurisdiction?",
+    "question_text_ta": "மருத்துவமனையின் அலட்சியத்தால் பாதிக்கப்பட்ட கோவை நுகர்வோர் ரூ. 45 இலட்சம் நட்டஈடு கோரினால், எந்த குறைதீர்ப்பு அமைப்பில் வழக்குத் தொடுக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "State Consumer Disputes Redressal Commission (மாநில நுகர்வோர் குறைதீர்க்கும் ஆணையம்)" },
+      { "key": "B", "text": "District Consumer Forum" },
+      { "key": "C", "text": "National Commission" },
+      { "key": "D", "text": "High Court" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Claims exceeding ₹20 lakhs but below ₹1 crore fall under the original jurisdiction of the State Consumer Disputes Redressal Commission.",
+    "explanation_ta": "கோரப்படும் இழப்பீட்டுத் தொகை ரூ. 20 இலட்சத்திற்கு மேல் ரூ. 1 கோடிக்குள் இருப்பதால், இப்புகார் மாநில நுகர்வோர் ஆணையத்தில் தாக்கல் செய்யப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Which famous quote by Mahatma Gandhi regarding the importance of customers is highlighted in Chapter 18?",
+    "question_text_ta": "வாடிக்கையாளர் குறித்து அண்ணல் காந்தியடிகள் கூறிய புகழ்பெற்ற வாசகம் என்ன?",
+    "options": [
+      { "key": "A", "text": "'A customer is the most important visitor on our premises. He is not dependent on us. We are dependent on him' ('நமது வளாகத்திற்கு வரும் வாடிக்கையாளரே மிக முக்கியமான விருந்தாளி...')" },
+      { "key": "B", "text": "'Customer is our employee'" },
+      { "key": "C", "text": "'Business is solely for profit generation'" },
+      { "key": "D", "text": "'Customers should accept goods without complaints'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mahatma Gandhi stated: 'A customer is the most important visitor on our premises. He is not dependent on us. We are dependent on him. He is not an interruption in our work. He is the purpose of it.'",
+    "explanation_ta": "காந்தியடிகள் 'நமது வளாகத்திற்கு வரும் வாடிக்கையாளரே மிக முக்கியமானவர்; அவர் நம்மைச் சார்ந்திருக்கவில்லை, நாம் தான் அவரைச் சார்ந்துள்ளோம்' என்று வாடிக்கையாளரின் சிறப்பைக் குறிப்பிட்டார்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "Under the Consumer Protection Act, orders passed by consumer forums and commissions have the legal status and enforceability of:",
+    "question_text_ta": "நுகர்வோர் மன்றங்கள் பிறப்பிக்கும் உத்தரவுகள் சட்டப்படி எந்த நீதிமன்றத்தின் தீர்ப்புக்கு இணையான வலிமையைக் கொண்டுள்ளன?",
+    "options": [
+      { "key": "A", "text": "Decree of a Civil Court (உரிமையியல் நீதிமன்றத்தின் தீர்ப்பாணைக்கு சமமானது)" },
+      { "key": "B", "text": "Informal advice" },
+      { "key": "C", "text": "Non-binding recommendation" },
+      { "key": "D", "text": "Police station advisory" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Every order made by a District Forum, State Commission, or National Commission is enforceable as if it were a decree of a Civil Court.",
+    "explanation_ta": "நுகர்வோர் மன்றங்கள் பிறப்பிக்கும் உத்தரவுகள் உரிமையியல் நீதிமன்றத்தின் (Civil Court) அதிகாரப்பூர்வத் தீர்ப்பாணைக்கு இணையான சட்ட வலிமை கொண்டவை."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "question_text_en": "What penalty can be imposed on a trader who fails or omits to comply with any order made by a consumer forum?",
+    "question_text_ta": "நுகர்வோர் மன்றத்தின் உத்தரவைச் செயல்படுத்தத் தவறும் வணிகர் மீது விதிக்கப்படக்கூடிய தண்டனை என்ன?",
+    "options": [
+      { "key": "A", "text": "Imprisonment from 1 month up to 3 years, or a fine from ₹2,000 to ₹10,000, or both (1 மாதம் முதல் 3 ஆண்டுகள் வரை சிறை அல்லது ரூ. 2,000 முதல் ரூ. 10,000 வரை அபராதம் அல்லது இரண்டும்)" },
+      { "key": "B", "text": "Life imprisonment" },
+      { "key": "C", "text": "Permanent deportation" },
+      { "key": "D", "text": "Seizure of all citizen rights" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Failure to comply with orders of consumer forums can attract imprisonment for a term between one month and three years, or a fine between ₹2,000 and ₹10,000, or both.",
+    "explanation_ta": "நுகர்வோர் மன்ற உத்தரவை மதிக்காத வணிகருக்கு 1 மாதம் முதல் 3 ஆண்டுகள் வரை சிறைத் தண்டனை அல்லது அபராதம் அல்லது இரண்டும் விதிக்கப்படலாம்."
+  }
+]

@@ -1,0 +1,527 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a discrete random variable X has probability mass function p(x) = k x for x = 1, 2, 3, 4, 5, what is the value of the constant k?",
+    "question_text_ta": "ஒரு தனித்த சமவாய்ப்பு மாறி X-ன் நிகழ்தகவு நிறைச் சார்பு p(x) = k x (x = 1, 2, 3, 4, 5) எனில், மாறிலி k-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 15" },
+      { "key": "B", "text": "1 / 10" },
+      { "key": "C", "text": "1 / 5" },
+      { "key": "D", "text": "15" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a valid p.m.f., ∑ p(x) = 1. Here, k(1 + 2 + 3 + 4 + 5) = 1 => 15k = 1 => k = 1/15.",
+    "explanation_ta": "நிகழ்தகவு நிறைச் சார்பிற்கு ∑ p(x) = 1; எனவே k(1 + 2 + 3 + 4 + 5) = 1 => 15k = 1 => k = 1/15 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A random variable X has the following probability distribution: X takes values 0, 1, 2 with probabilities 3c³, 4c - 10c², and 5c - 1 respectively. What is the value of c?",
+    "question_text_ta": "X என்ற சமவாய்ப்பு மாறி 0, 1, 2 என்ற மதிப்புகளை முறையே 3c³, 4c - 10c², 5c - 1 என்ற நிகழ்தகவுகளுடன் பெறுகிறது எனில், c-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 3" },
+      { "key": "B", "text": "-1" },
+      { "key": "C", "text": "1" },
+      { "key": "D", "text": "2 / 3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sum of probabilities = 1: 3c³ - 10c² + 9c - 1 = 1 => 3c³ - 10c² + 9c - 2 = 0. Testing rational roots: at c = 1/3, 3(1/27) - 10(1/9) + 9(1/3) - 2 = 1/9 - 10/9 + 3 - 2 = -1 + 1 = 0. All probabilities remain non-negative for c = 1/3.",
+    "explanation_ta": "நிகழ்தகவுகளின் கூடுதல் = 1: 3c³ - 10c² + 9c - 2 = 0; காரணிப்படுத்த c = 1/3 எனும்போது அனைத்து நிகழ்தகவுகளும் மிகை எண்களாக அமைகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "Which of the following is NOT a fundamental property of a cumulative distribution function F(x) = P(X ≤ x)?",
+    "question_text_ta": "குவிவுப் பரவல் சார்பு F(x) = P(X ≤ x) குறித்த பின்வரும் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "F(x) is a strictly decreasing function (F(x) திட்டமாக குறையும் சார்பு என்பது தவறு)" },
+      { "key": "B", "text": "0 ≤ F(x) ≤ 1 for all x ∈ ℝ" },
+      { "key": "C", "text": "lim_{x → -∞} F(x) = 0 and lim_{x → ∞} F(x) = 1" },
+      { "key": "D", "text": "F(x) is a non-decreasing, right-continuous function" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The cumulative distribution function F(x) is always monotonically non-decreasing because probabilities are non-negative. It can never be a decreasing function.",
+    "explanation_ta": "நிகழ்தகவுகள் எதிர்க்குறியற்றவை என்பதால் F(x) எப்போதும் ஒரு குறையாத சார்பாகும்; அது குறையும் சார்பாக இருக்க முடியாது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "For any real numbers a and b with a < b, the probability P(a < X ≤ b) in terms of the distribution function F(x) is:",
+    "question_text_ta": "a < b எனில், பரவல் சார்பு F(x)-ஐப் பயன்படுத்தி P(a < X ≤ b)-ன் மதிப்பு:",
+    "options": [
+      { "key": "A", "text": "F(b) - F(a)" },
+      { "key": "B", "text": "F(a) - F(b)" },
+      { "key": "C", "text": "F(b) + F(a)" },
+      { "key": "D", "text": "F(b) · F(a)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the properties of cumulative distribution functions, P(a < X ≤ b) = P(X ≤ b) - P(X ≤ a) = F(b) - F(a).",
+    "explanation_ta": "குவிவுப் பரவல் சார்பின் பண்பின்படி P(a < X ≤ b) = F(b) - F(a) ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A continuous random variable X has probability density function f(x) = k x (1 - x) for 0 < x < 1, and 0 elsewhere. What is the value of k?",
+    "question_text_ta": "தொடர் சமவாய்ப்பு மாறி X-ன் நிகழ்தகவு அடர்த்திச் சார்பு f(x) = k x (1 - x) (0 < x < 1) மற்றும் பிற மதிப்புகளுக்கு 0 எனில், k-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "6" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a p.d.f., ∫_{-∞}^∞ f(x) dx = 1 => k ∫₀¹ (x - x²) dx = 1 => k [x²/2 - x³/3]₀¹ = 1 => k [1/2 - 1/3] = 1 => k (1/6) = 1 => k = 6.",
+    "explanation_ta": "நிகழ்தகவு அடர்த்திச் சார்பிற்கு ∫₀¹ k(x - x²) dx = 1 => k(1/2 - 1/3) = 1 => k(1/6) = 1 => k = 6 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If f(x) is the probability density function of a continuous random variable X, and F(x) is its distribution function, then at points of continuity of f(x):",
+    "question_text_ta": "X என்பது தொடர் சமவாய்ப்பு மாறி, f(x) அதன் அடர்த்திச் சார்பு மற்றும் F(x) அதன் பரவல் சார்பு எனில், f(x) தொடர்ச்சியாக உள்ள புள்ளிகளில்:",
+    "options": [
+      { "key": "A", "text": "f(x) = F'(x) = dF(x)/dx" },
+      { "key": "B", "text": "F(x) = f'(x)" },
+      { "key": "C", "text": "f(x) = ∫ F(x) dx" },
+      { "key": "D", "text": "F(x) + f(x) = 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the Fundamental Theorem of Calculus, since F(x) = ∫_{-∞}^x f(t) dt, differentiating both sides gives F'(x) = f(x).",
+    "explanation_ta": "F(x) = ∫_{-∞}^x f(t) dt என்பதால், வகையிட F'(x) = f(x) என அடர்த்திச் சார்பு கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "For any continuous random variable X, what is the probability that X takes an exact single point value c, i.e., P(X = c)?",
+    "question_text_ta": "தொடர் சமவாய்ப்பு மாறி X ஒரு குறிப்பிட்ட மதிப்பு c-ஐப் பெறுவதற்கான நிகழ்தகவு P(X = c) எப்போதும் எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "0 (பூஜ்ஜியம்)" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "f(c)" },
+      { "key": "D", "text": "F(c)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a continuous random variable, probability is given by the integral over an interval: P(X = c) = ∫_c^c f(x) dx = 0.",
+    "explanation_ta": "தொடர் சமவாய்ப்பு மாறியில் பரப்பளவு ஒரு புள்ளியில் பூஜ்ஜியமாவதால் P(X = c) = ∫_c^c f(x) dx = 0 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If X has the probability density function f(x) = 2x for 0 ≤ x ≤ 1 and 0 elsewhere, what is the probability P(1/3 ≤ X ≤ 1/2)?",
+    "question_text_ta": "f(x) = 2x (0 ≤ x ≤ 1) எனில், நிகழ்தகவு P(1/3 ≤ X ≤ 1/2)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "5 / 36" },
+      { "key": "B", "text": "1 / 6" },
+      { "key": "C", "text": "7 / 36" },
+      { "key": "D", "text": "1 / 12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P(1/3 ≤ X ≤ 1/2) = ∫_{1/3}^{1/2} 2x dx = [x²]_{1/3}^{1/2} = (1/2)² - (1/3)² = 1/4 - 1/9 = (9 - 4) / 36 = 5/36.",
+    "explanation_ta": "P(1/3 ≤ X ≤ 1/2) = ∫_{1/3}^{1/2} 2x dx = [x²]_{1/3}^{1/2} = 1/4 - 1/9 = 5/36 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "The cumulative distribution function of a random variable is F(x) = 0 for x < 0, F(x) = x² for 0 ≤ x < 1, and F(x) = 1 for x ≥ 1. What is the corresponding probability density function f(x)?",
+    "question_text_ta": "F(x) = x² (0 ≤ x < 1) என்ற குவிவுப் பரவல் சார்பைக் கொண்ட சமவாய்ப்பு மாறியின் நிகழ்தகவு அடர்த்திச் சார்பு f(x):",
+    "options": [
+      { "key": "A", "text": "f(x) = 2x for 0 < x < 1, and 0 elsewhere" },
+      { "key": "B", "text": "f(x) = x³/3 for 0 < x < 1" },
+      { "key": "C", "text": "f(x) = x for 0 < x < 1" },
+      { "key": "D", "text": "f(x) = 2 for 0 < x < 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f(x) = dF(x)/dx = d/dx (x²) = 2x for 0 < x < 1, and 0 elsewhere.",
+    "explanation_ta": "f(x) = F'(x) = d/dx(x²) = 2x (0 < x < 1) மற்றும் பிற மதிப்புகளுக்கு 0 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the mathematical expectation E(X) of a continuous random variable X with probability density function f(x)?",
+    "question_text_ta": "f(x) என்ற அடர்த்திச் சார்பைக் கொண்ட தொடர் சமவாய்ப்பு மாறி X-ன் கணிதவியல் எதிர்பார்ப்பு E(X) சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "E(X) = ∫_{-∞}^∞ x f(x) dx" },
+      { "key": "B", "text": "E(X) = ∫_{-∞}^∞ f(x) dx" },
+      { "key": "C", "text": "E(X) = ∫_{-∞}^∞ x² f(x) dx" },
+      { "key": "D", "text": "E(X) = ∑ x f(x)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, the expected value (mean) of a continuous random variable X is E(X) = ∫_{-∞}^∞ x f(x) dx.",
+    "explanation_ta": "வரையறைப்படி தொடர் சமவாய்ப்பு மாறியின் சராசரி அல்லது எதிர்பார்ப்பு மதிப்பு E(X) = ∫_{-∞}^∞ x f(x) dx ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a and b are constants and X is a random variable, then the expected value E(aX + b) is equal to:",
+    "question_text_ta": "a மற்றும் b மாறிலிகள் எனில், எதிர்பார்ப்பு மதிப்பு E(aX + b) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "a E(X) + b" },
+      { "key": "B", "text": "a E(X)" },
+      { "key": "C", "text": "a² E(X) + b" },
+      { "key": "D", "text": "E(X) + b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the linearity of expectation, E(aX + b) = a E(X) + E(b) = a E(X) + b.",
+    "explanation_ta": "எதிர்பார்ப்பின் நேரியல் பண்பின்படி E(aX + b) = a E(X) + b ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "The variance of a random variable X, denoted Var(X), is defined by which formula?",
+    "question_text_ta": "சமவாய்ப்பு மாறி X-ன் மாறுபாட்டளவை (Variance) கணக்கிடும் சூத்திரம் எது?",
+    "options": [
+      { "key": "A", "text": "Var(X) = E(X²) - [E(X)]²" },
+      { "key": "B", "text": "Var(X) = [E(X)]² - E(X²)" },
+      { "key": "C", "text": "Var(X) = E(X²) + [E(X)]²" },
+      { "key": "D", "text": "Var(X) = √E(X²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Var(X) = E[(X - μ)²] = E[X² - 2μX + μ²] = E(X²) - 2μ E(X) + μ² = E(X²) - μ² = E(X²) - [E(X)]².",
+    "explanation_ta": "மாறுபாட்டளவை Var(X) = E(X²) - [E(X)]² என வரையறுக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a and b are constants, the variance Var(aX + b) is equal to:",
+    "question_text_ta": "a மற்றும் b மாறிலிகள் எனில், மாறுபாட்டளவை Var(aX + b) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "a² Var(X)" },
+      { "key": "B", "text": "a Var(X) + b" },
+      { "key": "C", "text": "a² Var(X) + b²" },
+      { "key": "D", "text": "a Var(X)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Adding a constant shifts the distribution without affecting spread (Var(b) = 0). Multiplying by a scales deviation by a and variance by a²: Var(aX + b) = a² Var(X).",
+    "explanation_ta": "மாறிலியைக் கூட்டுவது பரவலை மாற்றாது; கெழு a-ன் வர்க்கமே மாறுபாட்டளவையைப் பெருக்கும்: Var(aX + b) = a² Var(X)."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If Var(X) = 4, what is the variance of the transformed variable Y = 3 - 2X?",
+    "question_text_ta": "Var(X) = 4 எனில், Y = 3 - 2X என்ற மாறியின் மாறுபாட்டளவை என்ன?",
+    "options": [
+      { "key": "A", "text": "16" },
+      { "key": "B", "text": "-8" },
+      { "key": "C", "text": "8" },
+      { "key": "D", "text": "12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using Var(aX + b) = a² Var(X) with a = -2 and b = 3: Var(3 - 2X) = (-2)² Var(X) = 4 × 4 = 16.",
+    "explanation_ta": "Var(3 - 2X) = (-2)² Var(X) = 4 × 4 = 16 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A fair die is thrown once. What is the mathematical expectation E(X) of the number shown on the top face?",
+    "question_text_ta": "ஒரு சீரான பகடை உருட்டப்படும் போது மேல் முகத்தில் தோன்றும் எண்ணின் கணிதவியல் எதிர்பார்ப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "7 / 2 (or 3.5)" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "X takes values 1, 2, 3, 4, 5, 6 each with probability 1/6. E(X) = ∑ x p(x) = (1 + 2 + 3 + 4 + 5 + 6)/6 = 21/6 = 7/2 = 3.5.",
+    "explanation_ta": "E(X) = (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = 7/2 = 3.5 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the variance of the number obtained when throwing a fair six-sided die?",
+    "question_text_ta": "ஒரு சீரான பகடையை உருட்டும்போது தோன்றும் எண்ணின் மாறுபாட்டளவை என்ன?",
+    "options": [
+      { "key": "A", "text": "35 / 12" },
+      { "key": "B", "text": "7 / 2" },
+      { "key": "C", "text": "35 / 6" },
+      { "key": "D", "text": "5 / 12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E(X) = 7/2. E(X²) = (1² + 2² + 3² + 4² + 5² + 6²)/6 = 91/6. Var(X) = E(X²) - [E(X)]² = 91/6 - 49/4 = (182 - 147)/12 = 35/12.",
+    "explanation_ta": "E(X) = 7/2, E(X²) = 91/6; Var(X) = 91/6 - 49/4 = 35/12 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "For a continuous random variable X with probability density function f(x) = 3x² for 0 < x < 1 and 0 elsewhere, what is the expected value E(X)?",
+    "question_text_ta": "f(x) = 3x² (0 < x < 1) என்ற அடர்த்திச் சார்பைக் கொண்ட தொடர் சமவாய்ப்பு மாறியின் சராசரி E(X) என்ன?",
+    "options": [
+      { "key": "A", "text": "3 / 4" },
+      { "key": "B", "text": "1 / 2" },
+      { "key": "C", "text": "2 / 3" },
+      { "key": "D", "text": "3 / 5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E(X) = ∫₀¹ x · 3x² dx = ∫₀¹ 3x³ dx = 3 [x⁴/4]₀¹ = 3/4.",
+    "explanation_ta": "E(X) = ∫₀¹ x(3x²) dx = ∫₀¹ 3x³ dx = 3/4 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the variance of a Bernoulli trial with probability of success p and failure q = 1 - p?",
+    "question_text_ta": "வெற்றிக்கான நிகழ்தகவு p மற்றும் தோல்விக்கான நிகழ்தகவு q = 1 - p கொண்ட பெர்னோலி பரவலின் மாறுபாட்டளவை என்ன?",
+    "options": [
+      { "key": "A", "text": "p q (or p(1 - p))" },
+      { "key": "B", "text": "p" },
+      { "key": "C", "text": "p²" },
+      { "key": "D", "text": "p / q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a Bernoulli distribution, E(X) = p and E(X²) = 1²·p + 0²·q = p. Var(X) = E(X²) - [E(X)]² = p - p² = p(1 - p) = pq.",
+    "explanation_ta": "பெர்னோலி பரவலில் E(X) = p, E(X²) = p; மாறுபாட்டளவை Var(X) = p - p² = p(1 - p) = pq ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A random variable X follows a Binomial distribution B(n, p). Its probability mass function P(X = x) is given by:",
+    "question_text_ta": "B(n, p) என்ற ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பு P(X = x) என்பது:",
+    "options": [
+      { "key": "A", "text": "ⁿCₓ pˣ qⁿ⁻ˣ (for x = 0, 1, 2, ..., n)" },
+      { "key": "B", "text": "ⁿCₓ pⁿ⁻ˣ qˣ" },
+      { "key": "C", "text": "pˣ qⁿ⁻ˣ" },
+      { "key": "D", "text": "ⁿCₓ pˣ / qⁿ⁻ˣ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Binomial distribution gives the probability of x successes in n independent trials as P(X = x) = ⁿCₓ pˣ qⁿ⁻ˣ, where q = 1 - p.",
+    "explanation_ta": "ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பு P(X = x) = ⁿCₓ pˣ qⁿ⁻ˣ (x = 0, 1, ..., n) ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What are the Mean (μ) and Variance (σ²) of a Binomial distribution with parameters n and p?",
+    "question_text_ta": "n மற்றும் p அளபுருக்களைக் கொண்ட ஈருறுப்புப் பரவலின் சராசரி (μ) மற்றும் மாறுபாட்டளவை (σ²) முறையே:",
+    "options": [
+      { "key": "A", "text": "Mean = n p, Variance = n p q (where q = 1 - p)" },
+      { "key": "B", "text": "Mean = n p q, Variance = n p" },
+      { "key": "C", "text": "Mean = n p, Variance = √npq" },
+      { "key": "D", "text": "Mean = p, Variance = p q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a binomial random variable B(n, p), the mean is μ = np and the variance is σ² = npq, where q = 1 - p.",
+    "explanation_ta": "ஈருறுப்புப் பரவலின் சராசரி μ = np மற்றும் மாறுபாட்டளவை σ² = npq ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "In any Binomial distribution B(n, p) with 0 < p < 1, which of the following inequalities ALWAYS holds true?",
+    "question_text_ta": "0 < p < 1 கொண்ட எந்தவொரு ஈருறுப்புப் பரவலிலும் பின்வருவனவற்றுள் எது எப்போதும் உண்மையானது?",
+    "options": [
+      { "key": "A", "text": "Variance < Mean (மாறுபாட்டளவை எப்போதும் சராசரியை விடக் குறைவு)" },
+      { "key": "B", "text": "Variance > Mean" },
+      { "key": "C", "text": "Variance = Mean" },
+      { "key": "D", "text": "Variance = 2 × Mean" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Variance = npq = np(1 - p). Since 0 < p < 1, q < 1, which guarantees that npq < np. Hence, Variance < Mean in a binomial distribution.",
+    "explanation_ta": "q < 1 என்பதால் npq < np; எனவே ஈருறுப்புப் பரவலில் மாறுபாட்டளவை எப்போதும் சராசரியை விடக் குறைவாகவே இருக்கும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If for a binomial distribution the mean is 4 and the variance is 3, what is the value of n?",
+    "question_text_ta": "ஒரு ஈருறுப்புப் பரவலின் சராசரி 4 மற்றும் மாறுபாட்டளவை 3 எனில், n-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "16" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "8" },
+      { "key": "D", "text": "20" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mean = np = 4. Variance = npq = 3. Dividing gives q = (npq)/(np) = 3/4. Then p = 1 - q = 1/4. From np = 4 => n(1/4) = 4 => n = 16.",
+    "explanation_ta": "np = 4, npq = 3 => q = 3/4; p = 1 - 3/4 = 1/4; np = 4 => n(1/4) = 4 => n = 16."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "Can a binomial distribution have Mean = 6 and Variance = 9?",
+    "question_text_ta": "ஒரு ஈருறுப்புப் பரவலுக்கு சராசரி = 6 மற்றும் மாறுபாட்டளவை = 9 என அமைய முடியுமா?",
+    "options": [
+      { "key": "A", "text": "No, because Variance cannot be greater than Mean (சாத்தியமில்லை, மாறுபாட்டளவை சராசரியை விட அதிகமாக இருக்க முடியாது)" },
+      { "key": "B", "text": "Yes, with p = 0.5" },
+      { "key": "C", "text": "Yes, when n = 18" },
+      { "key": "D", "text": "Yes, for any small sample" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a binomial distribution, Variance = npq = (np)q = 6q = 9 => q = 9/6 = 1.5. But probability q cannot exceed 1. Hence, such a distribution cannot exist.",
+    "explanation_ta": "np = 6, npq = 9 => q = 1.5; நிகழ்தகவு 1-ஐ விட அதிகமாக இருக்க முடியாது என்பதால் இது சாத்தியமில்லை."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A fair coin is tossed 4 times. What is the probability of getting exactly 2 heads?",
+    "question_text_ta": "ஒரு சீரான நாணயம் 4 முறை சுண்டப்படுகிறது. சரியாக 2 தலைகள் விழுவதற்கான நிகழ்தகவு என்ன?",
+    "options": [
+      { "key": "A", "text": "3 / 8" },
+      { "key": "B", "text": "1 / 4" },
+      { "key": "C", "text": "1 / 2" },
+      { "key": "D", "text": "5 / 16" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here n = 4, p = 1/2, q = 1/2. P(X = 2) = ⁴C₂ (1/2)² (1/2)² = 6 × (1/16) = 6/16 = 3/8.",
+    "explanation_ta": "P(X = 2) = ⁴C₂ (1/2)⁴ = 6 / 16 = 3/8 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "A fair coin is tossed 4 times. What is the probability of getting at least 1 head?",
+    "question_text_ta": "ஒரு சீரான நாணயம் 4 முறை சுண்டப்படும் போது குறைந்தபட்சம் ஒரு தலை விழுவதற்கான நிகழ்தகவு என்ன?",
+    "options": [
+      { "key": "A", "text": "15 / 16" },
+      { "key": "B", "text": "1 / 16" },
+      { "key": "C", "text": "7 / 8" },
+      { "key": "D", "text": "3 / 4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P(X ≥ 1) = 1 - P(X = 0) = 1 - ⁴C₀ (1/2)⁴ = 1 - 1/16 = 15/16.",
+    "explanation_ta": "P(X ≥ 1) = 1 - P(X = 0) = 1 - (1/16) = 15/16 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "In a family of 3 children, assuming boys and girls are equally likely, what is the probability that the family has at least one boy?",
+    "question_text_ta": "3 குழந்தைகளைக் கொண்ட ஒரு குடும்பத்தில் குறைந்தபட்சம் ஒரு பையன் இருப்பதற்கான நிகழ்தகவு என்ன?",
+    "options": [
+      { "key": "A", "text": "7 / 8" },
+      { "key": "B", "text": "1 / 8" },
+      { "key": "C", "text": "3 / 4" },
+      { "key": "D", "text": "1 / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let X be the number of boys. n = 3, p = 1/2. P(at least 1 boy) = 1 - P(no boys, i.e., all girls) = 1 - (1/2)³ = 1 - 1/8 = 7/8.",
+    "explanation_ta": "P(குறைந்தது 1 பையன்) = 1 - P(அனைத்தும் பெண்கள்) = 1 - (1/2)³ = 1 - 1/8 = 7/8."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If X is a discrete random variable with E(X) = 2 and E(X²) = 5, what is its standard deviation σ_X?",
+    "question_text_ta": "E(X) = 2 மற்றும் E(X²) = 5 எனில், திட்டவிலக்கம் σ_X-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "√5" },
+      { "key": "D", "text": "2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Var(X) = E(X²) - [E(X)]² = 5 - (2)² = 5 - 4 = 1. Standard deviation σ = √Var(X) = √1 = 1.",
+    "explanation_ta": "Var(X) = 5 - 2² = 1; திட்டவிலக்கம் σ = √1 = 1 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a continuous random variable X is uniformly distributed in the interval [a, b], its probability density function f(x) is:",
+    "question_text_ta": "[a, b] இடைவெளியில் சீரான பரவலைப் பெற்றுள்ள ஒரு தொடர் சமவாய்ப்பு மாறியின் அடர்த்திச் சார்பு f(x):",
+    "options": [
+      { "key": "A", "text": "1 / (b - a) for a ≤ x ≤ b, and 0 elsewhere" },
+      { "key": "B", "text": "1 / (b + a)" },
+      { "key": "C", "text": "(b - a)" },
+      { "key": "D", "text": "1 / a b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The total probability over length (b - a) must be 1. Since f(x) is constant c: ∫_a^b c dx = c(b - a) = 1 => c = 1 / (b - a).",
+    "explanation_ta": "[a, b] இடைவெளியில் பரப்பளவு 1 ஆக இருக்க c(b - a) = 1 => f(x) = 1 / (b - a) ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the mean of a uniform distribution over the interval [a, b]?",
+    "question_text_ta": "[a, b] என்ற இடைவெளியில் சீரான பரவலின் சராசரி என்ன?",
+    "options": [
+      { "key": "A", "text": "(a + b) / 2" },
+      { "key": "B", "text": "(b - a) / 2" },
+      { "key": "C", "text": "(b - a)² / 12" },
+      { "key": "D", "text": "a + b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E(X) = ∫_a^b x [1/(b - a)] dx = [x² / 2(b - a)]_a^b = (b² - a²) / [2(b - a)] = (b + a) / 2.",
+    "explanation_ta": "E(X) = [x² / 2(b - a)]_a^b = (b² - a²) / 2(b - a) = (a + b) / 2 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the variance of a continuous uniform distribution on [a, b]?",
+    "question_text_ta": "[a, b] இடைவெளியில் சீரான பரவலின் மாறுபாட்டளவை என்ன?",
+    "options": [
+      { "key": "A", "text": "(b - a)² / 12" },
+      { "key": "B", "text": "(b - a)² / 6" },
+      { "key": "C", "text": "(b + a)² / 12" },
+      { "key": "D", "text": "(b - a) / 12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E(X²) = ∫_a^b x²/(b - a) dx = (b³ - a³)/[3(b - a)] = (b² + ab + a²)/3. Var(X) = E(X²) - (E(X))² = (b² + ab + a²)/3 - (a + b)²/4 = (b - a)² / 12.",
+    "explanation_ta": "சீரான பரவலின் மாறுபாட்டளவை Var(X) = (b - a)² / 12 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "What is the variance of a constant random variable X = c (where c is a real number)?",
+    "question_text_ta": "X = c என்ற மாறிலி சமவாய்ப்பு மாறியின் மாறுபாட்டளவை Var(c) என்ன?",
+    "options": [
+      { "key": "A", "text": "0 (பூஜ்ஜியம்)" },
+      { "key": "B", "text": "c" },
+      { "key": "C", "text": "c²" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A constant has zero variability: Var(c) = E(c²) - [E(c)]² = c² - c² = 0.",
+    "explanation_ta": "மாறிலியில் எந்த பரவலும் இல்லாததால் அதன் மாறுபாட்டளவை எப்போதும் பூஜ்ஜியமாகும்: Var(c) = c² - c² = 0."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a pair of fair dice is thrown, what is the probability mass function value for the sum of numbers being 7, P(X = 7)?",
+    "question_text_ta": "இரு சீரான பகடைகள் உருட்டப்படும் போது எண்களின் கூடுதல் 7 ஆக இருப்பதற்கான நிகழ்தகவு P(X = 7) என்ன?",
+    "options": [
+      { "key": "A", "text": "6 / 36 (or 1/6)" },
+      { "key": "B", "text": "5 / 36" },
+      { "key": "C", "text": "7 / 36" },
+      { "key": "D", "text": "1 / 12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The pairs yielding sum 7 are: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) — total 6 favorable outcomes out of 36. Probability = 6/36 = 1/6.",
+    "explanation_ta": "கூடுதல் 7 கிடைப்பதற்கான வாய்ப்புகள் 6; மொத்த வாய்ப்புகள் 36; எனவே நிகழ்தகவு = 6/36 = 1/6."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If X is a binomial random variable with n = 5 and p = 1/3, what is the ratio P(X = 3) / P(X = 2)?",
+    "question_text_ta": "n = 5 மற்றும் p = 1/3 கொண்ட ஈருறுப்புப் பரவலில் P(X = 3) / P(X = 2)-ன் விகிதம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 2" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "1 / 3" },
+      { "key": "D", "text": "3 / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using recurrence relation P(X = x + 1)/P(X = x) = [(n - x)/(x + 1)] (p/q): For x = 2: P(X = 3)/P(X = 2) = [(5 - 2)/(2 + 1)] × [(1/3) / (2/3)] = (3/3) × (1/2) = 1/2.",
+    "explanation_ta": "மீள்வரு தொடர்புப்படி P(X = 3)/P(X = 2) = [(5 - 2)/(3)] × [(1/3)/(2/3)] = 1 × 1/2 = 1/2 ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "For an exponential distribution with p.d.f. f(x) = λ e^{-λ x} for x ≥ 0 (λ > 0), what is its mean E(X)?",
+    "question_text_ta": "f(x) = λ e^{-λ x} (x ≥ 0) என்ற அடுக்குக்குறிப் பரவலின் சராசரி E(X) என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / λ" },
+      { "key": "B", "text": "λ" },
+      { "key": "C", "text": "1 / λ²" },
+      { "key": "D", "text": "λ²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E(X) = ∫₀^∞ x (λ e^{-λ x}) dx = λ [1 / λ²] = 1/λ.",
+    "explanation_ta": "அடுக்குக்குறிப் பரவலின் சராசரி மதிப்பு E(X) = 1 / λ ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "question_text_en": "If a discrete random variable X has mean μ = 10 and standard deviation σ = 2, what is E(X²)?",
+    "question_text_ta": "சராசரி μ = 10 மற்றும் திட்டவிலக்கம் σ = 2 எனில், E(X²)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "104" },
+      { "key": "B", "text": "100" },
+      { "key": "C", "text": "96" },
+      { "key": "D", "text": "102" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Var(X) = σ² = 2² = 4. Since Var(X) = E(X²) - [E(X)]², we have E(X²) = Var(X) + [E(X)]² = 4 + 10² = 4 + 100 = 104.",
+    "explanation_ta": "Var(X) = 2² = 4; E(X²) = Var(X) + [E(X)]² = 4 + 100 = 104 ஆகும்."
+  }
+]

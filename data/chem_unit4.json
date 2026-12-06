@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Scandium (Z = 21) is classified as a transition element, but Zinc (Z = 30) is not, because:",
+    "question_text_ta": "ஸ்காண்டியம் (Z = 21) ஓர் இடைநிலைத் தனிமம், ஆனால் துத்தநாகம் (Z = 30) இடைநிலைத் தனிமம் அல்ல; ஏனெனில்:",
+    "options": [
+      { "key": "A", "text": "Both Sc³⁺ and Zn²⁺ ions are colourless and form white compounds" },
+      { "key": "B", "text": "In case of Sc, 3d subshell is partially filled, but in Zn 3d is completely filled in ground and ionic states (Sc-ல் 3d ஆர்பிட்டால் பகுதியளவு நிரம்பியுள்ளது, ஆனால் Zn-ல் முழுமையாக நிரம்பியுள்ளது)" },
+      { "key": "C", "text": "Last electron is added to the 4s level in case of zinc" },
+      { "key": "D", "text": "Both Sc and Zn do not exhibit variable oxidation states" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By IUPAC definition, transition elements have incompletely filled d-subshells in their elemental state or common oxidation states. Zinc has completely filled 3d¹⁰ configuration in both ground state and Zn²⁺ state.",
+    "explanation_ta": "இடைநிலைத் தனிமங்கள் அவற்றின் அணு நிலையிலோ அல்லது அயனி நிலையிலோ பகுதியளவு நிரப்பப்பட்ட d-ஆர்பிட்டாலைக் கொண்டிருக்க வேண்டும்; துத்தநாகத்தில் அணு மற்றும் Zn²⁺ அயனி இரண்டிலும் 3d¹⁰ முழுமையாக நிரம்பியுள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following 3d-series transition elements has half-filled penultimate d-subshell as well as half-filled valence s-subshell in its ground state?",
+    "question_text_ta": "3d-இடைநிலைத் தொடரில் சரிபாதி நிரம்பிய d-ஆர்பிட்டாலையும் சரிபாதி நிரம்பிய இணைதிறன் s-ஆர்பிட்டாலையும் கொண்டுள்ள தனிமம் எது?",
+    "options": [
+      { "key": "A", "text": "Chromium (Cr / குரோமியம், [Ar] 3d⁵ 4s¹)" },
+      { "key": "B", "text": "Palladium (Pd)" },
+      { "key": "C", "text": "Platinum (Pt)" },
+      { "key": "D", "text": "Manganese (Mn)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chromium has atomic number 24 with anomalous configuration [Ar] 3d⁵ 4s¹, giving extra exchange stability to both subshells.",
+    "explanation_ta": "குரோமியம் (Z = 24) [Ar] 3d⁵ 4s¹ என்ற எலக்ட்ரான் அமைப்பைப் பெற்றுள்ளதால் penultimate 3d மற்றும் valence 4s இரண்டும் சரிபாதி நிரம்பியுள்ளன."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Among the 3d-series transition metals, which one has the highest negative standard electrode potential (E°_M²⁺/M)?",
+    "question_text_ta": "3d தொடர் இடைநிலை உலோகங்களில் மிக அதிக எதிர்க்குறி திட்ட மின்முனை மின்னழுத்தம் (E°_M²⁺/M) கொண்ட தனிமம் எது?",
+    "options": [
+      { "key": "A", "text": "Titanium (Ti / டைட்டானியம், E° = -1.63 V)" },
+      { "key": "B", "text": "Copper (Cu)" },
+      { "key": "C", "text": "Manganese (Mn)" },
+      { "key": "D", "text": "Zinc (Zn)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Titanium has the most negative E°_M²⁺/M value (-1.63 V) in the 3d series, indicating high tendency to lose electrons.",
+    "explanation_ta": "3d தொடரில் டைட்டானியம் அதிக எதிர்க்குறி திட்ட மின்முனை மின்னழுத்த மதிப்பைப் (-1.63 V) பெற்றுள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which one of the following transition metal ions has the same number of unpaired electrons as present in V³⁺?",
+    "question_text_ta": "V³⁺ அயனியில் உள்ள அதே எண்ணிக்கையிலான இணையாகா எலக்ட்ரான்களைக் கொண்டுள்ள அயனி எது?",
+    "options": [
+      { "key": "A", "text": "Ti³⁺" },
+      { "key": "B", "text": "Fe³⁺" },
+      { "key": "C", "text": "Ni²⁺ (நிக்கல் அயனி)" },
+      { "key": "D", "text": "Cr³⁺" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "V³⁺ (Z = 23) has 3d² configuration (2 unpaired electrons). Ni²⁺ (Z = 28) has 3d⁸ configuration, which also contains 2 unpaired electrons (10 - 8 = 2).",
+    "explanation_ta": "V³⁺ (3d²) அயனியில் 2 இணையாகா எலக்ட்ரான்கள் உள்ளன; அதேபோல் Ni²⁺ (3d⁸) அயனியிலும் 2 இணையாகா எலக்ட்ரான்கள் உள்ளன."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "What is the spin-only magnetic moment (μ_s) of the Mn²⁺ ion?",
+    "question_text_ta": "Mn²⁺ அயனியின் சுழற்சி மட்டுமே சார்ந்த காந்தத் திருப்புத்திறன் (μ_s) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "5.92 BM (போர் மேக்னட்டான்)" },
+      { "key": "B", "text": "2.80 BM" },
+      { "key": "C", "text": "8.95 BM" },
+      { "key": "D", "text": "3.90 BM" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mn²⁺ has 3d⁵ configuration (n = 5 unpaired electrons). μ_s = √[n(n+2)] = √[5(7)] = √35 ≈ 5.92 BM.",
+    "explanation_ta": "Mn²⁺ (3d⁵) அயனியில் n = 5 இணையாகா எலக்ட்ரான்கள் உள்ளதால், μ_s = √[5(5+2)] = √35 = 5.92 BM ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following transition metal ions is diamagnetic and completely colourless in aqueous solution?",
+    "question_text_ta": "பின்வரும் இடைநிலை உலோக அயனிகளில் டயாகாந்தத் தன்மையுடையதும் நீர்க்கரைசலில் நிறமற்றதுமான அயனி எது?",
+    "options": [
+      { "key": "A", "text": "Fe³⁺" },
+      { "key": "B", "text": "Ti⁴⁺ (டைட்டானியம்(IV) அயனி, 3d⁰)" },
+      { "key": "C", "text": "Co²⁺" },
+      { "key": "D", "text": "Ni²⁺" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Ti⁴⁺ has an empty d-subshell ([Ar] 3d⁰). With no d-electrons, d-d transitions cannot occur, making it diamagnetic and colorless.",
+    "explanation_ta": "Ti⁴⁺ அயனி 3d⁰ எலக்ட்ரான் அமைப்பைக் கொண்டுள்ளதால் d-d எலக்ட்ரான் பரிமாற்றம் நிகழ வாய்ப்பின்றி நிறமற்றதாகவும் டயாகாந்தத் தன்மையுடையதாகவும் உள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "The remarkable catalytic behaviour of transition metals and their compounds is primarily attributed to:",
+    "question_text_ta": "இடைநிலை உலோகங்கள் மற்றும் அவற்றின் சேர்மங்களின் சிறந்த வினையூக்கப் பண்பிற்கு முதன்மைக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Their magnetic behaviour" },
+      { "key": "B", "text": "Their ability to adopt variable oxidation states and form unstable intermediates (மாறும் ஆக்சிஜனேற்ற நிலைகளை ஏற்கும் திறன்)" },
+      { "key": "C", "text": "High density and hardness" },
+      { "key": "D", "text": "Their low ionization enthalpies" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Transition metals exhibit variable oxidation states, enabling them to form unstable intermediate complexes with reactants, lowering activation energy.",
+    "explanation_ta": "இடைநிலை உலோகங்கள் மாறும் ஆக்சிஜனேற்ற நிலைகளைப் பெற்று வினைபடு பொருட்களுடன் நிலையற்ற இடைநிலைச் சேர்மங்களை உருவாக்கி கிளர்வுறு ஆற்றலைக் குறைக்கின்றன."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "What is the correct order of increasing oxidizing power among the following oxo-species?",
+    "question_text_ta": "பின்வரும் ஆக்சோ-அயனிகளின் ஆக்சிஜனேற்றத் திறன் அதிகரிக்கும் சரியான வரிசை எது?",
+    "options": [
+      { "key": "A", "text": "VO₂⁺ < Cr₂O₇²⁻ < MnO₄⁻" },
+      { "key": "B", "text": "Cr₂O₇²⁻ < VO₂⁺ < MnO₄⁻" },
+      { "key": "C", "text": "Cr₂O₇²⁻ < MnO₄⁻ < VO₂⁺" },
+      { "key": "D", "text": "MnO₄⁻ < Cr₂O₇²⁻ < VO₂⁺" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Oxidizing power increases with increasing oxidation state of central metal: V in VO₂⁺ (+5) < Cr in Cr₂O₇²⁻ (+6) < Mn in MnO₄⁻ (+7).",
+    "explanation_ta": "மைய உலோகத்தின் ஆக்சிஜனேற்ற எண் அதிகரிக்கும் போது ஆக்சிஜனேற்றத் திறன் அதிகரிக்கிறது: V(+5) < Cr(+6) < Mn(+7)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following alloys is a copper-based alloy containing Zinc?",
+    "question_text_ta": "துத்தநாகத்தைக் கொண்டுள்ள தாமிரத்தின் உலோகக் கலவை எது?",
+    "options": [
+      { "key": "A", "text": "Monel metal" },
+      { "key": "B", "text": "Bronze" },
+      { "key": "C", "text": "Bell metal" },
+      { "key": "D", "text": "Brass (பித்தளை / Cu + Zn)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Brass consists of approximately 60-80% Copper and 20-40% Zinc. Bronze consists of Copper and Tin.",
+    "explanation_ta": "பித்தளை (Brass) என்பது தாமிரம் (Cu) மற்றும் துத்தநாகம் (Zn) சேர்ந்த உலோகக் கலவையாகும் (வெண்கலம் Cu + Sn ஆகும்)."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following compounds does NOT release oxygen gas upon thermal decomposition?",
+    "question_text_ta": "வெப்பப்படுத்தும் போது ஆக்ஸிஜன் வாயுவை வெளியேற்றாத சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "K₂Cr₂O₇" },
+      { "key": "B", "text": "(NH₄)₂Cr₂O₇ (அம்மோனியம் டைகுரோமேட் - N₂ வாயுவை வெளியேற்றும்)" },
+      { "key": "C", "text": "KClO₃" },
+      { "key": "D", "text": "Zn(ClO₃)₂" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Thermal decomposition of ammonium dichromate yields nitrogen gas, green chromium(III) oxide, and water vapor: (NH₄)₂Cr₂O₇ → N₂↑ + Cr₂O₃ + 4H₂O.",
+    "explanation_ta": "அம்மோனியம் டைகுரோமேட்டை வெப்பப்படுத்தும் போது நைட்ரஜன் வாயு (N₂) வெளியேறுகிறது: (NH₄)₂Cr₂O₇ → N₂ + Cr₂O₃ + 4H₂O."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "In an acidic medium, potassium permanganate (KMnO₄) oxidizes oxalic acid to:",
+    "question_text_ta": "அமில ஊடகத்தில் பொட்டாசியம் பெர்மாங்கனேட் ஆக்சாலிக் அமிலத்தை எவ்வாறாக ஆக்சிஜனேற்றம் செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "Oxalate ion" },
+      { "key": "B", "text": "Carbon dioxide (CO₂ / கார்பன் டை ஆக்சைடு)" },
+      { "key": "C", "text": "Acetate" },
+      { "key": "D", "text": "Acetic acid" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In acidic solution, KMnO₄ oxidizes oxalic acid into carbon dioxide: 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂↑ + 8H₂O.",
+    "explanation_ta": "அமில ஊடகத்தில் பெர்மாங்கனேட் ஆக்சாலிக் அமிலத்தை CO₂ வாயுவாக ஆக்சிஜனேற்றம் செய்கிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following statements regarding Potassium dichromate (K₂Cr₂O₇) is INCORRECT?",
+    "question_text_ta": "பொட்டாசியம் டைகுரோமேட் (K₂Cr₂O₇) குறித்த பின்வரும் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "On passing H₂S through acidified K₂Cr₂O₇ solution, milky turbidity of sulphur is observed" },
+      { "key": "B", "text": "Na₂Cr₂O₇ is preferred over K₂Cr₂O₇ as a primary standard in volumetric analysis (சோடியம் டைகுரோமேட் முதன்மைத் தரநிலையாகப் பயன்படுகிறது என்பது தவறு)" },
+      { "key": "C", "text": "K₂Cr₂O₇ solution in acidic medium is orange in colour" },
+      { "key": "D", "text": "K₂Cr₂O₇ solution turns yellow on increasing the pH beyond 7" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Na₂Cr₂O₇ is deliquescent and absorbs atmospheric moisture, making it unsuitable as a primary standard. K₂Cr₂O₇ is non-hygroscopic and preferred.",
+    "explanation_ta": "Na₂Cr₂O₇ ஈரமுறிஞ்சும் தன்மை கொண்டதால் பருமனறி பகுப்பாய்வில் முதன்மைத் தரநிலையாகப் பயன்படாது; K₂Cr₂O₇ மட்டுமே பயன்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "In an acidic medium, the purple permanganate ion (MnO₄⁻) is reduced to which oxidation state?",
+    "question_text_ta": "அமில ஊடகத்தில் ஊதா நிற பெர்மாங்கனேட் அயனி (MnO₄⁻) எந்த அயனியாக ஒடுக்கமடைகிறது?",
+    "options": [
+      { "key": "A", "text": "MnO₄²⁻" },
+      { "key": "B", "text": "Mn²⁺ (மாங்கனஸ் அயனி, +2 நிலை)" },
+      { "key": "C", "text": "Mn³⁺" },
+      { "key": "D", "text": "MnO₂" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In acidic solution, permanganate undergoes a 5-electron reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.",
+    "explanation_ta": "அமில ஊடகத்தில் MnO₄⁻ அயனி 5 எலக்ட்ரான்களை ஏற்று நிறமற்ற Mn²⁺ அயனியாக ஒடுக்கமடைகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "A white crystalline sodium salt (A) reacts with dilute HCl liberating gas (B) and yellow precipitate. Gas (B) turns acidified K₂Cr₂O₇ green forming (C). A, B, and C are:",
+    "question_text_ta": "வெள்ளை படிக உப்பு (A) நீர்த்த HCl உடன் மூச்சுத்திணறல் வாயு (B) மற்றும் மஞ்சள் வீழ்படிவைத் தருகிறது. (B) அமில டைகுரோமேட்டை பச்சை நிறக் கரைசலாக (C) மாற்றுகிறது. A, B, C என்பவை:",
+    "options": [
+      { "key": "A", "text": "Na₂S₂O₃, SO₂, Cr₂(SO₄)₃" },
+      { "key": "B", "text": "Na₂SO₃, SO₂, Cr₂(SO₄)₃" },
+      { "key": "C", "text": "Na₂S, H₂S, Cr₂(SO₄)₃" },
+      { "key": "D", "text": "Na₂SO₄, SO₂, Cr₂(SO₄)₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sodium thiosulphate (Na₂S₂O₃) reacts with HCl to release SO₂ gas and colloidal yellow sulphur. SO₂ reduces orange Cr₂O₇²⁻ to green Cr₂(SO₄)₃.",
+    "explanation_ta": "சோடியம் தையோசல்பேட் (A) HCl உடன் வினைபுரிந்து SO₂ வாயுவையும் (B) கந்தக வீழ்படிவையும் தருகிறது; SO₂ டைகுரோமேட்டை பச்சை நிற Cr₂(SO₄)₃ (C) ஆக மாற்றுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "In neutral or faintly alkaline medium, permanganate ion (MnO₄⁻) oxidizes bromide ion (Br⁻) to produce:",
+    "question_text_ta": "நடுநிலை அல்லது கார ஊடகத்தில் பெர்மாங்கனேட் அயனி (MnO₄⁻) புரோமைடு அயனியை (Br⁻) எவ்வாறாக ஆக்சிஜனேற்றம் செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "BrO₃⁻ and MnO₂ (புரோமேட் அயனி மற்றும் மாங்கனீசு டை ஆக்சைடு)" },
+      { "key": "B", "text": "Br₂ and MnO₄²⁻" },
+      { "key": "C", "text": "Br₂ and MnO₂" },
+      { "key": "D", "text": "BrO⁻ and Mn²⁺" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In alkaline/faintly basic solution: 2MnO₄⁻ + Br⁻ + H₂O → 2MnO₂ + BrO₃⁻ + 2OH⁻.",
+    "explanation_ta": "கார ஊடகத்தில் 2MnO₄⁻ + Br⁻ + H₂O → 2MnO₂ + BrO₃⁻ + 2OH⁻ என்ற வினையின்படி புரோமேட் அயனி உருவாகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "How many moles of iodine (I₂) are liberated when 1 mole of Potassium dichromate reacts with excess Potassium iodide in acidic medium?",
+    "question_text_ta": "அமில ஊடகத்தில் 1 மோல் பொட்டாசியம் டைகுரோமேட் KI உடன் வினைபுரியும் போது எத்தனை மோல்கள் அயோடின் (I₂) வெளியேறுகிறது?",
+    "options": [
+      { "key": "A", "text": "1 mole" },
+      { "key": "B", "text": "2 moles" },
+      { "key": "C", "text": "3 moles (3 மோல்கள் I₂)" },
+      { "key": "D", "text": "6 moles" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Cr₂O₇²⁻ + 14H⁺ + 6I⁻ → 2Cr³⁺ + 3I₂ + 7H₂O. 1 mole of dichromate oxidizes 6 moles of iodide, liberating 3 moles of I₂.",
+    "explanation_ta": "சமன்பாட்டின்படி Cr₂O₇²⁻ + 14H⁺ + 6I⁻ → 2Cr³⁺ + 3I₂ + 7H₂O, 1 மோல் டைகுரோமேட் 3 மோல் I₂-வை வெளியிடுகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "How many moles of acidified KMnO₄ are required to completely oxidize 1 mole of ferrous oxalate (FeC₂O₄)?",
+    "question_text_ta": "1 மோல் ஃபெர்ரஸ் ஆக்சலேட்டை (FeC₂O₄) முழுமையாக ஆக்சிஜனேற்றம் செய்ய எத்தனை மோல்கள் அமில KMnO₄ தேவைப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "0.6 moles (3/5 moles)" },
+      { "key": "B", "text": "1.5 moles" },
+      { "key": "C", "text": "5.0 moles" },
+      { "key": "D", "text": "0.2 moles" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Oxidizing 1 mole of FeC₂O₄ requires 3 electrons (Fe²⁺ → Fe³⁺ + e⁻ and C₂O₄²⁻ → 2CO₂ + 2e⁻). Since 1 mole of KMnO₄ accepts 5 electrons: n = 3 / 5 = 0.6 moles.",
+    "explanation_ta": "FeC₂O₄ ஆக்சிஜனேற்றத்திற்கு 3 எலக்ட்ரான்கள் தேவை; MnO₄⁻ 5 எலக்ட்ரான்களை ஏற்பதால் தேவைப்படும் மோல்களின் எண்ணிக்கை 3/5 = 0.6 மோல்கள் ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "When a mixture of solid chloride salt, solid K₂Cr₂O₇, and concentrated H₂SO₄ is heated, reddish-brown fumes are evolved due to the formation of:",
+    "question_text_ta": "திண்ம குளோரைடு உப்புடன் K₂Cr₂O₇ மற்றும் அடர் H₂SO₄ சேர்த்து வெப்பப்படுத்தும் போது வெளிவரும் செம்பழுப்பு நிற புகைக்குக் காரணமான சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Chromyl chloride (CrO₂Cl₂ / குரோமைல் குளோரைடு)" },
+      { "key": "B", "text": "Chromic chloride (CrCl₃)" },
+      { "key": "C", "text": "Chlorine gas (Cl₂)" },
+      { "key": "D", "text": "Chromium trioxide (CrO₃)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "This is the Chromyl Chloride Test for chloride ions: K₂Cr₂O₇ + 4NaCl + 6H₂SO₄ → 2CrO₂Cl₂↑ (red fumes) + 2KHSO₄ + 4NaHSO₄ + 3H₂O.",
+    "explanation_ta": "குளோரைடு அயனிக்கான குரோமைல் குளோரைடு சோதனையில் செம்பழுப்பு நிற CrO₂Cl₂ ஆவி உருவாகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following elements shows the maximum number of oxidation states in the 3d transition series?",
+    "question_text_ta": "3d இடைநிலைத் தொடரில் அதிக எண்ணிக்கையிலான ஆக்சிஜனேற்ற நிலைகளை வெளிப்படுத்தும் தனிமம் எது?",
+    "options": [
+      { "key": "A", "text": "Scandium (+3 only)" },
+      { "key": "B", "text": "Manganese (+2 to +7 / மாங்கனீசு)" },
+      { "key": "C", "text": "Vanadium (+2 to +5)" },
+      { "key": "D", "text": "Chromium (+2 to +6)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Manganese ([Ar] 3d⁵ 4s²) has 7 valence electrons and exhibits all oxidation states from +2 up to +7.",
+    "explanation_ta": "மாங்கனீசு ([Ar] 3d⁵ 4s²) +2 முதல் +7 வரை அதிகபட்சமாக 6 வெவ்வேறு ஆக்சிஜனேற்ற நிலைகளை வெளிப்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Why is Fe³⁺ chemically more stable than Fe²⁺?",
+    "question_text_ta": "Fe²⁺ அயனியை விட Fe³⁺ அயனி அதிக நிலைப்புத்தன்மை கொண்டிருப்பதற்குக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Fe³⁺ has extra stable half-filled 3d⁵ electronic configuration (நிலைப்புத்தன்மை வாய்ந்த பாதி நிரம்பிய 3d⁵ அமைப்பு)" },
+      { "key": "B", "text": "Fe³⁺ has completely filled 3d¹⁰ configuration" },
+      { "key": "C", "text": "Fe²⁺ has smaller ionic radius" },
+      { "key": "D", "text": "Fe³⁺ has lower nuclear charge" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Fe³⁺ has a half-filled 3d⁵ subshell with symmetric electron distribution and maximum exchange energy, making it more stable than Fe²⁺ (3d⁶).",
+    "explanation_ta": "Fe³⁺ அயனி பாதி நிரம்பிய 3d⁵ எலக்ட்ரான் அமைப்பைப் பெற்றுள்ளதால் அதிக பரிமாற்ற ஆற்றலுடன் Fe²⁺ (3d⁶) அயனியை விட அதிக நிலைப்புத்தன்மை உடையது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "The gradual decrease in atomic and ionic radii across the lanthanoid series with increasing atomic number is called:",
+    "question_text_ta": "லாந்தனாய்டு தொடரில் அணு எண் அதிகரிக்கும் போது அணு மற்றும் அயனி ஆரங்கள் சீராகக் குறைந்து கொண்டே செல்லும் நிகழ்வு:",
+    "options": [
+      { "key": "A", "text": "Lanthanoid contraction (லாந்தனாய்டு குறுக்கம்)" },
+      { "key": "B", "text": "Inert pair effect" },
+      { "key": "C", "text": "Shielding effect" },
+      { "key": "D", "text": "Electronegativity contraction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lanthanoid contraction is caused by poor shielding of the nuclear charge by diffused 4f electrons, drawing the outer electrons inward.",
+    "explanation_ta": "4f எலக்ட்ரான்களின் மிகக் குறைந்த மறைத்தல் விளைவின் காரணமாக அணுக்கருவின் ஈர்ப்பு விசை அதிகரித்து ஆரங்கள் குறைவது லாந்தனாய்டு குறுக்கம் எனப்படும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following pairs of transition elements have nearly identical atomic radii due to lanthanoid contraction?",
+    "question_text_ta": "லாந்தனாய்டு குறுக்கத்தின் காரணமாக கிட்டத்தட்ட சமமான அணு ஆரங்களைக் கொண்டுள்ள தனிம இணை எது?",
+    "options": [
+      { "key": "A", "text": "Zirconium and Hafnium (Zr and Hf / சிர்கோனியம் மற்றும் ஹாஃப்னியம்)" },
+      { "key": "B", "text": "Titanium and Zirconium" },
+      { "key": "C", "text": "Iron and Cobalt" },
+      { "key": "D", "text": "Scandium and Yttrium" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because of lanthanoid contraction, 4d-series Zr (160 pm) and 5d-series Hf (159 pm) have nearly identical atomic radii and chemical properties.",
+    "explanation_ta": "லாந்தனாய்டு குறுக்கத்தின் விளைவால் 4d தனிமமான Zr (160 pm) மற்றும் 5d தனிமமான Hf (159 pm) ஆகியவை கிட்டத்தட்ட ஒரே அணு ஆரத்தைப் பெற்றுள்ளன."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Between La(OH)₃ and Lu(OH)₃, which hydroxide is more basic and why?",
+    "question_text_ta": "La(OH)₃ மற்றும் Lu(OH)₃ ஆகியவற்றில் எது அதிக காரத்தன்மை உடையது மற்றும் ஏன்?",
+    "options": [
+      { "key": "A", "text": "La(OH)₃ is more basic because La³⁺ has larger ionic radius and higher ionic character in La-OH bond (La(OH)₃ அதிக காரத்தன்மை உடையது)" },
+      { "key": "B", "text": "Lu(OH)₃ is more basic because of smaller size" },
+      { "key": "C", "text": "Both have equal basicity" },
+      { "key": "D", "text": "Lu(OH)₃ is amphoteric" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As ionic size decreases from La³⁺ to Lu³⁺, covalent character of M-OH bond increases. Larger La³⁺ has higher ionic character, making La(OH)₃ the most basic and Lu(OH)₃ the least basic.",
+    "explanation_ta": "La³⁺ பெரிய உருவளவைக் கொண்டுள்ளதால் La-OH பிணைப்பில் அயனித்தன்மை அதிகமாகி OH⁻ அயனியை எளிதில் விடுவிக்கிறது; எனவே La(OH)₃ அதிக காரத்தன்மை உடையது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Why is actinoid contraction greater from element to element than lanthanoid contraction?",
+    "question_text_ta": "லாந்தனாய்டு குறுக்கத்தை விட ஆக்டினாய்டு குறுக்கம் அதிகமாக இருப்பதற்கான காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "5f orbitals have poorer shielding effect than 4f orbitals (5f ஆர்பிட்டால்களின் மறைத்தல் விளைவு 4f-ஐ விட மிகக் குறைவு)" },
+      { "key": "B", "text": "5f orbitals have greater shielding effect than 4f orbitals" },
+      { "key": "C", "text": "Actinoids have fewer protons" },
+      { "key": "D", "text": "Actinoids are non-radioactive" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "5f orbitals are more diffused in space than 4f orbitals, providing even poorer shielding for the increasing nuclear charge.",
+    "explanation_ta": "4f ஆர்பிட்டால்களை விட 5f ஆர்பிட்டால்கள் அதிக பரவிக் காணப்படுவதால் அவற்றின் அணுக்கரு மறைத்தல் திறன் மிகவும் குறைவாக இருக்கும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "question_text_en": "Which of the following actinoid elements exhibit the highest oxidation state of +7?",
+    "question_text_ta": "அதிகபட்சமாக +7 ஆக்சிஜனேற்ற நிலையை வெளிப்படுத்தும் ஆக்டினாய்டு தனிமங்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Neptunium and Plutonium (Np and Pu / நெப்டியூனியம் மற்றும் புளூட்டோனியம்)" },
+      { "key": "B", "text": "Thorium and Uranium" },
+      { "key": "C", "text": "Curium and Californium" },
+      { "key": "D", "text": "Lawrencium and Mendelevium" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Neptunium (Np) and Plutonium (Pu) exhibit the maximum oxidation state of +7 in the actinoid series.",
+    "explanation_ta": "ஆக்டினாய்டு தொடரில் நெப்டியூனியம் (Np) மற்றும் புளூட்டோனியம் (Pu) ஆகியவை அதிகபட்சமாக +7 ஆக்சிஜனேற்ற நிலையை வெளிப்படுத்துகின்றன."
+  }
+]

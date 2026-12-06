@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "The function which will give exact result when same arguments are passed are called:",
+    "question_text_ta": "ஒரே மாதிரியான அதே அளபுருக்களை செயற்கூறுவிற்கு அனுப்பினால் சரியான விடையைத் தரும் செயற்கூறு எவ்வாறு அழைக்கப்படும்?",
+    "options": [
+      { "key": "A", "text": "Pure functions (Pure செயற்கூறு)" },
+      { "key": "B", "text": "Impure functions (Impure செயற்கூறு)" },
+      { "key": "C", "text": "Partial functions (Partial செயற்கூறு)" },
+      { "key": "D", "text": "Dynamic functions (Dynamic செயற்கூறு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Pure functions are functions that always return the exact same output for the same arguments and have no side effects on external variables or state.",
+    "explanation_ta": "ஒரே மாதிரியான அளபுருக்களை அனுப்பும்போது எப்போதும் ஒரே விடையைத் தந்து, வெளிப்புற மாறிகளில் எவ்வித மாற்றமும் (side effects) ஏற்படுத்தாத செயற்கூறுகள் 'Pure செயற்கூறுகள்' எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "A sequence of immutable objects is called:",
+    "question_text_ta": "மாற்ற செய்ய முடியாத பொருளின் தொடர் வரிசை :",
+    "options": [
+      { "key": "A", "text": "Derived data (Derived Data)" },
+      { "key": "B", "text": "Built in (Built in)" },
+      { "key": "C", "text": "List (List)" },
+      { "key": "D", "text": "Tuple (Tuple)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Tuple is a sequence of immutable objects (enclosed within parentheses `( )`), meaning its elements cannot be modified once created, whereas a List (`[ ]`) is mutable.",
+    "explanation_ta": "Tuple என்பது மாற்ற முடியாத (immutable) பொருட்களின் தொடர் வரிசையாகும் (இதன் உறுப்புகளை உருவாக்கிய பிறகு மாற்ற முடியாது; List மாற்றத்தக்கது)."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Which of the following members of a class can be handled only from within the class?",
+    "question_text_ta": "எந்த இனக்குழுவின் உறுப்புகளை இனக்குழுவின் உள்ளே மட்டும்தான் கையாள முடியும்?",
+    "options": [
+      { "key": "A", "text": "Public members (Public உறுப்புகள்)" },
+      { "key": "B", "text": "Private members (Private உறுப்புகள்)" },
+      { "key": "C", "text": "Protected members (Protected உறுப்புகள்)" },
+      { "key": "D", "text": "Secured members (Secured உறுப்புகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Private members of a class are accessible and can be handled only from within the class itself (and not outside the class).",
+    "explanation_ta": "ஒரு இனக்குழுவின் Private உறுப்புகளை அந்த இனக்குழுவின் உள்ளே மட்டுமே கையாளவும் அணுகவும் முடியும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Two main measures for the efficiency of an algorithm are:",
+    "question_text_ta": "நெறிமுறையின் செயல்திறனை அளவிட இரண்டு முக்கிய அளவீடுகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Data and space (தரவு மற்றும் இடம்)" },
+      { "key": "B", "text": "Processor and memory (செயலி மற்றும் நினைவகம்)" },
+      { "key": "C", "text": "Complexity and capacity (சிக்கல் மற்றும் கொள்ளளவு)" },
+      { "key": "D", "text": "Time and space (நேரம் மற்றும் இடம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The efficiency of an algorithm is primarily measured by its Time complexity (execution time required) and Space complexity (memory space required).",
+    "explanation_ta": "ஒரு நெறிமுறையின் செயல்திறனை அளவிடும் இரண்டு முக்கிய அளவீடுகள் 'நேரம் மற்றும் இடம்' (Time and space) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Expand IDLE:",
+    "question_text_ta": "IDLE-ன் விரிவு :",
+    "options": [
+      { "key": "A", "text": "Integrated Design Learning Environment" },
+      { "key": "B", "text": "Insert Development Learning Environment" },
+      { "key": "C", "text": "Integrated Develop Learning Environment" },
+      { "key": "D", "text": "Integrated Development Learning Environment" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Python, IDLE stands for Integrated Development Learning Environment (or Integrated Development and Learning Environment).",
+    "explanation_ta": "பைத்தானில் IDLE என்பதன் விரிவாக்கம் 'Integrated Development Learning Environment' ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "What is the output of the following snippet?\n```python\nfor i in range(2, 10, 2):\n    print(i, end=' ')\n```",
+    "question_text_ta": "பின்வரும் குறிமுறையின் வெளியீடு என்ன?\n```python\nfor i in range(2, 10, 2):\n    print(i, end=' ')\n```",
+    "options": [
+      { "key": "A", "text": "$8\\; 6\\; 4\\; 2$" },
+      { "key": "B", "text": "$2\\; 4\\; 6\\; 8\\; 10$" },
+      { "key": "C", "text": "$2\\; 4\\; 6\\; 8$" },
+      { "key": "D", "text": "$2\\; 4\\; 6$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "`range(2, 10, 2)` starts at $2$, increments by $2$, and stops before $10$, generating $2, 4, 6, 8$ separated by spaces.",
+    "explanation_ta": "`range(2, 10, 2)` என்பது $2$-இல் தொடங்கி $2$ படிவளர்ச்சியுடன் $10$-க்கு முந்தைய மதிப்பு வரை ($2, 4, 6, 8$) வெளியிடும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Evaluate the following function and write the output:\n```python\nx = 14.4\nprint(math.floor(x))\n```",
+    "question_text_ta": "பின்வரும் செயற்கூற்றை மதிப்பீடு செய்து அதன் வெளியீட்டை எழுதுக:\n```python\nx = 14.4\nprint(math.floor(x))\n```",
+    "options": [
+      { "key": "A", "text": "$13$" },
+      { "key": "B", "text": "$14$" },
+      { "key": "C", "text": "$15$" },
+      { "key": "D", "text": "$14.3$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "`math.floor(x)` returns the largest integer less than or equal to $x$. For $x = 14.4$, `math.floor(14.4)` is $14$.",
+    "explanation_ta": "`math.floor(x)` செயற்கூறு $x$-க்குச் சமமான அல்லது அதற்கும் குறைவான மிகப்பெரிய முழு எண்ணைத் தரும்; எனவே $14.4$-க்கு விடை $14$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "What will be the output of the following code?\n```python\nstr = \"NEW DELHI\"\nstr[3] = \"-\"\n```",
+    "question_text_ta": "பின்வரும் குறியுருக்கான வெளியீடு யாது?\n```python\nstr = \"NEW DELHI\"\nstr[3] = \"-\"\n```",
+    "options": [
+      { "key": "A", "text": "`NEW-DELHI`" },
+      { "key": "B", "text": "`NE-DELHI`" },
+      { "key": "C", "text": "`NEW DELHI`" },
+      { "key": "D", "text": "`TypeError` (Strings are immutable — சரங்கள் மாற்ற இயலாதவை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Python, strings are immutable; attempting item assignment like `str[3] = \"-\"` raises a `TypeError: 'str' object does not support item assignment`. (Note: The DGE printed options had a textbook print quirk, while the Samacheer Kalvi answer key is a TypeError due to string immutability).",
+    "explanation_ta": "பைத்தானில் சரங்கள் (Strings) மாற்ற இயலாதவை (immutable) என்பதால் `str[3] = \"-\"` என மதிப்பிருத்தும்போது `TypeError` ஏற்படும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "The keys in Python dictionary is specified by:",
+    "question_text_ta": "பைத்தான் Dictionary-ல் திறவுகோல்கள் (keys) எதனால் குறிப்பிடப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "`;`" },
+      { "key": "B", "text": "`:` (Colon / முக்காற்புள்ளி)" },
+      { "key": "C", "text": "`=`" },
+      { "key": "D", "text": "`+`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In a Python dictionary `{key: value}`, each key is separated from its associated value by a colon (`:`), and items are separated by commas.",
+    "explanation_ta": "பைத்தான் Dictionary-ல் திறவுகோல்கள் (keys) மற்றும் மதிப்புகள் (values) முக்காற்புள்ளி (`:`) மூலம் பிரிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Class members are accessed through which operator?",
+    "question_text_ta": "இனக்குழு உறுப்புகள் எந்த செயற்குறியின் மூலம் அணுகப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "`.` (Dot operator / புள்ளி செயற்குறி)" },
+      { "key": "B", "text": "`&`" },
+      { "key": "C", "text": "`%`" },
+      { "key": "D", "text": "`#`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Class attributes and methods are accessed using an instance/object and the dot operator (`.`), such as `object_name.member_name`.",
+    "explanation_ta": "இனக்குழுவின் உறுப்புகள் (Class members) பொருளின் பெயருடன் புள்ளிச் செயற்குறி (`.` - dot operator) கொண்டு அணுகப்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "What symbol is used for SELECT statement?",
+    "question_text_ta": "SELECT கூற்றுக்கு பயன்படும் சின்னம் எது?",
+    "options": [
+      { "key": "A", "text": "`Ω`" },
+      { "key": "B", "text": "`σ` (Sigma)" },
+      { "key": "C", "text": "`π` (Pi)" },
+      { "key": "D", "text": "`×`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In relational algebra, the SELECT operation (filtering rows based on a condition) is denoted by the Greek letter sigma (`σ`), whereas PROJECT is denoted by pi (`π`).",
+    "explanation_ta": "உறவுநிலை இயற்கணிதத்தில் SELECT செயல்பாடு சிக்மா (`σ`) என்ற குறியீட்டாலும், PROJECT செயல்பாடு பை (`π`) என்ற குறியீட்டாலும் குறிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "The command to delete a table is:",
+    "question_text_ta": "அட்டவணையை நீக்க பயன்படுத்த வேண்டிய கட்டளை :",
+    "options": [
+      { "key": "A", "text": "`DROP` (`DROP TABLE`)" },
+      { "key": "B", "text": "`ALTER TABLE`" },
+      { "key": "C", "text": "`DELETE`" },
+      { "key": "D", "text": "`DELETE ALL`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The SQL `DROP` (`DROP TABLE`) DDL command permanently removes an entire table along with its structure and data from the database (`DELETE` only removes rows).",
+    "explanation_ta": "SQL-இல் ஓர் அட்டவணையையும் அதன் கட்டமைப்பையும் தரவுத்தளத்திலிருந்து முழுமையாக நீக்க `DROP` கட்டளை பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "A CSV file is also known as a:",
+    "question_text_ta": "CSV கோப்பானது பின்வருவனவற்றுள் எவ்வாறு அழைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "Random File" },
+      { "key": "B", "text": "String File" },
+      { "key": "C", "text": "3D File" },
+      { "key": "D", "text": "Flat File" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Comma-Separated Values (CSV) file stores tabular data in plain text format and is also known as a Flat File.",
+    "explanation_ta": "CSV கோப்பு எளிய உரை வடிவில் தரவுகளைச் சேமிப்பதால் அது 'Flat File' என்றும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "A framework for interfacing Python and C++ is:",
+    "question_text_ta": "பைத்தான் மற்றும் C++ நிரல்களை இடைமுகப்படுத்துவதற்கான கட்டமைப்பு :",
+    "options": [
+      { "key": "A", "text": "Ctypes" },
+      { "key": "B", "text": "Boost" },
+      { "key": "C", "text": "SWIG" },
+      { "key": "D", "text": "Cython" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "SWIG (Simplified Wrapper Interface Generator) is a software tool/framework used to connect programs written in C and C++ with high-level languages including Python.",
+    "explanation_ta": "C மற்றும் C++ நிரல்களை பைத்தான் உள்ளிட்ட உயர்நிலை மொழிகளுடன் இணைக்கப் பயன்படும் கட்டமைப்பு 'SWIG' (Simplified Wrapper Interface Generator) ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Which of the following is an organized collection of data?",
+    "question_text_ta": "பின்வருவனவற்றில் எது ஒருங்கிணைக்கப்பட்ட தரவுகளின் தொகுப்பாகும்?",
+    "options": [
+      { "key": "A", "text": "Records (பதிவுகள்)" },
+      { "key": "B", "text": "Information (தகவல்)" },
+      { "key": "C", "text": "DBMS" },
+      { "key": "D", "text": "Database (தரவுத்தளம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Database is an organized collection of interrelated data stored electronically so it can be easily accessed, managed, and updated.",
+    "explanation_ta": "எளிதில் அணுகவும் பராமரிக்கவும் ஏற்ற வகையில் ஒருங்கிணைக்கப்பட்டு சேமிக்கப்பட்ட தரவுகளின் தொகுப்பு 'தரவுத்தளம்' (Database) ஆகும்."
+  }
+]

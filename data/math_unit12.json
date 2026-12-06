@@ -1,0 +1,527 @@
+[
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "A binary operation * on a non-empty set S is defined mathematically as a function from:",
+    "question_text_ta": "வெற்றற்ற கணம் S-ன் மீது வரையறுக்கப்படும் ஓர் ஈருறுப்புச் செயலி * என்பது எதன் மீதான சார்பாகும்?",
+    "options": [
+      { "key": "A", "text": "S × S → S" },
+      { "key": "B", "text": "S → S" },
+      { "key": "C", "text": "S × S → ℝ" },
+      { "key": "D", "text": "S → S × S" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, a binary operation * on a non-empty set S is a mapping *: S × S → S assigning to each ordered pair (a, b) in S × S a unique element a * b in S.",
+    "explanation_ta": "வரையறைப்படி வெற்றற்ற கணம் S-ன் மீதுள்ள ஓர் ஈருறுப்புச் செயலி என்பது *: S × S → S என்ற சார்பாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "Which of the following standard arithmetic operations is NOT a binary operation on the set of natural numbers ℕ = {1, 2, 3, ...}?",
+    "question_text_ta": "இயல் எண்களின் கணம் ℕ = {1, 2, 3, ...}-ன் மீது பின்வருவனவற்றுள் எது ஓர் ஈருறுப்புச் செயலி அல்ல?",
+    "options": [
+      { "key": "A", "text": "Subtraction (-) (கழித்தல் செயல்பாடு)" },
+      { "key": "B", "text": "Addition (+)" },
+      { "key": "C", "text": "Multiplication (×)" },
+      { "key": "D", "text": "a * b = max(a, b)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Subtraction is not closed on ℕ because for a = 2 and b = 5, a - b = 2 - 5 = -3 ∉ ℕ.",
+    "explanation_ta": "2, 5 ∈ ℕ ஆனால் 2 - 5 = -3 ∉ ℕ என்பதால் அடைவுப் பண்பு நிறைவடையவில்லை; எனவே கழித்தல் ஓர் ஈருறுப்புச் செயலி அல்ல."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The operation * defined by a * b = (a · b) / 7 is NOT a binary operation on which of the following sets?",
+    "question_text_ta": "a * b = (a · b) / 7 என வரையறுக்கப்படும் செயலி * பின்வரும் எந்தக் கணத்தின் மீது ஓர் ஈருறுப்புச் செயலி அல்ல?",
+    "options": [
+      { "key": "A", "text": "The set of integers ℤ (முழுக்களின் கணம்)" },
+      { "key": "B", "text": "The set of positive rational numbers ℚ⁺" },
+      { "key": "C", "text": "The set of real numbers ℝ" },
+      { "key": "D", "text": "The set of complex numbers ℂ" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Take a = 2, b = 3 ∈ ℤ. Then a * b = (2 × 3)/7 = 6/7 ∉ ℤ. Hence * is not closed on ℤ.",
+    "explanation_ta": "2, 3 ∈ ℤ ஆனால் (2 × 3)/7 = 6/7 ∉ ℤ என்பதால் முழுக்களின் கணம் ℤ-ன் மீது இது ஈருறுப்புச் செயலி அல்ல."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "On the set of integers ℤ, an operation * is defined by a * b = a + b - a b. What is the value of 3 * (4 * 5)?",
+    "question_text_ta": "ℤ-ல் a * b = a + b - a b என வரையறுக்கப்பட்டால், 3 * (4 * 5)-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "29" },
+      { "key": "B", "text": "-11" },
+      { "key": "C", "text": "25" },
+      { "key": "D", "text": "15" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "First evaluate (4 * 5) = 4 + 5 - 4(5) = 9 - 20 = -11. Next, 3 * (-11) = 3 + (-11) - 3(-11) = -8 + 33 = 29.",
+    "explanation_ta": "4 * 5 = 4 + 5 - 20 = -11; 3 * (-11) = 3 - 11 - 3(-11) = -8 + 33 = 29."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "An operation * on the set of real numbers ℝ is defined by a * b = √(a² + b²). What properties are satisfied by *?",
+    "question_text_ta": "மெய்யெண்களின் கணம் ℝ-ன் மீது a * b = √(a² + b²) என வரையறுக்கப்பட்டால், * நிறைவு செய்யும் பண்புகள் யாவை?",
+    "options": [
+      { "key": "A", "text": "Both commutative and associative (பரிமாற்று மற்றும் சேர்ப்பு ஆகிய இரு பண்புகளும்)" },
+      { "key": "B", "text": "Commutative but not associative" },
+      { "key": "C", "text": "Associative but not commutative" },
+      { "key": "D", "text": "Neither commutative nor associative" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "a * b = √(a² + b²) = √(b² + a²) = b * a (commutative). Also (a * b) * c = √(a² + b² + c²) = a * (b * c) (associative). Thus, both hold.",
+    "explanation_ta": "a * b = b * a மற்றும் (a * b) * c = a * (b * c) = √(a² + b² + c²) என்பதால் பரிமாற்று மற்றும் சேர்ப்புப் பண்புகள் இரண்டும் நிறைவடைகின்றன."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "On the set of rational numbers ℚ \\ {0}, an operation is defined by a * b = a b / 2. What is the identity element e?",
+    "question_text_ta": "ℚ \\ {0}-ல் a * b = a b / 2 என வரையறுக்கப்பட்டால், சமனி உறுப்பு e என்ன?",
+    "options": [
+      { "key": "A", "text": "2" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "1 / 2" },
+      { "key": "D", "text": "4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an identity e, a * e = a => (a · e) / 2 = a => a · e = 2a => e = 2 ∈ ℚ \\ {0}.",
+    "explanation_ta": "a * e = a => ae / 2 = a => e = 2; எனவே சமனி உறுப்பு 2 ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "On ℚ \\ {0} with a * b = a b / 2, where identity e = 2, what is the inverse of an element a?",
+    "question_text_ta": "ℚ \\ {0}-ல் a * b = a b / 2 என்ற செயலிக்கு சமனி 2 எனில், a-ன் நேர்மாறு உறுப்பு a⁻¹ என்ன?",
+    "options": [
+      { "key": "A", "text": "4 / a" },
+      { "key": "B", "text": "2 / a" },
+      { "key": "C", "text": "1 / a" },
+      { "key": "D", "text": "a / 4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let a⁻¹ = b. Then a * b = e => (a · b) / 2 = 2 => a · b = 4 => b = 4 / a.",
+    "explanation_ta": "a * b = 2 => ab / 2 = 2 => ab = 4 => b = 4 / a ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "On the set of real numbers ℝ, if a * b = a + b + a b, what is the inverse of the number 3?",
+    "question_text_ta": "ℝ-ல் a * b = a + b + a b எனில், 3 என்ற எண்ணின் நேர்மாறு என்ன?",
+    "options": [
+      { "key": "A", "text": "-3 / 4" },
+      { "key": "B", "text": "-4 / 3" },
+      { "key": "C", "text": "1 / 3" },
+      { "key": "D", "text": "-3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Identity: a * e = a => a + e + ae = a => e(1 + a) = 0 => e = 0. Inverse: 3 * b = 0 => 3 + b + 3b = 0 => 4b = -3 => b = -3/4.",
+    "explanation_ta": "சமனி e = 0; 3 * b = 0 => 3 + 4b = 0 => 4b = -3 => b = -3/4."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "In the set of integers modulo 5, ℤ₅ = {[0], [1], [2], [3], [4]}, what is the value of [3] +₅ [4]?",
+    "question_text_ta": "மட்டு 5-ன் மீதான கூட்டல் தொகுப்பு ℤ₅-ல் [3] +₅ [4]-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "[2]" },
+      { "key": "B", "text": "[7]" },
+      { "key": "C", "text": "[1]" },
+      { "key": "D", "text": "[0]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "[3] +₅ [4] = [3 + 4] = [7]. When 7 is divided by 5, the remainder is 2. Hence [3] +₅ [4] = [2].",
+    "explanation_ta": "3 + 4 = 7; 7-ஐ 5-ஆல் வகுக்க மீதி 2 கிடைக்கும்; எனவே [3] +₅ [4] = [2]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "In the set of integers modulo 7, ℤ₇, what is the inverse of [4] under multiplication modulo 7 (×₇)?",
+    "question_text_ta": "மட்டு 7-ன் பெருக்கல் செயல்பாடு (×₇)-ன் கீழ் [4]-ன் நேர்மாறு உறுப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "[2]" },
+      { "key": "B", "text": "[3]" },
+      { "key": "C", "text": "[5]" },
+      { "key": "D", "text": "[1]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The identity for multiplication is [1]. We seek [x] such that 4 × x ≡ 1 (mod 7). For x = 2: 4 × 2 = 8 ≡ 1 (mod 7). Thus, inverse is [2].",
+    "explanation_ta": "4 × 2 = 8 ≡ 1 (mod 7); சமனி [1] கிடைப்பதால் [4]-ன் பெருக்கல் நேர்மாறு [2] ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "A declarative sentence which is either true or false, but not both simultaneously, is called a:",
+    "question_text_ta": "மெய்யாகவோ அல்லது பொய்யாகவோ அமையக்கூடிய, ஆனால் ஒரே நேரத்தில் இரண்டும் இல்லாமல் உள்ள கூற்று எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Proposition or Statement (கூற்று அல்லது வாக்கியம்)" },
+      { "key": "B", "text": "Open sentence" },
+      { "key": "C", "text": "Imperative sentence" },
+      { "key": "D", "text": "Paradox" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, a proposition (or statement) is a declarative sentence that is definitively either true (T) or false (F).",
+    "explanation_ta": "வரையறைப்படி மெய் (T) அல்லது பொய் (F) என்ற ஏதேனும் ஒரு மதிப்பைப் பெறும் அறிவிப்பு வாக்கியமே கூற்று (Proposition) எனப்படும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "Which of the following sentences is a logical proposition?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது தருக்க ரீதியான கூற்றாகும்?",
+    "options": [
+      { "key": "A", "text": "Chennai is the capital of Tamil Nadu (சென்னை தமிழ்நாட்டின் தலைநகரம்)" },
+      { "key": "B", "text": "Please close the door" },
+      { "key": "C", "text": "What a beautiful flower!" },
+      { "key": "D", "text": "How are you?" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Statements B, C, and D are imperative, exclamatory, and interrogative sentences respectively. Only A is a declarative proposition with truth value True.",
+    "explanation_ta": "ஆணை, வியப்பு மற்றும் வினா வாக்கியங்கள் கூற்றுகள் அல்ல; A மட்டுமே மெய்மதிப்புடைய அறிவிப்பு வாக்கியமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "How many rows are required in the truth table of a compound proposition involving n distinct simple statements?",
+    "question_text_ta": "n தனித்த எளிய கூற்றுகளைக் கொண்ட ஒரு சேர்மக் கூற்றின் மெய்மை அட்டவணையில் எத்தனை நிரைகள் தேவைப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "2ⁿ" },
+      { "key": "B", "text": "2 n" },
+      { "key": "C", "text": "n²" },
+      { "key": "D", "text": "2^(n - 1)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Each propositional variable has 2 possible truth values (T or F). For n independent variables, there are 2 × 2 × ... × 2 = 2ⁿ combinations of truth values.",
+    "explanation_ta": "ஒவ்வொரு கூற்றும் 2 நிலைகளைப் (T, F) பெறுவதால், n மாறிகளுக்கு 2ⁿ நிரைகள் தேவைப்படும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "How many rows are in the truth table of the formula ((p ∧ q) ∨ (¬r ∨ ¬s)) ∧ (¬t ∧ v)?",
+    "question_text_ta": "((p ∧ q) ∨ (¬r ∨ ¬s)) ∧ (¬t ∧ v) என்ற கூற்று வாய்ப்பாட்டின் மெய்மை அட்டவணையில் எத்தனை நிரைகள் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "64 (2⁶ = 64)" },
+      { "key": "B", "text": "32" },
+      { "key": "C", "text": "16" },
+      { "key": "D", "text": "12" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The statement contains 6 distinct variables: p, q, r, s, t, and v. Thus, the number of rows is 2⁶ = 64.",
+    "explanation_ta": "இதில் p, q, r, s, t, v என 6 தனித்த கூற்றுகள் உள்ளன; எனவே நிரைகளின் எண்ணிக்கை 2⁶ = 64 ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The conjunction of two propositions p and q, denoted p ∧ q, is TRUE if and only if:",
+    "question_text_ta": "p மற்றும் q என்ற இரு கூற்றுகளின் இணைப்பு p ∧ q எப்போது மட்டுமே மெய்யாகும்?",
+    "options": [
+      { "key": "A", "text": "Both p and q are true simultaneously (p மற்றும் q இரண்டும் மெய்யாக இருக்கும் போது)" },
+      { "key": "B", "text": "At least one of p or q is true" },
+      { "key": "C", "text": "Both p and q are false" },
+      { "key": "D", "text": "p is true and q is false" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the definition of the logical conjunction (AND) connective, p ∧ q is True only when both component statements p and q are True.",
+    "explanation_ta": "p மற்றும் q ஆகிய இரண்டு கூற்றுகளும் மெய்யாக இருக்கும் போது மட்டுமே p ∧ q மெய்யாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The disjunction of two propositions p and q, denoted p ∨ q, is FALSE if and only if:",
+    "question_text_ta": "p மற்றும் q-ன் பிரிப்பு p ∨ q எப்போது மட்டுமே பொய்யாகும்?",
+    "options": [
+      { "key": "A", "text": "Both p and q are false simultaneously (p மற்றும் q இரண்டும் பொய்யாக இருக்கும் போது)" },
+      { "key": "B", "text": "Both p and q are true" },
+      { "key": "C", "text": "p is true and q is false" },
+      { "key": "D", "text": "p is false and q is true" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the definition of disjunction (inclusive OR), p ∨ q is False exclusively when both components p and q are False.",
+    "explanation_ta": "p மற்றும் q ஆகிய இரு கூற்றுகளும் பொய்யாக இருக்கும் ஒரு சூழலில் மட்டுமே p ∨ q பொய்யாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The conditional statement p → q (implication) is FALSE only when:",
+    "question_text_ta": "நிபந்தனைக் கூற்று p → q எப்போது மட்டுமே பொய்யான மதிப்பை ஏற்கும்?",
+    "options": [
+      { "key": "A", "text": "p is True and q is False (முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் உள்ளபோது)" },
+      { "key": "B", "text": "p is False and q is True" },
+      { "key": "C", "text": "Both p and q are False" },
+      { "key": "D", "text": "Both p and q are True" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A conditional promise p → q is broken (False) only when the premise p is satisfied (T) but the conclusion q fails (F). In all other three cases, p → q is True.",
+    "explanation_ta": "முன்கூற்று p மெய்யாகவும், முடிவு q பொய்யாகவும் அமையும் போது மட்டுமே p → q பொய்யாகும் (T → F is F)."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The conditional statement p → q is logically equivalent to which disjunctive formula?",
+    "question_text_ta": "p → q என்ற நிபந்தனைக் கூற்று பின்வருவனவற்றுள் எதற்குச் சமமானது?",
+    "options": [
+      { "key": "A", "text": "¬p ∨ q" },
+      { "key": "B", "text": "p ∨ ¬q" },
+      { "key": "C", "text": "¬p ∧ q" },
+      { "key": "D", "text": "¬p ∨ ¬q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The truth tables of p → q and ¬p ∨ q are identical across all rows: (T, T, F, T). Hence p → q ≡ ¬p ∨ q.",
+    "explanation_ta": "மெய்மை அட்டவணைப்படி p → q மற்றும் ¬p ∨ q ஆகியவற்றின் இறுதி நிரல்கள் முற்றிலும் ஒன்றானவை; எனவே p → q ≡ ¬p ∨ q."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "What is the contrapositive of the conditional statement p → q?",
+    "question_text_ta": "p → q என்ற நிபந்தனைக் கூற்றின் எதிர்மாறுக் கூற்று (Contrapositive) எது?",
+    "options": [
+      { "key": "A", "text": "¬q → ¬p" },
+      { "key": "B", "text": "q → p (Converse)" },
+      { "key": "C", "text": "¬p → ¬q (Inverse)" },
+      { "key": "D", "text": "p ∧ ¬q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The contrapositive of p → q is formed by negating and swapping both hypothesis and conclusion: ¬q → ¬p. It is always logically equivalent to p → q.",
+    "explanation_ta": "p → q-ன் மறுதலை q → p, எதிர்மறை ¬p → ¬q, மற்றும் எதிர்மாறுக் கூற்று ¬q → ¬p ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "What is the contrapositive of the compound implication (p ∨ q) → r?",
+    "question_text_ta": "(p ∨ q) → r என்ற கூற்றின் எதிர்மாறுக் கூற்று (Contrapositive) என்ன?",
+    "options": [
+      { "key": "A", "text": "¬r → (¬p ∧ ¬q)" },
+      { "key": "B", "text": "¬r → (¬p ∨ ¬q)" },
+      { "key": "C", "text": "r → (p ∨ q)" },
+      { "key": "D", "text": "(¬p ∧ ¬q) → ¬r" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The contrapositive of A → B is ¬B → ¬A. Here ¬r → ¬(p ∨ q). By De Morgan's Law, ¬(p ∨ q) ≡ ¬p ∧ ¬q. Thus: ¬r → (¬p ∧ ¬q).",
+    "explanation_ta": "எதிர்மாறு ¬r → ¬(p ∨ q) ஆகும்; டி மார்கன் விதியைப் பயன்படுத்த ¬r → (¬p ∧ ¬q) என மாறும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "A compound proposition that is TRUE for all possible truth value assignments of its component variables is called a:",
+    "question_text_ta": "அனைத்து சாத்தியமான மெய்மை நிலைகளிலும் மெய் (T) மதிப்பை மட்டுமே பெறும் கூற்று எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Tautology (மெய்மைமம்)" },
+      { "key": "B", "text": "Contradiction (முரண்பாடு)" },
+      { "key": "C", "text": "Contingency (நிச்சயமற்ற தன்மை)" },
+      { "key": "D", "text": "Fallacy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A statement formula is called a tautology if its final column in the truth table contains only True (T) entries.",
+    "explanation_ta": "மெய்மை அட்டவணையின் இறுதி நிரலில் அனைத்து மதிப்புகளும் T என அமைந்தால் அக்கூற்று மெய்மைமம் (Tautology) எனப்படும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "Which of the following propositions is a Tautology?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது மெய்மைமம் (Tautology) ஆகும்?",
+    "options": [
+      { "key": "A", "text": "p ∨ ¬p" },
+      { "key": "B", "text": "p ∧ ¬p" },
+      { "key": "C", "text": "p → ¬p" },
+      { "key": "D", "text": "p ∧ q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If p is T, ¬p is F, so p ∨ ¬p is T. If p is F, ¬p is T, so p ∨ ¬p is T. It is universally True (a tautology).",
+    "explanation_ta": "p = T எனில் T ∨ F = T; p = F எனில் F ∨ T = T; எனவே p ∨ ¬p எப்போதும் மெய்மைமமாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "A compound statement that is FALSE for every possible combination of truth values of its simple variables is called a:",
+    "question_text_ta": "அனைத்து சாத்தியமான மெய்மை நிலைகளிலும் பொய் (F) மதிப்பை மட்டுமே பெறும் கூற்று எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Contradiction / Fallacy (முரண்பாடு)" },
+      { "key": "B", "text": "Tautology" },
+      { "key": "C", "text": "Contingency" },
+      { "key": "D", "text": "Equivalence" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A statement formula is called a contradiction (or absurdity) if every truth value in its final truth table column is False (F).",
+    "explanation_ta": "அட்டவணையின் இறுதி நிரலில் அனைத்து மதிப்புகளும் F என அமைந்தால் அக்கூற்று முரண்பாடு (Contradiction) எனப்படும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "Which of the following propositions is a Contradiction?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது முரண்பாடு (Contradiction) ஆகும்?",
+    "options": [
+      { "key": "A", "text": "p ∧ ¬p" },
+      { "key": "B", "text": "p ∨ ¬p" },
+      { "key": "C", "text": "p → p" },
+      { "key": "D", "text": "¬(¬p)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A statement and its exact negation cannot be simultaneously true: p ∧ ¬p is always False (F).",
+    "explanation_ta": "p மற்றும் அதன் மறுப்பு ¬p இரண்டும் ஒரே நேரத்தில் மெய்யாக முடியாது; எனவே p ∧ ¬p எப்போதும் முரண்பாடாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "A proposition whose truth table contains both True (T) and False (F) entries in its final column is termed a:",
+    "question_text_ta": "மெய்மை அட்டவணையின் இறுதி நிரலில் T மற்றும் F ஆகிய இரு மதிப்புகளும் கலந்து வரும் கூற்று எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Contingency (நிச்சயமற்ற கூற்று)" },
+      { "key": "B", "text": "Tautology" },
+      { "key": "C", "text": "Contradiction" },
+      { "key": "D", "text": "Negation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A statement formula that is neither a tautology nor a contradiction is called a contingency.",
+    "explanation_ta": "மெய்மைமமாகவும் அமையாமல் முரண்பாடாகவும் அமையாமல் உள்ள கூற்று நிச்சயமற்ற கூற்று (Contingency) எனப்படும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "According to De Morgan's Laws of logic, the negation ¬(p ∨ q) is logically equivalent to:",
+    "question_text_ta": "டி மார்கனின் விதிகளின்படி ¬(p ∨ q) எதற்குச் சமமானது?",
+    "options": [
+      { "key": "A", "text": "¬p ∧ ¬q" },
+      { "key": "B", "text": "¬p ∨ ¬q" },
+      { "key": "C", "text": "p ∧ q" },
+      { "key": "D", "text": "¬p → q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "De Morgan's first logical law states that the negation of a disjunction is the conjunction of the negations: ¬(p ∨ q) ≡ ¬p ∧ ¬q.",
+    "explanation_ta": "டி மார்கனின் விதிப்படி ¬(p ∨ q) ≡ ¬p ∧ ¬q ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "According to De Morgan's Laws of logic, the negation ¬(p ∧ q) is logically equivalent to:",
+    "question_text_ta": "டி மார்கனின் விதிகளின்படி ¬(p ∧ q) எதற்குச் சமமானது?",
+    "options": [
+      { "key": "A", "text": "¬p ∨ ¬q" },
+      { "key": "B", "text": "¬p ∧ ¬q" },
+      { "key": "C", "text": "p ∨ q" },
+      { "key": "D", "text": "p → ¬q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "De Morgan's second logical law states that the negation of a conjunction is the disjunction of the negations: ¬(p ∧ q) ≡ ¬p ∨ ¬q.",
+    "explanation_ta": "டி மார்கனின் இரண்டாம் விதிப்படி ¬(p ∧ q) ≡ ¬p ∨ ¬q ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The biconditional statement p ↔ q is TRUE if and only if:",
+    "question_text_ta": "இருவழி நிபந்தனைக் கூற்று p ↔ q எப்போது மட்டுமே மெய்யாகும்?",
+    "options": [
+      { "key": "A", "text": "Both p and q have identical truth values (இரு கூற்றுகளும் ஒரே மெய்மை மதிப்புகளைப் பெற்றிருக்கும் போது)" },
+      { "key": "B", "text": "p is True and q is False" },
+      { "key": "C", "text": "p is False and q is True" },
+      { "key": "D", "text": "Only when both are True" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "p ↔ q is True when both p and q are True or when both p and q are False.",
+    "explanation_ta": "p மற்றும் q ஆகிய இரண்டும் T ஆகவோ அல்லது இரண்டும் F ஆகவோ இருக்கும் போது மட்டுமே p ↔ q மெய்யாகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "The biconditional formula p ↔ q is logically equivalent to which conjunction of conditionals?",
+    "question_text_ta": "p ↔ q என்ற இருவழி நிபந்தனைக் கூற்று எதற்குச் சமமானது?",
+    "options": [
+      { "key": "A", "text": "(p → q) ∧ (q → p)" },
+      { "key": "B", "text": "(p → q) ∨ (q → p)" },
+      { "key": "C", "text": "(¬p → q) ∧ (¬q → p)" },
+      { "key": "D", "text": "(p ∧ q) → (p ∨ q)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By logical equivalence, 'p if and only if q' means 'if p then q' and 'if q then p': p ↔ q ≡ (p → q) ∧ (q → p).",
+    "explanation_ta": "வரையறைப்படி p ↔ q ≡ (p → q) ∧ (q → p) ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "What is the dual of the logical statement (p ∨ q) ∧ r?",
+    "question_text_ta": "(p ∨ q) ∧ r என்ற கூற்றின் இருமக் கூற்று (Dual) என்ன?",
+    "options": [
+      { "key": "A", "text": "(p ∧ q) ∨ r" },
+      { "key": "B", "text": "(p ∨ q) ∨ r" },
+      { "key": "C", "text": "(¬p ∧ ¬q) ∨ ¬r" },
+      { "key": "D", "text": "(p ∧ q) ∧ r" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the duality principle, replace ∨ with ∧ and ∧ with ∨ (and T with F, F with T). Thus, (p ∨ q) ∧ r becomes (p ∧ q) ∨ r.",
+    "explanation_ta": "இருமக் கொள்கைப்படி ∨-ஐ ∧ ஆகவும், ∧-ஐ ∨ ஆகவும் மாற்றினால் (p ∧ q) ∨ r கிடைக்கும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "In the last column of the truth table for the proposition ¬(p ∨ ¬q), what is the number of 'F' (False) outcomes?",
+    "question_text_ta": "¬(p ∨ ¬q) என்ற கூற்றின் மெய்மை அட்டவணையின் இறுதி நிரலில் உள்ள 'F'-ன் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "4" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When (p, q) are (T, T), (T, F), (F, T), (F, F): ¬q gives (F, T, F, T). p ∨ ¬q gives (T, T, F, T). Negation ¬(p ∨ ¬q) gives (F, F, T, F). There are three 'F' entries and one 'T'.",
+    "explanation_ta": "மெய்மை அட்டவணைப்படி இறுதி நிரல் மதிப்புகள் (F, F, T, F); எனவே 'F'-ன் எண்ணிக்கை 3 ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "What are the truth values of the statement (p ∧ q) → ¬p in order for (T, T), (T, F), (F, T), (F, F)?",
+    "question_text_ta": "(p ∧ q) → ¬p என்ற கூற்றின் மெய்மை அட்டவணையின் இறுதி நிரல் மதிப்புகள் முறையே:",
+    "options": [
+      { "key": "A", "text": "F, T, T, T" },
+      { "key": "B", "text": "T, T, T, F" },
+      { "key": "C", "text": "T, F, T, T" },
+      { "key": "D", "text": "F, F, T, T" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "p ∧ q is (T, F, F, F). ¬p is (F, F, T, T). (p ∧ q) → ¬p gives: T → F is F, F → F is T, F → T is T, F → T is T. Thus: F, T, T, T.",
+    "explanation_ta": "(p ∧ q) = (T, F, F, F) மற்றும் ¬p = (F, F, T, T); நிபந்தனைப்படி (p ∧ q) → ¬p = (F, T, T, T) ஆகும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "In Boolean matrix algebra, if A = [[1, 0], [0, 1]] and B = [[0, 1], [1, 0]], what is the join A ∨ B?",
+    "question_text_ta": "பூலியன் அணி இயற்கணிதத்தில் A = [[1, 0], [0, 1]] மற்றும் B = [[0, 1], [1, 0]] எனில், சேர்ப்பு A ∨ B என்ன?",
+    "options": [
+      { "key": "A", "text": "[[1, 1], [1, 1]]" },
+      { "key": "B", "text": "[[0, 0], [0, 0]]" },
+      { "key": "C", "text": "[[1, 0], [0, 1]]" },
+      { "key": "D", "text": "[[0, 1], [1, 0]]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Boolean matrix join (∨), (A ∨ B)_{ij} = a_{ij} ∨ b_{ij}. Row 1: (1 ∨ 0, 0 ∨ 1) = (1, 1). Row 2: (0 ∨ 1, 1 ∨ 0) = (1, 1). Thus, [[1, 1], [1, 1]].",
+    "explanation_ta": "பூலியன் சேர்ப்பில் 1 ∨ 0 = 1 மற்றும் 0 ∨ 1 = 1; எனவே அனைத்து உறுப்புகளும் 1 ஆக அமைந்து [[1, 1], [1, 1]] கிடைக்கும்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "In Boolean matrix algebra, if A = [[1, 0], [1, 1]] and B = [[0, 1], [1, 0]], what is the meet A ∧ B?",
+    "question_text_ta": "A = [[1, 0], [1, 1]] மற்றும் B = [[0, 1], [1, 0]] எனில், வெட்டு A ∧ B என்ன?",
+    "options": [
+      { "key": "A", "text": "[[0, 0], [1, 0]]" },
+      { "key": "B", "text": "[[1, 1], [1, 1]]" },
+      { "key": "C", "text": "[[0, 1], [0, 0]]" },
+      { "key": "D", "text": "[[1, 0], [0, 1]]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Boolean meet (∧), (A ∧ B)_{ij} = a_{ij} ∧ b_{ij}. Entry (1,1): 1 ∧ 0 = 0. Entry (1,2): 0 ∧ 1 = 0. Entry (2,1): 1 ∧ 1 = 1. Entry (2,2): 1 ∧ 0 = 0. Result: [[0, 0], [1, 0]].",
+    "explanation_ta": "பூலியன் வெட்டில் 1 ∧ 1 = 1 மற்றும் மற்றவை 0 ஆகும்; எனவே A ∧ B = [[0, 0], [1, 0]]."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "question_text_en": "What is the truth value of the compound statement: 'Chennai is in China or √2 is an integer'?",
+    "question_text_ta": "'சென்னை சீனாவில் உள்ளது அல்லது √2 ஒரு முழு எண்' என்ற சேர்மக் கூற்றின் மெய்மை மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "False (F / பொய்)" },
+      { "key": "B", "text": "True (T)" },
+      { "key": "C", "text": "Neither true nor false" },
+      { "key": "D", "text": "Tautology" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let p: 'Chennai is in China' (False) and q: '√2 is an integer' (False). The disjunction p ∨ q = F ∨ F = False (F).",
+    "explanation_ta": "'சென்னை சீனாவில் உள்ளது' என்பது பொய் (F); '√2 ஒரு முழு எண்' என்பதும் பொய் (F); F ∨ F = F (பொய்) ஆகும்."
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which charge configuration produces a uniform electric field?",
+    "question_text_ta": "பின்வரும் மின்துகள் நிலையமைப்புகளில் எது சீரான மின்புலத்தை உருவாக்கும்?",
+    "options": [
+      { "key": "A", "text": "Uniformly charged infinite plane (சீரான மின்னூட்டம் பெற்ற முடிவிலா சமதளம்)" },
+      { "key": "B", "text": "Point charge (புள்ளி மின்துகள்)" },
+      { "key": "C", "text": "Uniformly charged spherical shell (சீரான மின்னூட்டம் பெற்ற கோளகக் கூடு)" },
+      { "key": "D", "text": "Uniformly charged infinite line (சீரான மின்னூட்டம் பெற்ற முடிவிலா கம்பி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The electric field due to a uniformly charged infinite plane sheet is $E = \\frac{\\sigma}{2\\epsilon_0}$, which is independent of distance $r$ and therefore uniform everywhere.",
+    "explanation_ta": "சீரான மின்னூட்டம் பெற்ற முடிவிலா சமதளத்தால் உருவாகும் மின்புலம் $E = \\frac{\\sigma}{2\\epsilon_0}$ ஆகும்; இது தொலைவைச் சார்ந்து அமையாததால் சீரான மின்புலமாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The blueprint for making ultra durable synthetic material is mimicked from:",
+    "question_text_ta": "மிகவும் நிலைத்த தன்மை கொண்ட செயற்கைப் பொருள் உருவாக்குவதற்கான திட்ட வரையறை எதனைப் பின்பற்றியது?",
+    "options": [
+      { "key": "A", "text": "Parrot fish (கிளி மீன்)" },
+      { "key": "B", "text": "Lotus leaf (தாமரை இலை)" },
+      { "key": "C", "text": "Peacock feather (மயிலிறகு)" },
+      { "key": "D", "text": "Morpho butterfly (மார்ஃபோ பட்டாம்பூச்சி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The microstructure of Parrot fish teeth (fluorapatite crystals woven in a cross-hatched arrangement) serves as the biomimetic blueprint for ultra-durable synthetic materials.",
+    "explanation_ta": "கிளி மீனின் (Parrot fish) பற்களின் நுண்ணமைப்பே மிகவும் நிலைத்த தன்மை கொண்ட செயற்கைப் பொருள் உருவாக்குவதற்கான திட்ட வரையறையாகப் பின்பற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "In a transformer, the number of turns in the primary and the secondary are $410$ and $1230$ respectively. If the current in primary is $6\\text{ A}$, then that in the secondary coil is:",
+    "question_text_ta": "ஒரு மின்மாற்றியில் முதன்மை மற்றும் துணைச் சுற்றுகளில் முறையே $410$ மற்றும் $1230$ சுற்றுகள் உள்ளன. முதன்மைச் சுருளில் உள்ள மின்னோட்டம் $6\\text{ A}$ எனில், துணைச் சுருளின் மின்னோட்டமானது :",
+    "options": [
+      { "key": "A", "text": "$12\\text{ A}$" },
+      { "key": "B", "text": "$2\\text{ A}$" },
+      { "key": "C", "text": "$1\\text{ A}$" },
+      { "key": "D", "text": "$18\\text{ A}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For an ideal transformer, $\\frac{I_s}{I_p} = \\frac{N_p}{N_s}$. Therefore, $I_s = I_p \\times \\frac{N_p}{N_s} = 6 \\times \\frac{410}{1230} = 6 \\times \\frac{1}{3} = 2\\text{ A}$.",
+    "explanation_ta": "இலட்சிய மின்மாற்றியில் $\\frac{I_s}{I_p} = \\frac{N_p}{N_s}$. எனவே, $I_s = 6 \\times \\frac{410}{1230} = 6 \\times \\frac{1}{3} = 2\\text{ A}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Which of the following is false for electromagnetic waves?",
+    "question_text_ta": "மின்காந்த அலைகளைப் பொறுத்து பின்வருவனவற்றுள் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "longitudinal (நெட்டலை)" },
+      { "key": "B", "text": "transverse (குறுக்கலை)" },
+      { "key": "C", "text": "produced by accelerating charges (முடுக்கப்பட்ட மின்துகள்களினால் உருவாக்கப்படுகின்றன)" },
+      { "key": "D", "text": "non-mechanical waves (இயந்திர அலைகள் அல்ல)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Electromagnetic waves are transverse in nature (electric and magnetic fields oscillate perpendicular to the direction of propagation), not longitudinal.",
+    "explanation_ta": "மின்காந்த அலைகள் குறுக்கலைகளாகும் (Transverse waves); அவை நெட்டலைகள் (Longitudinal) அல்ல. எனவே (A) தவறான கூற்றாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "If the nuclear radius of $^{27}\\text{Al}$ is $3.6\\text{ fermi}$, the approximate nuclear radius of $^{64}\\text{Cu}$ in fermi is:",
+    "question_text_ta": "$^{27}\\text{Al}$ அணுக்கரு ஆரம் $3.6\\text{ பெர்மி}$ எனில் $^{64}\\text{Cu}$ அணுக்கரு ஆரம் ஏறக்குறைய, பெர்மியில் :",
+    "options": [
+      { "key": "A", "text": "$4.8$" },
+      { "key": "B", "text": "$2.4$" },
+      { "key": "C", "text": "$3.6$" },
+      { "key": "D", "text": "$1.2$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nuclear radius $R \\propto A^{1/3}$. Thus, $\\frac{R_2}{R_1} = \\left(\\frac{A_2}{A_1}\\right)^{1/3} = \\left(\\frac{64}{27}\\right)^{1/3} = \\frac{4}{3}$. Hence, $R_2 = 3.6 \\times \\frac{4}{3} = 4.8\\text{ fermi}$.",
+    "explanation_ta": "அணுக்கரு ஆரம் $R \\propto A^{1/3}$. எனவே $\\frac{R_2}{R_1} = \\left(\\frac{64}{27}\\right)^{1/3} = \\frac{4}{3}$. ஆகவே, $R_2 = 3.6 \\times \\frac{4}{3} = 4.8\\text{ பெர்மி}$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The unit of electric flux is:",
+    "question_text_ta": "மின்பாயத்தின் அலகு :",
+    "options": [
+      { "key": "A", "text": "$\\text{N m}^{-1}\\text{ C}^2$" },
+      { "key": "B", "text": "$\\text{N m}^{-2}\\text{ C}^{-1}$" },
+      { "key": "C", "text": "$\\text{N m}^2\\text{ C}^{-1}$" },
+      { "key": "D", "text": "$\\text{N}^2\\text{ m C}^{-1}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Electric flux $\\Phi_E = E \\cdot A$. Since the unit of electric field $E$ is $\\text{N C}^{-1}$ and area $A$ is $\\text{m}^2$, the SI unit of electric flux is $\\text{N m}^2\\text{ C}^{-1}$.",
+    "explanation_ta": "மின்பாயம் $\\Phi_E = E \\cdot A$. மின்புலத்தின் அலகு $\\text{N C}^{-1}$ மற்றும் பரப்பின் அலகு $\\text{m}^2$ என்பதால் மின்பாயத்தின் அலகு $\\text{N m}^2\\text{ C}^{-1}$ ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "In an oscillating LC circuit, the maximum charge on the capacitor is $Q$. The charge on the capacitor when the energy is stored equally between the electric and magnetic fields is:",
+    "question_text_ta": "ஒரு அலைவுறும் LC சுற்றில் மின்தேக்கியில் உள்ள பெரும மின்னூட்டம் $Q$ ஆகும். ஆற்றலானது மின் மற்றும் காந்தப்புலங்களில் சமமாக சேமிக்கப்படும் போது, மின்னூட்டத்தின் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{Q}{\\sqrt{2}}$" },
+      { "key": "B", "text": "$\\frac{Q}{2}$" },
+      { "key": "C", "text": "$Q$" },
+      { "key": "D", "text": "$\\frac{Q}{\\sqrt{3}}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Maximum electrical energy $U_{\\max} = \\frac{Q^2}{2C}$. When energy is shared equally between electric and magnetic fields, $U_E = \\frac{1}{2} U_{\\max} \\Rightarrow \\frac{q^2}{2C} = \\frac{1}{2}\\left(\\frac{Q^2}{2C}\\right) \\Rightarrow q = \\frac{Q}{\\sqrt{2}}$.",
+    "explanation_ta": "பெரும மின்னாற்றல் $U_{\\max} = \\frac{Q^2}{2C}$. மின் மற்றும் காந்தப்புலங்களில் ஆற்றல் சமமாகப் பகிரப்படும்போது $\\frac{q^2}{2C} = \\frac{1}{2}\\left(\\frac{Q^2}{2C}\\right) \\Rightarrow q = \\frac{Q}{\\sqrt{2}}$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The ratio of magnetic length and geometrical length is:",
+    "question_text_ta": "காந்த நீளத்திற்கும் வடிவியல் நீளத்திற்கும் உள்ள தகவு :",
+    "options": [
+      { "key": "A", "text": "$0.833$" },
+      { "key": "B", "text": "$0.633$" },
+      { "key": "C", "text": "$0.933$" },
+      { "key": "D", "text": "$0.733$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The ratio of magnetic length ($2l$) to geometrical length of a bar magnet is $\\frac{5}{6} \\approx 0.833$.",
+    "explanation_ta": "சட்டக்காந்தத்தின் காந்த நீளத்திற்கும் வடிவியல் நீளத்திற்கும் உள்ள தகவு $\\frac{5}{6} = 0.833$ ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The Zener diode is primarily used as:",
+    "question_text_ta": "செனார் டையோடின் முதன்மைப் பயன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Oscillator (அலை இயற்றி)" },
+      { "key": "B", "text": "Rectifier (அலை திருத்தி)" },
+      { "key": "C", "text": "Voltage regulator (மின்னழுத்தச் சீரமைப்பான்)" },
+      { "key": "D", "text": "Amplifier (பெருக்கி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Operating in the reverse breakdown region, a Zener diode maintains a nearly constant output voltage despite variations in load current or input voltage, making it ideal as a Voltage Regulator.",
+    "explanation_ta": "பின்னோக்கு முறிவுப் பகுதியில் செயல்படும் செனார் டையோடு வெளியீடு மின்னழுத்தத்தை மாறாமல் நிலைநிறுத்துவதால் 'மின்னழுத்தச் சீரமைப்பானாக' (Voltage regulator) பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "If the Velocity and Wavelength of light in air is $V_a$ and $\\lambda_a$ and that in water is $V_w$ and $\\lambda_w$, then the refractive index of water is:",
+    "question_text_ta": "காற்றில் ஒளியின் திசைவேகம் மற்றும் அலைநீளம் முறையே $V_a$ மற்றும் $\\lambda_a$. இதே போன்று தண்ணீரில் $V_w$ மற்றும் $\\lambda_w$ எனில், தண்ணீரின் ஒளிவிலகல் எண் :",
+    "options": [
+      { "key": "A", "text": "$\\frac{\\lambda_w}{\\lambda_a}$" },
+      { "key": "B", "text": "$\\frac{V_w}{V_a}$" },
+      { "key": "C", "text": "$\\frac{V_a \\lambda_a}{V_w \\lambda_w}$" },
+      { "key": "D", "text": "$\\frac{V_a}{V_w}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Absolute refractive index of a medium is defined as the ratio of speed of light in vacuum/air ($V_a$) to speed of light in the medium ($V_w$): $n_w = \\frac{V_a}{V_w}$ (which also equals $\\frac{\\lambda_a}{\\lambda_w}$).",
+    "explanation_ta": "ஊடகத்தின் ஒளிவிலகல் எண் என்பது காற்றில் ஒளியின் திசைவேகத்திற்கும் ($V_a$) ஊடகத்தில் ஒளியின் திசைவேகத்திற்கும் ($V_w$) உள்ள தகவாகும்: $n_w = \\frac{V_a}{V_w}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "For a healthy eye, the distance of the near point is ________.",
+    "question_text_ta": "நலமான கண்ணின் அண்மைப்புள்ளியின் தொலைவு ________ இருக்கும்.",
+    "options": [
+      { "key": "A", "text": "$30\\text{ cm}$" },
+      { "key": "B", "text": "$20\\text{ cm}$" },
+      { "key": "C", "text": "$35\\text{ cm}$" },
+      { "key": "D", "text": "$25\\text{ cm}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For a normal healthy human eye, the least distance of distinct vision (near point) is $25\\text{ cm}$ and the far point is at infinity.",
+    "explanation_ta": "நலமான மனிதக் கண்ணின் தெளிவுறு காட்சியின் மீச்சிறு தொலைவு (அண்மைப்புள்ளி) $25\\text{ cm}$ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "The internal resistance of a $2.1\\text{ V}$ cell which gives a current of $0.2\\text{ A}$ through a resistance of $10\\,\\Omega$ is:",
+    "question_text_ta": "$2.1\\text{ V}$ மின்கலமானது $10\\,\\Omega$ மின்தடை வழியே $0.2\\text{ A}$ மின்னோட்டத்தை செலுத்தினால் அதன் அகமின்தடை :",
+    "options": [
+      { "key": "A", "text": "$0.8\\,\\Omega$" },
+      { "key": "B", "text": "$0.2\\,\\Omega$" },
+      { "key": "C", "text": "$1.0\\,\\Omega$" },
+      { "key": "D", "text": "$0.5\\,\\Omega$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using $I = \\frac{\\varepsilon}{R + r} \\Rightarrow r = \\frac{\\varepsilon}{I} - R = \\frac{2.1}{0.2} - 10 = 10.5 - 10 = 0.5\\,\\Omega$.",
+    "explanation_ta": "சமன்பாடு $I = \\frac{\\varepsilon}{R + r}$ படி, $r = \\frac{\\varepsilon}{I} - R = \\frac{2.1}{0.2} - 10 = 10.5 - 10 = 0.5\\,\\Omega$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "A particle having mass $m$ and charge $q$ accelerated through a potential difference $V$. Find the force experienced when it is kept under perpendicular magnetic field $\\vec{B}$:",
+    "question_text_ta": "செங்குத்தாக செயல்படும் காந்தப்புலத்தில் ($\\vec{B}$) உள்ள, $q$ மின்னூட்டமும் $m$ நிறையும் கொண்ட துகளொன்று $V$ மின்னழுத்த வேறுபாட்டால் முடுக்கப்படுகிறது. அத்துகளின் மீது செயல்படும் விசையின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "$\\sqrt{\\frac{2q^3 B^2 V}{m}}$" },
+      { "key": "B", "text": "$\\sqrt{\\frac{2q^3 B V}{m}}$" },
+      { "key": "C", "text": "$\\sqrt{\\frac{2q^3 B V}{m^3}}$" },
+      { "key": "D", "text": "$\\sqrt{\\frac{q^3 B^2 V}{2m}}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Kinetic energy gained $\\frac{1}{2}mv^2 = qV \\Rightarrow v = \\sqrt{\\frac{2qV}{m}}$. Magnetic Lorentz force $F = qvB = qB\\sqrt{\\frac{2qV}{m}} = \\sqrt{\\frac{2q^3 B^2 V}{m}}$.",
+    "explanation_ta": "துகள் பெறும் இயக்க ஆற்றல் $\\frac{1}{2}mv^2 = qV \\Rightarrow v = \\sqrt{\\frac{2qV}{m}}$. செங்குத்து காந்தப்புலத்தில் செயல்படும் விசை $F = qvB = qB\\sqrt{\\frac{2qV}{m}} = \\sqrt{\\frac{2q^3 B^2 V}{m}}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "In a Young's double slit experiment, the slit separation is doubled. To maintain the same fringe spacing on the screen, the screen-to-slit distance $D$ must be changed to:",
+    "question_text_ta": "யங் இரட்டைப் பிளவு ஆய்வில் பிளவுகளுக்கு இடையே உள்ள தொலைவு இரு மடங்காக்கப்படுகிறது. திரையில் தோன்றும் பட்டை அகலம் மாறாமல் இருக்க வேண்டுமெனில், பிளவுகளுக்கும் திரைக்கும் இடையே உள்ள தொலைவு $D$ எவ்வளவு இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "$\\sqrt{2}\\,D$" },
+      { "key": "B", "text": "$2\\,D$" },
+      { "key": "C", "text": "$\\frac{D}{\\sqrt{2}}$" },
+      { "key": "D", "text": "$\\frac{D}{2}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Fringe width $\\beta = \\frac{\\lambda D}{d}$. When slit separation $d$ is doubled ($d' = 2d$), to keep $\\beta$ unchanged, $D$ must also be doubled ($D' = 2D$).",
+    "explanation_ta": "பட்டை அகலம் $\\beta = \\frac{\\lambda D}{d}$. பிளவுகளுக்கு இடையேயான தொலைவு $d$ இருமடங்கானால் ($2d$), பட்டை அகலம் மாறாமல் இருக்கத் தொலைவு $D$-ம் இருமடங்காக ($2D$) மாற்றப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "May 2021",
+    "question_text_en": "Emission of electrons by the absorption of heat energy is called ________ emission.",
+    "question_text_ta": "வெப்ப ஆற்றலை உட்கவர்வதால் எலக்ட்ரான்கள் உமிழப்படுவது ________ உமிழ்வு எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Thermionic (வெப்ப அயனி)" },
+      { "key": "B", "text": "Photoelectric (ஒளிமின்)" },
+      { "key": "C", "text": "Secondary (இரண்டாம் நிலை)" },
+      { "key": "D", "text": "Field (புல)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When a metal is heated to a high temperature, free electrons gain sufficient thermal energy to overcome the surface barrier and escape—a process known as Thermionic emission.",
+    "explanation_ta": "உலோகத்தை வெப்பப்படுத்தும்போது வெப்ப ஆற்றலை உட்கவர்ந்து எலக்ட்ரான்கள் உமிழப்படுவது 'வெப்ப அயனி உமிழ்வு' (Thermionic emission) எனப்படும்."
+  }
+]

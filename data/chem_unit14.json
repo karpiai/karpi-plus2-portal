@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Which of the following is a non-reducing sugar that does NOT reduce Tollens' reagent or Fehling's solution?",
+    "question_text_ta": "டாலன்ஸ் காரணி மற்றும் ஃபெலிங் கரைசலை ஒடுக்காத ஒடுக்கா சர்க்கரை (Non-reducing sugar) எது?",
+    "options": [
+      { "key": "A", "text": "Sucrose (சுக்ரோஸ் / கரும்புச் சர்க்கரை)" },
+      { "key": "B", "text": "Maltose" },
+      { "key": "C", "text": "Lactose" },
+      { "key": "D", "text": "Glucose" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In sucrose, both potential reducing anomeric carbon centers (C1 of α-D-glucose and C2 of β-D-fructose) are linked via a glycosidic bond, leaving no free hemiacetal or hemiketal group.",
+    "explanation_ta": "சுக்ரோஸில் குளுக்கோஸின் C1 மற்றும் பிரக்டோஸின் C2 ஆகிய இரு ஒடுக்கும் கார்பன் மையங்களும் கிளைகோசைடிக் பிணைப்பில் ஈடுபடுவதால் இது ஒடுக்கா சர்க்கரையாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Prolonged heating of D-glucose with hydroiodic acid (HI) in the presence of red phosphorus produces:",
+    "question_text_ta": "D-குளுக்கோஸை சிவப்பு பாஸ்பரஸ் முன்னிலையில் HI உடன் தொடர்ந்து வெப்பப்படுத்தும் போது கிடைக்கும் முதன்மை விளைபொருள் எது?",
+    "options": [
+      { "key": "A", "text": "n-Hexane (CH₃-CH₂-CH₂-CH₂-CH₂-CH₃ / என்-ஹெக்சேன்)" },
+      { "key": "B", "text": "Gluconic acid" },
+      { "key": "C", "text": "Saccharic acid" },
+      { "key": "D", "text": "Sorbitol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Heating glucose with HI and red P reduces all six carbon atoms to form n-hexane, confirming that all six carbon atoms in glucose are linked in a continuous unbranched straight chain.",
+    "explanation_ta": "HI மற்றும் சிவப்பு பாஸ்பரஸுடன் குளுக்கோஸை வெப்பப்படுத்தும்போது n-ஹெக்சேன் கிடைக்கிறது; இது குளுக்கோஸில் 6 கார்பன்களும் நேரான தொடர் சங்கிலியாக அமைந்துள்ளன என்பதை உறுதி செய்கிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Mild oxidation of D-glucose with bromine water (Br₂ / H₂O) selectively oxidizes the aldehyde group to yield:",
+    "question_text_ta": "புரோமின் நீர் (Br₂ / H₂O) போன்ற மென்மையான ஆக்சிஜனேற்றி கொண்டு D-குளுக்கோஸை ஆக்சிஜனேற்றம் செய்யும்போது உருவாவது எது?",
+    "options": [
+      { "key": "A", "text": "Gluconic acid (குளுகோனிக் அமிலம்)" },
+      { "key": "B", "text": "Saccharic acid / Glucaric acid" },
+      { "key": "C", "text": "Oxalic acid" },
+      { "key": "D", "text": "Tartaric acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bromine water selectively oxidizes the terminal -CHO group of glucose into a -COOH group without affecting the primary alcoholic group (-CH₂OH), producing gluconic acid.",
+    "explanation_ta": "புரோமின் நீர் குளுக்கோஸின் -CHO தொகுதியை மட்டும் தெரிவு செய்து -COOH ஆக மாற்றி குளுகோனிக் அமிலத்தைத் தருகிறது; இது -CHO தொகுதி உள்ளதை உறுதி செய்கிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Strong oxidation of D-glucose or gluconic acid with concentrated nitric acid (conc. HNO₃) yields:",
+    "question_text_ta": "அடர் நைட்ரிக் அமிலம் (conc. HNO₃) கொண்டு D-குளுக்கோஸை தீவிரமாக ஆக்சிஜனேற்றம் செய்யும்போது கிடைக்கும் இருகார்பாக்சிலிக் அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "Glucaric acid / Saccharic acid (சாக்கரிக் அமிலம்)" },
+      { "key": "B", "text": "Gluconic acid" },
+      { "key": "C", "text": "Formic acid" },
+      { "key": "D", "text": "Adipic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Concentrated HNO₃ oxidizes both the terminal aldehyde group (-CHO) and the primary alcoholic group (-CH₂OH) to carboxylic acid groups, forming the dicarboxylic saccharic acid.",
+    "explanation_ta": "அடர் HNO₃ குளுக்கோஸின் -CHO மற்றும் -CH₂OH ஆகிய இரண்டு முனையத் தொகுதிகளையும் -COOH ஆக மாற்றி இருகார அமிலமான சாக்கரிக் அமிலத்தைத் தருகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "How many moles of acetic anhydride react with one molecule of D-glucose to form glucose pentaacetate?",
+    "question_text_ta": "ஒரு மூலக்கூறு D-குளுக்கோஸை முழுமையாக அசிட்டைலேற்றம் செய்து குளுக்கோஸ் பென்டாஅசிட்டேட்டாக மாற்ற எத்தனை மோல்கள் அசிட்டிக் அன்ஹைட்ரைடு தேவைப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "5 moles (5 மோல்கள் / 5 -OH தொகுதிகள் உள்ளதை உறுதி செய்கிறது)" },
+      { "key": "B", "text": "4 moles" },
+      { "key": "C", "text": "6 moles" },
+      { "key": "D", "text": "3 moles" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Glucose reacts with 5 moles of acetic anhydride to form a penta-O-acetyl derivative, proving the presence of five hydroxyl (-OH) groups attached to five different carbons.",
+    "explanation_ta": "குளுக்கோஸ் 5 மோல்கள் அசிட்டிக் அன்ஹைட்ரைடுடன் வினைபுரிந்து பென்டாஅசிட்டேட்டைத் தருவதால் அதில் 5 -OH தொகுதிகள் உள்ளன என்பது தெளிவாகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "How many moles of phenylhydrazine are consumed per molecule of glucose (or fructose) to form a crystalline phenylosazone?",
+    "question_text_ta": "ஒரு மூலக்கூறு குளுக்கோஸ் அல்லது பிரக்டோஸிலிருந்து படிக வடிவ ஓசசோன் உருவாக எத்தனை மோல்கள் ஃபினைல்ஹைட்ரசீன் தேவைப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "3 moles (3 மோல்கள் ஃபினைல்ஹைட்ரசீன்)" },
+      { "key": "B", "text": "1 mole" },
+      { "key": "C", "text": "2 moles" },
+      { "key": "D", "text": "4 moles" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "One molecule of glucose consumes 3 molecules of phenylhydrazine: 2 molecules are incorporated into C1 and C2 as hydrazones, and 1 molecule is consumed in oxidizing the intermediate (yielding aniline and ammonia).",
+    "explanation_ta": "ஓசசோன் உருவாக்கத்தில் 3 மோல்கள் ஃபினைல்ஹைட்ரசீன் ஈடுபடுகிறது; இரண்டு மோல்கள் பிணைப்பிலும் ஒரு மோல் ஆக்சிஜனேற்றத்திலும் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Why do D-glucose and D-fructose form the exact same crystalline phenylosazone derivative?",
+    "question_text_ta": "D-குளுக்கோஸ் மற்றும் D-பிரக்டோஸ் ஆகிய இரண்டும் ஒரே மாதிரியான படிக ஓசசோனைத் தரக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They have identical spatial configurations at C3, C4, and C5 carbon centers (C3, C4, C5 நிலைகளில் ஒத்த முப்பரிமாண அமைப்பு)" },
+      { "key": "B", "text": "They are functional isomers with identical boiling points" },
+      { "key": "C", "text": "They are mirror-image optical enantiomers" },
+      { "key": "D", "text": "Both are aldohexoses" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Osazone formation alters only the C1 and C2 carbon atoms. Since D-glucose and D-fructose have identical configurations at the remaining asymmetric carbon centers (C3, C4, C5), they form the identical osazone.",
+    "explanation_ta": "ஓசசோன் வினை C1 மற்றும் C2 கார்பன்களில் மட்டுமே நிகழ்கிறது; எஞ்சியுள்ள C3, C4, C5 கார்பன்களின் முப்பரிமாண அமைப்பு குளுக்கோஸ் மற்றும் பிரக்டோஸில் ஒரே மாதிரியாக இருப்பதால் இரண்டும் ஒரே ஓசசோனைத் தருகின்றன."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "The pairs of stereoisomeric cyclic forms of D-glucose (α-D-glucopyranose and β-D-glucopyranose) differing only in configuration at C1 are termed:",
+    "question_text_ta": "D-குளுக்கோஸின் C1 கார்பனில் உள்ள முப்பரிமாண அமைப்பில் மட்டுமே வேறுபடும் α-D-குளுகோபைரனோஸ் மற்றும் β-D-குளுகோபைரனோஸ் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Anomers (அனோமர்கள் / அனோமெரிக் கார்பன் C1)" },
+      { "key": "B", "text": "Enantiomers" },
+      { "key": "C", "text": "Epimers at C4" },
+      { "key": "D", "text": "Geometrical isomers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Isomers of cyclic sugars that differ only in the spatial configuration at the newly formed hemiacetal/hemiketal carbon (C1 in aldoses, C2 in ketoses) are called anomers.",
+    "explanation_ta": "வளைய அமைப்பில் புதிய சமச்சீரற்ற கார்பனான C1-ல் உள்ள -OH தொகுதியின் அமைப்பில் மட்டும் வேறுபடும் மாற்றியங்கள் அனோமர்கள் (Anomers) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "The spontaneous change in specific optical rotation of an optically active carbohydrate solution over time until an equilibrium value is reached is called:",
+    "question_text_ta": "புதிதாக தயாரிக்கப்பட்ட ஒளிசுழற்றும் சர்க்கரைக் கரைசலின் தன் சுழற்சி மதிப்பு காலப்போக்கில் தானாகவே மாறி ஒரு குறிப்பிட்ட சமநிலை மதிப்பை அடையும் நிகழ்வு:",
+    "options": [
+      { "key": "A", "text": "Mutarotation (பரிமாற்ற சுழற்சி / மியூட்டாரோடேஷன்)" },
+      { "key": "B", "text": "Inversion" },
+      { "key": "C", "text": "Optical resolution" },
+      { "key": "D", "text": "Epimerization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Mutarotation is the slow change in optical rotation observed when pure α-D-glucose (+112°) or pure β-D-glucose (+18.7°) dissolves in water, establishing an equilibrium mixture with specific rotation of +52.7°.",
+    "explanation_ta": "α-D-குளுக்கோஸ் (+112°) அல்லது β-D-குளுக்கோஸ் (+18.7°) நீரில் கரையும் போது திறந்த சங்கிலி வழியாக சமநிலை அடைந்து +52.7° என்ற மாறா சுழற்சி மதிப்பை அடைவது மியூட்டாரோடேஷன் எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Hydrolysis of sucrose yields an equimolar mixture of D-(+)-glucose and D-(-)-fructose known as 'invert sugar' because:",
+    "question_text_ta": "சுக்ரோஸை நீராற்பகுக்கும் போது கிடைக்கும் சமமோலார் குளுக்கோஸ்-பிரக்டோஸ் கலவை 'இன்வெர்ட் சர்க்கரை' (Invert sugar) எனப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "The optical rotation changes from dextro (+) to laevo (-) (ஒளிசுழற்சி வலஞ்சுழியிலிருந்து இடஞ்சுழியாக மாறுகிறது)" },
+      { "key": "B", "text": "Sucrose inverts from cyclic to open chain" },
+      { "key": "C", "text": "The products form a precipitate" },
+      { "key": "D", "text": "Optical rotation becomes zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sucrose is dextrorotatory (+66.5°). Upon hydrolysis, it produces D-glucose (+52.7°) and strongly laevorotatory D-fructose (-92.4°). The net optical rotation of the resulting mixture is laevorotatory (-19.7°), inverting the sign of rotation.",
+    "explanation_ta": "சுக்ரோஸ் வலஞ்சுழி (+66.5°) பண்புடையது; நீராற்பகுப்பில் உருவாகும் பிரக்டோஸின் அதிக இடஞ்சுழி (-92.4°) மதிப்பின் காரணமாக தொகுபயன் கரைசல் இடஞ்சுழியாக (-19.7°) மாறுவதால் இது இன்வெர்ட் சர்க்கரை எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "What type of glycosidic linkage connects the monosaccharide units in Maltose?",
+    "question_text_ta": "மால்டோஸில் (Maltose) இரு மோனோசாக்ரைடு அலகுகளுக்கு இடையே காணப்படும் கிளைகோசைடிக் பிணைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "α-1,4-Glycosidic linkage between two α-D-glucose units (இரு α-D-குளுக்கோஸ் அலகுகளுக்கிடையே α-1,4-பிணைப்பு)" },
+      { "key": "B", "text": "β-1,4-Glycosidic linkage between galactose and glucose" },
+      { "key": "C", "text": "α-1,β-2-Glycosidic linkage" },
+      { "key": "D", "text": "α-1,6-Glycosidic linkage" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Maltose is composed of two α-D-glucopyranose units linked through a glycosidic bond between C1 of the first unit and C4 of the second unit (α-1,4-linkage).",
+    "explanation_ta": "மால்டோஸ் என்பது இரு α-D-குளுக்கோஸ் மூலக்கூறுகள் C1 மற்றும் C4 கார்பன்களுக்கு இடையே α-1,4-கிளைகோசைடிக் பிணைப்பால் இணைக்கப்பட்ட இரட்டைச் சர்க்கரையாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Lactose (milk sugar) is a disaccharide composed of which two monosaccharide units?",
+    "question_text_ta": "லாக்டோஸ் (பால் சர்க்கரை) எந்த இரு மோனோசாக்ரைடு மூலக்கூறுகளால் ஆனது?",
+    "options": [
+      { "key": "A", "text": "β-D-Galactose and β-D-Glucose linked via β-1,4-glycosidic bond" },
+      { "key": "B", "text": "Two α-D-glucose units" },
+      { "key": "C", "text": "α-D-Glucose and β-D-Fructose" },
+      { "key": "D", "text": "Two β-D-galactose units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lactose is formed by condensation of β-D-galactopyranose and β-D-glucopyranose via a β-1,4-glycosidic linkage between C1 of galactose and C4 of glucose.",
+    "explanation_ta": "லாக்டோஸ் என்பது β-D-கேலக்டோஸ் மற்றும் β-D-குளுக்கோஸ் அலகுகள் β-1,4-கிளைகோசைடிக் பிணைப்பால் இணைந்து உருவாகும் இரட்டைச் சர்க்கரையாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Starch consists of two polysaccharide components, Amylose and Amylopectin. Which statement correctly distinguishes them?",
+    "question_text_ta": "ஸ்டார்ச்சிலுள்ள அமிலோஸ் மற்றும் அமிலோபெக்டின் இடையேயான சரியான வேறுபாடு எது?",
+    "options": [
+      { "key": "A", "text": "Amylose is water-soluble unbranched (α-1,4 links), while Amylopectin is water-insoluble branched (α-1,4 and α-1,6 links) (அமிலோஸ் நேர்கோடு, அமிலோபெக்டின் கிளைத்தது)" },
+      { "key": "B", "text": "Amylose is highly branched while Amylopectin is linear" },
+      { "key": "C", "text": "Amylose gives brown colour with iodine while Amylopectin gives blue" },
+      { "key": "D", "text": "Both contain β-glycosidic linkages" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Amylose (15-20%) is water-soluble, unbranched helical chain of α-D-glucose with α-1,4-links (blue colour with I₂). Amylopectin (80-85%) is insoluble, highly branched with α-1,4-chains and α-1,6-branch points.",
+    "explanation_ta": "அமிலோஸ் (15-20%) நீரில் கரையும் நேர்கோட்டு α-1,4 பிணைப்புக் கொண்டது; அமிலோபெக்டின் (80-85%) நீரில் கரையாத கிளைத்த சங்கிலி அமைப்பாகும் (α-1,4 மற்றும் α-1,6 பிணைப்புகள்)."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Cellulose is an unbranched structural polysaccharide composed entirely of D-glucose units linked by:",
+    "question_text_ta": "செல்லுலோஸில் குளுக்கோஸ் அலகுகளுக்கு இடையே காணப்படும் கிளைகோசைடிக் பிணைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "β-1,4-Glycosidic linkages (β-1,4-கிளைகோசைடிக் பிணைப்புகள்)" },
+      { "key": "B", "text": "α-1,4-Glycosidic linkages" },
+      { "key": "C", "text": "α-1,6-Glycosidic linkages" },
+      { "key": "D", "text": "β-1,6-Glycosidic linkages" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cellulose is a linear polymer of β-D-glucose units joined by β-1,4-glycosidic linkages. Humans lack the enzyme cellulase to hydrolyze β-1,4-linkages, making cellulose indigestible.",
+    "explanation_ta": "செல்லுலோஸ் என்பது β-D-குளுக்கோஸ் அலகுகள் β-1,4-கிளைகோசைடிக் பிணைப்புகளால் இணைக்கப்பட்ட நேர்கோட்டு பலபடியாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Which of the following naturally occurring amino acids is optically INACTIVE (achiral) because it lacks an asymmetric carbon center?",
+    "question_text_ta": "சமச்சீரற்ற கார்பன் அணுவைக் கொண்டிராததால் ஒளிசுழற்றும் தன்மையற்ற (Achiral) அமினோ அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "Glycine (கிளைசின் / H₂N-CH₂-COOH)" },
+      { "key": "B", "text": "Alanine" },
+      { "key": "C", "text": "Valine" },
+      { "key": "D", "text": "Leucine" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In glycine, the α-carbon is bonded to two identical hydrogen atoms (H₂N-CH₂-COOH), making it symmetric, achiral, and optically inactive.",
+    "explanation_ta": "கிளைசினில் உள்ள α-கார்பனுடன் இரண்டு ஹைட்ரஜன் அணுக்கள் இணைந்துள்ளதால் இதில் சமச்சீரற்ற கார்பன் இல்லை; எனவே இது ஒளிசுழற்றும் தன்மையற்றது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "In aqueous solution, amino acids exist primarily as dipolar dipolar ions known as Zwitterions having which structure?",
+    "question_text_ta": "நீர்க்கரைசலில் அமினோ அமிலங்கள் இருமுனை அயனியாக (Zwitterion) காணப்படும் சரியான கட்டமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "H₃N⁺-CH(R)-COO⁻ (நைட்ரஜனில் நேர்மின்சுமை, கார்பாக்சிலேட்டில் எதிரின்சுமை)" },
+      { "key": "B", "text": "H₂N-CH(R)-COOH" },
+      { "key": "C", "text": "H₂N-CH(R)-COO⁻" },
+      { "key": "D", "text": "H₃N⁺-CH(R)-COOH" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The acidic carboxyl group (-COOH) transfers a proton to the basic amino group (-NH₂), forming the internal dipolar salt: H₃N⁺-CH(R)-COO⁻.",
+    "explanation_ta": "-COOH தொகுதி புரோட்டானை -NH₂ தொகுதிக்கு வழங்குவதால் மூலக்கூறுக்குள்ளேயே இருமுனை மின்சுமை உருவாகி H₃N⁺-CH(R)-COO⁻ என்ற சுவிட்டர் அயனி தோன்றுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "The specific pH at which an amino acid carries no net electrical charge and does not migrate towards either electrode under an electric field is called its:",
+    "question_text_ta": "மின்புலத்திற்கு உட்படுத்தப்படும் போது அமினோ அமிலம் எந்த மின்முனையையும் நோக்கி நகராமல் நிகர மின்சுமையற்று காணப்படும் குறிப்பிட்ட pH மதிப்பு:",
+    "options": [
+      { "key": "A", "text": "Isoelectric point (pI / சமமின் புள்ளி)" },
+      { "key": "B", "text": "Neutral point" },
+      { "key": "C", "text": "Equivalence point" },
+      { "key": "D", "text": "Buffer capacity point" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The isoelectric point (pI) is the pH at which dipolar Zwitterion concentration is maximum and the net electrical charge of the amino acid is zero.",
+    "explanation_ta": "அமினோ அமிலத்தின் நிகர மின்சுமை பூஜ்ஜியமாகி மின்முனையை நோக்கி நகராமல் இருக்கும் குறிப்பிட்ட pH மதிப்பு சமமின் புள்ளி (Isoelectric point) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Proteins are polymers of α-amino acids connected by peptide bonds. A peptide bond is chemically an:",
+    "question_text_ta": "புரதங்களில் உள்ள α-அமினோ அமிலங்களை இணைக்கும் பெப்டைடு பிணைப்பு வேதியியல் ரீதியாக எவ்வகை பிணைப்பாகும்?",
+    "options": [
+      { "key": "A", "text": "Amide linkage (-CO-NH- / அமைடு பிணைப்பு)" },
+      { "key": "B", "text": "Ester linkage" },
+      { "key": "C", "text": "Glycosidic linkage" },
+      { "key": "D", "text": "Phosphodiester linkage" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A peptide bond is formed by condensation between the -COOH group of one amino acid and the -NH₂ group of another with loss of a water molecule, forming an amide bond: -CO-NH-.",
+    "explanation_ta": "ஓர் அமினோ அமிலத்தின் -COOH மற்றும் மற்றொரு அமிலத்தின் -NH₂ தொகுதிகள் நீரை இழந்து இணையும் அமைடு பிணைப்பே (-CO-NH-) பெப்டைடு பிணைப்பாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Which non-covalent attractive force is primarily responsible for stabilizing the secondary structures of proteins (α-helix and β-pleated sheet)?",
+    "question_text_ta": "புரதங்களின் இரண்டாம் நிலை அமைப்புகளான α-சுருள் மற்றும் β-மடிவுத் தாள்களை நிலைப்படுத்துவதில் முதன்மையாக உள்ள பிணைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Intermolecular / Intramolecular Hydrogen bonds (ஹைட்ரஜன் பிணைப்புகள்)" },
+      { "key": "B", "text": "Disulphide covalent bonds" },
+      { "key": "C", "text": "Coordinate bonds" },
+      { "key": "D", "text": "Hydrophobic interactions only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The regular folding of the polypeptide backbone in secondary structures (α-helix and β-sheets) is maintained by hydrogen bonding between >C=O and -NH- groups of the peptide backbone.",
+    "explanation_ta": "பெப்டைடு சங்கிலியின் >C=O மற்றும் -NH- தொகுதிகளுக்கு இடையே உருவாகும் ஹைட்ரஜன் பிணைப்புகள் புரதத்தின் இரண்டாம் நிலை அமைப்பை நிலைப்படுத்துகின்றன."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Denaturation of a protein by heating or extreme change in pH disrupts which structural levels of the protein while leaving which level intact?",
+    "question_text_ta": "வெப்பப்படுத்துதல் அல்லது pH மாற்றத்தால் புரதம் இயல்பிழத்தலுக்கு (Denaturation) உள்ளாகும் போது அழியும் மற்றும் மாறாமல் இருக்கும் அமைப்புகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Disrupts 2°, 3°, and 4° structures, while 1° primary structure remains completely intact (1° அமைப்பு மட்டும் மாறாமல் இருக்கும்)" },
+      { "key": "B", "text": "Disrupts primary structure only" },
+      { "key": "C", "text": "Disrupts all four structural levels completely" },
+      { "key": "D", "text": "Leaves 3° structure intact while destroying primary structure" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Denaturation breaks hydrogen and ionic bonds, unfolding secondary, tertiary, and quaternary structures and destroying biological activity, but strong covalent peptide bonds (primary structure) remain unbroken.",
+    "explanation_ta": "புரதம் இயல்பிழக்கும் போது பலவீனமான ஹைட்ரஜன் பிணைப்புகள் உடைந்து 2°, 3°, 4° அமைப்புகள் அழிகின்றன; ஆனால் வலிமையான சகப்பிணைப்பு பெப்டைடு பிணைப்புகளால் ஆன முதல்நிலை (1°) அமைப்பு பாதிக்கப்படுவதில்லை."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Which of the following vitamins is water-soluble and must be regularly supplied in the daily human diet because it cannot be stored in the body?",
+    "question_text_ta": "நீரில் கரையும் தன்மையுடையதும், உடலில் சேமிக்க இயலாததால் உணவின் மூலம் தொடர்ந்து பெறப்பட வேண்டிய வைட்டமின் எது?",
+    "options": [
+      { "key": "A", "text": "Vitamin C (Ascorbic acid / அஸ்கார்பிக் அமிலம்)" },
+      { "key": "B", "text": "Vitamin A (Retinol)" },
+      { "key": "C", "text": "Vitamin D" },
+      { "key": "D", "text": "Vitamin K" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vitamins B and C are water-soluble; they are readily excreted in urine and not stored in adipose tissue, whereas A, D, E, and K are fat-soluble.",
+    "explanation_ta": "வைட்டமின் B மற்றும் C ஆகியவை நீரில் கரையும் வைட்டமின்களாகும்; இவை சிறுநீர் வழியே வெளியேற்றப்படுவதால் உணவின் மூலம் தொடர்ந்து உட்கொள்ளப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Deficiency of Vitamin D in children leads to which nutritional bone-softening disorder?",
+    "question_text_ta": "வைட்டமின் D குறைபாட்டினால் குழந்தைகளில் எலும்புகள் வலுவிழந்து வளையும் நோய் எது?",
+    "options": [
+      { "key": "A", "text": "Rickets (ரிகெட்ஸ் நோய்)" },
+      { "key": "B", "text": "Scurvy (Vitamin C)" },
+      { "key": "C", "text": "Beriberi (Vitamin B₁)" },
+      { "key": "D", "text": "Night blindness (Vitamin A)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vitamin D promotes intestinal calcium absorption. Its deficiency impairs bone mineralization, causing rickets in children and osteomalacia in adults.",
+    "explanation_ta": "வைட்டமின் D குறைபாட்டினால் உடலில் கால்சியம் உறிஞ்சப்படுவது தடைபட்டு குழந்தைகளில் ரிகெட்ஸ் (Rickets) நோய் ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "A Nucleoside differs structurally from a Nucleotide by the absence of which chemical component?",
+    "question_text_ta": "நியூக்ளியோசைடு என்பது எதனைப் பெற்றிருக்காததால் நியூக்ளியோடைடிலிருந்து வேறுபடுகிறது?",
+    "options": [
+      { "key": "A", "text": "Phosphate group (பாஸ்பேட் தொகுதி இல்லாதது)" },
+      { "key": "B", "text": "Nitrogenous base" },
+      { "key": "C", "text": "Pentose sugar" },
+      { "key": "D", "text": "Purine base" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nucleoside = Nitrogenous Base + Pentose Sugar. Nucleotide = Nucleoside + Phosphate group (Base + Sugar + Phosphate).",
+    "explanation_ta": "நியூக்ளியோசைடு என்பது நைட்ரஜன் காரம் மற்றும் சர்க்கரை மட்டுமே இணைந்த அமைப்பாகும்; இதில் பாஸ்பேட் தொகுதி சேரும்போது அது நியூக்ளியோடைடாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "Which pyrimidine nitrogenous base is present in RNA but ABSENT in DNA?",
+    "question_text_ta": "RNA-வில் காணப்படும் ஆனால் DNA-வில் இல்லாத பிரிமிடின் நைட்ரஜன் காரம் எது?",
+    "options": [
+      { "key": "A", "text": "Uracil (யுராசில்)" },
+      { "key": "B", "text": "Thymine" },
+      { "key": "C", "text": "Cytosine" },
+      { "key": "D", "text": "Guanine" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "DNA contains Adenine, Guanine, Cytosine, and Thymine. In RNA, Thymine is replaced by Uracil (which pairs with Adenine).",
+    "explanation_ta": "DNA-வில் தயமின் (T) இருக்கும்; ஆனால் RNA-வில் தயமினுக்குப் பதிலாக யுராசில் (U) காணப்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "question_text_en": "In the double-helical Watson-Crick model of DNA, how many hydrogen bonds link Adenine (A) to Thymine (T), and Guanine (G) to Cytosine (C)?",
+    "question_text_ta": "DNA இரட்டைச் சுருள் அமைப்பில் அடினின் (A) மற்றும் தயமின் (T), குவானின் (G) மற்றும் சைட்டோசின் (C) இடையே உள்ள ஹைட்ரஜன் பிணைப்புகளின் எண்ணிக்கை:",
+    "options": [
+      { "key": "A", "text": "2 hydrogen bonds between A and T; 3 hydrogen bonds between G and C (A=T மற்றும் G≡C)" },
+      { "key": "B", "text": "3 bonds between A and T; 2 bonds between G and C" },
+      { "key": "C", "text": "1 bond between A and T; 2 bonds between G and C" },
+      { "key": "D", "text": "2 bonds in both pairs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Complementary base pairing in DNA links Adenine to Thymine via two hydrogen bonds (A=T), and Guanine to Cytosine via three hydrogen bonds (G≡C).",
+    "explanation_ta": "DNA-வில் அடினின் தயமினுடன் இரண்டு ஹைட்ரஜன் பிணைப்புகளாலும் (A=T), குவானின் சைட்டோசினுடன் மூன்று ஹைட்ரஜன் பிணைப்புகளாலும் (G≡C) இணைகின்றன."
+  }
+]

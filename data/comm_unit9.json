@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Planning is a ______ function.",
+    "question_text_ta": "திட்டமிடுதல் என்பது ஒரு ______ பணியாகும்.",
+    "options": [
+      { "key": "A", "text": "Pervasive (அனைத்து மட்டங்களிலும் பரவியுள்ள பணி)" },
+      { "key": "B", "text": "Selective" },
+      { "key": "C", "text": "Both selective and pervasive" },
+      { "key": "D", "text": "None of the above" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Planning is a pervasive managerial function that is required at all levels of management and across all functional areas.",
+    "explanation_ta": "திட்டமிடுதல் என்பது மேலாண்மையின் அனைத்து நிலைகளிலும் துறைகளிலும் பரவியுள்ள ஒரு முதன்மைப் பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Human resource management determines the ______ relationship.",
+    "question_text_ta": "மனித வள மேலாண்மை எந்த உறவை முறைப்படுத்துகிறது?",
+    "options": [
+      { "key": "A", "text": "Employer - Employee (வேலை அளிப்பவர் - தொழிலாளி)" },
+      { "key": "B", "text": "Internal - External" },
+      { "key": "C", "text": "Owner - Servant" },
+      { "key": "D", "text": "Principal - Agent" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Human resource management focuses on fostering harmonious and productive relationships between the employer and employees.",
+    "explanation_ta": "மனித வள மேலாண்மை வேலை வழங்குபவருக்கும் தொழிலாளர்களுக்கும் இடையிலான இணக்கமான உறவை வளர்க்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Labour turnover is the rate at which employees ______ the organisation.",
+    "question_text_ta": "பணியாளர் சுழற்சி (Labour turnover) என்பது ஊழியர்கள் நிறுவனத்தை ______ வீதமாகும்.",
+    "options": [
+      { "key": "A", "text": "Leave (விட்டு விலகும் வீதம்)" },
+      { "key": "B", "text": "Enter" },
+      { "key": "C", "text": "Promote" },
+      { "key": "D", "text": "Appraise" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Labour turnover represents the rate or frequency at which workers leave an organization relative to the average workforce size.",
+    "explanation_ta": "பணியாளர் சுழற்சி என்பது ஒரு குறிப்பிட்ட காலத்தில் ஊழியர்கள் ஒரு நிறுவனத்தை விட்டு வெளியேறும் வீதத்தைக் குறிப்பதாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Who stated that 'Man, of all resources available to him, can grow and develop'?",
+    "question_text_ta": "'மனிதனுக்குக் கிடைக்கக்கூடிய அனைத்து வளங்களிலும் மனிதன் மட்டுமே வளரவும் மேம்படவும் கூடியவன்' எனக் கூறியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Peter F. Drucker (பீட்டர் எஃப். டிரக்கர்)" },
+      { "key": "B", "text": "E.F.L. Brech" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "F.W. Taylor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Peter F. Drucker highlighted the unique growth potential of human beings with this famous statement.",
+    "explanation_ta": "பீட்டர் எஃப். டிரக்கர் மனிதன் மட்டுமே தனக்குக் கிடைக்கும் வளங்களில் வளரவும் விரிவடையவும் கூடியவன் என்று குறிப்பிட்டார்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Who defined Human Resource Management as 'that part of management process which is primarily concerned with the human constituents of an organisation'?",
+    "question_text_ta": "'ஒரு நிறுவனத்தின் மனிதக் கூறுகளை முதன்மையாகக் கையாள்வதே மனித வள மேலாண்மை' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "E.F.L. Brech (இ.எஃப்.எல். பிரெச்)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Mary Parker Follett" },
+      { "key": "D", "text": "George Terry" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E.F.L. Brech defined HRM as the part of the management process primarily concerned with managing an enterprise's human elements.",
+    "explanation_ta": "இ.எஃப்.எல். பிரெச் மனித வள மேலாண்மையை நிறுவனத்தின் மனிதக் கூறுகளைக் கையாளும் மேலாண்மைப் பகுதி என வரையறுத்தார்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Which of the following is the ONLY living factor of production?",
+    "question_text_ta": "உற்பத்திக் காரணிகளில் உயிருள்ள ஒரே காரணி எது?",
+    "options": [
+      { "key": "A", "text": "Human Resource / Labour (மனித வளம் / உழைப்பு)" },
+      { "key": "B", "text": "Land" },
+      { "key": "C", "text": "Capital" },
+      { "key": "D", "text": "Machinery" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Among all factors of production (land, labour, capital, organization), human resource is the only factor that possesses life, feelings, and emotions.",
+    "explanation_ta": "நிலம், மூலதனம், இயந்திரங்கள் ஆகிய பிற காரணிகள் உயிரற்றவை; உழைக்கும் மனித வளம் மட்டுமே உயிருள்ள ஒரே காரணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Unlike physical machines that depreciate over time, human resources with experience and training:",
+    "question_text_ta": "காலப்போக்கில் தேய்மானமடையும் இயந்திரங்களைப் போலன்றி, மனித வளம் அனுபவத்தாலும் பயிற்சியினாலும்:",
+    "options": [
+      { "key": "A", "text": "Appreciates and gains value over years (மதிப்பு உயர்ந்து மென்மேலும் பயன்தருகிறது)" },
+      { "key": "B", "text": "Depreciates at a fixed rate" },
+      { "key": "C", "text": "Loses productivity completely" },
+      { "key": "D", "text": "Becomes static" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Human resources appreciate in value over time as employees acquire more practical experience, insights, and skills.",
+    "explanation_ta": "இயந்திரங்கள் காலப்போக்கில் தேய்மானம் அடையும்; ஆனால் மனித வளம் அனுபவத்தாலும் பயிற்சியினாலும் மதிப்பு கூடி வளர்ச்சி அடைகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "When an enterprise hires an employee, it purchases:",
+    "question_text_ta": "ஒரு நிறுவனம் ஊழியரை நியமிக்கும் போது அது எதனை மட்டுமே வாங்குகிறது?",
+    "options": [
+      { "key": "A", "text": "The labour and services of the employee, not the employee himself (பணியாளரின் உழைப்பை மட்டுமே, பணியாளரை அல்ல)" },
+      { "key": "B", "text": "The employee as permanent property" },
+      { "key": "C", "text": "The personal life of the employee" },
+      { "key": "D", "text": "The family assets of the worker" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An employer buys or hires the productive capacity and services of the worker during working hours, not the physical individual.",
+    "explanation_ta": "ஒரு நிறுவனம் தொழிலாளியின் உழைப்பையும் சேவையையும் மட்டுமே வாங்குகிறதே தவிர தொழிலாளியைத் தனக்குச் சொந்தமாக்குவதில்லை."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Which of the following is classified as a Managerial Function of HRM?",
+    "question_text_ta": "மனித வள மேலாண்மையின் மேலாண்மைப் பணிகளில் (Managerial Functions) அடங்குவது எது?",
+    "options": [
+      { "key": "A", "text": "Planning, Organising, Directing, and Controlling (திட்டமிடுதல், ஒழுங்கமைத்தல், இயக்குவித்தல், கட்டுப்படுத்துதல்)" },
+      { "key": "B", "text": "Procurement and Recruitment" },
+      { "key": "C", "text": "Wage and Salary Administration" },
+      { "key": "D", "text": "Worker Social Security" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Managerial functions of HRM include planning, organising, directing, and controlling workforce activities.",
+    "explanation_ta": "திட்டமிடுதல், ஒழுங்கமைத்தல், இயக்குவித்தல் மற்றும் கட்டுப்படுத்துதல் ஆகியவை மனித வள மேலாண்மையின் மேலாண்மைப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Which of the following is classified as an Operative Function of HRM?",
+    "question_text_ta": "மனித வள மேலாண்மையின் செயல் பணிகளில் (Operative Functions) அடங்குவது எது?",
+    "options": [
+      { "key": "A", "text": "Procurement, Development, Compensation, and Retention (திரட்டுதல், மேம்படுத்துதல், இழப்பீடு, தக்கவைத்தல்)" },
+      { "key": "B", "text": "Directing" },
+      { "key": "C", "text": "Controlling" },
+      { "key": "D", "text": "Planning" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Operative functions comprise procurement, development, compensation, retention, integration, and maintenance of human capital.",
+    "explanation_ta": "ஆட்களைத் திரட்டுதல், மேம்பாடு, ஊதியம் மற்றும் இழப்பீடு, பணியாளர்களைத் தக்கவைத்தல் ஆகியவை செயல் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Job analysis, recruitment, selection, placement, transfer, and promotion fall under which operative function of HRM?",
+    "question_text_ta": "பணிப்பகுப்பாய்வு, ஆள்திரட்டல், தேர்வு, பணியமர்த்தல், இடமாற்றம் மற்றும் பதவி உயர்வு ஆகியவை எந்தச் செயல் பணியின் கீழ் வருகின்றன?",
+    "options": [
+      { "key": "A", "text": "Procurement / Acquisition (திரட்டுதல் / கையகப்படுத்துதல்)" },
+      { "key": "B", "text": "Compensation" },
+      { "key": "C", "text": "Integration" },
+      { "key": "D", "text": "Maintenance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The procurement function encompasses all steps involved in obtaining the right number and quality of personnel.",
+    "explanation_ta": "நிறுவனத்திற்குத் தேவையான தகுதியான பணியாளர்களைத் தேர்ந்தெடுத்து பணியில் அமர்த்துவது திரட்டுதல் (Procurement) பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Performance appraisal, training, executive development, and career planning belong to which operative function of HRM?",
+    "question_text_ta": "பணித்திறன் மதிப்பீடு, பயிற்சி, நிர்வாகிகள் வளர்ச்சி மற்றும் தொழில் முன்னேற்றத் திட்டமிடல் ஆகியவை எந்தச் செயல் பணியைச் சார்ந்தவை?",
+    "options": [
+      { "key": "A", "text": "Development (மேம்படுத்துதல்)" },
+      { "key": "B", "text": "Procurement" },
+      { "key": "C", "text": "Compensation" },
+      { "key": "D", "text": "Maintenance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The development function enhances employee skills, knowledge, and competence through structured training and appraisals.",
+    "explanation_ta": "பணியாளர்களின் அறிவையும் திறனையும் பயிற்சி மற்றும் மதிப்பீட்டின் மூலம் மெருகூட்டுவது மேம்படுத்துதல் பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Job evaluation, wage and salary administration, incentives, bonus, and fringe benefits fall under which operative function?",
+    "question_text_ta": "பணி மதிப்பீடு, கூலி மற்றும் சம்பள நிர்வாகம், ஊக்கத்தொகை, போனஸ் மற்றும் இதர சலுகைகள் எந்தச் செயல் பணியின் கீழ் வருகின்றன?",
+    "options": [
+      { "key": "A", "text": "Compensation (இழப்பீடு / ஊதியம் வழங்குதல்)" },
+      { "key": "B", "text": "Procurement" },
+      { "key": "C", "text": "Development" },
+      { "key": "D", "text": "Integration" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The compensation function provides fair monetary and non-monetary remuneration to employees for their contributions.",
+    "explanation_ta": "பணியாளர்களுக்கு அவர்களின் பணிக்கான நியாயமான ஊதியம், கூலி, போனஸ் மற்றும் சலுகைகளை நிர்ணயிப்பது இழப்பீட்டுப் பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Reconciling individual employee aspirations with organizational goals is the focus of which operative function?",
+    "question_text_ta": "தனிநபர் ஆர்வங்களையும் நிறுவனத்தின் குறிக்கோள்களையும் இணக்கப்படுத்தி முரண்பாடுகளைத் தீர்க்கும் செயல் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Integration (ஒருங்கிணைப்பு)" },
+      { "key": "B", "text": "Procurement" },
+      { "key": "C", "text": "Development" },
+      { "key": "D", "text": "Compensation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Integration reconciles personal interests with corporate objectives to secure cooperation and minimize organizational conflict.",
+    "explanation_ta": "தொழிலாளர்களின் தனிப்பட்ட விருப்பங்களுக்கும் நிறுவனத்தின் நோக்கங்களுக்கும் இடையே நல்லிணக்கத்தை உருவாக்குவது ஒருங்கிணைப்புப் பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Health, safety, employee welfare measures, and social security contribute directly to which operative function?",
+    "question_text_ta": "சுகாதாரம், பாதுகாப்பு, நலத்திட்டங்கள் மற்றும் சமூகப் பாதுகாப்பு ஆகியவை எந்தச் செயல் பணிக்கு நேரடியாகப் பங்களிக்கின்றன?",
+    "options": [
+      { "key": "A", "text": "Retention (தக்கவைத்தல்)" },
+      { "key": "B", "text": "Procurement" },
+      { "key": "C", "text": "Planning" },
+      { "key": "D", "text": "Directing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Retention keeps competent workers within the firm by safeguarding their health, safety, job satisfaction, and work-life balance.",
+    "explanation_ta": "சுகாதாரம், பாதுகாப்பு மற்றும் நலத்திட்டங்கள் மூலம் பணியாளர்கள் நிறுவனத்தை விட்டுச் செல்லாமல் காப்பது தக்கவைத்தல் பணியாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Carrying out HR accounting, HR audits, and research to reduce employee turnover falls under which operative function?",
+    "question_text_ta": "மனித வள கணக்கியல், தணிக்கை மற்றும் பணியாளர் வெளியேற்றத்தைக் குறைக்கும் ஆய்வுகளை மேற்கொள்வது எந்தப் பணியாகும்?",
+    "options": [
+      { "key": "A", "text": "Maintenance (பராமரித்தல்)" },
+      { "key": "B", "text": "Procurement" },
+      { "key": "C", "text": "Organising" },
+      { "key": "D", "text": "Directing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The maintenance function fosters sustained employee satisfaction, minimizes turnover, and conducts HR audits and record-keeping.",
+    "explanation_ta": "பணியாளர் திருப்தியைப் பேணவும், தணிக்கை மற்றும் பதிவேடுகளைப் பராமரித்து சுழற்சி வீதத்தைக் குறைக்கவும் பராமரித்தல் பணி உதவுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Why is Human Resource Management considered an 'Interdisciplinary' field of study?",
+    "question_text_ta": "மனித வள மேலாண்மை ஏன் 'பலதுறை அறிவு சார்ந்த' (Interdisciplinary) துறையாகக் கருதப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "It draws heavily from concepts in Sociology, Psychology, Economics, and Law (சமூகவியல், உளவியல், பொருளாதாரம் மற்றும் சட்டக் கருத்துக்களை உள்ளடக்கியிருப்பதால்)" },
+      { "key": "B", "text": "It applies only to students studying across different schools" },
+      { "key": "C", "text": "It is governed entirely by physical engineering formulas" },
+      { "key": "D", "text": "It is practiced only in multidisciplinary hospitals" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "HRM integrates insights from psychology, sociology, management, economics, and labour legislation to manage human behavior effectively.",
+    "explanation_ta": "மனித வள மேலாண்மை உளவியல், சமூகவியல், பொருளாதாரம், மனித நடத்தை மற்றும் தொழிலாளர் சட்டங்களை உள்ளடக்கி இயங்குவதால் இது பலதுறை சார்ந்ததாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Human Resource Management is an 'Intangible' function because:",
+    "question_text_ta": "மனித வள மேலாண்மை ஒரு 'புலனாகா' (Intangible) பணியாகக் கருதப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Its presence cannot be seen physically, but its impact is felt through employee morale and organizational results (நேரடியாகப் பார்க்க முடியாது, ஆனால் அதன் விளைவுகளை நிறுவனச் செயல்பாடுகள் மூலம் உணர முடியும்)" },
+      { "key": "B", "text": "It has no legal existence" },
+      { "key": "C", "text": "Employees are completely invisible" },
+      { "key": "D", "text": "It produces no tangible profits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "HRM is intangible because it cannot be physically touched, but its effectiveness is reflected in employee productivity, morale, and performance.",
+    "explanation_ta": "இப்பணியை நேரடியாகத் தொட்டு உணர முடியாது; ஆனால் பணியாளர்களின் மன உறுதியும் நிறுவனத்தின் உற்பத்தித்திறனும் இதன் வெற்றியைப் பிரதிபலிக்கின்றன."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "How does effective HRM help an enterprise achieve competitive advantage in a globalized marketplace?",
+    "question_text_ta": "உலகமயமாக்கப்பட்ட சூழலில் திறமையான மனித வள மேலாண்மை எவ்வாறு ஒரு நிறுவனத்திற்குப் போட்டி நன்மையை (Competitive advantage) ஈட்டித் தருகிறது?",
+    "options": [
+      { "key": "A", "text": "By acquiring, nurturing, and retaining competent, highly skilled talent (திறமை வாய்ந்த பணியாளர்களைத் திரட்டி, வளர்த்து, தக்கவைத்துக் கொள்வதன் மூலம்)" },
+      { "key": "B", "text": "By cutting down worker wages to zero" },
+      { "key": "C", "text": "By avoiding modern technologies entirely" },
+      { "key": "D", "text": "By shutting down employee training centers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "While technology and capital can be replicated by competitors, a motivated, creative, and skilled workforce provides a lasting competitive edge.",
+    "explanation_ta": "இயந்திரங்களையும் மூலதனத்தையும் போட்டியாளர்கள் எளிதில் நகலெடுக்கலாம்; ஆனால் திறமையான ஊழியர்களைக் கொண்டுள்ள நிறுவனமே சந்தைப் போட்டியில் வெல்ல முடியும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Which Tamil classic couplet (Kural 578) introduces Chapter 9 on managing people with justice and empathy?",
+    "question_text_ta": "'கருமம் சிதையாமல் கண்ணோட வல்லார்க்கு உரிமை உடைத்திவ் வுலகு' (குறள் 578) உணர்த்தும் தலைமைப் பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "The world belongs to leaders who balance duty and justice with empathy and kindness (கடமை தவறாமல் நடுநிலையோடு அதே சமயம் கருணையோடு செயல்படுவோருக்கே உலகம் சொந்தம்)" },
+      { "key": "B", "text": "Leaders must rule by harsh punishment" },
+      { "key": "C", "text": "All tasks should be delegated without inspection" },
+      { "key": "D", "text": "Profits must be prioritized over human safety" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 578 states that the world belongs to those leaders who execute their administrative duties firmly without compromising justice and human kindness.",
+    "explanation_ta": "தம் கடமை கெடாமல் நடுநிலையோடு, தகுந்த இடத்தில் கருணை காட்டத் தெரிந்த மேலாளர்களுக்கே இவ்வுலகம் உரிமை உடையதாகும் என இக்குறள் கூறுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Why are human resources described as possessing 'unpredictable behavior'?",
+    "question_text_ta": "மனித வளம் 'முன்கணிக்க முடியாத நடத்தை கொண்டவர்கள்' என விவரிக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Human beings have diverse emotions, feelings, perceptions, and attitudes that vary under different situations (மனிதர்கள் சூழ்நிலைக்கு ஏற்ப மாறுபடும் உணர்வுகள், கருத்துக்கள் மற்றும் எண்ணங்களைக் கொண்டிருப்பதால்)" },
+      { "key": "B", "text": "Workers always follow mathematical equations" },
+      { "key": "C", "text": "Employees behave like factory robots" },
+      { "key": "D", "text": "Their work timings change every hour" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unlike inanimate machinery, human beings react emotionally to environments, pressures, incentives, and peers, making individual behavior dynamic and non-programmable.",
+    "explanation_ta": "இயந்திரங்கள் ஒரே சீராக இயங்கும்; ஆனால் மனிதர்கள் உணர்வுகளாலும் சூழல்களாலும் வழிநடத்தப்படுவதால் அவர்களின் நடத்தை முன்கூட்டியே கணிக்க முடியாததாக உள்ளது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Human resource management ensures that an enterprise does not suffer from either a shortage or a ______ of manpower.",
+    "question_text_ta": "நிறுவனத்தில் மனித வளப் பற்றாக்குறையோ அல்லது மனித வளக் ______ ஏற்படாதவாறு HRM உறுதி செய்கிறது.",
+    "options": [
+      { "key": "A", "text": "Surplus (தேவைக்கு அதிகமான உபரி நிலை)" },
+      { "key": "B", "text": "Competence" },
+      { "key": "C", "text": "Motivation" },
+      { "key": "D", "text": "Discipline" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "HR planning balances workforce supply and demand, ensuring the company avoids the costs of surplus labor as well as the productivity losses of a labor deficit.",
+    "explanation_ta": "மனித வள மேலாண்மை நிறுவனத்தில் ஆட்கள் பற்றாக்குறையோ அல்லது வீண் செலவை ஏற்படுத்தும் ஆட்கள் உபரியோ இல்லாதவாறு சமநிலையில் வைக்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Collective bargaining facilitated by Human Resource Management allows workers to:",
+    "question_text_ta": "மனித வள மேலாண்மையால் ஊக்குவிக்கப்படும் கூட்டு பேரம் (Collective Bargaining) தொழிலாளர்களுக்கு எதற்கு வழிவகுக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Form trade unions and resolve grievances through collective representation (தொழிற்சங்கம் அமைத்து கோரிக்கைகளையும் குறைகளையும் கூட்டாகத் தீர்த்துக்கொள்ள)" },
+      { "key": "B", "text": "Appoint the company's Board of Directors" },
+      { "key": "C", "text": "Fix consumer product prices directly" },
+      { "key": "D", "text": "Distribute enterprise assets" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "HRM encourages organized representations through trade unions, facilitating negotiations over wages, working conditions, and grievances.",
+    "explanation_ta": "கூட்டுப் பேரம் என்பது தொழிலாளர்கள் சங்கமாக இணைந்து, நிர்வாகத்திடம் தங்கள் நியாயமான கோரிக்கைகளை முன்வைத்து சுமுகமாகப் பேசித் தீர்க்கும் வாய்ப்பாகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "What is the primary role of Human Resource Management during periods of corporate change?",
+    "question_text_ta": "நிறுவனத்தில் மாற்றங்கள் அறிமுகப்படுத்தப்படும் போது மனித வள மேலாண்மையின் முக்கியப் பங்கு என்ன?",
+    "options": [
+      { "key": "A", "text": "Acts as a change agent to help employees adapt smoothly and reduce resistance (மாற்ற முகவராகச் செயல்பட்டு பணியாளர்களின் எதிர்ப்பைக் குறைத்து ஏற்கச் செய்தல்)" },
+      { "key": "B", "text": "Forces immediate resignation of senior staff" },
+      { "key": "C", "text": "Bans new technologies completely" },
+      { "key": "D", "text": "Cancels all product lines" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "HRM acts as a change agent by preparing, educating, and counseling personnel, thereby overcoming resistance and easing corporate transitions.",
+    "explanation_ta": "நிறுவனத்தில் புதிய முறைகள் அறிமுகமாகும் போது பணியாளர்களின் அச்சத்தையும் எதிர்ப்பையும் போக்கி, மாற்றங்களை எளிதாக ஏற்கச் செய்யும் முகவராக HRM விளங்குகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "question_text_en": "Which of the following proverbs best illustrates the role of HRM in matching employee skills with task requirements?",
+    "question_text_ta": "பணியாளரின் திறமைக்கேற்ப வேலை ஒதுக்கீடு செய்வதை உணர்த்தும் பழமொழி எது?",
+    "options": [
+      { "key": "A", "text": "'Right Man for the Right Job' (சரியான நபருக்கு சரியான பணி)" },
+      { "key": "B", "text": "'Make hay while the sun shines'" },
+      { "key": "C", "text": "'Too many cooks spoil the broth'" },
+      { "key": "D", "text": "'A rolling stone gathers no moss'" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A central axiom of Human Resource Management is placing the 'Right Man in the Right Job' so that no individual is under-qualified or over-qualified.",
+    "explanation_ta": "'சரியான பணிக்குத் தகுதியான சரியான நபரை நியமிப்பது' என்பதே மனித வள மேலாண்மையின் மிக முக்கியமான தாரக மந்திரமாகும்."
+  }
+]

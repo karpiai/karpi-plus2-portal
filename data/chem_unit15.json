@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which of the following compounds is an analgesic that also acts as an antipyretic and inhibits platelet aggregation (blood thinning)?",
+    "question_text_ta": "வலியைப் போக்குவதுடன் (Analgesic) காய்ச்சலைத் தணிக்கவும் மற்றும் ரத்த உறைதலைத் தடுக்கவும் பயன்படும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Aspirin / Acetylsalicylic acid (ஆஸ்பிரின் / அசிட்டைல்சாலிசிலிக் அமிலம்)" },
+      { "key": "B", "text": "Morphine" },
+      { "key": "C", "text": "Streptomycin" },
+      { "key": "D", "text": "Chloramphenicol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aspirin (acetylsalicylic acid) irreversibly inhibits cyclooxygenase enzymes to relieve pain, reduce fever, and prevent blood platelet aggregation, protecting against heart attacks.",
+    "explanation_ta": "ஆஸ்பிரின் (அசிட்டைல்சாலிசிலிக் அமிலம்) வலி நிவாரணியாகவும், காய்ச்சல் தணிப்பியாகவும் மற்றும் ரத்த தட்டணுக்கள் உறைதலைத் தடுக்கும் ரத்த நீர்ப்பாக்கியாகவும் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Antiseptics and disinfectants control microbial growth. Which of the following statements is FALSE?",
+    "question_text_ta": "நுண்ணுயிர் எதிர்ப்பிகள் குறித்த பின்வரும் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "A 0.2% solution of phenol acts as an antiseptic, while a 1% solution acts as a disinfectant" },
+      { "key": "B", "text": "Antiseptics can be safely applied to living tissues such as cuts, wounds, and ulcers" },
+      { "key": "C", "text": "Disinfectants are applied on inanimate objects like floors, drainage systems, and surgical tools" },
+      { "key": "D", "text": "Dilute solutions of boric acid and hydrogen peroxide are strong disinfectants applied to drainage systems (போரிக் அமிலம் வடிகால் கிருமிநாசினி என்பது தவறு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Dilute solutions of boric acid (used as an eye wash) and hydrogen peroxide are mild antiseptics used on living tissues, not strong disinfectants.",
+    "explanation_ta": "நீர்த்த போரிக் அமிலம் கண்களைக் கழுவப் பயன்படும் மென்மையான புரைத்தடுப்பானாகும் (Antiseptic); இது வடிகால்களை சுத்தம் செய்யும் கிருமிநாசினி அல்ல."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "The antiseptic property of commercial Dettol is due to a mixture of which two active chemical constituents?",
+    "question_text_ta": "டெட்டால் (Dettol) புரைத்தடுப்பானின் மருத்துவத் தன்மைக்குக் காரணமான இரு வேதிப்பொருட்கள் எவை?",
+    "options": [
+      { "key": "A", "text": "Chloroxylenol and α-Terpineol (குளோரோசைலினால் மற்றும் α-டெர்பினியால்)" },
+      { "key": "B", "text": "Phenol and Iodine" },
+      { "key": "C", "text": "Bithionol and Boric acid" },
+      { "key": "D", "text": "Formaldehyde and Ethanol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dettol is a popular antiseptic solution formulated from chloroxylenol (active antimicrobial agent) and α-terpineol.",
+    "explanation_ta": "டெட்டாலில் உள்ள முதன்மையான புரைத்தடுப்பு வேதிப்பொருட்கள் குளோரோசைலினால் மற்றும் α-டெர்பினியால் ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which chemical substance is added to toilet and bath soaps to impart antiseptic and deodorant properties to prevent bacterial body odor?",
+    "question_text_ta": "குளியல் சோப்புகளில் பாக்டீரியாக்களால் ஏற்படும் உடல் துர்நாற்றத்தைத் தடுக்க புரைத்தடுப்பானாகச் சேர்க்கப்படும் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Bithionol / Bithional (பைதையோனால்)" },
+      { "key": "B", "text": "Salicylic acid" },
+      { "key": "C", "text": "Sodium dodecylbenzenesulphonate" },
+      { "key": "D", "text": "Glycerol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bithionol is added to soaps to impart antiseptic properties and reduce skin bacterial growth causing body odor.",
+    "explanation_ta": "குளியல் சோப்புகளில் புரைத்தடுப்புப் பண்புகளை வழங்கி கிருமிகளை அழிக்க பைதையோனால் (Bithionol) சேர்க்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Drugs that bind to a receptor site and inhibit its natural communication function are termed:",
+    "question_text_ta": "உணர்வேற்பி (Receptor) தளத்துடன் இணைந்து அதன் இயல்பான தகவல்தொடர்புச் செயல்பாட்டைத் தடுக்கும் மருந்துகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Antagonists (முரண்படும் மருந்துகள் / எதிர்ப்பிகள்)" },
+      { "key": "B", "text": "Agonists (செயலூக்கிகள்)" },
+      { "key": "C", "text": "Enzyme activators" },
+      { "key": "D", "text": "Allosteric promoters" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Antagonists bind to the receptor site and block natural messengers from binding, thereby inhibiting biological responses. Agonists mimic natural messengers to activate receptors.",
+    "explanation_ta": "உணர்வேற்பி தளத்தில் இயல்பான தூதுவர்கள் இணைவதைத் தடுத்து தகவல்தொடர்பைத் தடுக்கும் மருந்துகள் முரண்படும் மருந்துகள் (Antagonists) எனப்படும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which of the following classes of therapeutic drugs is used for the treatment of mental stress, anxiety, and depression by acting on the central nervous system?",
+    "question_text_ta": "மைய நரம்பு மண்டலத்தில் செயல்பட்டு மன அழுத்தம், பதற்றம் மற்றும் தூக்கமின்மைக்கு மருந்தாகப் பயன்படுபவை எவை?",
+    "options": [
+      { "key": "A", "text": "Tranquilizers (மன அமைதிப்படுத்திகள் / எ.கா. ஈக்வானில், வேலியம்)" },
+      { "key": "B", "text": "Antipyretics" },
+      { "key": "C", "text": "Antiseptics" },
+      { "key": "D", "text": "Antacids" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Tranquilizers (such as Equanil, Valium, Luminal, Chlordiazepoxide) act on the central nervous system to induce calmness and relieve anxiety and mild depression.",
+    "explanation_ta": "மன அமைதிப்படுத்திகள் (Tranquilizers) நரம்பு மண்டலத்தை அமைதிப்படுத்தி மன அழுத்தம் மற்றும் பதற்றத்தைக் குறைக்கப் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which of the following antibiotics is a bactericidal antibiotic that kills bacteria directly?",
+    "question_text_ta": "பாக்டீரியாக்களை நேரடியாகக் கொல்லும் பாக்டீரியாக் கொல்லி (Bactericidal) நுண்ணுயிர் எதிர்ப்பி எது?",
+    "options": [
+      { "key": "A", "text": "Penicillin (பென்சிலின்)" },
+      { "key": "B", "text": "Erythromycin (Bacteriostatic)" },
+      { "key": "C", "text": "Tetracycline (Bacteriostatic)" },
+      { "key": "D", "text": "Chloramphenicol (Bacteriostatic)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Antibiotics that actively kill microbes are bactericidal (e.g., Penicillin, Aminoglycosides, Ofloxacin). Those that merely arrest growth are bacteriostatic (e.g., Erythromycin, Tetracycline).",
+    "explanation_ta": "பாக்டீரியாக்களை நேரடியாக அழிக்கும் நுண்ணுயிர் எதிர்ப்பிகள் பாக்டீரியாக் கொல்லிகள் எனப்படும் (எ.கா. பென்சிலின், அமிநோகிளைகோசைடுகள்)."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Chloramphenicol is classified as which type of antibiotic?",
+    "question_text_ta": "குளோராம்பெனிகால் (Chloramphenicol) எந்த வகை நுண்ணுயிர் எதிர்ப்பியாக வகைப்படுத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Broad-spectrum antibiotic (பரந்த வீச்சு நுண்ணுயிர் எதிர்ப்பி)" },
+      { "key": "B", "text": "Narrow-spectrum antibiotic" },
+      { "key": "C", "text": "Limited-spectrum antibiotic" },
+      { "key": "D", "text": "Antifungal antibiotic only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chloramphenicol is effective against a wide range of both Gram-positive and Gram-negative bacteria, making it a broad-spectrum antibiotic (used in typhoid and meningitis).",
+    "explanation_ta": "குளோராம்பெனிகால் கிராம்-நேர் மற்றும் கிராம்-எதிர் ஆகிய இருவகை பாக்டீரியாக்களையும் அழிக்கும் பரந்த வீச்சு (Broad-spectrum) நுண்ணுயிர் எதிர்ப்பியாகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which artificial sweetening agent is unstable at cooking temperatures and therefore limited strictly to cold foods and soft drinks?",
+    "question_text_ta": "சமையல் வெப்பநிலையில் நிலைப்புத்தன்மையற்று சிதைவடைவதால் குளிர்பானங்கள் மற்றும் குளிர்ந்த உணவுகளில் மட்டுமே பயன்படும் செயற்கை இனிப்பூட்டி எது?",
+    "options": [
+      { "key": "A", "text": "Aspartame (அஸ்பார்டேம் / சுக்ரோஸை விட ~100 மடங்கு இனிப்பானது)" },
+      { "key": "B", "text": "Saccharin" },
+      { "key": "C", "text": "Sucralose" },
+      { "key": "D", "text": "Alitame" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aspartame (the methyl ester of aspartyl-phenylalanine dipeptide) hydrolyzes and decomposes at cooking temperatures, restricting its application solely to cold foods and chilled soft drinks.",
+    "explanation_ta": "அஸ்பார்டேம் வெப்பத்தில் நிலைப்புத்தன்மையற்றது; எனவே இதனை சமைக்கும் உணவுகளில் பயன்படுத்த முடியாது, குளிர்பானங்களில் மட்டுமே பயன்படுத்த முடியும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Saccharin (o-sulphobenzimide), the first discovered artificial sweetener, is approximately how many times sweeter than cane sugar (sucrose)?",
+    "question_text_ta": "முதன்முதலில் கண்டறியப்பட்ட சாக்கரின் (o-சல்ஃபோபென்சிமைடு) கரும்புச் சர்க்கரையை விட தோராயமாக எத்தனை மடங்கு அதிக இனிப்புச் சுவை கொண்டது?",
+    "options": [
+      { "key": "A", "text": "550 times sweeter (தோராயமாக 550 மடங்கு)" },
+      { "key": "B", "text": "100 times sweeter" },
+      { "key": "C", "text": "2000 times sweeter" },
+      { "key": "D", "text": "10 times sweeter" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Saccharin is about 550 times sweeter than sucrose and passes through the human body un-metabolized, providing zero calories for diabetic diets.",
+    "explanation_ta": "சாக்கரின் சுக்ரோஸை விட சுமார் 550 மடங்கு அதிக இனிப்புத் தன்மை கொண்டது; உடலில் செரிக்கப்படாமல் சிறுநீர் வழியே வெளியேறுவதால் நீரிழிவு நோயாளிகளுக்குப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which trichlorinated derivative of sucrose has the appearance, taste, and cooking stability of natural table sugar while contributing zero calories?",
+    "question_text_ta": "சுக்ரோஸின் டிரைகுளோரோ வழிப்பொருளாகவும், சமைக்கும் வெப்பநிலையிலும் நிலைப்புத்தன்மை கொண்டு பூஜ்ஜிய கலோரியை வழங்கும் செயற்கை இனிப்பூட்டி எது?",
+    "options": [
+      { "key": "A", "text": "Sucralose (சுக்ரலோஸ் / சுக்ரோஸை விட ~600 மடங்கு இனிப்பானது)" },
+      { "key": "B", "text": "Aspartame" },
+      { "key": "C", "text": "Alitame" },
+      { "key": "D", "text": "Saccharin" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sucralose is a trichloro derivative of sucrose. It provides sweet taste without being metabolized by the body and is stable at cooking temperatures.",
+    "explanation_ta": "சுக்ரலோஸ் என்பது சுக்ரோஸின் டிரைகுளோரோ வழிப்பொருளாகும்; இது சமையல் வெப்பநிலையில் நிலைப்புத்தன்மை கொண்டது மற்றும் கலோரிகளை வழங்குவதில்லை."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which of the following compounds is commonly added as an effective chemical food preservative to inhibit bacterial and fungal spoilage in jams, squashes, and pickles?",
+    "question_text_ta": "ஜாம், ஊறுகாய் போன்ற உணவுப் பொருட்கள் கெட்டுப்போகாமல் பாதுகாக்க சேர்க்கப்படும் பரவலான உணவுப் பதப்படுத்தி எது?",
+    "options": [
+      { "key": "A", "text": "Sodium benzoate (C₆H₅COONa / சோடியம் பென்சோயேட்)" },
+      { "key": "B", "text": "Sodium carbonate" },
+      { "key": "C", "text": "Magnesium hydroxide" },
+      { "key": "D", "text": "Calcium chloride" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sodium benzoate (C₆H₅COONa) is metabolized in the human body by conversion to hippuric acid and excreted, making it safe and widely used to prevent food microbial spoilage.",
+    "explanation_ta": "சோடியம் பென்சோயேட் (C₆H₅COONa) பாதுகாப்பான உணவுப் பதப்படுத்தியாகும்; இது உணவுகளில் நுண்ணுயிர்கள் வளர்வதைத் தடுக்கிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Butylated hydroxyanisole (BHA) and butylated hydroxytoluene (BHT) are added to edible fats, oils, and packaged foods to act as:",
+    "question_text_ta": "எண்ணெய் மற்றும் கொழுப்பு நிறைந்த உணவுப் பொருட்களில் BHA மற்றும் BHT ஆகியவை எதற்காகச் சேர்க்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Antioxidants to prevent rancidity (ஆக்சிஜனேற்றத் தடுப்பான்கள்)" },
+      { "key": "B", "text": "Artificial sweeteners" },
+      { "key": "C", "text": "Food colorants" },
+      { "key": "D", "text": "Emulsifiers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "BHA and BHT intercept free radicals in lipid auto-oxidation, preventing edible oils and fats from developing unpleasant rancid odor and taste.",
+    "explanation_ta": "BHA மற்றும் BHT ஆகியவை உணவுப் பொருட்கள் ஆக்சிஜனேற்றமடைந்து கெட்டுப்போவதைத் (Rancidity) தடுக்கும் ஆக்சிஜனேற்றத் தடுப்பான்களாகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Why do traditional fatty acid soaps FAIL to clean effectively in hard water?",
+    "question_text_ta": "கடின நீரில் சாதாரண சோப்புகள் அழுக்கை நீக்குவதில் பயனற்றதாக இருப்பதற்குக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They react with Ca²⁺ and Mg²⁺ ions forming insoluble curd-like scums (கால்சியம் மற்றும் மெக்னீசியம் உப்புகளுடன் கரையா வீழ்படிவை உருவாக்குதல்)" },
+      { "key": "B", "text": "Hard water degrades the soap into glycerol" },
+      { "key": "C", "text": "Hard water completely neutralizes the soap's alkyl chain" },
+      { "key": "D", "text": "Soaps increase the surface tension of hard water" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Soluble sodium soaps react with Ca²⁺ and Mg²⁺ ions in hard water to form insoluble calcium and magnesium fatty acid precipitates (curd/scum) that waste soap and adhere to fabrics.",
+    "explanation_ta": "சோப்பில் உள்ள சோடியம் அயனிகள் கடின நீரிலுள்ள Ca²⁺ மற்றும் Mg²⁺ அயனிகளுடன் வினைபுரிந்து நீரில் கரையாத கசடைத் (Scum) தருகின்றன."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Sodium dodecylbenzenesulphonate and sodium lauryl sulphate are classified as which type of synthetic detergents?",
+    "question_text_ta": "சோடியம் லாரில் சல்பேட் மற்றும் சோடியம் டோடெசில்பென்சீன்சல்போனேட் ஆகியவை எந்த வகை சவர்க்காரங்கள் (Detergents) ஆகும்?",
+    "options": [
+      { "key": "A", "text": "Anionic detergents (எதிர்அயனி சவர்க்காரங்கள்)" },
+      { "key": "B", "text": "Cationic detergents" },
+      { "key": "C", "text": "Non-ionic detergents" },
+      { "key": "D", "text": "Amphoteric detergents" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In anionic detergents, the large cleansing hydrophobic hydrocarbon part is associated with an anionic group (e.g., -SO₄⁻ or -SO₃⁻), which performs the washing action.",
+    "explanation_ta": "இவற்றில் தூய்மையாக்கும் நீண்ட ஹைட்ரோகார்பன் சங்கிலி எதிர்மின்சுமையைப் (-SO₄⁻ அல்லது -SO₃⁻) பெற்றுள்ளதால் இவை எதிர்அயனி சவர்க்காரங்கள் எனப்படும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Cetyltrimethylammonium bromide (CTAB) is widely used in hair conditioners and shampoo formulations because it is a:",
+    "question_text_ta": "ஹேர் கண்டிஷனர்களில் பரவலாகப் பயன்படும் செட்டைல்டிரைமெத்தில்அம்மோனியம் புரோமைடு எவ்வகை சவர்க்காரமாகும்?",
+    "options": [
+      { "key": "A", "text": "Cationic detergent with germicidal properties (நேர்அயனி சவர்க்காரம்)" },
+      { "key": "B", "text": "Anionic detergent" },
+      { "key": "C", "text": "Non-ionic detergent" },
+      { "key": "D", "text": "Inorganic salt" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cetyltrimethylammonium bromide is a quaternary ammonium cationic detergent where the large hydrophobic group resides on the positively charged nitrogen cation.",
+    "explanation_ta": "இது நான்கிணைய அம்மோனியம் உப்பு வகையைச் சார்ந்த நேர்அயனி சவர்க்காரமாகும்; இது கிருமிநாசினிப் பண்பையும் கொண்டுள்ளது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Nylon-6,6 is a synthetic polyamide fiber prepared by step-growth polycondensation of which two bifunctional monomers?",
+    "question_text_ta": "நைலான்-6,6 என்ற பாலிஅமைடு இழை எந்த இரு மோனோமர்களின் குறுக்க பலபடியாக்கல் மூலம் பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Hexamethylenediamine and Adipic acid (ஹெக்சாமெத்திலீன்டைஅமீன் மற்றும் அடிபிக் அமிலம்)" },
+      { "key": "B", "text": "Caprolactam only" },
+      { "key": "C", "text": "Ethylene glycol and Terephthalic acid" },
+      { "key": "D", "text": "Phenol and Formaldehyde" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nylon-6,6 is synthesized by condensing hexamethylenediamine [H₂N-(CH₂)₆-NH₂] and adipic acid [HOOC-(CH₂)₄-COOH] at 553 K under high pressure, releasing water.",
+    "explanation_ta": "நைலான்-6,6 என்பது 6 கார்பன் கொண்ட ஹெக்சாமெத்திலீன்டைஅமீன் மற்றும் 6 கார்பன் கொண்ட அடிபிக் அமிலம் ஆகியவை இணைந்து உருவாகும் பாலிஅமைடு ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Nylon-6 (Perlon) is manufactured by ring-opening polymerization of which single monomer at 533–543 K?",
+    "question_text_ta": "533–543 K வெப்பநிலையில் எந்த ஒற்றை மோனோமரின் வளைய திறப்பு பலபடியாக்கல் மூலம் நைலான்-6 பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Caprolactam (கேப்ரோலாக்டம்)" },
+      { "key": "B", "text": "Adipic acid" },
+      { "key": "C", "text": "Acrylonitrile" },
+      { "key": "D", "text": "Terephthalic acid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Heating cyclic caprolactam with water at 533-543 K causes ring-opening polymerization to form linear polyamide Nylon-6.",
+    "explanation_ta": "கேப்ரோலாக்டத்தை நீருடன் சேர்த்து சூடுபடுத்தும்போது வளையம் திறக்கப்பட்டு நைலான்-6 பாலிஅமைடு பலபடி உருவாகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Terylene (Dacron) is a polyester fiber synthesized by the condensation polymerization of:",
+    "question_text_ta": "டெரிலீன் (டாக்ரான்) என்ற பாலியெஸ்டர் இழை எந்த இரு மோனோமர்களின் குறுக்க பலபடியாக்கலால் பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Ethylene glycol and Terephthalic acid (எத்திலீன் கிளைக்கால் மற்றும் டெரிப்தாலிக் அமிலம்)" },
+      { "key": "B", "text": "Phenol and Formaldehyde" },
+      { "key": "C", "text": "Glycerol and Phthalic anhydride" },
+      { "key": "D", "text": "Adipic acid and Hexamethylenediamine" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Terylene is formed by esterification condensation of ethylene glycol and terephthalic acid (1,4-benzenedicarboxylic acid) at 420-460 K using zinc acetate-antimony trioxide catalyst.",
+    "explanation_ta": "எத்திலீன் கிளைக்கால் மற்றும் டெரிப்தாலிக் அமிலம் ஆகியவை எஸ்டர் பிணைப்புகளால் இணைந்து டெரிலீன் பலபடியைத் தருகின்றன."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Bakelite (phenol-formaldehyde resin) is classified as which type of polymer based on its thermal behavior and structural cross-linking?",
+    "question_text_ta": "பேக்கலைட் (பீனால்-ஃபார்மால்டிஹைடு பிசின்) எவ்வகை பலபடிக்கு சிறந்த எடுத்துக்காட்டாகும்?",
+    "options": [
+      { "key": "A", "text": "Thermosetting cross-linked polymer (வெப்பத்தால் இறுகும் குறுக்குப் பிணைப்பு பலபடி)" },
+      { "key": "B", "text": "Thermoplastic linear polymer" },
+      { "key": "C", "text": "Elastomer" },
+      { "key": "D", "text": "Biodegradable aliphatic polymer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bakelite is a thermosetting polymer with extensive three-dimensional cross-linked covalent network bonds. Once molded, it sets permanently and cannot be remelted or reshaped upon heating.",
+    "explanation_ta": "பேக்கலைட் என்பது முப்பரிமாண குறுக்குப் பிணைப்புகளைக் கொண்ட வெப்பத்தால் இறுகும் (Thermosetting) பலபடியாகும்; இதை மீண்டும் உருக்கி வார்க்க இயலாது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Neoprene (polychloroprene), a synthetic synthetic rubber resistant to oils and gasoline, is prepared by polymerizing which monomer?",
+    "question_text_ta": "எண்ணெய் மற்றும் பெட்ரோலைத் தாங்கும் நியோபிரீன் செயற்கை ரப்பர் எந்த மோனோமரின் பலபடியாக்கத்தால் உருவாகிறது?",
+    "options": [
+      { "key": "A", "text": "Chloroprene / 2-Chlorobuta-1,3-diene (குளோரோபிரீன்)" },
+      { "key": "B", "text": "Isoprene / 2-Methylbuta-1,3-diene" },
+      { "key": "C", "text": "1,3-Butadiene" },
+      { "key": "D", "text": "Styrene" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Neoprene is formed by free-radical addition polymerization of chloroprene (2-chlorobuta-1,3-diene). Natural rubber, by contrast, is a polymer of isoprene.",
+    "explanation_ta": "குளோரோபிரீன் (2-குளோரோபியூட்டா-1,3-டையீன்) மோனோமரின் பலபடியாக்கல் மூலம் நியோபிரீன் ரப்பர் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "What is the primary chemical purpose of the vulcanization of natural rubber invented by Charles Goodyear?",
+    "question_text_ta": "இயற்கை ரப்பரை கந்தகத்துடன் சேர்த்து வல்கனைஸ் செய்வதன் முதன்மையான நோக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Forming disulphide cross-links between polyisoprene chains to improve elasticity, tensile strength, and heat resistance (கந்தகப் பாலங்களை உருவாக்கி வலிமை மற்றும் மீள்தன்மையை அதிகரிக்க)" },
+      { "key": "B", "text": "Converting cis-polyisoprene into trans-polyisoprene" },
+      { "key": "C", "text": "Decreasing the molecular weight of rubber" },
+      { "key": "D", "text": "Making rubber completely soluble in organic solvents" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Heating raw rubber with 3-5% sulphur at 373-415 K introduces covalent -S-S- cross-links across double bonds of cis-1,4-polyisoprene chains, stiffening the rubber and preventing plastic flow.",
+    "explanation_ta": "கந்தகத்தைச் சேர்த்து சூடுபடுத்தும் போது பாலிஐசோபிரீன் சங்கிலிகளுக்கிடையே -S-S- குறுக்குப் பிணைப்புகள் உருவாகி ரப்பரின் இழுவிசை வலிமை மற்றும் மீள்தன்மை அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Buna-S (Styrene-Butadiene Rubber, SBR) is an addition copolymer synthesized from which two monomers?",
+    "question_text_ta": "பியூனா-S (Buna-S) ரப்பர் எந்த இரு மோனோமர்களின் கூட்டு பலபடியாக்கத்தால் தயாரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Buta-1,3-diene and Styrene (பியூட்டா-1,3-டையீன் மற்றும் ஸ்டைரீன்)" },
+      { "key": "B", "text": "Buta-1,3-diene and Acrylonitrile (Buna-N)" },
+      { "key": "C", "text": "Chloroprene and Styrene" },
+      { "key": "D", "text": "Isobutylene and Isoprene" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Buna-S is synthesized by peroxide-catalyzed copolymerization of buta-1,3-diene (Bu) and styrene (S) in the presence of sodium catalyst (Na).",
+    "explanation_ta": "பியூனா-S என்பது 75% பியூட்டா-1,3-டையீன் மற்றும் 25% ஸ்டைரீன் ஆகியவை சோடியம் முன்னிலையில் இணைந்து உருவாகும் செயற்கை ரப்பர் ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Which of the following is a commercial biodegradable aliphatic polyester copolymer used in packaging and orthopedic implants?",
+    "question_text_ta": "மருத்துவ தையல் இழைகள் மற்றும் எலும்பு அமைப்புகளில் பயன்படும் மக்கும் பலபடி (Biodegradable polymer) எது?",
+    "options": [
+      { "key": "A", "text": "PHBV (Poly-β-hydroxybutyrate-co-β-hydroxyvalerate)" },
+      { "key": "B", "text": "Nylon-6,6" },
+      { "key": "C", "text": "Bakelite" },
+      { "key": "D", "text": "Teflon" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "PHBV is an aliphatic copolymer of 3-hydroxybutanoic acid and 3-hydroxypentanoic acid that degrades naturally via bacterial enzymes in the environment.",
+    "explanation_ta": "PHBV என்பது 3-ஹைட்ராக்ஸிபியூட்டனாயிக் அமிலம் மற்றும் 3-ஹைட்ராக்ஸிபெண்டனாயிக் அமிலம் ஆகியவற்றின் இயற்கையில் மக்கும் (Biodegradable) பலபடியாகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "question_text_en": "Teflon (PTFE), widely used in non-stick cookware coatings and electrical insulation gaskets, is synthesized by addition polymerization of which monomer?",
+    "question_text_ta": "ஒட்டாத சமையல் பாத்திரங்களில் பூச்சாகப் பயன்படும் டெஃப்லான் (PTFE) எந்த மோனோமரின் பலபடியாக்கல் மூலம் பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Tetrafluoroethene (CF₂=CF₂ / டெட்ராபுளூரோஎத்தீன்)" },
+      { "key": "B", "text": "Vinyl chloride" },
+      { "key": "C", "text": "Chloroprene" },
+      { "key": "D", "text": "Acrylonitrile" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Teflon (polytetrafluoroethene) is prepared by heating tetrafluoroethene (CF₂=CF₂) with a persulphate catalyst at high pressures: n CF₂=CF₂ → -[CF₂-CF₂]-_n.",
+    "explanation_ta": "டெட்ராபுளூரோஎத்தீனை (CF₂=CF₂) பெர்சல்பேட் வினையூக்கி முன்னிலையில் உயர் அழுத்தத்தில் பலபடியாக்கும் போது டெஃப்லான் உருவாகிறது."
+  }
+]

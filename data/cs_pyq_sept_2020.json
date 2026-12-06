@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Function",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which is the basic building block of computer programs?",
+    "question_text_ta": "பின்வரும் எது கணினி மொழிகளின் அடிப்படைக் கட்டுமான தொகுதியாக விளங்குகின்றது?",
+    "options": [
+      { "key": "A", "text": "Argument (செயலுருபு)" },
+      { "key": "B", "text": "Parameter (அளபுரு)" },
+      { "key": "C", "text": "Subroutine (துணைநிரல்)" },
+      { "key": "D", "text": "Interface (இடைமுகம்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Subroutines are the basic building blocks of computer programs—self-contained blocks of code (functions/procedures) that perform specific tasks and can be reused.",
+    "explanation_ta": "துணைநிரல்கள் (Subroutines) கணினி நிரல்களின் அடிப்படைக் கட்டுமானத் தொகுதிகளாகச் செயல்பட்டுக் குறிப்பிட்ட பணிகளை நிறைவேற்றுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Data Abstraction",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which functions build the abstract data type?",
+    "question_text_ta": "இவற்றுள் எந்த செயற்கூறுகள் அருவமாக்கம் தரவு வகையை உருவாக்குகின்றது?",
+    "options": [
+      { "key": "A", "text": "Constructors (கண்ஸ்ட்ரக்டர்ஸ்)" },
+      { "key": "B", "text": "Data (தரவு)" },
+      { "key": "C", "text": "List" },
+      { "key": "D", "text": "Tuple" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Abstract Data Types (ADTs), Constructors are functions that build/create the abstract data type from constituent parts, while Selectors retrieve individual parts from it.",
+    "explanation_ta": "அருவமாக்கம் தரவு வகைகளில் (ADT) தரவுப் பொருட்களை உருவாக்கும் செயற்கூறுகள் 'Constructors' என அழைக்கப்படுகின்றன (மற்றும் அவற்றிலிருந்து தரவைப் பிரித்தெடுப்பவை 'Selectors')."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Scoping",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The process of binding a variable name with an object is called:",
+    "question_text_ta": "மாறியின் பெயரை ஒரு பொருளுடன் பிணைக்கும் செயல்முறையை இவ்வாறு அழைக்கப்படும் :",
+    "options": [
+      { "key": "A", "text": "Scope (வரையெல்லை)" },
+      { "key": "B", "text": "Mapping (மேப்பிங்)" },
+      { "key": "C", "text": "Namespaces" },
+      { "key": "D", "text": "Memory (நினைவகம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Mapping is the process of binding a variable name with an object (value/reference) in a namespace.",
+    "explanation_ta": "மாறியின் பெயரை ஒரு பொருளுடன் (object) பிணைக்கும் செயல்முறை 'மேப்பிங்' (Mapping) எனப்படும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Algorithmic Strategies",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which one of the following is not a factor to measure the execution time of an algorithm?",
+    "question_text_ta": "நெறிமுறையின் நேர செயல்திறனை அளவிடுவதற்கு பின்வருவனவற்றுள் எது ஒரு காரணி அல்ல?",
+    "options": [
+      { "key": "A", "text": "Speed of the machine (இயந்திரத்தின் வேகம்)" },
+      { "key": "B", "text": "Operating system (இயக்க அமைப்பு)" },
+      { "key": "C", "text": "Programming language used (பயன்படுத்தப்பட்ட நிரலாக்க மொழி)" },
+      { "key": "D", "text": "Selection (தேர்ந்தெடுப்பு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Machine speed, operating system, and programming language affect practical execution time, whereas 'Selection' is an algorithmic control/strategy concept rather than a time-efficiency measurement factor.",
+    "explanation_ta": "இயந்திரத்தின் வேகம், இயக்க அமைப்பு மற்றும் நிரலாக்க மொழி ஆகியவை இயக்க நேரத்தை அளவிடும் காரணிகளாகும்; 'தேர்ந்தெடுப்பு' (Selection) ஒரு காரணி அல்ல."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Python - Variables and Operators",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which key is pressed to execute Python Script?",
+    "question_text_ta": "பைத்தான் ஸ்கிரிப்ட்டை இயக்க எந்த விசையை அழுத்த வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "`F5`" },
+      { "key": "B", "text": "`F2`" },
+      { "key": "C", "text": "`F1`" },
+      { "key": "D", "text": "`F3`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python's IDLE editor window, pressing `F5` (or choosing Run → Run Module) executes the Python script.",
+    "explanation_ta": "பைத்தான் IDLE-இல் ஸ்கிரிப்ட் கோப்பினை இயக்க `F5` விசையை அழுத்த வேண்டும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Control Structures",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which statement is used to skip the remaining part of the loop and start with next iteration?",
+    "question_text_ta": "எந்த கூற்றானது மடக்கின் மீதமுள்ள குறிமுறையை தவிர்த்து அடுத்த மடக்கு செயலை ஆரம்பிக்கும்?",
+    "options": [
+      { "key": "A", "text": "`break`" },
+      { "key": "B", "text": "`pass`" },
+      { "key": "C", "text": "`continue`" },
+      { "key": "D", "text": "`null`" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The `continue` statement skips the remaining statements inside the current loop iteration and jumps directly to the next iteration of the loop (`break` exits the loop completely).",
+    "explanation_ta": "`continue` கூற்று தற்போதைய மடக்கின் மீதமுள்ள வரிகளைத் தவிர்த்து அடுத்த மடக்குச் சுழற்சியைத் தொடங்கும் (`break` மடக்கிலிருந்து முற்றிலும் வெளியேறும்)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Python Functions",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which of the following keyword is used to begin the function block?",
+    "question_text_ta": "செயற்கூறு தொகுதியை எந்த சிறப்புச்சொல் தொடங்கி வைக்கிறது?",
+    "options": [
+      { "key": "A", "text": "`define`" },
+      { "key": "B", "text": "`def`" },
+      { "key": "C", "text": "`finally`" },
+      { "key": "D", "text": "`for`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In Python, a user-defined function header begins with the `def` keyword followed by the function name and parentheses `def func_name():`.",
+    "explanation_ta": "பைத்தானில் பயனர் வரையறுக்கும் செயற்கூறு `def` என்ற சிறப்புச்சொல்லுடன் (keyword) தொடங்கும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Strings and String Manipulations",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "In Python, which operator is used to display a string in multiple number of times?",
+    "question_text_ta": "பைத்தானில், எந்த செயற்குறி கொடுக்கப்பட்ட சரத்தினை பலதடவைகள் வெளிப்படுத்த பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "`*` (Multiplication / பெருக்கல்)" },
+      { "key": "B", "text": "`+` (Addition / கூட்டல்)" },
+      { "key": "C", "text": "`-` (Subtraction / கழித்தல்)" },
+      { "key": "D", "text": "`/` (Division / வகுத்தல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The repetition operator `*` repeats a string a specified number of times (e.g., `\"Hi\" * 3` produces `\"HiHiHi\"`), whereas `+` concatenates strings.",
+    "explanation_ta": "பைத்தானில் பெருக்கல் செயற்குறி (`*`) ஒரு சரத்தைக் குறிப்பிட்ட எண்ணிக்கையில் மீண்டும் மீண்டும் வெளிப்படுத்தப் பயன்படுகிறது (`+` இணைப்பதற்குப் பயன்படும்)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Lists, Tuples, Sets and Dictionary",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "What will be the output?\n```python\nMarks = [20, 40, 60, 80, 100]\nprint(Marks[-2])\n```",
+    "question_text_ta": "இதன் வெளியீடு என்ன?\n```python\nMarks = [20, 40, 60, 80, 100]\nprint(Marks[-2])\n```",
+    "options": [
+      { "key": "A", "text": "$60$" },
+      { "key": "B", "text": "$100$" },
+      { "key": "C", "text": "$40$" },
+      { "key": "D", "text": "$80$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Negative indexing counts backwards from the end of the list: `Marks[-1]` is `100` and `Marks[-2]` is `80`.",
+    "explanation_ta": "எதிர்குறி சுட்டெண் (negative index) பட்டியலின் இறுதியிலிருந்து கணக்கிடப்படும்; எனவே `Marks[-1] = 100` மற்றும் `Marks[-2] = 80` ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Python Classes and Objects",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "In Python, which of the following class declaration is correct?",
+    "question_text_ta": "பைத்தானில், பின்வருவனவற்றுள் எந்த இனக்குழு அறிவிப்பு சரியானது?",
+    "options": [
+      { "key": "A", "text": "`class class_name:`" },
+      { "key": "B", "text": "`class class_name`" },
+      { "key": "C", "text": "`class class_name<>`" },
+      { "key": "D", "text": "`class class_name[]`" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Python, a class is declared using the `class` keyword followed by the class name and a colon (`:`), i.e., `class class_name:`.",
+    "explanation_ta": "பைத்தானில் `class` என்ற சிறப்புச்சொல்லுடன் இனக்குழுவின் பெயர் மற்றும் முக்காற்புள்ளி (`:`) கொண்டு `class class_name:` என அறிவிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Database Concepts",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "The Relational Database model was first proposed by:",
+    "question_text_ta": "உறவுநிலை தரவுதள மாதிரி முதன்முதலில் உருவாக்கியவர் :",
+    "options": [
+      { "key": "A", "text": "C.D. Darween" },
+      { "key": "B", "text": "Chris Date" },
+      { "key": "C", "text": "E.F. Codd" },
+      { "key": "D", "text": "Hugh Darween" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Relational Database Management System (RDBMS) model was first proposed by E.F. Codd (Edgar Frank Codd) in 1970.",
+    "explanation_ta": "உறவுநிலை தரவுத்தள மாதிரியை (Relational Database model) முதன்முதலில் முன்மொழிந்தவர் ஈ.எஃப். காட் (E.F. Codd) ஆவார்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Structured Query Language (SQL)",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which is a Data Control Language command in SQL?",
+    "question_text_ta": "இவற்றுள் எது SQL தரவு கட்டுப்பாட்டு மொழியின் (DCL) கட்டளையாகும்?",
+    "options": [
+      { "key": "A", "text": "`Alter`" },
+      { "key": "B", "text": "`Grant`" },
+      { "key": "C", "text": "`Truncate`" },
+      { "key": "D", "text": "`Commit`" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In SQL, Data Control Language (DCL) consists of `GRANT` and `REVOKE` (`ALTER` and `TRUNCATE` are DDL, while `COMMIT` is TCL).",
+    "explanation_ta": "SQL-இல் தரவு கட்டுப்பாட்டு மொழியின் (DCL) கட்டளைகள் `GRANT` மற்றும் `REVOKE` ஆகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Python and CSV Files",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "CSV is expanded as:",
+    "question_text_ta": "CSV-ன் விரிவாக்கம் :",
+    "options": [
+      { "key": "A", "text": "Comma Separated Values" },
+      { "key": "B", "text": "Comma Separated Variables" },
+      { "key": "C", "text": "Comma Special Values" },
+      { "key": "D", "text": "Condition Separated Values" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "CSV stands for Comma Separated Values.",
+    "explanation_ta": "CSV என்பதன் விரிவாக்கம் 'Comma Separated Values' ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Importing C++ Programs in Python",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which of the following is not a scripting language?",
+    "question_text_ta": "இவற்றுள் எது ஒரு scripting மொழியல்ல?",
+    "options": [
+      { "key": "A", "text": "Ruby" },
+      { "key": "B", "text": "DBMS" },
+      { "key": "C", "text": "Perl" },
+      { "key": "D", "text": "JavaScript" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Ruby, Perl, and JavaScript are scripting languages, whereas DBMS (Database Management System) is a software system for managing databases.",
+    "explanation_ta": "Ruby, Perl மற்றும் JavaScript ஆகியவை scripting மொழிகள்; DBMS என்பது ஒரு தரவுத்தள மேலாண்மை அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Data Manipulation Through SQL",
+    "source_type": "PYQ",
+    "exam_year": "September 2020",
+    "question_text_en": "Which SQL function returns the number of rows in a table?",
+    "question_text_ta": "எந்த SQL சார்பு அட்டவணையிலுள்ள வரிசைகளின் எண்ணிக்கையை திருப்பி அனுப்பும்?",
+    "options": [
+      { "key": "A", "text": "`SUM()`" },
+      { "key": "B", "text": "`MAX()`" },
+      { "key": "C", "text": "`CHECK()`" },
+      { "key": "D", "text": "`COUNT()`" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The SQL aggregate function `COUNT(*)` or `COUNT(column_name)` returns the number of rows in a table or matching a query condition.",
+    "explanation_ta": "SQL-இல் ஓர் அட்டவணையிலுள்ள வரிசைகளின் எண்ணிக்கையைக் கணக்கிட்டுத் திருப்பி அனுப்பும் சார்பு `COUNT()` ஆகும்."
+  }
+]

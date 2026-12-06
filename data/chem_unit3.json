@@ -1,0 +1,422 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "In which of the following analytical test reagents is ammonia (NH₃) NOT used?",
+    "question_text_ta": "பின்வருவனவற்றுள் எதில் அம்மோனியா (NH₃) பயன்படுத்தப்படுவதில்லை?",
+    "options": [
+      { "key": "A", "text": "Nessler's reagent (நெஸ்லர் காரணி)" },
+      { "key": "B", "text": "Reagent for the analysis of Group IV basic radicals" },
+      { "key": "C", "text": "Reagent for the analysis of Group III basic radicals" },
+      { "key": "D", "text": "Tollens' reagent" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nessler's reagent is an alkaline solution of potassium tetraiodomercurate(II) (K₂[HgI₄]) and does not contain NH₃; instead, it is used as a sensitive test to detect ammonia.",
+    "explanation_ta": "நெஸ்லர் காரணி என்பது காரம் கலந்த K₂[HgI₄] கரைசலாகும்; இதில் அம்மோனியா பயன்படுத்தப்படுவதில்லை, மாறாக அம்மோனியாவைக் கண்டறியவே இது பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which of the following statements is TRUE regarding nitrogen?",
+    "question_text_ta": "நைட்ரஜன் குறித்து பின்வருவனவற்றுள் எது சரியான கூற்றாகும்?",
+    "options": [
+      { "key": "A", "text": "It is the least electronegative element" },
+      { "key": "B", "text": "It has lower ionisation enthalpy than oxygen" },
+      { "key": "C", "text": "d-orbitals are available in its valence shell" },
+      { "key": "D", "text": "Ability to form pπ-pπ multiple bonds with itself (தன்னுடன் pπ-pπ பல பிணைப்புகளை உருவாக்கும் திறன்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Nitrogen has a small size and high electronegativity, giving it the unique ability to form strong pπ-pπ multiple triple bonds (N≡N) with itself.",
+    "explanation_ta": "நைட்ரஜன் சிறிய உருவளவும் அதிக எலக்ட்ரான் கவர் தன்மையும் கொண்டுள்ளதால் தன்னுடன் pπ-pπ பல பிணைப்புகளை (N≡N) உருவாக்கும் தனித்துவமான திறன் கொண்டது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "An element belongs to Group 15 and the 3rd period of the periodic table. Its ground-state electronic configuration is:",
+    "question_text_ta": "தனிம வரிசை அட்டவணையில் 15-ஆம் தொகுதி மற்றும் 3-வது வரிசையைச் சார்ந்த ஒரு தனிமத்தின் எலக்ட்ரான் அமைப்பு:",
+    "options": [
+      { "key": "A", "text": "1s² 2s² 2p⁴" },
+      { "key": "B", "text": "1s² 2s² 2p³" },
+      { "key": "C", "text": "1s² 2s² 2p⁶ 3s² 3p²" },
+      { "key": "D", "text": "1s² 2s² 2p⁶ 3s² 3p³ (பாஸ்பரஸ், Z = 15)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Group 15, Period 3 corresponds to Phosphorus (Z = 15) with configuration 1s² 2s² 2p⁶ 3s² 3p³ (or [Ne] 3s² 3p³).",
+    "explanation_ta": "15-ஆம் தொகுதி, 3-வது வரிசையில் உள்ள தனிமம் பாஸ்பரஸ் (Z = 15) ஆகும்; இதன் எலக்ட்ரான் அமைப்பு 1s² 2s² 2p⁶ 3s² 3p³."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Solid (A) reacts with strong aqueous NaOH, liberating a foul fishy-smelling gas (B) which spontaneously burns in air giving smoky vortex rings. A and B are respectively:",
+    "question_text_ta": "திண்மம் (A) அடர் காரத்துடன் (NaOH) வினைபுரிந்து மீன் நாற்றமுடைய வாயு (B)-ஐத் தருகிறது. இது காற்றில் தானாக எரிந்து புகை வளையங்களைத் தருகிறது எனில் A மற்றும் B முறையே:",
+    "options": [
+      { "key": "A", "text": "P₄ (red) and PH₃" },
+      { "key": "B", "text": "P₄ (white) and PH₃ (வெண் பாஸ்பரஸ் மற்றும் பாஸ்பீன்)" },
+      { "key": "C", "text": "S₈ and H₂S" },
+      { "key": "D", "text": "P₄ (white) and H₂S" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "White phosphorus P₄ reacts with boiling NaOH to produce phosphine gas (PH₃): P₄ + 3NaOH + 3H₂O → 3NaH₂PO₂ + PH₃. Trace P₂H₄ impurities cause it to catch fire spontaneously in air forming vortex rings.",
+    "explanation_ta": "வெண் பாஸ்பரஸ் (P₄) காரத்துடன் வினைபுரிந்து பாஸ்பீனைத் (PH₃) தருகிறது; இதில் உள்ள P₂H₄ மாசினால் அது தானாகவே காற்றில் எரிந்து புகை வளையங்களை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Phosphorus trichloride (PCl₃) on hydrolysis with excess water yields which acid?",
+    "question_text_ta": "பாஸ்பரஸ் டிரைகுளோரைடு (PCl₃) நீராற்பகுப்படையும் போது உருவாகும் அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "H₃PO₃ (Phosphorous acid / பாஸ்பரஸ் அமிலம்)" },
+      { "key": "B", "text": "PH₃" },
+      { "key": "C", "text": "H₃PO₄" },
+      { "key": "D", "text": "POCl₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Hydrolysis of PCl₃ yields phosphorous acid: PCl₃ + 3H₂O → H₃PO₃ + 3HCl.",
+    "explanation_ta": "PCl₃ நீருடன் வினைபுரிந்து பாஸ்பரஸ் அமிலத்தை (H₃PO₃) உருவாக்குகிறது: PCl₃ + 3H₂O → H₃PO₃ + 3HCl."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Tetraphosphorus hexoxide (P₄O₆) reacts with cold water to produce:",
+    "question_text_ta": "குளிர்ந்த நீருடன் டெட்ராபாஸ்பரஸ் ஹெக்சாக்சைடு (P₄O₆) வினைபுரிந்து கொடுப்பது எது?",
+    "options": [
+      { "key": "A", "text": "H₃PO₃ (Phosphorous acid)" },
+      { "key": "B", "text": "H₄P₂O₇" },
+      { "key": "C", "text": "HPO₃" },
+      { "key": "D", "text": "H₃PO₄" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P₄O₆ is the anhydride of phosphorous acid and dissolves in cold water: P₄O₆ + 6H₂O (cold) → 4H₃PO₃.",
+    "explanation_ta": "P₄O₆ குளிர்ந்த நீரில் கரைந்து பாஸ்பரஸ் அமிலத்தை (H₃PO₃) தருகிறது: P₄O₆ + 6H₂O → 4H₃PO₃."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the basicity of pyrophosphorous acid (H₄P₂O₅)?",
+    "question_text_ta": "பைரோபாஸ்பரஸ் அமிலத்தின் (H₄P₂O₅) காரத்துவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "4" },
+      { "key": "B", "text": "2 (இருகாரத்துவம்)" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Pyrophosphorous acid has the structure HP(O)(OH)-O-P(O)(OH)H containing two ionizable P-OH groups and two non-ionizable P-H bonds; hence its basicity is 2.",
+    "explanation_ta": "H₄P₂O₅ கட்டமைப்பில் இரண்டு P-OH தொகுதிகள் மட்டுமே உள்ளதால் இது இருகாரத்துவமுடைய (basicity = 2) அமிலமாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "The molarity of an orthophosphoric acid (H₃PO₄) solution is 2 M. What is its normality?",
+    "question_text_ta": "ஆர்த்தோபாஸ்போரிக் அமிலக் கரைசலின் (H₃PO₄) மோலாரிட்டி 2 M எனில், அதன் நார்மாலிட்டி என்ன?",
+    "options": [
+      { "key": "A", "text": "6 N" },
+      { "key": "B", "text": "4 N" },
+      { "key": "C", "text": "2 N" },
+      { "key": "D", "text": "1 N" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Orthophosphoric acid is tribasic (basicity = 3). Normality = Molarity × Basicity = 2 M × 3 = 6 N.",
+    "explanation_ta": "H₃PO₄ முக்காரத்துவ அமிலம் (basicity = 3); எனவே Normality = 2 × 3 = 6 N ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Assertion: Bond dissociation energy of fluorine (F₂) is less than that of chlorine (Cl₂).\nReason: In F₂, strong interelectronic repulsion exists between non-bonding valence lone pairs due to small atomic size.\nChoose the correct evaluation:",
+    "question_text_ta": "கூற்று: ஃபுளூரினின் (F₂) பிணைப்புப் பிளத்தல் ஆற்றல் குளோரினை (Cl₂) விடக் குறைவு.\nகாரணம்: F₂ மூலக்கூறில் உள்ள சிறிய உருவளவு காரணமாக பிணைப்பில் ஈடுபடாத எலக்ட்ரான் இணைகளுக்கிடையே வலிமையான விலக்கு விசை நிலவுகிறது.",
+    "options": [
+      { "key": "A", "text": "Both assertion and reason are true and reason is the correct explanation (கூற்று மற்றும் காரணம் இரண்டும் சரி, காரணம் கூற்றுக்கு சரியான விளக்கம்)" },
+      { "key": "B", "text": "Both assertion and reason are true but reason is not the correct explanation" },
+      { "key": "C", "text": "Assertion is true but reason is false" },
+      { "key": "D", "text": "Both assertion and reason are false" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Due to exceptionally small size of fluorine atoms, high lone pair-lone pair electron repulsions weaken the F-F single bond (158.8 kJ/mol) relative to Cl-Cl (242.6 kJ/mol).",
+    "explanation_ta": "சிறிய உருவளவின் காரணமாக ஃபுளூரினில் உள்ள தனித்த எலக்ட்ரான் இணைகளுக்கு இடையே அதிக விலக்கு விசை ஏற்பட்டு F-F பிணைப்பு வலிமை குளோரினை விடக் குறைகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Among the halogens, which is the strongest oxidizing agent in aqueous solution?",
+    "question_text_ta": "ஹாlogன்களுள் மிக வலிமையான ஆக்ஸிஜனேற்றி எது?",
+    "options": [
+      { "key": "A", "text": "Cl₂" },
+      { "key": "B", "text": "F₂ (ஃபுளூரின்)" },
+      { "key": "C", "text": "Br₂" },
+      { "key": "D", "text": "I₂" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Fluorine (F₂) has the highest standard reduction potential (E° = +2.87 V) owing to its low bond dissociation enthalpy and exceptionally high hydration enthalpy of F⁻.",
+    "explanation_ta": "F₂ மிக அதிக திட்ட ஒடுக்க மின்னழுத்தத்தைக் (E° = +2.87 V) கொண்டுள்ளதால் ஹேலஜன்களிலேயே மிக வலிமையான ஆக்ஸிஜனேற்றியாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the correct order of thermal stability of hydrogen halides?",
+    "question_text_ta": "ஹைட்ரஜன் ஹேலைடுகளின் வெப்ப நிலைப்புத்தன்மையின் சரியான இறங்கு வரிசை எது?",
+    "options": [
+      { "key": "A", "text": "HI > HBr > HCl > HF" },
+      { "key": "B", "text": "HF > HCl > HBr > HI" },
+      { "key": "C", "text": "HCl > HF > HBr > HI" },
+      { "key": "D", "text": "HI > HCl > HF > HBr" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "H-X bond length increases down the group, weakening bond dissociation enthalpy. Hence thermal stability follows: HF > HCl > HBr > HI.",
+    "explanation_ta": "கீழ்நோக்கிச் செல்லும்போது H-X பிணைப்பு நீளம் அதிகரித்து பிணைப்பு வலிமை குறைவதால் வெப்ப நிலைப்புத்தன்மை HF > HCl > HBr > HI என குறைகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which of the following noble gas compounds is NOT formed?",
+    "question_text_ta": "பின்வரும் மந்த வாயுச் சேர்மங்களில் எது உருவாக முடியாது?",
+    "options": [
+      { "key": "A", "text": "XeF₄" },
+      { "key": "B", "text": "XeOF₄" },
+      { "key": "C", "text": "XeF₂" },
+      { "key": "D", "text": "NeF₂ (நியான் டைபுளூரைடு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Neon has extremely high ionization energy and lacks low-lying vacant d-orbitals; it cannot form stable fluoride compounds like NeF₂.",
+    "explanation_ta": "நியான் மிக அதிக அயனியாக்கும் ஆற்றலையும் d-ஆர்பிட்டால்கள் அற்ற அமைப்பையும் கொண்டுள்ளதால் NeF₂ சேர்மத்தை உருவாக்குவதில்லை."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Most easily liquefiable gas among the following noble gases is:",
+    "question_text_ta": "பின்வரும் மந்த வாயுக்களுள் மிக எளிதாக நீர்மமாக்கப்படக் கூடிய வாயு எது?",
+    "options": [
+      { "key": "A", "text": "He" },
+      { "key": "B", "text": "Ne" },
+      { "key": "C", "text": "Ar" },
+      { "key": "D", "text": "Xe (செனான்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "As atomic size increases from He to Xe, polarizability increases, leading to stronger van der Waals attractive forces and higher liquefaction temperatures.",
+    "explanation_ta": "அணுவின் உருவளவு அதிகரிக்கும் போது வாண்டர் வால்ஸ் கவர்ச்சி விசை அதிகரிப்பதால் செனான் (Xe) மிக எளிதில் நீர்மமாகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Pure nitrogen gas is conveniently prepared in the laboratory by the thermal decomposition of:",
+    "question_text_ta": "ஆய்வகத்தில் மிகத் தூய நைட்ரஜன் வாயுவை எதனை வெப்பச் சிதைவு செய்வதன் மூலம் பெறலாம்?",
+    "options": [
+      { "key": "A", "text": "Sodium azide (NaN₃ / சோடியம் அசைடு ~575 K)" },
+      { "key": "B", "text": "NH₄Cl" },
+      { "key": "C", "text": "NaNO₃" },
+      { "key": "D", "text": "Mg₃N₂" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thermal decomposition of ultra-pure sodium azide or barium azide at 575 K yields ultra-pure N₂ gas: 2NaN₃ → 2Na + 3N₂.",
+    "explanation_ta": "சோடியம் அசைடை 575 K-இல் வெப்பச்சிதைவு செய்யும்போது மிகத் தூய நைட்ரஜன் வாயு வெளியேறுகிறது: 2NaN₃ → 2Na + 3N₂."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Aqua regia (Royal water), used for dissolving noble metals like gold and platinum, is a mixture of concentrated hydrochloric acid and concentrated nitric acid in what ratio?",
+    "question_text_ta": "தங்கம், பிளாட்டினம் போன்றவற்றை கரைக்கப் பயன்படும் ராஜதிராவகம் (Aqua regia) என்பது அடர் HCl மற்றும் அடர் HNO₃ ஆகியவற்றின் எந்த விகிதக் கலவை?",
+    "options": [
+      { "key": "A", "text": "3 : 1 by volume (3 பாகம் HCl மற்றும் 1 பாகம் HNO₃)" },
+      { "key": "B", "text": "1 : 3 by volume" },
+      { "key": "C", "text": "1 : 1 by volume" },
+      { "key": "D", "text": "2 : 1 by volume" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aqua regia is prepared by mixing 3 volumes of concentrated HCl and 1 volume of concentrated HNO₃.",
+    "explanation_ta": "3 பருமன் அடர் HCl மற்றும் 1 பருமன் அடர் HNO₃ சேர்ந்த கலவையே ராஜதிராவகம் (Aqua regia) எனப்படும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Holmes signal, used in navigation and sea rescues to produce bright light and smoke, contains a mixture of:",
+    "question_text_ta": "கடல் வழிசெலுத்தலில் புகையையும் ஒளியையும் எழுப்ப ஹோல்ம்ஸ் சமிக்ஞையில் (Holmes signal) பயன்படும் கலவை எது?",
+    "options": [
+      { "key": "A", "text": "Calcium carbide (CaC₂) and Calcium phosphide (Ca₃P₂)" },
+      { "key": "B", "text": "Calcium carbonate and sodium chloride" },
+      { "key": "C", "text": "Phosphorus pentoxide and sand" },
+      { "key": "D", "text": "Potassium chlorate and sulphur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "CaC₂ and Ca₃P₂ react with sea water liberating acetylene (C₂H₂) and phosphine (PH₃). Spontaneously flammable PH₃ ignites the acetylene gas, producing brilliant flare and smoke.",
+    "explanation_ta": "CaC₂ மற்றும் Ca₃P₂ கடல்நீருடன் வினைபுரிந்து அசிட்டிலீன் மற்றும் பாஸ்பீனைத் தருகின்றன; பாஸ்பீன் காற்றில் பற்றி எரிந்து அசிட்டிலீனை எரியச் செய்து தொடர் ஒளியையும் புகையையும் தருகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the catalyst used in the industrial manufacture of Sulphuric acid by the Contact Process?",
+    "question_text_ta": "தொடு முறையில் (Contact Process) கந்தக அமிலம் தயாரிக்கும் போது SO₂-வை SO₃-ஆக மாற்றப் பயன்படும் வினையூக்கி எது?",
+    "options": [
+      { "key": "A", "text": "Vanadium pentoxide (V₂O₅ / வனேடியம் பென்டாக்சைடு)" },
+      { "key": "B", "text": "Finely divided Iron (Fe)" },
+      { "key": "C", "text": "Copper filings" },
+      { "key": "D", "text": "Nickel powder" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the Contact process, SO₂ is oxidized to SO₃ at 720 K using Vanadium pentoxide (V₂O₅) or platinized asbestos catalyst.",
+    "explanation_ta": "தொடு முறையில் கந்தக டைஆக்சைடை கந்தக டிரைஆக்சைடாக மாற்ற வனேடியம் பென்டாக்சைடு (V₂O₅) வினையூக்கியாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Oleum (fuming sulphuric acid) has which chemical formula?",
+    "question_text_ta": "ஒலியம் (புகையும் கந்தக அமிலம்) சேர்மத்தின் வேதி வாய்ப்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "H₂S₂O₇ (பைரோகந்தக அமிலம்)" },
+      { "key": "B", "text": "H₂SO₅ (காரோ அமிலம்)" },
+      { "key": "C", "text": "H₂S₂O₈ (மார்ஷல் அமிலம்)" },
+      { "key": "D", "text": "H₂S₂O₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Absorbing SO₃ gas into concentrated H₂SO₄ produces oleum (pyrosulphuric acid), H₂S₂O₇.",
+    "explanation_ta": "SO₃ வாயுவை அடர் H₂SO₄-ல் உறிஞ்சுவதால் ஒலியம் (H₂S₂O₇) உருவாகிறது: SO₃ + H₂SO₄ → H₂S₂O₇."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "In the industrial Deacon's process for the manufacture of chlorine gas, which catalyst is used?",
+    "question_text_ta": "குளோரின் தயாரிக்கும் டீக்கன் முறையில் (Deacon's process) பயன்படும் வினையூக்கி எது?",
+    "options": [
+      { "key": "A", "text": "Cupric chloride (CuCl₂ / குப்ரிக் குளோரைடு)" },
+      { "key": "B", "text": "V₂O₅" },
+      { "key": "C", "text": "Finely divided Fe" },
+      { "key": "D", "text": "MnO₂" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Deacon's process, atmospheric oxygen oxidizes HCl gas in the presence of CuCl₂ catalyst at 723 K: 4HCl + O₂ → 2Cl₂ + 2H₂O.",
+    "explanation_ta": "டீக்கன் முறையில் HCl வாயுவை காற்றில் ஆக்ஸிஜனேற்றம் செய்து குளோரின் பெற குப்ரிக் குளோரைடு (CuCl₂) வினையூக்கியாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the molecular geometry and hybridization of Xenon tetrafluoride (XeF₄)?",
+    "question_text_ta": "செனான் டெட்ராபுளூரைடின் (XeF₄) மூலக்கூறு வடிவம் மற்றும் இனக்கலப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "Square planar and sp³d² (சதுர சமதளம், sp³d²)" },
+      { "key": "B", "text": "Tetrahedral and sp³" },
+      { "key": "C", "text": "Octahedral and sp³d²" },
+      { "key": "D", "text": "See-saw and sp³d" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "XeF₄ has 4 bond pairs and 2 lone pairs on Xenon (steric number = 6, sp³d² hybridization). By VSEPR theory, lone pairs occupy axial positions, yielding a square planar shape.",
+    "explanation_ta": "XeF₄-ல் 4 பிணைப்பு இணைகளும் 2 தனித்த இணைகளும் உள்ளதால் இனக்கலப்பு sp³d² மற்றும் வடிவம் சதுர சமதளம் (Square planar) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which noble gas is used to produce brilliant reddish-orange glow in advertising display signs?",
+    "question_text_ta": "விளம்பரப் பலகைகளில் ஒளிரும் சிவப்பு-ஆரஞ்சு நிற விளக்குகளில் பயன்படும் மந்த வாயு எது?",
+    "options": [
+      { "key": "A", "text": "Neon (Ne / நியான்)" },
+      { "key": "B", "text": "Argon (Ar)" },
+      { "key": "C", "text": "Helium (He)" },
+      { "key": "D", "text": "Krypton (Kr)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Neon gas electric discharge tubes emit a bright, penetrating reddish-orange light widely used in neon advertising signs.",
+    "explanation_ta": "மின் இறக்கக் குழாய்களில் நியான் வாயுவைச் செலுத்தும் போது அது வெளிப்படுத்தும் பிரகாசமான ஆரஞ்சு-சிவப்பு ஒளி விளம்பரப் பலகைகளில் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which radioactive noble gas is produced during the radioactive decay of Radium-226 and used in cancer radiotherapy?",
+    "question_text_ta": "ரேடியம் சிதைவின் மூலம் கிடைக்கும் கதிரியக்க மந்த வாயுவும், புற்றுநோய் சிகிச்சையில் பயன்படுவதுமான வாயு எது?",
+    "options": [
+      { "key": "A", "text": "Radon (Rn / ரேடான்-222)" },
+      { "key": "B", "text": "Xenon (Xe)" },
+      { "key": "C", "text": "Krypton (Kr)" },
+      { "key": "D", "text": "Argon (Ar)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Radon (²²²Rn) is radioactive with a half-life of 3.82 days, obtained from the alpha-decay of Radium, and is used in radiotherapy sealed needles.",
+    "explanation_ta": "ரேடியத்தின் சிதைவினால் உருவாகும் ரேடான் (Rn) புற்றுநோய் சிகிச்சையில் கதிரியக்க மூலமாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the molecular geometry of Xenon trioxide (XeO₃)?",
+    "question_text_ta": "செனான் டிரைஆக்சைடின் (XeO₃) மூலக்கூறு வடிவம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Pyramidal (பிரமிடு வடிவம், sp³)" },
+      { "key": "B", "text": "Planar triangular" },
+      { "key": "C", "text": "T-shaped" },
+      { "key": "D", "text": "Linear" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "XeO₃ has 3 Xe=O double bonds and 1 lone pair on central Xenon (sp³ hybridization), resulting in a trigonal pyramidal molecular geometry.",
+    "explanation_ta": "XeO₃-ல் செனான் மீது ஒரு தனித்த எலக்ட்ரான் இணையும் மூன்று பிணைப்புகளும் உள்ளதால் sp³ இனக்கலப்பு அடைந்து பிரமிடு வடிவத்தைப் பெறுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which interhalogen compound type has a pentagonal bipyramidal molecular geometry with sp³d³ hybridization?",
+    "question_text_ta": "sp³d³ இனக்கலப்புடன் ஐங்கோண இருபிரமிடு வடிவத்தைக் கொண்டுள்ள ஹேலஜன்களிடைச் சேர்ம வகை எது?",
+    "options": [
+      { "key": "A", "text": "AX₇ type (e.g., IF₇ / அயோடின் ஹெப்டாபுளூரைடு)" },
+      { "key": "B", "text": "AX₅ type (e.g., BrF₅)" },
+      { "key": "C", "text": "AX₃ type (e.g., ClF₃)" },
+      { "key": "D", "text": "AX type (e.g., ICl)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "IF₇ contains 7 bond pairs and 0 lone pairs on central Iodine, adopting pentagonal bipyramidal geometry with sp³d³ hybridization.",
+    "explanation_ta": "IF₇ (AX₇ வகை) சேர்மத்தில் 7 பிணைப்புகள் உள்ளதால் sp³d³ இனக்கலப்பு அடைந்து ஐங்கோண இருபிரமிடு வடிவத்தைப் பெற்றுள்ளது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Which allotropic form of phosphorus is chemically most reactive and glows in the dark (chemiluminescence)?",
+    "question_text_ta": "வேதிவினைகளில் அதிக வினைத்திறன் கொண்டதும், இருட்டில் ஒளிரும் (Chemiluminescence) பண்புடையதுமான பாஸ்பரஸின் புறவேற்றுமை வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "White phosphorus (வெண் பாஸ்பரஸ்)" },
+      { "key": "B", "text": "Red phosphorus" },
+      { "key": "C", "text": "Black phosphorus" },
+      { "key": "D", "text": "Violet phosphorus" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "White phosphorus consists of discrete P₄ tetrahedra with angular strain (60° bond angle), making it highly reactive, poisonous, and chemiluminescent in moist air.",
+    "explanation_ta": "வெண் பாஸ்பரஸ் 60° பிணைப்புக் கோணத்துடன் கூடிய பிணைப்பு நெருக்கடி கொண்ட தனித்த P₄ அலகுகளால் ஆனதால் அதிக வினைத்திறனுடன் இருட்டில் ஒளிர்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Bleaching action of sulphur dioxide (SO₂) is temporary because it bleaches vegetable coloring matter by:",
+    "question_text_ta": "கந்தக டைஆக்சைடின் (SO₂) வெளுக்கும் செயல் தற்காலிகமானது; ஏனெனில் இது எதன் மூலம் வெளுக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Reduction (ஒடுக்க வினை மூலம்)" },
+      { "key": "B", "text": "Oxidation" },
+      { "key": "C", "text": "Hydrolysis" },
+      { "key": "D", "text": "Precipitation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "SO₂ bleaches by reduction in the presence of moisture (releasing nascent hydrogen); when exposed to atmospheric oxygen, the bleached substance oxidizes back to its original color.",
+    "explanation_ta": "SO₂ ஒடுக்க வினை மூலமாக வெளுக்கும் செயலைச் செய்கிறது; வளிமண்டலக் காற்றில் மீண்டும் ஆக்ஸிஜனேற்றம் அடைவதால் நிறம் திரும்ப வந்துவிடுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "Caro's acid (peroxomonosulphuric acid) and Marshall's acid (peroxodisulphuric acid) have which formulas respectively?",
+    "question_text_ta": "காரோ அமிலம் மற்றும் மார்ஷல் அமிலத்தின் வேதி வாய்ப்பாடுகள் முறையே:",
+    "options": [
+      { "key": "A", "text": "H₂SO₅ and H₂S₂O₈" },
+      { "key": "B", "text": "H₂S₂O₇ and H₂SO₅" },
+      { "key": "C", "text": "H₂S₂O₈ and H₂S₂O₇" },
+      { "key": "D", "text": "H₂SO₃ and H₂S₂O₃" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Caro's acid is peroxomonosulphuric acid (H₂SO₅) and Marshall's acid is peroxodisulphuric acid (H₂S₂O₈), both containing peroxide (-O-O-) linkages.",
+    "explanation_ta": "காரோ அமிலம் H₂SO₅ எனவும், மார்ஷல் அமிலம் H₂S₂O₈ எனவும் அழைக்கப்படுகின்றன; இவ்விரண்டிலும் பெராக்சைடு பிணைப்பு காணப்படுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "question_text_en": "What is the oxidation state of Phosphorus in hypophosphorous acid (H₃PO₂)?",
+    "question_text_ta": "ஹைபோபாஸ்பரஸ் அமிலத்தில் (H₃PO₂) பாஸ்பரஸின் ஆக்ஸிஜனேற்ற எண் என்ன?",
+    "options": [
+      { "key": "A", "text": "+1" },
+      { "key": "B", "text": "+3" },
+      { "key": "C", "text": "+5" },
+      { "key": "D", "text": "-3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In H₃PO₂: 3(+1) + x + 2(-2) = 0 => 3 + x - 4 = 0 => x = +1. It contains two P-H bonds, making it a strong reducing agent.",
+    "explanation_ta": "H₃PO₂-ல் பாஸ்பரஸின் ஆக்ஸிஜனேற்ற நிலை +1 ஆகும்; இதில் உள்ள இரு P-H பிணைப்புகள் காரணமாக இது ஒரு வலிமையான ஒடுக்கும் காரணியாகச் செயல்படுகிறது."
+  }
+]

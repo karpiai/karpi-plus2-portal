@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "The Companies Act 2013 replaced which previous landmark Indian company law legislation?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 இதற்கு முந்தைய எந்த வரலாற்றுச் சிறப்புமிக்க இந்திய நிறுமச் சட்டத்திற்கு மாற்றாக இயற்றப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "The Companies Act, 1956 (நிறுமச் சட்டம், 1956)" },
+      { "key": "B", "text": "The Companies Act, 1913" },
+      { "key": "C", "text": "The Indian Partnership Act, 1932" },
+      { "key": "D", "text": "The Sale of Goods Act, 1930" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Companies Act, 2013 was enacted by Parliament to modernize corporate regulations, repealing and replacing the long-standing Companies Act of 1956.",
+    "explanation_ta": "இந்திய பெருநிறுவனங்களின் நிர்வாகத்தை நவீனமயமாக்கும் வகையில் 1956 ஆம் ஆண்டின் நிறுமச் சட்டம் மாற்றப்பட்டு, நிறுமச் சட்டம் 2013 இயற்றப்பட்டது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "A company is defined under law as an artificial person created by law, having a separate legal entity, perpetual succession, and a:",
+    "question_text_ta": "சட்டப்படியான ஒரு நிறுவனம் என்பது சட்டத்தால் உருவாக்கப்பட்ட புனைவு நபர், தனி சட்ட இருப்பு, தொடர் வாழ்வுரிமை மற்றும் எதனைக் கொண்ட அமைப்பாகும்?",
+    "options": [
+      { "key": "A", "text": "Common Seal (பொது முத்திரை)" },
+      { "key": "B", "text": "Unlimited Liability" },
+      { "key": "C", "text": "Temporary Life" },
+      { "key": "D", "text": "Single Shareholder only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A company is an incorporated association possessing legal personality separate from its members, perpetual succession, and an official common seal symbolizing its legal signature.",
+    "explanation_ta": "நிறுமம் என்பது சட்டத்தால் உருவாக்கப்பட்ட ஒரு புனைவு நபர் ஆகும்; இது தன் உறுப்பினர்களை விடத் தனித்துவமான சட்ட இருப்பு, நிலையான தொடர்ச்சி மற்றும் பொது முத்திரையைக் கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Under the Companies Act, 2013, what is the minimum number of members required to form a Private Company?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013-ன் படி, ஒரு தனியார் நிறுமத்தைத் (Private Company) தொடங்குவதற்குத் தேவையான குறைந்தபட்ச உறுப்பினர்களின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "2 members (2 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "7 members" },
+      { "key": "C", "text": "1 member" },
+      { "key": "D", "text": "10 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 3(1)(b) of the Companies Act, 2013, a private limited company can be formed with a minimum of two members.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 3(1)(b)-ன் படி, ஒரு தனியார் வரையறுக்கப்பட்ட நிறுமத்தை உருவாக்கக் குறைந்தபட்சம் 2 உறுப்பினர்கள் தேவை."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "What is the maximum limit on the number of members in a Private Company under the Companies Act, 2013?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013-ன் படி, ஒரு தனியார் நிறுமத்தில் இருக்கக்கூடிய அதிகபட்ச உறுப்பினர்களின் எண்ணிக்கை வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "200 members (200 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "50 members" },
+      { "key": "C", "text": "100 members" },
+      { "key": "D", "text": "Unlimited" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(68) of the Companies Act, 2013 raised the maximum number of members in a private company from 50 (under the 1956 Act) to 200, excluding present and past employees.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 2(68)-ன் கீழ், ஒரு தனியார் நிறுமத்தின் அதிகபட்ச உறுப்பினர்களின் எண்ணிக்கை 50-லிருந்து 200 ஆக உயர்த்தப்பட்டது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "What is the minimum number of members required to incorporate a Public Company?",
+    "question_text_ta": "ஒரு பொது நிறுமத்தைத் (Public Company) தொடங்குவதற்குக் குறைந்தபட்சம் எத்தனை உறுப்பினர்கள் தேவை?",
+    "options": [
+      { "key": "A", "text": "7 members (7 உறுப்பினர்கள்)" },
+      { "key": "B", "text": "2 members" },
+      { "key": "C", "text": "3 members" },
+      { "key": "D", "text": "10 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 3(1)(a) mandates that a public company requires a minimum of seven persons to subscribe to its memorandum of association for incorporation.",
+    "explanation_ta": "நிறுமச் சட்டம் பிரிவு 3(1)(a)-ன் படி, ஒரு பொது நிறுமத்தைத் தோற்றுவிக்கக் குறைந்தபட்சம் 7 உறுப்பினர்கள் கையொப்பமிட வேண்டும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "What is the maximum limit on the number of members in a Public Company?",
+    "question_text_ta": "ஒரு பொது நிறுமத்தில் (Public Company) இருக்கக்கூடிய அதிகபட்ச உறுப்பினர்களின் வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "No maximum limit (எண்ணிக்கை வரம்பு ஏதுமில்லை)" },
+      { "key": "B", "text": "200 members" },
+      { "key": "C", "text": "500 members" },
+      { "key": "D", "text": "10,000 members" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "There is no legal upper limit on the maximum number of members in a public company; it is limited only by its authorized share capital.",
+    "explanation_ta": "பொது நிறுமத்தில் அதிகபட்ச உறுப்பினர்களின் எண்ணிக்கைக்கு எவ்வித சட்ட வரம்பும் இல்லை; பங்குகளைப் பெறும் பொதுமக்களின் எண்ணிக்கைக்கு ஏற்ப அது அமையலாம்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Which novel concept introduced in the Companies Act, 2013, allows a single individual to incorporate a corporate entity with limited liability?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013-ல் அறிமுகப்படுத்தப்பட்ட, ஒரு தனிநபர் மட்டுமே வரையறுக்கப்பட்ட பொறுப்புடன் நிறுமத்தைத் தொடங்கும் புதிய கருத்து வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "One Person Company / OPC (ஒரு நபர் நிறுமம்)" },
+      { "key": "B", "text": "Sole Proprietorship" },
+      { "key": "C", "text": "Dormant Company" },
+      { "key": "D", "text": "Small Company" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(62) of the Companies Act, 2013 introduced the 'One Person Company' (OPC), allowing a single natural Indian citizen to establish a corporate body with limited liability.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 2(62)-ன் கீழ், ஒரே ஒரு தனிநபர் மட்டுமே பங்குதாரராக இருந்து வரையறுக்கப்பட்ட பொறுப்புடன் நிறுமம் தொடங்க 'ஒரு நபர் நிறுமம்' (OPC) வழிவகை செய்கிறது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "A person who conceives the business idea, investigates its viability, prepares documents, and takes all necessary steps to form and incorporate a company is called a:",
+    "question_text_ta": "வணிகச் சிந்தனையை உருவாக்கி, சாத்தியக்கூறுகளை ஆராய்ந்து, ஆவணங்களைத் தயாரித்து, நிறுமத்தைத் தோற்றுவிக்கும் அனைத்து தொடக்கப் பணிகளையும் மேற்கொள்பவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Promoter (தோற்றுவிப்பாளர் / உருவாக்குநர்)" },
+      { "key": "B", "text": "Underwriter" },
+      { "key": "C", "text": "Auditor" },
+      { "key": "D", "text": "Liquidator" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 2(69), a Promoter is a person who has been named as such in a prospectus or identifies the business idea, mobilizes resources, and brings the enterprise into legal existence.",
+    "explanation_ta": "நிறுமத்தை உருவாக்குவதற்கான யோசனையை உருவாக்கி, தொடக்க நிலை நடவடிக்கைகளை மேற்கொண்டு நிறுமத்தைப் பதிவு செய்யும் நபர் தோற்றுவிப்பாளர் (Promoter) ஆவார்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "What is the legal relationship between a Promoter and the proposed company before its incorporation?",
+    "question_text_ta": "நிறுமப் பதிவிற்கு முன்பு தோற்றுவிப்பாளருக்கும் அமையவிருக்கும் நிறுமத்திற்கும் இடையேயான சட்டபூர்வ உறவுமுறை எத்தகையது?",
+    "options": [
+      { "key": "A", "text": "Fiduciary Relationship of trust and good faith (நம்பிக்கைப் பொறுப்பு உறவு)" },
+      { "key": "B", "text": "Contractual Agent" },
+      { "key": "C", "text": "Debtor-Creditor relationship" },
+      { "key": "D", "text": "Master-Servant relationship" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A promoter stands in a fiduciary relationship (uberrimae fidei) toward the company, meaning he must act with utmost good faith, disclose all facts, and make no secret profits.",
+    "explanation_ta": "தோற்றுவிப்பாளர் நிறுமத்துடன் 'நம்பிக்கைப் பொறுப்பு' (Fiduciary relationship) கொண்டுள்ளார்; எனவே அவர் இரகசிய இலாபம் ஈட்டக்கூடாது மற்றும் அனைத்து உண்மைகளையும் வெளிப்படுத்த வேண்டும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "The fundamental charter and principal document of a company that defines its constitution, name, registered office, objects, and scope of powers is the:",
+    "question_text_ta": "ஒரு நிறுமத்தின் அடிப்படை சாசனம் மற்றும் அதிகார வரம்புகள், பெயர், பதிவு அலுவலகம் மற்றும் நோக்கங்களை வரையறுக்கும் முதன்மை ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Memorandum of Association / MOA (அமைப்புச் சாசனம்)" },
+      { "key": "B", "text": "Articles of Association" },
+      { "key": "C", "text": "Prospectus" },
+      { "key": "D", "text": "Certificate of Incorporation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Memorandum of Association (MOA) is the constitution and fundamental charter of the company; any act done outside the scope defined in the objects clause is ultra vires and void.",
+    "explanation_ta": "அமைப்புச் சாசனம் (MOA) என்பது நிறுமத்தின் முதன்மை சாசனம் ஆகும்; இது நிறுமத்தின் எல்லைகள், நோக்கங்கள் மற்றும் அதிகார வரம்புகளைத் தெளிவாக நிர்ணயிக்கிறது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "The subsidiary document containing internal bye-laws, rules, and regulations that govern the day-to-day internal management of a company is the:",
+    "question_text_ta": "நிறுமத்தின் அன்றாட உள் விவகாரங்கள், உட்பிரிவு விதிகள் மற்றும் நிர்வாக நெறிமுறைகளைக் கொண்டிருக்கும் துணை ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Articles of Association / AOA (செயல்முறை விதிகள்)" },
+      { "key": "B", "text": "Memorandum of Association" },
+      { "key": "C", "text": "Prospectus" },
+      { "key": "D", "text": "Annual Report" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Articles of Association (AOA) contains internal rules and regulations governing business management, voting rights, calls on shares, transfer of shares, and appointment of directors.",
+    "explanation_ta": "செயல்முறை விதிகள் (AOA) என்பது நிறுமத்தின் உள்ளாட்சி விதிமுறைகள், பங்கு மாற்றம், இயக்குநர்கள் நியமனம் போன்ற அன்றாட மேலாண்மைக்கான துணை விதிகளின் தொகுப்பாகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "The official document issued by the Registrar of Companies (ROC) certifying that the company has been legally registered and brought into existence as a body corporate is the:",
+    "question_text_ta": "நிறுமம் சட்டப்படி முறையாகப் பதிவு செய்யப்பட்டு சட்டபூர்வ நிறுவனமாக உருவாகியுள்ளது என்பதை உறுதிப்படுத்தி நிறுமப் பதிவாளரால் வழங்கப்படும் ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Certificate of Incorporation (பதிவுச் சான்றிதழ்)" },
+      { "key": "B", "text": "Prospectus" },
+      { "key": "C", "text": "Certificate of Commencement of Business" },
+      { "key": "D", "text": "Trading License" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Certificate of Incorporation is conclusive evidence of the legal birth and incorporation of the company as an artificial person from the date specified therein.",
+    "explanation_ta": "நிறுமப் பதிவாளர் (ROC) வழங்கும் பதிவுச் சான்றிதழ் (Certificate of Incorporation) என்பது நிறுமம் சட்டபூர்வமாக பிறந்துவிட்டது என்பதற்கான இறுதியான முடிவான சான்றாகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "An invitation issued to the general public inviting them to subscribe to or purchase shares or debentures of a public company is called a:",
+    "question_text_ta": "பொது நிறுமத்தின் பங்குகள் அல்லது கடனீட்டுப் பத்திரங்களை வாங்குமாறு பொதுமக்களுக்கு விடுக்கப்படும் எழுத்துப்பூர்வ அழைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "Prospectus (தகவல் அறிக்கை)" },
+      { "key": "B", "text": "Memorandum of Association" },
+      { "key": "C", "text": "Articles of Association" },
+      { "key": "D", "text": "Share Warrant" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(70) defines a Prospectus as any document described or issued as a prospectus, including any notice, circular, or advertisement inviting deposits or subscriptions from the public.",
+    "explanation_ta": "தகவல் அறிக்கை (Prospectus) என்பது நிறுமத்தின் பங்குகள் அல்லது பத்திரங்களை வாங்குவதற்கு முதலீடு செய்யுமாறு பொதுமக்களுக்கு விடுக்கப்படும் அழைப்பு ஆவணமாகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Can a Private Company issue a public prospectus to invite the general public to subscribe to its shares?",
+    "question_text_ta": "ஒரு தனியார் நிறுமம் தனது பங்குகளை வாங்குமாறு பொதுமக்களுக்குத் தகவல் அறிக்கை வெளியிட்டு அழைப்பு விடுக்க முடியுமா?",
+    "options": [
+      { "key": "A", "text": "No, a private company is strictly prohibited by law from inviting the public to subscribe (இல்லை, பொதுமக்களுக்கு அழைப்பு விடுக்கத் தனியார் நிறுமத்திற்குச் சட்டப்படி அனுமதியில்லை)" },
+      { "key": "B", "text": "Yes, with permission from the Stock Exchange" },
+      { "key": "C", "text": "Yes, if it has more than 100 members" },
+      { "key": "D", "text": "Yes, unconditionally" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 2(68), a private company by its articles strictly prohibits any invitation to the public to subscribe for any securities of the company.",
+    "explanation_ta": "தனியார் நிறுமம் தனது சட்டவிதிகளின்படி பொதுமக்களிடமிருந்து பங்குகளைத் திரட்டுவதையோ அல்லது தகவல் அறிக்கை வெளியிடுவதையோ சட்டம் முற்றிலுமாகத் தடை செய்துள்ளது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Shares that carry preferential rights regarding payment of dividend and repayment of capital upon winding up of the company are called:",
+    "question_text_ta": "நிறுமத்தின் வாழ்நாளில் நிலையான பங்காதாயம் பெறுவதிலும், நிறுமக் கலைப்பின் போது மூலதனத்தைத் திரும்பப் பெறுவதிலும் முன்னுரிமை கொண்ட பங்குகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Preference Shares (முன்னுரிமைப் பங்குகள்)" },
+      { "key": "B", "text": "Equity Shares" },
+      { "key": "C", "text": "Sweat Equity Shares" },
+      { "key": "D", "text": "Bonus Shares" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 43 defines Preference Shares as those carrying preferential rights over equity shares regarding dividend payments at a fixed rate and capital return upon liquidation.",
+    "explanation_ta": "முன்னுரிமைப் பங்குகள் (Preference Shares) என்பது நிலையான விகிதத்தில் முதன்மையாகப் பங்காதாயம் பெறவும், நிறுமம் கலைக்கப்படும் போது மூலதனத்தை முதலில் திரும்பப் பெறவும் உரிமை கொண்டவையாகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Shares that do not enjoy preferential rights, whose holders are the real risk-bearing residual owners carrying full voting rights, are called:",
+    "question_text_ta": "முன்னுரிமை ஏதுமின்றி, நிறுமத்தின் இறுதி எஞ்சிய இலாபத்தையும் இடர்களையும் ஏற்று வாக்களிக்கும் முழு உரிமை கொண்ட உண்மையான உரிமையாளர்களின் பங்குகள்:",
+    "options": [
+      { "key": "A", "text": "Equity / Ordinary Shares (நேர்மைப் பங்குகள் / சாதாரணப் பங்குகள்)" },
+      { "key": "B", "text": "Preference Shares" },
+      { "key": "C", "text": "Debentures" },
+      { "key": "D", "text": "Commercial Paper" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Equity shares (ordinary shares) carry residual claims on profits and assets, bear the ultimate business risk, and exercise management control via general voting rights.",
+    "explanation_ta": "நேர்மைப் பங்குகள் அல்லது சாதாரணப் பங்குகள் (Equity Shares) நிறுமத்தின் உண்மையான உரிமையாளர்களின் பங்குகளாகும்; இவர்கள் வாக்களிக்கும் உரிமையுடன் இறுதி இடர்களைத் தாங்குபவர்கள்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Can a company issue shares at a discount under Section 53 of the Companies Act, 2013?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 பிரிவு 53-ன் கீழ் ஒரு நிறுவனம் தனது பங்குகளைத் தள்ளுபடி விலையில் (Discount) வெளியிட முடியுமா?",
+    "options": [
+      { "key": "A", "text": "No, issuing shares at a discount is prohibited (except Sweat Equity Shares) (முடியாது, வியர்வை நேர்மைப் பங்குகள் தவிர பிற பங்குகளைத் தள்ளுபடியில் வெளியிடத் தடை விதிக்கப்பட்டுள்ளது)" },
+      { "key": "B", "text": "Yes, anytime with Board approval" },
+      { "key": "C", "text": "Yes, up to 50% discount" },
+      { "key": "D", "text": "Yes, for all public issues" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 53 strictly prohibits a company from issuing shares at a discount, declaring any discounted issue void; the only permitted exception is Sweat Equity Shares under Section 54.",
+    "explanation_ta": "நிறுமச் சட்டம் பிரிவு 53-ன் படி பங்குகளைத் தள்ளுபடி விலைக்கு வெளியிடுவது முற்றிலுமாகத் தடை செய்யப்பட்டுள்ளது; பிரிவு 54-ன் கீழான வியர்வை நேர்மைப் பங்குகள் மட்டுமே இதற்கு விதிவிலக்காகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Equity shares issued by a company to its directors or employees at a discount or for consideration other than cash for providing know-how are called:",
+    "question_text_ta": "நிறுவனத்தின் இயக்குநர்கள் அல்லது ஊழியர்களுக்கு அவர்களின் தொழில்நுட்ப அறிவு மற்றும் உழைப்பிற்காகத் தள்ளுபடி விலையிலோ அல்லது ரொக்கம் அல்லாத மறுபயனுக்காகவோ வழங்கப்படும் பங்குகள்:",
+    "options": [
+      { "key": "A", "text": "Sweat Equity Shares (வியர்வை நேர்மைப் பங்குகள்)" },
+      { "key": "B", "text": "Bonus Shares" },
+      { "key": "C", "text": "Rights Shares" },
+      { "key": "D", "text": "Preference Shares" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 54 provides for Sweat Equity Shares, issued to employees or directors as a reward for intellectual property, technical know-how, or value additions.",
+    "explanation_ta": "பிரிவு 54-ன் படி, நிறுவன ஊழியர்கள் மற்றும் இயக்குநர்களின் அறிவுசார் பங்களிப்பு மற்றும் கடின உழைப்பிற்காக வழங்கப்படும் பங்குகள் 'வியர்வை நேர்மைப் பங்குகள்' (Sweat Equity) எனப்படும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Fully paid-up shares issued free of cost to existing shareholders out of accumulated reserves and surplus profits are known as:",
+    "question_text_ta": "நிறுமத்தில் திரண்ட உபரி இலாபத்திலிருந்து தற்போதைய பங்குதாரர்களுக்கு இலவசமாக வழங்கப்படும் முழுதும் செலுத்தப்பட்ட பங்குகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Bonus Shares / Capitalisation of Reserves (வெகுமதிப் பங்குகள் / போனஸ் பங்குகள்)" },
+      { "key": "B", "text": "Rights Shares" },
+      { "key": "C", "text": "Sweat Equity Shares" },
+      { "key": "D", "text": "Preference Shares" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 63 governs the issue of Bonus Shares, which capitalize undistributed profits and reserves into fully paid equity shares distributed to existing shareholders proportionally without consideration.",
+    "explanation_ta": "பிரிவு 63-ன் கீழ், நிறுவனத்தில் உள்ள சேம நிதியை மூலதனமாக்கி தற்போதைய பங்குதாரர்களுக்குக் கட்டணமின்றி இலவசமாக வழங்கப்படும் பங்குகள் போனஸ் பங்குகள் (Bonus Shares) எனப்படும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "When a company increases subscribed capital by offering new shares to existing shareholders in proportion to their existing holdings under pre-emptive rights, they are called:",
+    "question_text_ta": "நிறுவனம் புதிய பங்குகளை வெளியிடும் போது, தற்போதைய பங்குதாரர்களுக்கு அவர்களின் பங்கு விகிதத்திற்கு ஏற்ப முன்னுரிமை அடிப்படையில் வழங்கப்படும் பங்குகள்:",
+    "options": [
+      { "key": "A", "text": "Rights Shares (உரிமைப் பங்குகள்)" },
+      { "key": "B", "text": "Bonus Shares" },
+      { "key": "C", "text": "Sweat Shares" },
+      { "key": "D", "text": "Debentures" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 62, Rights Shares offer existing shareholders the pre-emptive right to purchase further shares in proportion to their current holdings before offering them to the public.",
+    "explanation_ta": "நிறுவனத்தின் புதிய பங்கு வெளியீட்டில், ஏற்கனவே உள்ள பங்குதாரர்களின் உரிமையைப் பாதுகாக்க அவர்களுக்கு முன்னுரிமை தந்து வழங்கப்படும் பங்குகள் உரிமைப் பங்குகள் (Rights Shares) ஆகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "A document under the common seal of the company certifying that the person named therein is the registered holder of specified shares is a:",
+    "question_text_ta": "குறிப்பிட்ட நபர் குறிப்பிட்ட பங்குகளின் பதிவு செய்யப்பட்ட உரிமையாளர் என்பதை உறுதிப்படுத்தி நிறுமத்தின் பொது முத்திரையுடன் வழங்கப்படும் ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Share Certificate (பங்குச் சான்றிதழ்)" },
+      { "key": "B", "text": "Share Warrant" },
+      { "key": "C", "text": "Debenture Bond" },
+      { "key": "D", "text": "Prospectus" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Share Certificate is prima facie evidence of legal title under Section 46, establishing that the shareholder named therein is the owner of the specified shares.",
+    "explanation_ta": "பங்குச் சான்றிதழ் (Share Certificate) என்பது அந்நபர் குறிப்பிட்ட பங்குகளுக்குச் சட்டப்பூர்வ உரிமையாளர் என்பதற்கான முதன்மை ஆவணமாகும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "A document issued by a public company certifying that the bearer of the instrument is entitled to the fully paid shares specified therein, transferable by delivery alone, is a:",
+    "question_text_ta": "முழுமையாகத் தொகை செலுத்தப்பட்ட பங்குகளுக்கு பொது நிறுமத்தால் வழங்கப்பட்டு, வெறும் ஒப்படைப்பு மூலமாகவே உரிமை மாற்றம் செய்யக்கூடிய ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Share Warrant (பங்கு பிணையாணை / பங்கு வாரண்ட்)" },
+      { "key": "B", "text": "Share Certificate" },
+      { "key": "C", "text": "Articles of Association" },
+      { "key": "D", "text": "Promissory Note" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Share Warrant is a negotiable bearer instrument issued by a public company in exchange for fully paid shares, enabling transfer of share ownership by mere hand delivery.",
+    "explanation_ta": "பங்கு வாரண்ட் (Share Warrant) என்பது முழுதும் செலுத்தப்பட்ட பங்குகளுக்கு வழங்கப்படும் கொணர்பவர் ஆவணமாகும்; இதனைப் பிறருக்குக் கையில் கொடுப்பதன் மூலமே மாற்ற முடியும்."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "A formal document issued under the company's common seal acknowledging debt borrowed by the company, carrying a fixed rate of interest, is a:",
+    "question_text_ta": "நிறுமம் வாங்கிய கடனை ஒப்புக்கொண்டு, நிலையான வட்டி விகிதத்துடன் நிறுமத்தின் பொது முத்திரையுடன் வழங்கப்படும் கடன் ஆவணம் எது?",
+    "options": [
+      { "key": "A", "text": "Debenture (கடனீட்டுப் பத்திரம்)" },
+      { "key": "B", "text": "Equity Share" },
+      { "key": "C", "text": "Share Warrant" },
+      { "key": "D", "text": "Bonus Share" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 2(30) defines a Debenture as an instrument acknowledging debt issued by a company under its seal, promising to repay principal at maturity with regular interest.",
+    "explanation_ta": "கடனீட்டுப் பத்திரம் (Debenture) என்பது நிறுமம் வாங்கிய கடனுக்கான எழுத்துப்பூர்வ ஆதாரமாகும்; இது முதலீட்டாளருக்குக் குறிப்பிட்ட கால இடைவெளியில் நிலையான வட்டியை உத்தரவாதம் செய்கிறது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Can a Debenture holder vote at general meetings of a company?",
+    "question_text_ta": "ஒரு நிறுமத்தின் பொதுக் கூட்டங்களில் கடனீட்டுப் பத்திரதாரருக்கு வாக்களிக்கும் உரிமை உண்டா?",
+    "options": [
+      { "key": "A", "text": "No, debenture holders are creditors of the company and have no voting rights (இல்லை, இவர்கள் கடன் கொடுத்தவர்கள் என்பதால் வாக்களிக்கும் உரிமை கிடையாது)" },
+      { "key": "B", "text": "Yes, equal voting rights matching equity shareholders" },
+      { "key": "C", "text": "Yes, double voting rights" },
+      { "key": "D", "text": "Yes, on resolutions affecting employee promotions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under Section 71(2), no company can issue any debenture carrying voting rights, because debenture holders are creditors, not members/owners of the enterprise.",
+    "explanation_ta": "நிறுமச் சட்டம் பிரிவு 71(2)-ன் படி, கடனீட்டுப் பத்திரதாரர்கள் நிறுவனத்தின் கடன் கொடுத்தவர்களே தவிர உரிமையாளர்கள் அல்ல என்பதால் அவர்களுக்கு வாக்களிக்கும் உரிமை கிடையாது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "question_text_en": "Which classic Tamil couplet (Kural 479) introduces Chapter 26 to emphasize the importance of conducting corporate finances within measured statutory resources?",
+    "question_text_ta": "'அளவறிந்து வாழாதான் வாழ்க்கை உளபோல இல்லாகித் தோன்றாக் கெடும்' (குறள் 479) நிறும நிர்வாகத்திற்கு உணர்த்தும் நெறிமுறை என்ன?",
+    "options": [
+      { "key": "A", "text": "A corporate enterprise that fails to regulate finances within authorized capital and economic means will perish (மூலதன வரம்பையும் வரவு செலவையும் உணராமல் வரம்பு மீறும் நிறுமத்தின் வாழ்வு சுவடின்றி அழியும்)" },
+      { "key": "B", "text": "Companies should avoid raising equity capital" },
+      { "key": "C", "text": "All contracts should be entered into without written records" },
+      { "key": "D", "text": "Promoters are exempt from accounting audits" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 479 cautions that an entity failing to live within its financial bounds will collapse, underscoring the legal necessity of adhering to authorized capital limits and statutory discipline in corporate administration.",
+    "explanation_ta": "தன் மூலதனத்தையும் நிதி வரம்பையும் உணராமல் திட்டமிடாமல் செயல்படும் நிறுமங்களின் நிர்வாகம் அழிந்துவிடும் என்று இக்குறள் நிதி ஒழுக்கத்தை எச்சரிக்கிறது."
+  }
+]

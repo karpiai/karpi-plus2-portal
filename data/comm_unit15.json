@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "E-Marketing is also referred to as:",
+    "question_text_ta": "மின்னணு சந்தையியல் (E-Marketing) எவ்வாறு குறிப்பிடப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Online Marketing / Internet Marketing (இணையவழிச் சந்தையியல்)" },
+      { "key": "B", "text": "Door to door Marketing" },
+      { "key": "C", "text": "Rural Marketing" },
+      { "key": "D", "text": "Social Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-Marketing refers to the application of marketing principles and techniques via digital electronic media, specifically the internet; hence it is also called Internet Marketing or Online Marketing[cite: 1.2].",
+    "explanation_ta": "மின்னணு ஊடகங்கள் மற்றும் இணையதள வசதியைப் பயன்படுத்தி சந்தையிடும் பணிகள் மேற்கொள்ளப்படுவதால் இது இணையவழிச் சந்தையியல் (Online Marketing) என அழைக்கப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Green Marketing is also commonly called:",
+    "question_text_ta": "பசுமைச் சந்தையியல் (Green Marketing) பொதுவாக எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Environmental / Ecological Marketing (சுற்றுச்சூழல் சந்தையியல்)" },
+      { "key": "B", "text": "Social Marketing" },
+      { "key": "C", "text": "Rural Marketing" },
+      { "key": "D", "text": "Niche Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Green marketing involves marketing products that are presumed to be environmentally safe, eco-friendly, and sustainable; hence it is also called Environmental or Ecological Marketing[cite: 1.2].",
+    "explanation_ta": "சுற்றுச்சூழலுக்கு பாதிப்பில்லாத, சூழல்நேயப் பொருட்களை உற்பத்தி செய்து சந்தையிடுவதால் இது சுற்றுச்சூழல் சந்தையியல் (Environmental Marketing) எனப்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Selling products directly to consumers over the internet through electronic shopping carts is known as:",
+    "question_text_ta": "இணையதளங்களின் மூலம் நுகர்வோருக்குப் பொருட்களை நேரடியாக சில்லறை விற்பனை செய்யும் முறை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "E-Tailing (மின்னணு சில்லறை வர்த்தகம்)" },
+      { "key": "B", "text": "E-Wholesaling" },
+      { "key": "C", "text": "Telemarketing" },
+      { "key": "D", "text": "Door-to-door selling" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-Tailing (Electronic Retailing) is the sale of retail goods and services through the internet using business-to-consumer (B2C) online shopping platforms and digital storefronts[cite: 1.2].",
+    "explanation_ta": "இணையதளம் வழியாக நுகர்வோருக்கு நேரடியாக சில்லறை விற்பனை செய்யும் மின்-வணிக முறை மின்னணு சில்லறை வர்த்தகம் (E-Tailing) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "A promotional strategy where a company advertises around a major event without paying sponsorship fees to the event organizers is called:",
+    "question_text_ta": "ஒரு முக்கிய நிகழ்வின் அதிகாரப்பூர்வ நிதியுதவி உரிமம் பெறாமல், அந்நிகழ்வைச் சுற்றி விளம்பரம் செய்து கவனத்தை ஈர்க்கும் உத்தி எது?",
+    "options": [
+      { "key": "A", "text": "Ambush Marketing (பதுங்கியிருந்து தாக்கும் சந்தையியல்)" },
+      { "key": "B", "text": "Guerrilla Marketing" },
+      { "key": "C", "text": "Viral Marketing" },
+      { "key": "D", "text": "Niche Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ambush marketing is an unauthorized promotional tactic where an advertiser seeks to capitalize on the massive public attention of a major sports or cultural event without purchasing official sponsorship rights[cite: 1.2].",
+    "explanation_ta": "அதிகாரப்பூர்வ நிதியுதவி (Sponsorship) செய்யாமல், பெரிய விளையாட்டு அல்லது பொது நிகழ்ச்சிகளின் பிரபலத்தைப் பயன்படுத்தி விளம்பரம் செய்யும் முறை பதுங்கு சந்தையியல் (Ambush Marketing) ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "An unconventional, low-budget marketing strategy designed to obtain maximum exposure through unexpected, high-impact public surprises is called:",
+    "question_text_ta": "குறைந்த செலவில் வழக்கத்திற்கு மாறான, அதிரடியான உத்திகளைக் கையாண்டு பொதுமக்களின் கவனத்தை ஈர்க்கும் சந்தையியல் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Guerrilla Marketing (கொரில்லா சந்தையியல்)" },
+      { "key": "B", "text": "Ambush Marketing" },
+      { "key": "C", "text": "Green Marketing" },
+      { "key": "D", "text": "Social Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Guerrilla marketing relies on unconventional, imaginative, low-cost surprise interactions in public locations (such as flash mobs, street art, and stunts) to generate strong viral brand buzz[cite: 1.2].",
+    "explanation_ta": "கொரில்லா சந்தையியல் என்பது எதிர்பாராத விதத்தில் அதிரடி வியக்கத்தக்க உத்திகள் மூலம் குறைந்த செலவில் பொதுமக்களிடையே பெரும் தாக்கத்தை ஏற்படுத்தும் முறையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "A technique that facilitates and encourages people to pass along a marketing message through social networks like a contagious virus is called:",
+    "question_text_ta": "ஒரு சந்தையியல் தகவலை மக்கள் சமூக ஊடகங்கள் மூலம் ஒரு வைரஸைப் போல மற்றவர்களுக்குத் தாமாகவே வேகமாகப் பரப்பும் நுட்பம் எது?",
+    "options": [
+      { "key": "A", "text": "Viral Marketing (வைரல் சந்தையியல் / தீநுண்மி சந்தையியல்)" },
+      { "key": "B", "text": "Direct Marketing" },
+      { "key": "C", "text": "Niche Marketing" },
+      { "key": "D", "text": "Rural Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Viral marketing refers to marketing techniques that induce websites, social media users, or individuals to pass on a message, video, or link to others, creating exponential growth in exposure[cite: 1.2].",
+    "explanation_ta": "வைரஸ் பரவுவது போல சமூக வலைதளங்கள் மூலம் மக்கள் தாமாகவே தகவல்களையும் வீடியோக்களையும் பகிர்ந்து பிரபலமாக்கும் முறை வைரல் சந்தையியல் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Focusing marketing efforts on a narrowly defined, highly specialized group of consumers with distinct needs is termed:",
+    "question_text_ta": "குறிப்பிட்ட சிறப்பான தேவைகளைக் கொண்ட ஒரு சிறிய, தனித்துவமான நுகர்வோர் பிரிவைக் குறிவைத்து மேற்கொள்ளப்படும் சந்தையியல்:",
+    "options": [
+      { "key": "A", "text": "Niche Marketing (இட ஒதுக்கீட்டுச் சந்தையியல் / தனிச்சிறப்புச் சந்தையியல்)" },
+      { "key": "B", "text": "Mass Marketing" },
+      { "key": "C", "text": "Rural Marketing" },
+      { "key": "D", "text": "Ambush Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Niche marketing concentrates all marketing efforts on a small, specific, and well-defined segment of the population (e.g., organic baby food, sports cars)[cite: 1.2].",
+    "explanation_ta": "ஒரு பெரிய சந்தையில் குறிப்பிட்ட தேவைகளைக் கொண்ட சிறிய சிறப்புப் பிரிவை மட்டும் தேர்ந்தெடுத்து கவனக்குவிப்பு செய்வது தனிச்சிறப்புச் சந்தையியல் (Niche Marketing) எனப்படும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Social Marketing is primarily aimed at influencing consumer behavior for the purpose of:",
+    "question_text_ta": "சமூக சந்தையியல் (Social Marketing) முதன்மையாக எந்த நோக்கத்திற்காக நுகர்வோர் நடத்தையில் தாக்கத்தை ஏற்படுத்த முயல்கிறது?",
+    "options": [
+      { "key": "A", "text": "Improving public health, societal welfare, and environmental protection (பொது சுகாதாரம், சமுதாய நலன் மற்றும் சுற்றுச்சூழல் பாதுகாப்பு)" },
+      { "key": "B", "text": "Maximizing corporate profits" },
+      { "key": "C", "text": "Promoting luxury imported goods" },
+      { "key": "D", "text": "Eliminating offline stores" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Social marketing adapts commercial marketing techniques to persuade people to adopt beneficial social habits, such as organ donation, road safety, pulse polio, and anti-littering campaigns[cite: 1.2].",
+    "explanation_ta": "வணிக இலாபத்தை நோக்காமல் சமூக நலம், சுகாதாரம், கண் தானம், மற்றும் சாலைப் பாதுகாப்பு போன்ற விழிப்புணர்வுகளை ஏற்படுத்த சமூக சந்தையியல் பயன்படுகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "In Rural Marketing strategy, what are the '4 As' that replace the traditional 4 Ps framework?",
+    "question_text_ta": "கிராமப்புற சந்தையியல் உத்தியில் பாரம்பரிய 4P-களுக்குப் பதிலாகப் பயன்படுத்தப்படும் '4A' அணுகுமுறைகள் யாவை?",
+    "options": [
+      { "key": "A", "text": "Awareness, Affordability, Availability, and Acceptability (விழிப்புணர்வு, வாங்கும் திறன், கிடைக்கும் தன்மை, ஏற்புத்தன்மை)" },
+      { "key": "B", "text": "Action, Accuracy, Advantage, and Advice" },
+      { "key": "C", "text": "Asset, Audit, Access, and Allowance" },
+      { "key": "D", "text": "Account, Ability, Advance, and Attitude" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For penetrating rural markets, marketers align strategy along the 4 As: creating Awareness, offering products at Affordable prices, ensuring physical Availability in remote villages, and designing Acceptable products matching rural habits[cite: 1.2].",
+    "explanation_ta": "கிராமப்புறச் சந்தைகளில் வெற்றி பெற 4A உத்தி பயன்படுத்தப்படுகிறது: விழிப்புணர்வு (Awareness), விலை மலிவு/வாங்கும் திறன் (Affordability), கிராமங்களில் கிடைப்பது (Availability), மற்றும் ஏற்புத்தன்மை (Acceptability)[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "A direct selling strategy where non-salaried participants earn income both through personal direct sales and by recruiting a network of downstream distributors is called:",
+    "question_text_ta": "நேரடி விற்பனை மூலமும், புதிய விற்பனையாளர்களைச் சங்கிலித் தொடர் போல இணைப்பதன் மூலமும் வருமானம் ஈட்டும் சந்தையியல் முறை:",
+    "options": [
+      { "key": "A", "text": "Multi-Level Marketing / Network Marketing (பல அடுக்கு சந்தையியல் / வலையமைப்புச் சந்தையியல்)" },
+      { "key": "B", "text": "Ambush Marketing" },
+      { "key": "C", "text": "Niche Marketing" },
+      { "key": "D", "text": "Viral Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Multi-Level Marketing (MLM), or network marketing, compensates independent distributors not only for sales they personally generate, but also for the sales of the downline distributors they recruit[cite: 1.2].",
+    "explanation_ta": "பல அடுக்கு சந்தையியலில் (MLM) விநியோகஸ்தர்கள் தங்களின் நேரடி விற்பனை மட்டுமின்றி, தங்களால் சேர்க்கப்பட்ட பிற உறுப்பினர்களின் விற்பனைக்கும் கமிஷன் பெறுகின்றனர்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "A marketing method where existing satisfied customers are incentivized to recommend products to their friends and family is called:",
+    "question_text_ta": "நிறைவடைந்த வாடிக்கையாளர்கள் தங்களுக்குத் தெரிந்தவர்களுக்கு பொருட்களைப் பரிந்துரைக்க ஊக்குவிக்கும் சந்தையியல் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Referral Marketing (பரிந்துரை சந்தையியல்)" },
+      { "key": "B", "text": "Guerrilla Marketing" },
+      { "key": "C", "text": "Ambush Marketing" },
+      { "key": "D", "text": "Rural Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Referral marketing is a structured strategy encouraging satisfied consumers to advocate and refer new customers to a business, often rewarded via cashbacks, discounts, or loyalty points[cite: 1.2].",
+    "explanation_ta": "வாடிக்கையாளர்கள் தங்கள் நண்பர்களுக்கும் உறவினர்களுக்கும் தயாரிப்புகளைப் பரிந்துரைக்க தள்ளுபடி கூப்பன்கள் போன்ற பலன்களை அளிப்பது பரிந்துரை சந்தையியல் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Creating and distributing valuable, relevant, and educational blogs, videos, and articles to attract, engage, and retain customers without hard selling is termed:",
+    "question_text_ta": "பொருட்களை நேரடியாக விற்காமல், நுகர்வோருக்குப் பயனுள்ள கட்டுரைகள், தகவல்கள் மற்றும் வீடியோக்களை வழங்கி ஈர்க்கும் சந்தையியல் உத்தி:",
+    "options": [
+      { "key": "A", "text": "Content Marketing (உள்ளடக்கச் சந்தையியல்)" },
+      { "key": "B", "text": "Ambush Marketing" },
+      { "key": "C", "text": "Guerrilla Marketing" },
+      { "key": "D", "text": "Multi-Level Marketing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Content marketing focuses on creating and publishing high-value, informative educational content (videos, podcasts, blogs) to build brand credibility and loyal long-term audiences[cite: 1.2].",
+    "explanation_ta": "உள்ளடக்கச் சந்தையியல் (Content Marketing) என்பது வாடிக்கையாளருக்குத் தேவையான அறிவுப்பூர்வமான தகவல்களை இணையத்தில் வழங்கி நன்மதிப்பை வளர்த்துக்கொள்ளும் உத்தியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Which of the following is a leading national commodity derivatives exchange operating in India?",
+    "question_text_ta": "இந்தியாவில் செயல்படும் முதன்மையான தேசிய அளவிலான சரக்கு வழித்தோன்றல் சந்தை (Commodity Exchange) எது?",
+    "options": [
+      { "key": "A", "text": "MCX (Multi Commodity Exchange of India / எம்சிஎக்ஸ்)" },
+      { "key": "B", "text": "RBI" },
+      { "key": "C", "text": "IRDAI" },
+      { "key": "D", "text": "TRAI" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Multi Commodity Exchange of India (MCX) and National Commodity and Derivatives Exchange (NCDEX) are India's premier commodity exchanges trading metals, energy, and agri-contracts[cite: 1.2].",
+    "explanation_ta": "இந்தியாவில் தங்கம், வெள்ளி, கச்சா எண்ணெய் மற்றும் விவசாயப் பொருட்களின் எதிர்கால வர்த்தகத்திற்கான முதன்மைச் சரக்குச் சந்தை MCX ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Services possess four unique characteristics: Intangibility, Inseparability, Variability, and:",
+    "question_text_ta": "சேவைகள் நான்கு தனித்துவமான பண்புகளைக் கொண்டுள்ளன: புலனாகாத் தன்மை, பிரிக்க முடியாத தன்மை, மாறுபடும் தன்மை, மற்றும்:",
+    "options": [
+      { "key": "A", "text": "Perishability (அழியும் தன்மை / சேமித்து வைக்க இயலாமை)" },
+      { "key": "B", "text": "Durability" },
+      { "key": "C", "text": "Tangibility" },
+      { "key": "D", "text": "Homogeneity" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Services cannot be stored for future use; an unused airplane seat or vacant hotel room represents lost revenue forever, illustrating their perishability[cite: 1.2].",
+    "explanation_ta": "சேவைகளை முன்கூட்டியே உற்பத்தி செய்து எதிர்காலப் பயன்பாட்டிற்காகக் கிடங்கில் சேமித்து வைக்க முடியாது; அவை அழியும் தன்மை (Perishability) கொண்டவை[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Why can services NOT be separated from their service provider (Inseparability)?",
+    "question_text_ta": "சேவைகளைச் சேவை வழங்குபவரிடமிருந்து ஏன் பிரிக்க முடியாது (Inseparability)?",
+    "options": [
+      { "key": "A", "text": "Production and consumption of services occur simultaneously in the presence of the provider (சேவை உருவாக்கப்படுவதும் நுகரப்படுவதும் ஒரே நேரத்தில் நிகழ்வதால்)" },
+      { "key": "B", "text": "Services are printed on paper" },
+      { "key": "C", "text": "Services are packed in plastic containers" },
+      { "key": "D", "text": "Services have a shelf life of 10 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Services are produced and consumed at the exact same moment (e.g., medical treatment by a surgeon or haircut by a stylist); hence the service is inseparable from the person delivering it[cite: 1.2].",
+    "explanation_ta": "ஒரு மருத்துவர் சிகிச்சை அளிப்பதும் நோயாளி அதைப் பெறுவதும் ஒரே நேரத்தில் நடப்பதால், சேவையைச் சேவை தருபவரிடமிருந்து பிரிக்க இயலாது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Which of the following is considered one of the 'Golden Rules' of Green Marketing?",
+    "question_text_ta": "பசுமைச் சந்தையியலின் 'பொன் விதிகளில்' ஒன்றாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Knowing the customer, reassuring buyers, and being genuine and transparent about environmental claims (வாடிக்கையாளரை அறிதல் மற்றும் சுற்றுச்சூழல் தரவுகளை வெளிப்படையாகக் கூறுதல்)" },
+      { "key": "B", "text": "Falsifying environmental test certificates" },
+      { "key": "C", "text": "Using non-biodegradable plastics to cut costs" },
+      { "key": "D", "text": "Suppressing information on carbon emissions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Golden Rules of Green Marketing emphasize knowing your customer, reassuring them with genuine eco-certifications, remaining transparent, and setting realistic pricing[cite: 1.2].",
+    "explanation_ta": "பசுமைச் சந்தையியலில் தயாரிப்புகளின் சூழல் நன்மைகள் குறித்து வாடிக்கையாளரிடம் உண்மையாகவும் வெளிப்படையாகவும் இருக்க வேண்டும் என்பதே முக்கிய பொன்விதியாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Which of the following is an advantage of E-Marketing for consumers?",
+    "question_text_ta": "நுகர்வோருக்கு மின்னணு சந்தையியல் மூலம் கிடைக்கும் முக்கிய நன்மை எது?",
+    "options": [
+      { "key": "A", "text": "24/7 shopping convenience, door delivery, and instant price comparisons (24 மணி நேரமும் வாங்கும் வசதி, வீட்டுக்கே டெலிவரி மற்றும் எளிதான விலை ஒப்பீடு)" },
+      { "key": "B", "text": "Ability to physically touch and taste products before ordering" },
+      { "key": "C", "text": "Total immunity from cyber financial fraud" },
+      { "key": "D", "text": "Zero delivery charges for all global orders" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-marketing offers round-the-clock shopping convenience, door-step delivery, vast product variety, and easy price comparison across multiple web stores[cite: 1.2].",
+    "explanation_ta": "வீட்டிலிருந்தே 24 மணி நேரமும் பொருட்களைத் தேர்ந்தெடுக்க முடிவதும், விலைகளை எளிதில் ஒப்பிட்டுப் பார்க்க முடிவதும் நுகர்வோருக்குப் பெரும் நன்மையாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "What is considered a major limitation of E-Marketing for shoppers?",
+    "question_text_ta": "மின்னணு சந்தையியலில் நுகர்வோர் எதிர்கொள்ளும் முக்கிய குறைபாடு எது?",
+    "options": [
+      { "key": "A", "text": "Inability to touch, feel, smell, or try on products physically before purchase (பொருட்களை நேரில் தொட்டுப் பார்த்து, அணிந்து பார்த்து வாங்க இயலாமை)" },
+      { "key": "B", "text": "Stores close early at night" },
+      { "key": "C", "text": "Absence of digital product images" },
+      { "key": "D", "text": "Lack of online payment gateways" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A primary constraint of online shopping is that consumers cannot physically inspect, touch, feel, or try on goods (especially clothes and footwear) before purchase[cite: 1.2].",
+    "explanation_ta": "மின்னணு சந்தையில் துணிகள் அல்லது காலணிகளை நேரில் தொட்டுப் பார்க்கவோ அல்லது அணிந்து பார்க்கவோ முடியாது என்பது ஒரு பெரிய குறைபாடாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "What does EDI stand for in electronic commerce and supply chain management?",
+    "question_text_ta": "மின்னணு வர்த்தகத்தில் EDI என்பதன் விரிவாக்கம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Electronic Data Interchange (மின்னணு தரவுப் பரிமாற்றம்)" },
+      { "key": "B", "text": "Electronic Device Integration" },
+      { "key": "C", "text": "Enterprise Development Interface" },
+      { "key": "D", "text": "Export Department of India" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Electronic Data Interchange (EDI) is the computer-to-computer exchange of standard business documents like invoices and purchase orders between trading partners[cite: 1.2].",
+    "explanation_ta": "EDI என்பது வணிக நிறுவனங்களுக்கிடையே கணினி வழியாக வர்த்தக ஆவணங்களைப் பரிமாறிக்கொள்ளும் 'மின்னணு தரவுப் பரிமாற்றம்' ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Why are weekly village shandies (Haats / சந்தைகள்) still significant in Indian Rural Marketing?",
+    "question_text_ta": "இந்திய கிராமப்புற சந்தையியலில் வாரச் சந்தைகள் (Village Shandies / சந்தை) இன்றும் முக்கியத்துவம் வாய்ந்ததாக இருக்கக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "They provide a periodic hub where rural producers and consumers exchange agricultural goods and daily groceries (விவசாயப் பொருட்களையும் மளிகைப் பொருட்களையும் விற்கவும் வாங்கவும் கூடும் முக்கிய மையமாக விளங்குவதால்)" },
+      { "key": "B", "text": "They sell imported luxury designer cars" },
+      { "key": "C", "text": "They only accept international credit cards" },
+      { "key": "D", "text": "They are owned exclusively by multi-national corporations" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Village shandies or haats serve as periodic gathering places where villagers buy farm inputs, daily necessities, clothes, and groceries directly from producers and traders[cite: 1.2].",
+    "explanation_ta": "கிராம மக்கள் தங்களின் அன்றாட மளிகைப் பொருட்கள், காய்கறிகள் மற்றும் கால்நடைகளை வாங்கவும் விற்கவும் வாரச் சந்தைகளே முக்கிய மையமாகத் திகழ்கின்றன[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Which Tamil classic couplet (Kural 474) introduces Chapter 15 regarding adapting business activities smoothly without discord?",
+    "question_text_ta": "'அமைந்தாங்கு ஒழுகான் அளவறியான் தன்னை வியந்தான் விரைந்து கெடும்' (குறள் 474) உணர்த்தும் முதன்மை எச்சரிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "One who does not adapt to dynamic circumstances, knows not his limits, and boasts of himself will perish quickly (கால மாற்றத்தை உணர்ந்து சூழலுக்கு ஏற்பப் பொருந்தாமலும், தற்பெருமை கொள்பவனும் விரைவில் அழிவான்)" },
+      { "key": "B", "text": "Businesses should never launch online sales" },
+      { "key": "C", "text": "Marketing must always use paper printing" },
+      { "key": "D", "text": "Companies must avoid social media entirely" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 474 cautions that an enterprise or individual who fails to adapt with the times and environment, overestimates self-strength, and acts arrogantly will face rapid collapse[cite: 1.2].",
+    "explanation_ta": "மாறுபடும் சூழலுக்கு ஏற்ப தன்னை மாற்றிக்கொள்ளாமலும், தன் வலிமையின் அளவை அறியாமல் தற்பெருமை கொள்பவனும் விரைவில் வீழ்வான் என இக்குறள் சந்தை மாற்றங்களுக்கு ஏற்ப மாற எச்சரிக்கிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "In Green Marketing, what does the term 'Greenwashing' refer to?",
+    "question_text_ta": "பசுமைச் சந்தையியலில் 'கிரீன்வாஷிங்' (Greenwashing) என்பது எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Deceptively making false or exaggerated claims that a company's products are eco-friendly (நிறுவனத் தயாரிப்புகள் சூழல்நேயமிக்கவை என்று பொய்யாகவோ மிகைப்படுத்தியோ விளம்பரம் செய்வது)" },
+      { "key": "B", "text": "Painting factory roofs with green organic paint" },
+      { "key": "C", "text": "Washing vegetables before market distribution" },
+      { "key": "D", "text": "Planting trees across highway toll plazas" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Greenwashing is the deceptive commercial practice of marketing a product as green or environmentally friendly when it actually fails to meet genuine eco-standards[cite: 1.2].",
+    "explanation_ta": "உண்மையில் சூழலுக்குப் பாதுகாப்பற்ற ஒரு பொருளை, இயற்கைக்கும் சுற்றுச்சூழலுக்கும் நல்லது என்று போலியாக விளம்பரம் செய்து ஏமாற்றுவதே கிரீன்வாஷிங் ஆகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Flash mob dances, creative 3D street sidewalk art, and surprise public stunts staged to promote a brand are classic examples of:",
+    "question_text_ta": "பிளாஷ் மாப் நடனங்கள், நடைபாதை 3D ஓவியங்கள் போன்ற வியப்பூட்டும் உத்திகள் மூலம் தயாரிப்புகளை விளம்பரப்படுத்துவது எதற்கு உதாரணம்?",
+    "options": [
+      { "key": "A", "text": "Guerrilla Marketing (கொரில்லா சந்தையியல்)" },
+      { "key": "B", "text": "Green Marketing" },
+      { "key": "C", "text": "Rural Marketing" },
+      { "key": "D", "text": "Tele-shopping" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Guerrilla marketing relies on innovative, high-energy public displays and stunts designed to catch consumers off-guard and create massive social media buzz[cite: 1.2].",
+    "explanation_ta": "பொது இடங்களில் திடீரென நடனம் ஆடுவது மற்றும் அதிர்ச்சியூட்டும் வகையில் ஓவியங்கள் வரைந்து கவனத்தை ஈர்ப்பது கொரில்லா சந்தையியலின் உத்திகளாகும்[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Commodity exchanges allow agricultural and metal producers to hedge their market risks primarily through:",
+    "question_text_ta": "சரக்குச் சந்தைகள் (Commodity Exchanges) உற்பத்தியாளர்கள் தங்களின் விலை அபாயங்களைத் தவிர்க்க எதன் மூலம் உதவுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Futures and Options Derivative Contracts (எதிர்கால மற்றும் விருப்ப ஒப்பந்தங்கள்)" },
+      { "key": "B", "text": "Direct cash spot buying" },
+      { "key": "C", "text": "Government subsidies" },
+      { "key": "D", "text": "Door delivery of currency" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Commodity exchanges offer standardized futures and options contracts that lock in prices in advance, protecting farmers, millers, and traders from price volatility[cite: 1.2].",
+    "explanation_ta": "சரக்குச் சந்தைகளில் எதிர்கால ஒப்பந்தங்கள் (Futures) மூலம் விலையை முன்கூட்டியே உறுதி செய்து கொள்வதால் எதிர்கால விலை வீழ்ச்சி அபாயத்திலிருந்து தப்ப முடிகிறது[cite: 1.2]."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "question_text_en": "Which of the following represents a key characteristic of the Indian rural market?",
+    "question_text_ta": "இந்திய கிராமப்புறச் சந்தையின் முக்கிய இயல்புகளில் ஒன்று எது?",
+    "options": [
+      { "key": "A", "text": "Vast geographical dispersion, agriculture-dependent income, and low literacy rate (பரவலாக சிதறிய கிராமங்கள், விவசாயத்தை நம்பிய வருமானம், குறைந்த எழுத்தறிவு)" },
+      { "key": "B", "text": "Concentrated population living in multi-storey apartments" },
+      { "key": "C", "text": "100% cashless high-speed digital transactions" },
+      { "key": "D", "text": "Equal per capita income matching metropolitan cities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Indian rural markets are characterized by geographic dispersion across thousands of villages, seasonal incomes tied to harvests, traditional lifestyle patterns, and price sensitivity[cite: 1.2].",
+    "explanation_ta": "இந்திய கிராமப்புறச் சந்தை ஆயிரக்கணக்கான கிராமங்களாகப் பரந்து விரிந்து காணப்படுவதுடன், விவசாயப் பருவங்களைச் சார்ந்த வருமானத்தையும் கொண்டுள்ளது[cite: 1.2]."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management By Objectives (MBO) and Management By Exception (MBE)",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Delegation of Authority is easily done with the help of ________.",
+    "question_text_ta": "________ உதவியால் அதிகாரப் பகிர்வு எளிதாகச் செய்யப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "MBO (குறியிலக்கு மேலாண்மை)" },
+      { "key": "B", "text": "MBM (முதுகலை வணிக மேலாண்மை)" },
+      { "key": "C", "text": "MBA (முதுகலை வணிக நிர்வாகம்)" },
+      { "key": "D", "text": "MBE (விதிவிலக்கு மேலாண்மை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management By Objectives (MBO) clearly defines subordinate goals and key result areas, making Delegation of Authority systematic and easy.",
+    "explanation_ta": "குறியிலக்கு மேலாண்மையின் (MBO) உதவியால் பணியாளர்களுக்கான இலக்குகள் தெளிவாக வரையறுக்கப்படுவதால் அதிகாரப் பகிர்வு எளிதாகச் செய்யப்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Participants in the capital market include:",
+    "question_text_ta": "மூலதனச் சந்தையின் பங்கேற்பாளர் ________ ஆவர்.",
+    "options": [
+      { "key": "A", "text": "Corporate (நிறுமங்கள்)" },
+      { "key": "B", "text": "Financial Institutions (நிதி நிறுவனங்கள்)" },
+      { "key": "C", "text": "Individuals (தனிநபர்)" },
+      { "key": "D", "text": "All of the above (மேலே உள்ள அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Individual investors, corporate bodies, banks, and financial institutions all actively participate in raising and investing long-term funds in the capital market.",
+    "explanation_ta": "நிறுமங்கள், நிதி நிறுவனங்கள் மற்றும் தனிநபர்கள் ஆகிய அனைவரும் மூலதனச் சந்தையின் பங்கேற்பாளர்கள் ஆவர்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Scientific Management is developed by ________.",
+    "question_text_ta": "அறிவியல்பூர்வ மேலாண்மை கோட்பாட்டை உருவாக்கி வளர்த்தவர் :",
+    "options": [
+      { "key": "A", "text": "Mayo (மேயோ)" },
+      { "key": "B", "text": "Fayol (ஃபோயல்)" },
+      { "key": "C", "text": "Jacob (ஜேக்கப்)" },
+      { "key": "D", "text": "Taylor (டேலர்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "F.W. Taylor developed the principles of Scientific Management, emphasizing systematic study, standardization, and efficiency.",
+    "explanation_ta": "அறிவியல்பூர்வ மேலாண்மைக் கோட்பாட்டை உருவாக்கி வளர்த்தவர் F.W. டேலர் (Taylor) ஆவார்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "How many times a security can be sold in a Secondary Market?",
+    "question_text_ta": "ஒரு இரண்டாம் நிலைச் சந்தையில் ஒரு பத்திரம் எத்தனை முறை விற்கப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "Three times (மூன்று முறை)" },
+      { "key": "B", "text": "Only one time (ஒரே ஒரு முறை)" },
+      { "key": "C", "text": "Multiple times (பல முறை)" },
+      { "key": "D", "text": "Two times (இரண்டு முறை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Unlike the primary market where securities are issued once, existing securities in a secondary market (stock exchange) can be traded multiple times among investors.",
+    "explanation_ta": "இரண்டாம் நிலைச் சந்தையில் (பங்குச் சந்தை) ஏற்கனவே வெளியிடப்பட்ட பத்திரங்களை முதலீட்டாளர்களிடையே பல முறை (Multiple times) வாங்கி விற்கலாம்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "There are ________ Stock Exchanges in the country.",
+    "question_text_ta": "நாட்டில் ________ பங்கு சந்தைகள் உள்ளன.",
+    "options": [
+      { "key": "A", "text": "20" },
+      { "key": "B", "text": "21" },
+      { "key": "C", "text": "25" },
+      { "key": "D", "text": "24" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 7), there are 24 stock exchanges in India.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 7), இந்தியாவில் 24 பங்குச் சந்தைகள் உள்ளன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "________ is the oldest Stock Exchange in the world.",
+    "question_text_ta": "இதுவே உலகின் பழமையான பங்குச் சந்தையாகும்.",
+    "options": [
+      { "key": "A", "text": "National Stock Exchange (தேசிய பங்குச் சந்தை)" },
+      { "key": "B", "text": "London Stock Exchange (இலண்டன் பங்குச் சந்தை)" },
+      { "key": "C", "text": "Amsterdam Stock Exchange (ஆம்ஸ்டர்டாம் பங்குச் சந்தை)" },
+      { "key": "D", "text": "Bombay Stock Exchange (பம்பாய் பங்குச் சந்தை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Amsterdam Stock Exchange (established in 1602 by the Dutch East India Company) is the oldest stock exchange in the world.",
+    "explanation_ta": "1602-ஆம் ஆண்டு டச்சு கிழக்கிந்திய நிறுவனத்தால் தொடங்கப்பட்ட ஆம்ஸ்டர்டாம் பங்குச் சந்தை (Amsterdam Stock Exchange) உலகின் மிகப் பழமையான பங்குச் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Transfer is an ________ Source of Recruitment.",
+    "question_text_ta": "பணி மாற்றம் என்பது ஒரு ________ ஆட்சேர்ப்பு வளமாகும்.",
+    "options": [
+      { "key": "A", "text": "External (புற வள)" },
+      { "key": "B", "text": "Outsourcing (புறத்திறனீட்டல்)" },
+      { "key": "C", "text": "Internal (அக வள)" },
+      { "key": "D", "text": "None of the above (மேலே குறிப்பிட்ட எதுவுமில்லை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Transfer shifts an existing employee from one job, branch, or department to another within the same organization without major status change, making it an Internal Source of recruitment.",
+    "explanation_ta": "பணி மாற்றம் (Transfer) என்பது நிறுவனத்திற்கு உள்ளேயே பணியாளர்களை ஒரு பிரிவிலிருந்து மற்றொரு பிரிவிற்கு மாற்றும் அக வள (Internal) ஆட்சேர்ப்பு முறையாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Selection is usually considered as a ________ process.",
+    "question_text_ta": "தேர்வு பொதுவாக ஒரு ________ செயலாக கருதப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Negative (எதிர்மறை)" },
+      { "key": "B", "text": "Natural (இயற்கை)" },
+      { "key": "C", "text": "Positive (நேர்மறை)" },
+      { "key": "D", "text": "None of these (எதுவும் இல்லை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Selection is called a Negative process because it rejects or eliminates far more unsuitable applicants than it accepts, whereas Recruitment is a Positive process.",
+    "explanation_ta": "தேர்வு (Selection) என்பது விண்ணப்பதாரர்களில் தகுதியற்றவர்களை நீக்கும் செயல்பாடாக இருப்பதால் இது பொதுவாக ஒரு எதிர்மறை (Negative) செயலாகக் கருதப்படுகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The initial stage of marketing system is ________.",
+    "question_text_ta": "சந்தையிடுகை முறையின் ஆரம்ப நிலை ________",
+    "options": [
+      { "key": "A", "text": "Barter system (பண்டமாற்று முறை)" },
+      { "key": "B", "text": "Monopoly system (முற்றுரிமை முறை)" },
+      { "key": "C", "text": "Self producing (தற்சார்பு உற்பத்தி)" },
+      { "key": "D", "text": "Exchange to money (பணத்திற்கு மாற்றுதல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Barter system—the direct exchange of goods for goods without money—was the initial stage of the marketing system.",
+    "explanation_ta": "பண்டத்திற்குப் பண்டம் மாற்றிக்கொள்ளும் பண்டமாற்று முறை (Barter system) சந்தையிடுகை முறையின் ஆரம்ப நிலையாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The term Consumerism came into existence in the year ________.",
+    "question_text_ta": "‘நுகர்வோரியல்' எனும் சொல் தோன்றிய ஆண்டு ________",
+    "options": [
+      { "key": "A", "text": "1954" },
+      { "key": "B", "text": "1960" },
+      { "key": "C", "text": "1958" },
+      { "key": "D", "text": "1957" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 16), the term 'Consumerism' came into existence in the year 1960.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 16), 'நுகர்வோரியல்' (Consumerism) எனும் சொல் 1960-ஆம் ஆண்டு தோன்றியது."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following is not a consumer right summed up by John F. Kennedy?",
+    "question_text_ta": "ஜான் எப். கென்னடி அவர்களின் கூற்றுப்படி பின்வருபவற்றில் நுகர்வோர் உரிமையில் இடம் பெறாதவை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Consume (நுகரும் உரிமை)" },
+      { "key": "B", "text": "Right to Safety (பாதுகாப்பு உரிமை)" },
+      { "key": "C", "text": "Right to be Informed (தகவல் பெறும் உரிமை)" },
+      { "key": "D", "text": "Right to Choose (தேர்ந்தெடுக்கும் உரிமை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "U.S. President John F. Kennedy summed up four basic consumer rights in 1962: Right to Safety, Right to be Informed, Right to Choose, and Right to be Heard. 'Right to Consume' is not one of them.",
+    "explanation_ta": "ஜான் எப். கென்னடி குறிப்பிட்ட நான்கு அடிப்படை நுகர்வோர் உரிமைகள்: பாதுகாப்பு உரிமை, தகவல் பெறும் உரிமை, தேர்ந்தெடுக்கும் உரிமை மற்றும் முறையிடும் உரிமை. 'நுகரும் உரிமை' (Right to Consume) இதில் இடம்பெறவில்லை."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "The two major types of business environment are ________ and ________.",
+    "question_text_ta": "இரண்டு முக்கிய வாணிபச் சூழல்கள் ________ மற்றும் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Good and Bad (நல்லது மற்றும் கெட்டது)" },
+      { "key": "B", "text": "Positive and Negative (நேர்மறை மற்றும் எதிர்மறை)" },
+      { "key": "C", "text": "Allowable and Unallowable (அனுமதிக்கத்தக்கது மற்றும் அனுமதிக்க முடியாதது)" },
+      { "key": "D", "text": "Internal and External (உட்புறச்சூழல் மற்றும் வெளிப்புறச்சூழல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Business environment is divided into two broad categories: Internal Environment (within the firm) and External Environment (micro and macro external factors).",
+    "explanation_ta": "வாணிபச் சூழல் உட்புறச்சூழல் (Internal) மற்றும் வெளிப்புறச்சூழல் (External) என இரண்டு முக்கிய வகைகளாகப் பிரிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 20,
+    "chapter_name": "Liberalisation, Privatisation and Globalisation",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "________ means permitting the private sector to set up industries which were previously reserved for public sector.",
+    "question_text_ta": "பொதுத்துறைக்கு ஒதுக்கப்பட்ட தொழில்களை தனியார் துறைகள் துவங்க அனுமதிப்பது ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Globalisation (உலகமயமாக்கல்)" },
+      { "key": "B", "text": "Liberalisation (தாராளமயமாக்கல்)" },
+      { "key": "C", "text": "Public Enterprise (பொது நிறுவனம்)" },
+      { "key": "D", "text": "Privatisation (தனியார்மயமாக்கல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Privatisation refers to transferring ownership or management of public sector enterprises to the private sector and opening industries previously reserved for the public sector to private players.",
+    "explanation_ta": "பொதுத்துறைக்கு ஒதுக்கப்பட்ட தொழில்களைத் தனியார் துறை தொடங்க அனுமதிப்பதும் பொதுத்துறை நிறுவனங்களைத் தனியார் வசம் ஒப்படைப்பதும் 'தனியார்மயமாக்கல்' (Privatisation) ஆகும்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Section '6' of Negotiable Instruments Act 1881 deals with:",
+    "question_text_ta": "மாற்று முறை ஆவணச் சட்டம் 1881 பிரிவு 6 எதைப் பற்றி இயம்புகிறது?",
+    "options": [
+      { "key": "A", "text": "Bills of Exchange (மாற்றுச் சீட்டு)" },
+      { "key": "B", "text": "Cheque (காசோலை)" },
+      { "key": "C", "text": "Promissory Note (கடனுறுதிச் சீட்டு)" },
+      { "key": "D", "text": "None of the above (மேற்கூறிய ஏதுமில்லை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under the Negotiable Instruments Act, 1881: Section 4 defines Promissory Note, Section 5 defines Bill of Exchange, and Section 6 defines Cheque.",
+    "explanation_ta": "மாற்றுமுறை ஆவணச் சட்டம் 1881-ன் படி: பிரிவு 4 கடனுறுதிச் சீட்டையும், பிரிவு 5 மாற்றுச் சீட்டையும், பிரிவு 6 காசோலையையும் (Cheque) பற்றிக் கூறுகிறது."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the below constitutes the essential element of Contract of Sale?",
+    "question_text_ta": "சரக்கு விற்பனை ஒப்பந்தத்திற்கு எது முக்கிய உறுப்பாக இருக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Transfer of property (சொத்துரிமை மாற்றம்)" },
+      { "key": "B", "text": "Price (விலை)" },
+      { "key": "C", "text": "Two parties (இருதரப்பினர்)" },
+      { "key": "D", "text": "All of the above (மேற்காண் அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Two parties (buyer and seller), transfer of property in goods, and price (money consideration) are all essential elements of a valid Contract of Sale under the Sale of Goods Act, 1930.",
+    "explanation_ta": "சொத்துரிமை மாற்றம், விலை மற்றும் இரு தரப்பினர் ஆகிய அனைத்தும் சரக்கு விற்பனை ஒப்பந்தத்தின் முக்கிய உறுப்புகளாகும்."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which of the following functions is not classified into commercial function?",
+    "question_text_ta": "கீழ் குறிப்பிட்டுள்ள பணிகளில் எது வணிகப் பணியை சார்ந்தது அல்ல?",
+    "options": [
+      { "key": "A", "text": "Marketing function (சந்தையிடுகை பணி)" },
+      { "key": "B", "text": "Accounting function (கணக்கியல் பணி)" },
+      { "key": "C", "text": "Organising function (அமைப்பு பணி)" },
+      { "key": "D", "text": "Finance function (நிதிசார் பணி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Production, Marketing, Accounting, Finance, and Human Resource Management are Commercial Functions of an entrepreneur, whereas Planning, Organising, Directing, Controlling, and Co-ordinating are Managerial Functions.",
+    "explanation_ta": "சந்தையிடுகை, கணக்கியல் மற்றும் நிதிசார் பணிகள் தொழில் முனைவோரின் வணிகப் பணிகள்; 'அமைப்புப் பணி' (Organising) என்பது மேலாண்மைப் பணியாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "________ is designed to transform India to a global design and manufacturing hub.",
+    "question_text_ta": "________ இந்தியாவை உலகளாவிய வடிவமைப்பு மற்றும் உற்பத்தி மையமாக மாற்றுவதற்காக வடிவமைக்கப்பட்டுள்ளது.",
+    "options": [
+      { "key": "A", "text": "Startup India (ஸ்டார்ட்அப் இந்தியா)" },
+      { "key": "B", "text": "Digital India (டிஜிட்டல் இந்தியா)" },
+      { "key": "C", "text": "Design India (வடிவமைப்பு இந்தியா)" },
+      { "key": "D", "text": "Make in India (இந்தியாவில் தயாரிப்போம் திட்டம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The 'Make in India' initiative was launched in September 2014 to transform India into a global design and manufacturing hub.",
+    "explanation_ta": "'இந்தியாவில் தயாரிப்போம் திட்டம்' (Make in India) இந்தியாவை உலகளாவிய வடிவமைப்பு மற்றும் உற்பத்தி மையமாக மாற்றுவதற்காக வடிவமைக்கப்பட்டுள்ளது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which meeting is not classified as Share Holder's Meeting under Companies Act 2013?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 -ன்படி நிறுமத்தில் கூட்டப்படும் பங்குநர் கூட்டத்தில் இடம் பெறாத கூட்டம் எது?",
+    "options": [
+      { "key": "A", "text": "Annual General Meeting (ஆண்டுப் பொதுக்கூட்டம்)" },
+      { "key": "B", "text": "Statutory Meeting (சட்டமுறைக் கூட்டம்)" },
+      { "key": "C", "text": "Extraordinary General Meeting (சிறப்பு கூட்டம்)" },
+      { "key": "D", "text": "Committees Meeting (குழுக் கூட்டம்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Statutory Meeting, Annual General Meeting (AGM), and Extraordinary General Meeting (EGM) are Shareholders' Meetings, whereas Committees Meeting is a sub-type of Board of Directors' Meeting.",
+    "explanation_ta": "சட்டமுறைக் கூட்டம், ஆண்டுப் பொதுக்கூட்டம் மற்றும் சிறப்புக் கூட்டம் ஆகியவை பங்குதாரர் கூட்டங்கள்; 'குழுக் கூட்டம்' (Committees Meeting) என்பது இயக்குநரவைக் கூட்டத்தின் ஒரு வகையாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Assertion: Consumer Protection Act was passed in the year 1986.\nReason: This Act protects consumers against marketing of goods which are hazardous and dangerous to life and property of consumers.",
+    "question_text_ta": "கூற்று : நுகர்வோர் பாதுகாப்பு சட்டம் 1986 ஆம் ஆண்டு இயற்றப்பட்டது.\nகாரணம் : இச்சட்டம் நுகர்வோரின் உயிருக்கும் உடமைக்கும் ஊறு விளைவிக்கும் பொருட்களை சந்தைப்படுத்துவதற்கு எதிராக நுகர்வோரைப் பாதுகாத்தல்.",
+    "options": [
+      { "key": "A", "text": "Assertion and Reason both are correct and Reason is correct explanation. (கூற்று மற்றும் காரணம் இரண்டும் சரி. கூற்றுக்கு காரணம் சரியான விளக்கமாகும்.)" },
+      { "key": "B", "text": "Assertion is correct and Reason is wrong. (கூற்று சரி மற்றும் காரணம் தவறு.)" },
+      { "key": "C", "text": "Assertion is wrong and Reason is correct. (கூற்று தவறு மற்றும் காரணம் சரி.)" },
+      { "key": "D", "text": "Assertion and Reason both are wrong. (கூற்று மற்றும் காரணம் இரண்டும் தவறு.)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Consumer Protection Act was enacted in 1986 specifically to protect consumers against unfair trade practices and hazardous goods/services, so both Assertion and Reason are true and Reason correctly explains Assertion.",
+    "explanation_ta": "நுகர்வோரின் உயிருக்கும் உடமைக்கும் ஊறு விளைவிக்கும் பொருட்களிலிருந்து அவர்களைப் பாதுகாப்பதற்காகவே 1986-ஆம் ஆண்டு நுகர்வோர் பாதுகாப்புச் சட்டம் இயற்றப்பட்டது. எனவே கூற்று மற்றும் காரணம் இரண்டும் சரி; காரணம் கூற்றுக்குச் சரியான விளக்கமாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "source_type": "PYQ",
+    "exam_year": "March 2026",
+    "question_text_en": "Which one is the main element of marketing mix?",
+    "question_text_ta": "கீழ் கொடுக்கப்பட்டுள்ளவையில் எது சந்தையிடுகை கலவையின் முக்கிய கூறு?",
+    "options": [
+      { "key": "A", "text": "Price (விலை)" },
+      { "key": "B", "text": "Product (பொருள்)" },
+      { "key": "C", "text": "Promotion (விற்பனை மேம்பாடு)" },
+      { "key": "D", "text": "Place (இடம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 14, Book Back Q2), 'Product' is the main/central element of the marketing mix because pricing, promotion, and distribution all depend on the product.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 14), சந்தையிடுகை கலவையின் முதன்மை மற்றும் முக்கியக் கூறு 'பொருள்' (Product) ஆகும்."
+  }
+]

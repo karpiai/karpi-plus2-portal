@@ -1,0 +1,302 @@
+[
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Who introduced the concept of displacement current to remove the inconsistency in Ampère's circuital law?",
+    "question_text_ta": "ஆம்பியரின் சுற்று விதியில் இருந்த முரண்பாட்டை நீக்க இடப்பெயர்ச்சி மின்னோட்டம் (Displacement current) என்ற கருத்தை அறிமுகப்படுத்தியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Heinrich Hertz" },
+      { "key": "B", "text": "James Clerk Maxwell (ஜேம்ஸ் கிளார்க் மேக்ஸ்வெல்)" },
+      { "key": "C", "text": "Michael Faraday" },
+      { "key": "D", "text": "J.C. Bose" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "James Clerk Maxwell recognized that a time-varying electric field acts as a source of magnetic field and introduced displacement current I_d = ε₀ (dΦ_E / dt).",
+    "explanation_ta": "காலத்தைப் பொறுத்து மாறும் மின்புலம் காந்தப்புலத்தை உருவாக்குகிறது என்பதை உணர்ந்து ஜேம்ஸ் கிளார்க் மேக்ஸ்வெல் இடப்பெயர்ச்சி மின்னோட்டத்தை அறிமுகப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "The displacement current I_d is mathematically given by which formula?",
+    "question_text_ta": "இடப்பெயர்ச்சி மின்னோட்டத்திற்கான (I_d) சரியான கணிதச் சமன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "I_d = ε₀ (dΦ_E / dt)" },
+      { "key": "B", "text": "I_d = μ₀ (dΦ_B / dt)" },
+      { "key": "C", "text": "I_d = (1 / ε₀) (dΦ_E / dt)" },
+      { "key": "D", "text": "I_d = ε₀ μ₀ (dΦ_E / dt)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Displacement current is proportional to the rate of change of electric flux: I_d = ε₀ (dΦ_E / dt).",
+    "explanation_ta": "மின்பாயம் மாறும் வீதத்துடன் தொடர்புடைய இடப்பெயர்ச்சி மின்னோட்டம் I_d = ε₀ (dΦ_E / dt) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "During the charging of a capacitor, which current exists in the region between the capacitor plates?",
+    "question_text_ta": "ஒரு மின்தேக்கி மின்னேற்றம் அடையும் போது அதன் தட்டுகளுக்கு இடைப்பட்ட பகுதியில் நிலவும் மின்னோட்டம் எது?",
+    "options": [
+      { "key": "A", "text": "Conduction current only" },
+      { "key": "B", "text": "Displacement current only (இடப்பெயர்ச்சி மின்னோட்டம் மட்டுமே)" },
+      { "key": "C", "text": "Both conduction and displacement currents" },
+      { "key": "D", "text": "Zero current" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In the connecting wires, conduction current I_c flows, whereas in the insulating gap between plates, current is carried entirely by displacement current I_d.",
+    "explanation_ta": "இணைக்கும் கம்பிகளில் கடத்து மின்னோட்டம் பாய்கிறது; ஆனால் மின்தேக்கியின் தட்டுகளுக்கு இடையேயான வெற்றிடத்தில் இடப்பெயர்ச்சி மின்னோட்டம் மட்டுமே நிலவுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "The Ampère-Maxwell law is expressed as:",
+    "question_text_ta": "ஆம்பியர்-மேக்ஸ்வெல் விதியின் சரியான சமன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "∮ B · dl = μ₀ (I_c + ε₀ dΦ_E / dt)" },
+      { "key": "B", "text": "∮ B · dl = μ₀ I_c" },
+      { "key": "C", "text": "∮ E · dl = -dΦ_B / dt" },
+      { "key": "D", "text": "∮ B · dA = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The modified circuital law accounts for both conduction and displacement currents: ∮ B · dl = μ₀ (I_c + I_d) = μ₀ (I_c + ε₀ dΦ_E / dt).",
+    "explanation_ta": "ஆம்பியர்-மேக்ஸ்வெல் விதி கடத்து மின்னோட்டம் மற்றும் இடப்பெயர்ச்சி மின்னோட்டம் இரண்டையும் உள்ளடக்கியது: ∮ B · dl = μ₀ (I_c + ε₀ dΦ_E / dt)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which Maxwell equation proves that isolated magnetic monopoles do not exist in nature?",
+    "question_text_ta": "இயற்கையில் தனியான காந்த ஒருமுனைகள் இருக்க முடியாது என்பதை நிரூபிக்கும் மேக்ஸ்வெல்லின் சமன்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "∮ E · dA = q / ε₀" },
+      { "key": "B", "text": "∮ B · dA = 0 (காந்தவியலின் காஸ் விதி)" },
+      { "key": "C", "text": "∮ E · dl = -dΦ_B / dt" },
+      { "key": "D", "text": "∮ B · dl = μ₀ I" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Gauss's law for magnetism ∮ B · dA = 0 shows that net magnetic flux through any closed surface is zero, confirming that magnetic lines are continuous loops and isolated poles do not exist.",
+    "explanation_ta": "காந்தவியலின் காஸ் விதி ∮ B · dA = 0 என்பது காந்தவிசைக் கோடுகள் தொடர்ச்சியான மூடிய வளையங்கள் என்பதையும், தனிக் காந்த துருவங்கள் இல்லை என்பதையும் காட்டுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Electromagnetic waves are produced by:",
+    "question_text_ta": "மின்காந்த அலைகள் எதனால் உருவாக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "A stationary charge" },
+      { "key": "B", "text": "A charge moving with constant velocity" },
+      { "key": "C", "text": "An accelerated or oscillating charge (முடுக்கப்பட்ட அல்லது அலைவுறும் மின்னூட்டம்)" },
+      { "key": "D", "text": "An uncharged neutral particle" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Stationary charges create only electric fields; steady charges in uniform motion produce constant magnetic fields. Only accelerated or oscillating charges radiate electromagnetic waves.",
+    "explanation_ta": "முடுக்கப்பட்ட அல்லது அலைவுறும் மின்னூட்டம் மட்டுமே காலத்தைச் சார்ந்து மாறும் மின் மற்றும் காந்தப்புலங்களை உருவாக்கி மின்காந்த அலைகளை உமிழ்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "The speed of electromagnetic waves in vacuum (c) is related to permittivity (ε₀) and permeability (μ₀) by:",
+    "question_text_ta": "வெற்றிடத்தில் மின்காந்த அலையின் வேகம் (c), ε₀ மற்றும் μ₀ உடன் எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "c = 1 / √(μ₀ ε₀)" },
+      { "key": "B", "text": "c = √(μ₀ ε₀)" },
+      { "key": "C", "text": "c = μ₀ / ε₀" },
+      { "key": "D", "text": "c = √(μ₀ / ε₀)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Maxwell derived the speed of light in free space as c = 1 / √(μ₀ ε₀) ≈ 3 × 10⁸ m s⁻¹.",
+    "explanation_ta": "வெற்றிடத்தில் ஒளியின் திசைவேகத்திற்கான மேக்ஸ்வெல் சமன்பாடு c = 1 / √(μ₀ ε₀) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "In an electromagnetic wave propagating in free space, what is the ratio of amplitudes of electric field (E₀) to magnetic field (B₀)?",
+    "question_text_ta": "வெற்றிடத்தில் பரவும் மின்காந்த அலையில் மின்புல வீச்சு (E₀) மற்றும் காந்தப்புல வீச்சு (B₀) ஆகியவற்றின் விகிதம் எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "E₀ / B₀ = c (ஒளியின் திசைவேகம்)" },
+      { "key": "B", "text": "E₀ / B₀ = 1 / c" },
+      { "key": "C", "text": "E₀ / B₀ = c²" },
+      { "key": "D", "text": "E₀ / B₀ = 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In an EM wave, the amplitudes of electric and magnetic fields are related by E₀ / B₀ = c.",
+    "explanation_ta": "மின்காந்த அலையில் மின் மற்றும் காந்தப்புல வீச்சுகளின் விகிதம் ஒளியின் திசைவேகத்திற்குச் சமம்: E₀ / B₀ = c."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which property of electromagnetic waves confirms that they are transverse in nature?",
+    "question_text_ta": "மின்காந்த அலைகள் குறுக்கலைகள் (Transverse waves) என்பதை உறுதிப்படுத்தும் பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "Interference" },
+      { "key": "B", "text": "Diffraction" },
+      { "key": "C", "text": "Polarization (தளவிளைவு)" },
+      { "key": "D", "text": "Refraction" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Polarization can only be exhibited by transverse waves where vibrations are perpendicular to the direction of wave travel.",
+    "explanation_ta": "தளவிளைவு (Polarization) என்பது குறுக்கலைகளுக்கு மட்டுமே சாத்தியமான ஒரு தனித்துவமான பண்பாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Who first experimentally confirmed the existence of electromagnetic waves in 1888?",
+    "question_text_ta": "1888-இல் மின்காந்த அலைகளின் இருப்பைச் சோதனையின் மூலம் முதன்முதலில் உறுதிப்படுத்தியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Guglielmo Marconi" },
+      { "key": "B", "text": "Heinrich Hertz (ஹென்ரிக் ஹெர்ட்ஸ்)" },
+      { "key": "C", "text": "J.C. Bose" },
+      { "key": "D", "text": "James Clerk Maxwell" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Heinrich Hertz experimentally produced and detected electromagnetic waves using an LC spark gap oscillator in 1888.",
+    "explanation_ta": "ஹென்ரிக் ஹெர்ட்ஸ் 1888-இல் தீப்பொறி இடைவெளி அலைவியைப் பயன்படுத்தி மின்காந்த அலைகளைச் சோதனையளவில் உருவாக்கிக் காட்டினார்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which Indian physicist succeeded in generating ultra-short electromagnetic waves with wavelengths in the range 5 mm to 25 mm?",
+    "question_text_ta": "5 mm முதல் 25 mm அலைநீளம் கொண்ட மிகக் குறுகிய மின்காந்த அலைகளை உருவாக்கிய இந்திய இயற்பியலாளர் யார்?",
+    "options": [
+      { "key": "A", "text": "C.V. Raman" },
+      { "key": "B", "text": "Homi J. Bhabha" },
+      { "key": "C", "text": "Jagadish Chandra Bose (ஜெ.சி. போஸ்)" },
+      { "key": "D", "text": "S. Chandrasekhar" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Sir J.C. Bose produced electromagnetic waves of millimeter wavelength (5 mm to 25 mm) in Kolkata around 1895.",
+    "explanation_ta": "சர் ஜெ.சி. போஸ் கல்கத்தாவில் 5 மிமீ முதல் 25 மிமீ அலைநீளம் கொண்ட மில்லிமீட்டர் மின்காந்த அலைகளை உருவாக்கினார்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which of the following electromagnetic waves has the highest frequency and maximum penetrating power?",
+    "question_text_ta": "மின்காந்த அலைவரிசையில் அதிக அதிர்வெண்ணும் அதிக ஊடுருவும் திறனும் கொண்டவை எவை?",
+    "options": [
+      { "key": "A", "text": "X-rays" },
+      { "key": "B", "text": "Ultraviolet rays" },
+      { "key": "C", "text": "Gamma rays (காமா கதிர்கள்)" },
+      { "key": "D", "text": "Microwaves" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Gamma rays (γ-rays) possess the shortest wavelength (< 10⁻¹⁰ m) and highest frequency (> 10¹⁹ Hz) in the EM spectrum, giving them highest photon energy and penetrating power.",
+    "explanation_ta": "காமா கதிர்கள் மிகக் குறைந்த அலைநீளத்தையும் மிக அதிக அதிர்வெண்ணையும் கொண்டுள்ளதால் அதிக ஊடுருவும் திறன் கொண்டவை."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which type of electromagnetic radiation is utilized in RADAR communication and microwave ovens?",
+    "question_text_ta": "ரேடார் (RADAR) மற்றும் மைக்ரோவேவ் அடுப்புகளில் பயன்படும் மின்காந்த அலை எது?",
+    "options": [
+      { "key": "A", "text": "Infrared rays" },
+      { "key": "B", "text": "Microwaves (நுண்ணலைகள்)" },
+      { "key": "C", "text": "Radio waves" },
+      { "key": "D", "text": "Ultraviolet rays" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Microwaves (produced by klystrons and magnetrons) have wavelengths between 1 mm and 0.1 m, making them ideal for aircraft radar navigation and heating food.",
+    "explanation_ta": "நுண்ணலைகள் (Microwaves) ரேடார் அமைப்புகள் மற்றும் நுண்ணலை அடுப்புகளில் உணவுப் பொருட்களை வெப்பப்படுத்தப் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which electromagnetic radiation is produced by hot bodies and commonly referred to as heat waves?",
+    "question_text_ta": "வெப்பமான பொருட்களால் உமிழப்படும் 'வெப்பக் கதிர்கள்' என அழைக்கப்படும் மின்காந்த அலைகள் எவை?",
+    "options": [
+      { "key": "A", "text": "Ultraviolet rays" },
+      { "key": "B", "text": "Infrared radiation (அகச்சிவப்புக் கதிர்கள்)" },
+      { "key": "C", "text": "X-rays" },
+      { "key": "D", "text": "Gamma rays" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Infrared (IR) radiation is produced by thermal vibration of atoms in hot bodies and is readily absorbed by water molecules, producing heat.",
+    "explanation_ta": "அகச்சிவப்புக் கதிர்கள் வெப்பமான மூலக்கூறுகளின் அதிர்வுகளால் உருவாக்கப்பட்டு வெப்பத்தை ஏற்படுத்துவதால் வெப்பக் கதிர்கள் என அழைக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "Which layer of the atmosphere absorbs harmful solar ultraviolet (UV) radiation?",
+    "question_text_ta": "சூரியனிலிருந்து வரும் ஆபத்தான புறஊதாக் கதிர்களை (UV) உறிஞ்சும் வளிமண்டல அடுக்கு எது?",
+    "options": [
+      { "key": "A", "text": "Troposphere" },
+      { "key": "B", "text": "Ozone layer in stratosphere (ஓசோன் படலம்)" },
+      { "key": "C", "text": "Ionosphere" },
+      { "key": "D", "text": "Mesosphere" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The stratospheric ozone (O₃) layer absorbs solar UV radiation, shielding organisms on Earth from biological damage.",
+    "explanation_ta": "ஸ்ட்ரேடோஸ்பியரில் உள்ள ஓசோன் படலம் தீங்கு விளைவிக்கும் புறஊதாக் கதிர்களை உறிஞ்சி பூமியைப் பாதுகாக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "X-rays are generated in laboratory tubes when high-velocity electrons strike which target?",
+    "question_text_ta": "ஆய்வகக் குழாய்களில் அதிவேக எலக்ட்ரான்கள் எந்த இலக்கைத் தாக்கும்போது எக்ஸ்-கதிர்கள் உருவாகின்றன?",
+    "options": [
+      { "key": "A", "text": "Low atomic weight gas" },
+      { "key": "B", "text": "High atomic weight metallic target like Tungsten (டங்ஸ்டன் போன்ற உயர் அணு எடையுள்ள உலோகம்)" },
+      { "key": "C", "text": "Liquid mercury" },
+      { "key": "D", "text": "Insulating graphite" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "When rapidly moving electrons are stopped abruptly by a dense metal target of high atomic number (like tungsten/molybdenum), X-rays are emitted as Bremsstrahlung radiation.",
+    "explanation_ta": "அதிவேக எலக்ட்ரான்கள் டங்ஸ்டன் போன்ற அதிக அணு எண் கொண்ட உலோக இலக்கைத் தாக்கி திடீரென நிறுத்தப்படும் போது எக்ஸ்-கதிர்கள் உருவாகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "What is the approximate wavelength range of visible light detected by the human eye?",
+    "question_text_ta": "மனிதக் கண்களால் உணரக்கூடிய கட்புலனாகும் ஒளியின் தோராயமான அலைநீள வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "400 nm to 700 nm (4000 Å to 7000 Å)" },
+      { "key": "B", "text": "1 nm to 100 nm" },
+      { "key": "C", "text": "700 nm to 1 mm" },
+      { "key": "D", "text": "0.01 nm to 1 nm" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The visible spectrum spans from violet (~400 nm) to red (~700 nm).",
+    "explanation_ta": "கட்புலனாகும் ஒளியின் அலைநீள வரம்பு சுமார் 400 nm (ஊதா) முதல் 700 nm (சிகப்பு) வரை அமையும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "The dark absorption lines observed across the continuous solar spectrum are called:",
+    "question_text_ta": "சூரியனின் தொடர் நிறமாலையில் காணப்படும் கரும் உறிஞ்சு வரிகள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Balmer lines" },
+      { "key": "B", "text": "Fraunhofer lines (ஃபிரான்ஹோஃபர் வரிகள்)" },
+      { "key": "C", "text": "Raman lines" },
+      { "key": "D", "text": "Lyman lines" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Fraunhofer lines are dark absorption lines caused by vapors in the cooler outer solar atmosphere absorbing specific characteristic wavelengths emitted by the hot core.",
+    "explanation_ta": "சூரியனின் ஒளிமண்டலத்தைச் சுற்றியுள்ள வாயுக்களால் உறிஞ்சப்பட்டு தோன்றும் இருண்ட வரிகள் ஃபிரான்ஹோஃபர் வரிகள் எனப்படும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "What is the total energy density (u) of an electromagnetic wave in free space in terms of electric and magnetic fields?",
+    "question_text_ta": "வெற்றிடத்தில் மின்காந்த அலையின் மொத்த ஆற்றல் அடர்த்தி (u) யாது?",
+    "options": [
+      { "key": "A", "text": "u = (1/2) ε₀ E² + B² / (2 μ₀)" },
+      { "key": "B", "text": "u = ε₀ E² + μ₀ B²" },
+      { "key": "C", "text": "u = (1/2) ε₀ E² - B² / (2 μ₀)" },
+      { "key": "D", "text": "u = E · B / μ₀" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Total energy density is equally split between electric and magnetic components: u = u_E + u_B = (1/2) ε₀ E² + B² / (2 μ₀).",
+    "explanation_ta": "மொத்த ஆற்றல் அடர்த்தியானது மின் மற்றும் காந்த ஆற்றல் அடர்த்திகளின் கூடுதலாகும்: u = (1/2) ε₀ E² + B² / (2 μ₀)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "question_text_en": "An electric incandescent lamp, incandescent molten solid, or candle flame produces which type of spectrum?",
+    "question_text_ta": "வெண்சுடர் மின்விளக்கு அல்லது உருகிய திண்மங்கள் எந்த வகை நிறமாலையை உமிழ்கின்றன?",
+    "options": [
+      { "key": "A", "text": "Continuous emission spectrum (தொடர் உமிழ்வு நிறமாலை)" },
+      { "key": "B", "text": "Line emission spectrum" },
+      { "key": "C", "text": "Band absorption spectrum" },
+      { "key": "D", "text": "Line absorption spectrum" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Incandescent solids, liquids, and carbon arcs produce a continuous emission spectrum containing all visible wavelengths without interruption.",
+    "explanation_ta": "வெண்சுடர் விளக்குகள் இடைவெளியின்றி அனைத்து அலைநீளங்களையும் கொண்ட தொடர் உமிழ்வு நிறமாலையைத் (Continuous emission spectrum) தருகின்றன."
+  }
+]

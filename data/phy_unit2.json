@@ -1,0 +1,302 @@
+[
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The drift velocity acquired per unit electric field is known as:",
+    "question_text_ta": "ஓரலகு மின்புலத்தினால் பெறப்படும் இழுப்புத் திசைவேகம் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Current density (மின்னோட்ட அடர்த்தி)" },
+      { "key": "B", "text": "Conductivity (மின்கடத்துத்திறன்)" },
+      { "key": "C", "text": "Mobility (இயக்க எண்)" },
+      { "key": "D", "text": "Relaxation time (தளர்வு நேரம்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Mobility (μ) is defined as the magnitude of drift velocity acquired per unit electric field: μ = |v_d| / E.",
+    "explanation_ta": "ஓரலகு மின்புலத்தினால் எலக்ட்ரான்கள் பெறும் இழுப்புத் திசைவேகத்தின் எண்மதிப்பு இயக்க எண் (μ) எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "What is the SI unit of mobility of an electric charge?",
+    "question_text_ta": "மின்னூட்டத்தின் இயக்க எண்ணின் (Mobility) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "m² V⁻¹ s⁻¹" },
+      { "key": "B", "text": "m V⁻¹ s⁻¹" },
+      { "key": "C", "text": "m² V s⁻¹" },
+      { "key": "D", "text": "m s⁻¹" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "μ = v_d / E = (m s⁻¹) / (V m⁻¹) = m² V⁻¹ s⁻¹.",
+    "explanation_ta": "இயக்க எண்ணின் அலகு (m s⁻¹) / (V m⁻¹) = m² V⁻¹ s⁻¹ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The macroscopic form of Ohm's law is represented by which equation?",
+    "question_text_ta": "ஓம் விதியின் நுண்நோக்கி வடிவம் அல்லாத பொதுவான (Macroscopic) வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "J = σ E" },
+      { "key": "B", "text": "V = I R" },
+      { "key": "C", "text": "I = n A e v_d" },
+      { "key": "D", "text": "E = ρ J" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "V = I R is the macroscopic form of Ohm's law, while J = σ E represents the microscopic form.",
+    "explanation_ta": "V = IR என்பது ஓம் விதியின் பொதுவான பருப்பொருள் வடிவமாகும்; J = σE என்பது நுண்நோக்கி வடிவமாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "If a wire of resistance R is stretched uniformly to n times its original length, its new resistance becomes:",
+    "question_text_ta": "R மின்தடையுள்ள ஒரு கம்பி சீராக அதன் அசல் நீளத்தைப் போல n மடங்கு நீட்டப்பட்டால் அதன் புதிய மின்தடை:",
+    "options": [
+      { "key": "A", "text": "n R" },
+      { "key": "B", "text": "R / n" },
+      { "key": "C", "text": "n² R" },
+      { "key": "D", "text": "R / n²" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "When stretched, volume remains constant (A'l' = Al). If l' = nl, then A' = A/n. Thus R' = ρ(l'/A') = ρ(nl / (A/n)) = n² R.",
+    "explanation_ta": "கம்பியின் பருமன் மாறாதிருப்பதால் நீளம் n மடங்காகும்போது குறுக்குவெட்டுப் பரப்பு A/n ஆகும்; எனவே மின்தடை n² R ஆக அதிகரிக்கும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The temperature coefficient of resistance is negative for which of the following materials?",
+    "question_text_ta": "பின்வரும் பொருட்களில் எதற்கு மின்தடை வெப்பநிலை எண் எதிர்க்குறி மதிப்பைக் கொண்டிருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Copper (செம்பு)" },
+      { "key": "B", "text": "Aluminium (அலுமினியம்)" },
+      { "key": "C", "text": "Semiconductors (குறைக்கடத்திகள்)" },
+      { "key": "D", "text": "Nichrome (நிக்ரோம்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In semiconductors, increasing temperature releases more charge carriers, decreasing resistance (negative temperature coefficient).",
+    "explanation_ta": "குறைக்கடத்திகளில் வெப்பநிலை உயரும்போது மின்னூட்ட ஊர்திகள் அதிகரித்து மின்தடை குறைவதால் மின்தடை வெப்பநிலை எண் எதிர்க்குறியைப் பெறுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Materials having zero electrical resistance below a critical temperature are called:",
+    "question_text_ta": "ஒரு குறிப்பிட்ட மாறுநிலை வெப்பநிலைக்குக் கீழே சுழி மின்தடையைப் பெறும் பொருட்கள் எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Insulators (மின்காப்பான்கள்)" },
+      { "key": "B", "text": "Superconductors (மீக்கடத்திகள்)" },
+      { "key": "C", "text": "Semiconductors" },
+      { "key": "D", "text": "Thermistors" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Superconductors exhibit exactly zero electrical resistivity below a transition temperature T_c.",
+    "explanation_ta": "மாறுநிலை வெப்பநிலைக்குக் கீழே முழுமையான சுழி மின்தடையை வெளிப்படுத்தும் பொருட்கள் மீக்கடத்திகள் எனப்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Kirchhoff's first rule (Junction rule) at an electric junction is a direct consequence of:",
+    "question_text_ta": "ஒரு மின்சுற்றின் சந்தியில் கிர்க்காஃபின் முதல் விதி (சந்தி விதி) எதன் நேரடி விளைவாகும்?",
+    "options": [
+      { "key": "A", "text": "Conservation of energy" },
+      { "key": "B", "text": "Conservation of electric charge (மின்னூட்ட அழிவின்மை விதி)" },
+      { "key": "C", "text": "Conservation of momentum" },
+      { "key": "D", "text": "Conservation of angular momentum" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Charge cannot accumulate at a circuit junction, so total entering current equals total leaving current (conservation of charge).",
+    "explanation_ta": "மின்சுற்றின் எந்தச் சந்தியிலும் மின்னூட்டம் தேங்க முடியாது என்பதால் இது மின்னூட்ட அழிவின்மை விதியைக் குறிக்கிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Kirchhoff's second rule (Loop rule) is based on which fundamental conservation law?",
+    "question_text_ta": "கிர்க்காஃபின் இரண்டாவது விதி (சுற்று விதி) எந்த அடிப்படை மாறா விதியை அடிப்படையாகக் கொண்டது?",
+    "options": [
+      { "key": "A", "text": "Conservation of energy (ஆற்றல் அழிவின்மை விதி)" },
+      { "key": "B", "text": "Conservation of charge" },
+      { "key": "C", "text": "Conservation of linear momentum" },
+      { "key": "D", "text": "Conservation of mass" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The algebraic sum of potential differences in any closed loop must equal zero, representing conservation of energy.",
+    "explanation_ta": "ஒரு மூடிய சுற்றில் உள்ள மின்னழுத்த வேறுபாடுகளின் குறியியல் கூட்டுத்தொகை சுழியாகும்; இது ஆற்றல் அழிவின்மை விதியை அடிப்படையாகக் கொண்டது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "What is the balancing condition for a Wheatstone bridge consisting of resistances P, Q, R, and S?",
+    "question_text_ta": "P, Q, R, S ஆகிய மின்தடைகளைக் கொண்ட வீட்ஸ்டோன் சமனச் சுற்றின் சமநிலைக்கான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "P / Q = R / S" },
+      { "key": "B", "text": "P · Q = R · S" },
+      { "key": "C", "text": "P + Q = R + S" },
+      { "key": "D", "text": "P / R = S / Q" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When the galvanometer shows zero deflection, the potentials across bridge arms balance such that P / Q = R / S.",
+    "explanation_ta": "கால்வனோமீட்டரில் சுழி விலகல் ஏற்படும் போது வீட்ஸ்டோன் சமனச் சுற்று சமநிலை பெறுகிறது: P / Q = R / S."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Why is a potentiometer preferred over an ordinary voltmeter for measuring EMF of a cell?",
+    "question_text_ta": "ஒரு மின்கலத்தின் மின்னியக்கு விசையை அளவிட வழக்கமான வோல்ட்மீட்டரை விட மின்னழுத்தமானி ஏன் சிறந்தது?",
+    "options": [
+      { "key": "A", "text": "It draws large current from the cell" },
+      { "key": "B", "text": "It draws no current at null balance condition (சுழி சமநிலையில் மின்னோட்டத்தை எடுப்பதில்லை)" },
+      { "key": "C", "text": "It has very low resistance" },
+      { "key": "D", "text": "It is portable and compact" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "At balance, a potentiometer draws zero current from the source under measurement, giving the exact open-circuit EMF.",
+    "explanation_ta": "சமநிலை புள்ளியில் மின்னழுத்தமானி அளவிடப்படும் மின்கலத்திலிருந்து எந்த மின்னோட்டத்தையும் எடுப்பதில்லை என்பதால் துல்லியமான EMF கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The heat produced in a resistor R carrying current I for time t is given by Joule's heating equation:",
+    "question_text_ta": "R மின்தடையில் t காலத்தில் பாயும் I மின்னோட்டத்தினால் உருவாகும் வெப்பத்திற்கான ஜூல் வெப்ப விதி சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "H = I R t" },
+      { "key": "B", "text": "H = I² R t" },
+      { "key": "C", "text": "H = I R² t" },
+      { "key": "D", "text": "H = V I² t" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Joule's law of heating states that heat dissipated is H = I² R t.",
+    "explanation_ta": "ஜூல் வெப்ப விதிப்படி மின்தடையில் தோன்றும் வெப்பம் H = I² R t ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The electrical energy consumed by a device of 1000 W operating for 1 hour equals:",
+    "question_text_ta": "1000 W மின்திறன் கொண்ட ஒரு மின்சாதனம் 1 மணி நேரம் இயங்கினால் நுகரப்படும் மின்னாற்றல்:",
+    "options": [
+      { "key": "A", "text": "1 kilowatt-hour (1 kWh / 1 யூனிட்)" },
+      { "key": "B", "text": "100 Joules" },
+      { "key": "C", "text": "3.6 × 10⁵ Joules" },
+      { "key": "D", "text": "1000 Joules" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J, which represents 1 commercial unit of electrical energy.",
+    "explanation_ta": "1000 வாட் திறன் கொண்ட சாதனம் 1 மணி நேரம் இயங்கினால் நுகரப்படும் ஆற்றல் 1 கிலோவாட் மணி (1 kWh அல்லது 3.6 × 10⁶ J) ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "In a meter bridge experiment with a 10 Ω standard resistor in the right gap, the null point is obtained at 40 cm from the zero end. The unknown resistance is:",
+    "question_text_ta": "மீட்டர் சமனச்சுற்று சோதனையில் வலது இடைவெளியில் 10 Ω மின்தடை இணைக்கப்படும் போது இடப்பக்கத்திலிருந்து 40 cm-ல் சுழிவிலகல் கிடைத்தால் தெரியாத மின்தடை:",
+    "options": [
+      { "key": "A", "text": "6.67 Ω" },
+      { "key": "B", "text": "15 Ω" },
+      { "key": "C", "text": "4 Ω" },
+      { "key": "D", "text": "25 Ω" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P / Q = l / (100 - l) => P / 10 = 40 / 60 => P = (4/6) × 10 = 6.67 Ω.",
+    "explanation_ta": "P = Q × (l / (100 - l)) சமன்பாட்டின்படி P = 10 × (40 / 60) = 6.67 Ω."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "What is the color sequence for a carbon resistor having resistance of 47 kΩ ± 5%?",
+    "question_text_ta": "47 kΩ ± 5% மதிப்பு கொண்ட ஒரு கார்பன் மின்தடையாக்கியின் வண்ண வளையங்களின் வரிசை என்ன?",
+    "options": [
+      { "key": "A", "text": "Yellow, Violet, Orange, Gold (மஞ்சள், ஊதா, ஆரஞ்சு, தங்கம்)" },
+      { "key": "B", "text": "Yellow, Violet, Red, Silver" },
+      { "key": "C", "text": "Orange, Violet, Yellow, Gold" },
+      { "key": "D", "text": "Green, Blue, Orange, Gold" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "4 = Yellow, 7 = Violet, 10³ (k) = Orange, ±5% tolerance = Gold.",
+    "explanation_ta": "மஞ்சள்=4, ஊதா=7, ஆரஞ்சு=10³, தங்கம்=±5%; எனவே வண்ண வரிசை மஞ்சள், ஊதா, ஆரஞ்சு, தங்கம் ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Three identical resistors each of resistance R are connected in parallel. Their equivalent resistance is:",
+    "question_text_ta": "R மதிப்பு கொண்ட மூன்று சமமான மின்தடையாக்கிகள் பக்க இணைப்பில் இணைக்கப்பட்டால் அவற்றின் தொகுபயன் மின்தடை:",
+    "options": [
+      { "key": "A", "text": "3 R" },
+      { "key": "B", "text": "R / 3" },
+      { "key": "C", "text": "R + 3" },
+      { "key": "D", "text": "9 R" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For identical resistors in parallel, 1/R_eq = 1/R + 1/R + 1/R = 3/R => R_eq = R / 3.",
+    "explanation_ta": "பக்க இணைப்பில் 1/R_p = 1/R + 1/R + 1/R = 3/R; எனவே தொகுபயன் மின்தடை R_p = R / 3."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "The internal resistance of a fresh primary cell can be experimentally determined using which instrument?",
+    "question_text_ta": "ஒரு முதன்மை மின்கலத்தின் அக மின்தடையைச் சோதனையின் மூலம் கண்டறியப் பயன்படும் கருவி எது?",
+    "options": [
+      { "key": "A", "text": "Ammeter" },
+      { "key": "B", "text": "Voltmeter" },
+      { "key": "C", "text": "Potentiometer (மின்னழுத்தமானி)" },
+      { "key": "D", "text": "Multimeter" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A potentiometer accurately measures the internal resistance r = R [(l₁ - l₂) / l₂] without drawing load current at null deflection.",
+    "explanation_ta": "மின்னழுத்தமானியின் சமன்செய் நீளங்களை ஒப்பிட்டு r = R [(l₁ - l₂) / l₂] சமன்பாட்டின் மூலம் அகமின்தடையைத் துல்லியமாக அளவிடலாம்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Two electric bulbs rated 40 W, 220 V and 60 W, 220 V are connected in series across a 220 V supply. Which bulb will glow brighter?",
+    "question_text_ta": "40 W, 220 V மற்றும் 60 W, 220 V கொண்ட இரு மின்விளக்குகள் தொடரிணைப்பில் 220 V மின்னழுத்தத்தில் இணைக்கப்பட்டால் எது அதிக ஒளிர்வை தரும்?",
+    "options": [
+      { "key": "A", "text": "40 W bulb (40 W விளக்கு)" },
+      { "key": "B", "text": "60 W bulb" },
+      { "key": "C", "text": "Both will glow equally bright" },
+      { "key": "D", "text": "Neither will glow" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "R = V² / P, so the 40 W bulb has higher resistance. In series connection, both carry identical current I, and P_dissipated = I² R. The higher resistance (40 W bulb) dissipates more power and glows brighter.",
+    "explanation_ta": "R = V²/P என்பதால் 40W விளக்கின் மின்தடை அதிகம்; தொடரிணைப்பில் மின்னோட்டம் சமம் என்பதால் (P = I²R) 40W விளக்கு அதிக ஒளிர்வை வெளிப்படுத்தும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "What is the typical order of magnitude of drift velocity of conduction electrons in a metal wire carrying standard current?",
+    "question_text_ta": "மின்னோட்டம் பாயும் ஒரு உலோகக் கடத்தியில் கட்டுறா எலக்ட்ரான்களின் இழுப்புத் திசைவேகத்தின் சராசரி வரிசை என்ன?",
+    "options": [
+      { "key": "A", "text": "10⁶ m s⁻¹" },
+      { "key": "B", "text": "10⁻⁴ m s⁻¹ (சுமார் 10⁻⁴ m s⁻¹)" },
+      { "key": "C", "text": "10² m s⁻¹" },
+      { "key": "D", "text": "3 × 10⁸ m s⁻¹" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Drift velocity of conduction electrons in typical metallic conductors is slow, approximately on the order of 10⁻⁴ m s⁻¹ (or ~1 mm/s).",
+    "explanation_ta": "கடத்தியில் எலக்ட்ரான்களின் இழுப்புத் திசைவேகம் மிக மெதுவானது; அதன் மதிப்பு தோராயமாக 10⁻⁴ m s⁻¹ வரிசையில் இருக்கும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "Electric current density J is defined as which type of physical quantity?",
+    "question_text_ta": "மின்னோட்ட அடர்த்தி J என்பது எத்தகைய இயற்பியல் அளவு?",
+    "options": [
+      { "key": "A", "text": "Scalar quantity" },
+      { "key": "B", "text": "Vector quantity (வெக்டர் அளவு)" },
+      { "key": "C", "text": "Dimensionless quantity" },
+      { "key": "D", "text": "Fundamental unit" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "While electric current is a scalar, current density J = I / A is a vector quantity oriented in the direction of the electric field.",
+    "explanation_ta": "மின்னோட்டம் ஒரு ஸ்கேலார் அளவாகும்; ஆனால் ஓரலகு பரப்பில் பாயும் மின்னோட்ட அடர்த்தி (J) ஒரு வெக்டர் அளவாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "question_text_en": "In Seebeck effect, the direction of thermoelectric current at the cold junction in a copper-iron (Cu-Fe) thermocouple is from:",
+    "question_text_ta": "சீபெக் விளைவில் செம்பு-இரும்பு (Cu-Fe) வெப்ப மின்னிரட்டையில் குளிர்ந்த சந்தியில் வெப்ப மின்னோட்டம் எந்த உலோகத்திலிருந்து பாய்கிறது?",
+    "options": [
+      { "key": "A", "text": "Copper to Iron (Cu to Fe / செம்பிலிருந்து இரும்பு)" },
+      { "key": "B", "text": "Iron to Copper (Fe to Cu)" },
+      { "key": "C", "text": "No current flows" },
+      { "key": "D", "text": "Alternating back and forth" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a Cu-Fe thermocouple, the thermoelectric current flows from Copper to Iron through the cold junction.",
+    "explanation_ta": "Cu-Fe வெப்ப மின்னிரட்டையில் குளிர்ந்த சந்தியின் வழியாக மின்னோட்டம் செம்பிலிருந்து இரும்பை (Cu to Fe) நோக்கிப் பாயும்."
+  }
+]

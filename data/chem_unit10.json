@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The simultaneous occurrence of both adsorption and absorption in a system is referred to as:",
+    "question_text_ta": "ஒரே அமைப்பில் பரப்புக் கவர்ச்சி மற்றும் உட்கவர்தல் ஆகிய இரண்டும் ஒரே நேரத்தில் நிகழ்வது எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Sorption (கவர்தல்)" },
+      { "key": "B", "text": "Occlusion" },
+      { "key": "C", "text": "Desorption" },
+      { "key": "D", "text": "Chemisorption" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "J.W. McBain introduced the term 'sorption' to describe the combined phenomenon where both surface adsorption and bulk absorption occur simultaneously.",
+    "explanation_ta": "பரப்புக் கவர்ச்சி மற்றும் உட்கவர்தல் ஆகிய இரண்டும் ஒரே நேரத்தில் நிகழும் நிகழ்வைக் குறிக்க மெக்பெயின் 'கவர்தல்' (Sorption) என்ற சொல்லைப் பயன்படுத்தினார்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following thermodynamic condition is strictly TRUE for any spontaneous adsorption process?",
+    "question_text_ta": "தன்னிச்சையாக நிகழும் எந்தவொரு பரப்புக் கவர்ச்சி செயல்முறைக்கும் பின்வரும் எந்த வெப்ப இயக்கவியல் நிபந்தனை சரியானது?",
+    "options": [
+      { "key": "A", "text": "ΔH < 0, ΔS < 0, and ΔG < 0 (வெப்ப உமிழ் செயல்முறை, என்ட்ரோபி குறைகிறது)" },
+      { "key": "B", "text": "ΔH > 0, ΔS > 0, and ΔG < 0" },
+      { "key": "C", "text": "ΔH < 0, ΔS > 0, and ΔG > 0" },
+      { "key": "D", "text": "ΔH = 0, ΔS < 0, and ΔG = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Adsorption is spontaneous (ΔG < 0). Molecules adhere to the surface, reducing randomness (ΔS < 0). Since ΔG = ΔH - TΔS, for ΔG to be negative, ΔH must be negative (exothermic).",
+    "explanation_ta": "மூலக்கூறுகள் பரப்பில் தங்குவதால் ஒழுங்கற்ற தன்மை குறைகிறது (ΔS < 0); செயல்முறை தன்னிச்சையாக நிகழ (ΔG < 0) பரப்புக் கவர்ச்சி எப்போதும் வெப்ப உமிழ் வினையாகவே (ΔH < 0) இருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following gases is most readily adsorbed on the surface of activated charcoal at a given temperature?",
+    "question_text_ta": "குறிப்பிட்ட வெப்பநிலையில் கிளர்வுற்ற மரக்கரியின் பரப்பில் மிக எளிதாகப் பரப்புக் கவரப்படும் வாயு எது?",
+    "options": [
+      { "key": "A", "text": "SO₂ (Critical temperature T_c = 430 K / சல்பர் டை ஆக்சைடு)" },
+      { "key": "B", "text": "CH₄ (T_c = 190 K)" },
+      { "key": "C", "text": "N₂ (T_c = 126 K)" },
+      { "key": "D", "text": "H₂ (T_c = 33 K)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Easily liquefiable gases with higher critical temperatures (T_c) possess stronger intermolecular van der Waals forces and are adsorbed to a greater extent. SO₂ has the highest critical temperature.",
+    "explanation_ta": "அதிக மாறுநிலை வெப்பநிலை (T_c) கொண்ட எளிதில் நீர்மமாகக்கூடிய வாயுக்களுக்கு வாண்டர் வால்ஸ் கவர்ச்சி விசை அதிகம் என்பதால் SO₂ மிக எளிதில் பரப்புக் கவரப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following characteristics does NOT belong to physical adsorption (physisorption)?",
+    "question_text_ta": "பின்வருவனவற்றுள் இயற்பியல் பரப்புக் கவர்ச்சியின் பண்பு அல்லாதது எது?",
+    "options": [
+      { "key": "A", "text": "High specificity towards adsorbate (அதிக தெரிவுத்திறன் - இது வேதிப் பரப்புக் கவர்ச்சியின் பண்பு)" },
+      { "key": "B", "text": "Reversible in nature" },
+      { "key": "C", "text": "Forms multimolecular layers at high pressure" },
+      { "key": "D", "text": "Low heat of adsorption (20 - 40 kJ mol⁻¹)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Physisorption is non-specific because van der Waals forces exist universally between all adsorbents and adsorbates. Chemisorption, on the other hand, is highly specific.",
+    "explanation_ta": "இயற்பியல் பரப்புக் கவர்ச்சியில் வாண்டர் வால்ஸ் விசைகள் செயல்படுவதால் அது எந்த குறிப்பிட்ட வாயுவிற்கும் தெரிவுத்திறனைக் கொண்டிருப்பதில்லை (Non-specific)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "According to Freundlich adsorption isotherm, a plot of log(x/m) against log p gives a straight line with slope equal to:",
+    "question_text_ta": "ஃபிரண்ட்லிச் பரப்புக் கவர்ச்சி சமன்பாட்டின்படி log(x/m) மற்றும் log p வரைபடத்தின் சாய்வு எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "1 / n" },
+      { "key": "B", "text": "log k" },
+      { "key": "C", "text": "n" },
+      { "key": "D", "text": "k" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Freundlich equation is x/m = k p^(1/n). Taking log: log(x/m) = log k + (1/n) log p. Comparing with y = c + mx, slope is 1/n and y-intercept is log k.",
+    "explanation_ta": "log(x/m) = log k + (1/n) log p சமன்பாட்டின்படி நேர்கோட்டின் சாய்வு 1/n ஆகவும், வெட்டுத்துண்டு log k ஆகவும் இருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "In the Freundlich adsorption isotherm equation x/m = k p^(1/n), the value of 1/n lies in the range of:",
+    "question_text_ta": "ஃபிரண்ட்லிச் சமன்பாட்டில் (x/m = k p^(1/n)) 1/n-ன் மதிப்பு பொதுவாக எந்த வரம்பிற்குள் அமையும்?",
+    "options": [
+      { "key": "A", "text": "0 to 1 (பூஜ்ஜியம் முதல் 1 வரை)" },
+      { "key": "B", "text": "1 to 2" },
+      { "key": "C", "text": "-1 to 0" },
+      { "key": "D", "text": "Always equal to 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The value of 1/n varies between 0 (adsorption independent of pressure at high pressure) and 1 (adsorption directly proportional to pressure at low pressure).",
+    "explanation_ta": "1/n மதிப்பு 0 முதல் 1 வரை மாறுபடும்; குறைந்த அழுத்தத்தில் 1/n = 1 ஆகவும், உயர் அழுத்தத்தில் 1/n = 0 ஆகவும் அமையும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following is a key limitation of the Freundlich adsorption isotherm?",
+    "question_text_ta": "ஃபிரண்ட்லிச் பரப்புக் கவர்ச்சி சமன்பாட்டின் முதன்மையான வரம்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "It fails at high pressures and is purely empirical (உயர் அழுத்தத்தில் பொருந்தாது மற்றும் பரிசோதனை அடிப்படையிலானது)" },
+      { "key": "B", "text": "It applies only to chemisorption" },
+      { "key": "C", "text": "It does not apply to adsorption from solutions" },
+      { "key": "D", "text": "It assumes formation of multimolecular layers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Freundlich isotherm is purely empirical and holds valid only over a limited moderate pressure range; it fails at high pressure where saturation occurs.",
+    "explanation_ta": "ஃபிரண்ட்லிச் சமன்பாடு அனுபவபூர்வமானது மற்றும் நடுத்தர அழுத்தத்தில் மட்டுமே பொருந்தும்; உயர் அழுத்தத்தில் பரப்புக் கவர்ச்சி தெவிட்டிய நிலையை அடைவதால் இச்சமன்பாடு பொருந்தாது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "In the Haber process for ammonia synthesis, molybdenum (Mo) is added along with finely divided iron (Fe). Here, molybdenum acts as a:",
+    "question_text_ta": "ஹேபர் முறையில் அம்மோனியா தயாரிக்கும் போது இரும்புடன் மாலிப்டினம் (Mo) சேர்க்கப்படுகிறது; இதில் மாலிப்டினம் எவ்வாறாகச் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Catalytic promoter (வினையூக்கி உயர்த்தி)" },
+      { "key": "B", "text": "Catalytic poison" },
+      { "key": "C", "text": "Primary catalyst" },
+      { "key": "D", "text": "Negative catalyst" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A promoter is a substance that is not a catalyst itself but enhances the activity of the catalyst. Molybdenum enhances the catalytic activity of iron in the Haber process.",
+    "explanation_ta": "மாலிப்டினம் தானே வினையூக்கியாகச் செயல்படாமல் வினையூக்கியான இரும்பின் வினைபுரியும் திறனை மேலும் அதிகரிப்பதால் இது வினையூக்கி உயர்த்தி எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "In the Contact process for manufacture of sulphuric acid, trace amounts of arsenic oxide (As₂O₃) decrease the efficiency of the platinum catalyst. As₂O₃ acts as a:",
+    "question_text_ta": "தொடு முறையில் கந்தக அமிலம் தயாரிப்பில் பிளாட்டின வினையூக்கியின் திறனைக் குறைக்கும் ஆர்சனிக் ஆக்சைடு (As₂O₃) எவ்வாறாகச் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Catalytic poison (வினையூக்கி நச்சு)" },
+      { "key": "B", "text": "Promoter" },
+      { "key": "C", "text": "Auto-catalyst" },
+      { "key": "D", "text": "Induced catalyst" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A catalytic poison preferential adsorbs strongly on active centers of the catalyst surface, blocking reactant molecules and destroying catalytic activity.",
+    "explanation_ta": "ஆர்சனிக் ஆக்சைடு பிளாட்டினத்தின் கிளர்வுற்ற மையங்களின் மீது தீவிரமாகப் படிந்து வினைபடு பொருட்கள் அணுகுவதைத் தடுப்பதால் இது வினையூக்கி நச்சு எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "In the oxidation of oxalic acid by acidified KMnO₄, the reaction is initially slow but accelerates rapidly as the reaction proceeds. This is due to:",
+    "question_text_ta": "அமிலம் கலந்த KMnO₄ கொண்டு ஆக்சாலிக் அமிலத்தை ஆக்சிஜனேற்றம் செய்யும் வினை தொடக்கத்தில் மெதுவாகவும் பின்னர் மிக வேகமாகவும் நடைபெறக் காரணம்:",
+    "options": [
+      { "key": "A", "text": "Auto-catalysis by Mn²⁺ ions formed as a product (Mn²⁺ அயனிகள் சுய-வினையூக்கியாகச் செயல்படுதல்)" },
+      { "key": "B", "text": "Negative catalysis" },
+      { "key": "C", "text": "Enzyme activation" },
+      { "key": "D", "text": "Decrease in temperature" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In auto-catalysis, one of the reaction products acts as a catalyst for that same reaction. Here, Mn²⁺ ions formed during the reaction act as an auto-catalyst.",
+    "explanation_ta": "வினையில் உருவாகும் விளைபொருளான Mn²⁺ அயனிகள் அதே வினைக்கு வினையூக்கியாகச் செயல்பட்டு வேகத்தை அதிகரிப்பதால் இது சுய-வினையூக்கம் (Auto-catalysis) எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "In enzyme kinetics, what does the Michaelis-Menten constant (K_m) represent?",
+    "question_text_ta": "நொதி இயக்கவியலில் மைக்கேலிஸ்-மென்டன் மாறிலி (K_m) எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Substrate concentration at which the reaction velocity is half of its maximum value (V_max / 2)" },
+      { "key": "B", "text": "Maximum reaction velocity V_max" },
+      { "key": "C", "text": "Enzyme concentration" },
+      { "key": "D", "text": "Dissociation constant of enzyme-product complex" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "K_m is the substrate concentration [S] at which the rate of the enzyme-catalyzed reaction reaches exactly half of its maximum rate: v = V_max / 2.",
+    "explanation_ta": "மைக்கேலிஸ்-மென்டன் மாறிலி (K_m) என்பது நொதி வினையின் வேகம் அதன் பெரும மதிப்பில் பாதியை (V_max/2) அடையும் போதுள்ள வினைபடு பொருளின் (Substrate) செறிவாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "What is the typical diameter particle size range of the dispersed phase in a colloidal system?",
+    "question_text_ta": "கூழ்ம அமைப்பில் உள்ள பிரிகை நிலைத் துகள்களின் சராசரி விட்டம் எந்த வரம்பிற்குள் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "1 nm to 1000 nm (10 Å to 10,000 Å / 1 முதல் 1000 நானோமீட்டர்)" },
+      { "key": "B", "text": "Less than 1 nm" },
+      { "key": "C", "text": "Greater than 1000 nm" },
+      { "key": "D", "text": "0.01 nm to 0.1 nm" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Colloidal particle diameters range between 1 nm (10⁻⁹ m) and 1000 nm (10⁻⁶ m). True solution particles are < 1 nm, while suspensions have particles > 1000 nm.",
+    "explanation_ta": "கூழ்மத் துகள்களின் உருவளவு 1 nm முதல் 1000 nm வரை இருக்கும்; 1 nm-க்கு கீழ் இருப்பது உண்மைக்கரைசல் மற்றும் 1000 nm-க்கு மேல் இருப்பது தொங்கலாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Butter, cheese, and jellies are colloidal systems classified as:",
+    "question_text_ta": "வெண்ணெய், பாலாடைக்கட்டி மற்றும் ஜெல்லி ஆகியவை எந்த வகை கூழ்மத்திற்கு எடுத்துக்காட்டுகளாகும்?",
+    "options": [
+      { "key": "A", "text": "Gel (Liquid dispersed in Solid / திண்மத்தில் நீர்மம்)" },
+      { "key": "B", "text": "Sol (Solid dispersed in Liquid)" },
+      { "key": "C", "text": "Emulsion (Liquid in Liquid)" },
+      { "key": "D", "text": "Solid sol (Solid in Solid)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A gel is a colloidal system in which a liquid is dispersed in a solid dispersion medium (e.g., butter, cheese, jellies).",
+    "explanation_ta": "திண்மப் பிரிகையூடகத்தில் நீர்மப் பிரிகை நிலை அமைந்த கூழ்ம அமைப்புகள் 'களி' (Gel) என அழைக்கப்படுகின்றன (எ.கா. வெண்ணெய், ஜெல்லி)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following is an example of an aerosol colloid?",
+    "question_text_ta": "பின்வருவனவற்றுள் தூசிப்படலம் (Aerosol) கூழ்மத்திற்கு சிறந்த எடுத்துக்காட்டு எது?",
+    "options": [
+      { "key": "A", "text": "Fog, mist, and clouds (பனிமூட்டம், மேகம்)" },
+      { "key": "B", "text": "Pumice stone" },
+      { "key": "C", "text": "Milk" },
+      { "key": "D", "text": "Paints" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An aerosol consists of liquid or solid particles dispersed in a gaseous dispersion medium (e.g., fog, mist, smoke, clouds).",
+    "explanation_ta": "வாயுப் பிரிகையூடகத்தில் நீர்மம் அல்லது திண்மத் துகள்கள் பரவியுள்ள கூழ்மம் தூசிப்படலம் (Aerosol) எனப்படும் (எ.கா. மூடுபனி, மேகம், புகை)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The process of converting a freshly prepared precipitate into a colloidal sol by shaking it with a dispersion medium in the presence of a small amount of an electrolyte is called:",
+    "question_text_ta": "புதிதாக தயாரிக்கப்பட்ட வீழ்படிவுடன் சிறிதளவு மின்பகுளியைச் சேர்த்து குலுக்குவதன் மூலம் அதனை கூழ்மமாக மாற்றும் முறை:",
+    "options": [
+      { "key": "A", "text": "Peptization (கூழ்மமாக்கல்)" },
+      { "key": "B", "text": "Dialysis" },
+      { "key": "C", "text": "Coagulation" },
+      { "key": "D", "text": "Condensation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Peptization occurs when a precipitate preferentially adsorbs a common ion from the added electrolyte (peptizing agent), developing electrostatic repulsion that breaks the precipitate into colloidal particles.",
+    "explanation_ta": "மின்பகுளியிலுள்ள ஒரு குறிப்பிட்ட அயனியை வீழ்படிவு பரப்புக் கவர்ந்து கொள்வதால் ஏற்படும் விலக்கு விசை காரணமாக வீழ்படிவு கூழ்மமாக மாறுவது கூழ்மமாக்கல் எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Colloidal sols of noble metals such as Gold, Platinum, and Silver are prepared by which dispersion technique?",
+    "question_text_ta": "தங்கம், பிளாட்டினம் போன்ற விலைமதிப்பற்ற உலோகங்களின் கூழ்மங்கள் எந்தப் பிரிகை முறையில் தயாரிக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Bredig's electro-dispersion arc method (பிரெடிக்கின் வில் முறை)" },
+      { "key": "B", "text": "Ultrasonic dispersion" },
+      { "key": "C", "text": "Peptization" },
+      { "key": "D", "text": "Chemical reduction" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Bredig's arc method, an electric arc struck between metal electrodes submerged in cold water vaporizes metal atoms that immediately condense into colloidal particles, stabilized by traces of KOH.",
+    "explanation_ta": "பிரெடிக்கின் வில் முறையில் நீரில் வைக்கப்பட்டுள்ள உலோக மின்முனைகளுக்கு இடையே மின்சார வில்லினை ஏற்படுத்தி உலோக ஆவியை உடனே குளிரவைத்து உலோகக் கூழ்மங்கள் பெறப்படுகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The continuous rapid, random, zig-zag kinetic motion of colloidal particles in a dispersion medium observed under an ultramicroscope is called:",
+    "question_text_ta": "நுண்ணோக்கியில் கூழ்மத் துகள்கள் பிரிகையூடகத்தில் ஒழுங்கற்ற குறுக்கும் நெடுக்குமாக தொடர்ச்சியாக இயங்குவது எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Brownian movement (பிரவுனியன் இயக்கம்)" },
+      { "key": "B", "text": "Tyndall effect" },
+      { "key": "C", "text": "Electrophoresis" },
+      { "key": "D", "text": "Electro-osmosis" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Brownian movement is caused by unbalanced, continuous physical bombardment of colloidal particles by fast-moving molecules of the dispersion medium.",
+    "explanation_ta": "பிரிகையூடகம் வழங்கும் சீரற்ற மூலக்கூறு மோதல்களால் கூழ்மத் துகள்கள் தொடர்ச்சியாக குறுக்கும் நெடுக்குமாக இயங்குவது பிரவுனியன் இயக்கம் எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The scattering of light by colloidal particles when a beam of light passes through a colloidal solution, illuminating its path, is known as:",
+    "question_text_ta": "கூழ்மக் கரைசலின் வழியே ஒளிக்கற்றையைச் செலுத்தும் போது கூழ்மத் துகள்களினால் ஒளி சிதறடிக்கப்பட்டு ஒளிரும் பாதை தோன்றும் நிகழ்வு:",
+    "options": [
+      { "key": "A", "text": "Tyndall effect (டிண்டால் விளைவு)" },
+      { "key": "B", "text": "Raman effect" },
+      { "key": "C", "text": "Zeeman effect" },
+      { "key": "D", "text": "Stark effect" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Tyndall effect is the optical scattering of light by colloidal particles whose dimensions are comparable to the wavelength of incident light.",
+    "explanation_ta": "ஒளியின் அலைநீளத்திற்கு இணையான அளவுள்ள கூழ்மத் துகள்களால் ஒளிக்கற்றை சிதறடிக்கப்பட்டு ஒளிரும் கூம்பு தோன்றுவது டிண்டால் விளைவு எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The potential difference developed between the fixed compact layer and the mobile diffused layer of ions around a colloidal particle is termed:",
+    "question_text_ta": "கூழ்மத் துகளின் நிலையான அடுக்கு மற்றும் நகரும் பரவல் அடுக்கு ஆகியவற்றிற்கு இடையே தோன்றும் மின்னழுத்த வேறுபாடு:",
+    "options": [
+      { "key": "A", "text": "Electrokinetic potential or Zeta (ζ) potential (ஜீட்டா மின்னழுத்தம்)" },
+      { "key": "B", "text": "Electrode potential" },
+      { "key": "C", "text": "Streaming potential" },
+      { "key": "D", "text": "Overpotential" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the Helmholtz electrical double layer, the potential difference between the firmly bound stationary ion layer and the diffuse mobile layer in the medium is called the Zeta (ζ) potential.",
+    "explanation_ta": "ஹெல்ம்ஹோல்ட்ஸ் இரட்டை மின் அடுக்கில் நிலையான அடுக்கு மற்றும் பரவல் அடுக்கு ஆகியவற்றுக்கு இடையே உள்ள மின்னழுத்த வேறுபாடு ஜீட்டா (Zeta) மின்னழுத்தம் எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "The unidirectional migration of charged colloidal particles towards an oppositely charged electrode under the influence of an applied electric field is called:",
+    "question_text_ta": "செலுத்தப்படும் மின்புலத்தின் முன்னிலையில் மின்சுமை பெற்ற கூழ்மத் துகள்கள் எதிரெதிர் மின்முனையை நோக்கி நகரும் நிகழ்வு:",
+    "options": [
+      { "key": "A", "text": "Electrophoresis (மின்முனை கவர்ச்சி / அல்லது Cataphoresis)" },
+      { "key": "B", "text": "Electro-osmosis" },
+      { "key": "C", "text": "Dialysis" },
+      { "key": "D", "text": "Ultrafiltration" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Electrophoresis is the movement of charged colloidal particles toward cathode or anode under an electric field, confirming that colloidal particles carry electric charge.",
+    "explanation_ta": "மின்புலத்தினால் கூழ்மத் துகள்கள் மின்முனைகளை நோக்கி நகர்வது மின்முனை கவர்ச்சி (Electrophoresis) எனப்படும்; இது கூழ்மங்களின் மின்சுமையை உறுதி செய்கிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "According to the Hardy-Schulze rule, the coagulating or flocculating power of an active ion for a colloidal sol depends primarily on:",
+    "question_text_ta": "ஹார்டி-ஷூல்ஸ் விதிப்படி, கூழ்மத்தை வீழ்படிவாக்கும் (திரிக்கும்) அயனியின் ஆற்றல் முதன்மையாக எதனைச் சார்ந்தது?",
+    "options": [
+      { "key": "A", "text": "Magnitude of the valency (charge) of the flocculating ion (அயனியின் இணைதிறன் / மின்சுமையின் அளவு)" },
+      { "key": "B", "text": "Molecular weight of the electrolyte" },
+      { "key": "C", "text": "Solubility of the electrolyte" },
+      { "key": "D", "text": "Temperature of the solution" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Hardy-Schulze rule states that the coagulating power of an electrolyte is directly proportional to the fourth power of the valency of the active oppositely charged ion (e.g., Al³⁺ > Ba²⁺ > Na⁺ for negative sols).",
+    "explanation_ta": "திரிதலை ஏற்படுத்தும் அயனியின் இணைதிறன் (மின்சுமை) அதிகமாக இருக்கும் போது அதன் திரிக்கும் ஆற்றலும் பன்மடங்கு அதிகமாக இருக்கும் என ஹார்டி-ஷூல்ஸ் விதி கூறுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Which of the following electrolyte ions has the highest coagulating power for a negatively charged arsenious sulphide (As₂S₃) sol?",
+    "question_text_ta": "எதிர் மின்சுமை கொண்ட ஆர்சீனியஸ் சல்பைடு (As₂S₃) கூழ்மத்தைத் திரிக்க பின்வரும் அயனிகளில் அதிக ஆற்றல் கொண்டது எது?",
+    "options": [
+      { "key": "A", "text": "Al³⁺ (அலுமினியம் அயனி)" },
+      { "key": "B", "text": "Ba²⁺" },
+      { "key": "C", "text": "Na⁺" },
+      { "key": "D", "text": "PO₄³⁻" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a negatively charged sol, cations cause coagulation. By Hardy-Schulze rule, trivalent Al³⁺ has far higher coagulating efficiency than divalent Ba²⁺ and monovalent Na⁺.",
+    "explanation_ta": "எதிர்மின்சுமை கூழ்மத்திற்கு நேர்மின் அயனிகள் தேவை; ஹார்டி-ஷூல்ஸ் விதிப்படி இணைதிறன் வரிசை Al³⁺ > Ba²⁺ > Na⁺ என்பதால் Al³⁺ அதிக திறனுடையது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "What does the 'Gold Number' of a protective lyophilic colloid measure?",
+    "question_text_ta": "பாதுகாக்கும் கூழ்மத்தின் 'தங்க எண்' (Gold Number) எதனை அளவிட உதவுகிறது?",
+    "options": [
+      { "key": "A", "text": "Protective power of the lyophilic colloid against coagulation (கூழ்மத்தின் பாதுகாக்கும் திறன்)" },
+      { "key": "B", "text": "Amount of gold present in the colloid" },
+      { "key": "C", "text": "Electric charge on the gold sol" },
+      { "key": "D", "text": "Optical clarity of the gold sol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Gold number is the minimum milligrams of a lyophilic colloid needed to prevent coagulation of 10 mL of standard gold sol when 1 mL of 10% NaCl is added. Smaller gold number means higher protective power.",
+    "explanation_ta": "தங்க எண் என்பது ஒரு கூழ்மத்தின் பாதுகாக்கும் திறனைக் குறிக்கிறது; தங்க எண் குறைவாக உள்ள கூழ்மம் மிக அதிக பாதுகாக்கும் திறனைக் கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Milk is an emulsion classified as which type?",
+    "question_text_ta": "பால் என்பது எந்த வகை பால்மத்திற்கு (Emulsion) எடுத்துக்காட்டாகும்?",
+    "options": [
+      { "key": "A", "text": "Oil in Water type (O/W / நீரில் எண்ணெய் வகை)" },
+      { "key": "B", "text": "Water in Oil type (W/O)" },
+      { "key": "C", "text": "Solid in Water" },
+      { "key": "D", "text": "Gas in Liquid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Milk is an oil-in-water (O/W) emulsion consisting of liquid fat globules dispersed throughout water, stabilized by the milk protein casein.",
+    "explanation_ta": "பால் என்பது நீரில் கொழுப்புத் துகள்கள் பரவியுள்ள நீரில் எண்ணெய் (O/W) வகை பால்மமாகும்; இதில் கேசீன் புரதம் பால்மமாக்கியாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "question_text_en": "Why are river deltas formed where river water meets the ocean saline water?",
+    "question_text_ta": "ஆற்று நீர் கடல் நீருடன் கலக்கும் முகத்துவாரப் பகுதிகளில் டெல்டா (Delta) நிலப்பரப்பு உருவாகக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Coagulation of clay and mud colloidal particles by electrolytes in seawater (கடல்நீர் மின்பகுளிகளால் கூழ்மக் களிமண் திரிக்கப்படுதல்)" },
+      { "key": "B", "text": "Evaporation of river water" },
+      { "key": "C", "text": "Emulsification of sea salts" },
+      { "key": "D", "text": "Chemical reduction of minerals" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "River water carries a colloidal suspension of negatively charged clay particles. When it meets the ocean containing dissolved electrolytes (Na⁺, Mg²⁺, Ca²⁺), the ions neutralize charges and coagulate the silt, building a delta.",
+    "explanation_ta": "ஆற்று நீரிலுள்ள எதிர்மின்சுமை கொண்ட களிமண் கூழ்மத் துகள்கள், கடல்நீரில் உள்ள Na⁺, Mg²⁺ போன்ற மின்பகுளி அயனிகளால் நடுநிலையாக்கப்பட்டு திரியச் செய்யப்படுவதால் டெல்டாக்கள் உருவாகின்றன."
+  }
+]

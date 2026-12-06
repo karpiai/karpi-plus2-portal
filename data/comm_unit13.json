@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "The word 'Market' is derived from which Latin word?",
+    "question_text_ta": "'சந்தை' (Market) என்ற சொல் எந்த இலத்தீன் வார்த்தையிலிருந்து பெறப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "Marcatus (மார்கேட்டஸ்)" },
+      { "key": "B", "text": "Mercatus" },
+      { "key": "C", "text": "Marketus" },
+      { "key": "D", "text": "Marketeer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The term 'Market' is derived from the Latin noun 'Marcatus', which refers to a place of business, trade, or merchandise.",
+    "explanation_ta": "'சந்தை' என்ற ஆங்கிலச் சொல் 'Marcatus' என்ற இலத்தீன் சொல்லிலிருந்து பெறப்பட்டது; இதன் பொருள் வணிகம் அல்லது வணிகப் பொருட்கள் பரிமாறப்படும் இடம் என்பதாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "One who promotes or facilitates the exchange of goods and services for money is called a:",
+    "question_text_ta": "பொருட்கள் அல்லது சேவைகளை பணத்திற்காக மாற்றுவதை ஊக்குவிப்பவர் அல்லது எளிதாக்குபவர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Marketer (சந்தையிடுகையாளர்)" },
+      { "key": "B", "text": "Seller" },
+      { "key": "C", "text": "Customer" },
+      { "key": "D", "text": "Manager" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A marketer is an individual or enterprise that identifies consumer needs and facilitates the exchange of goods and services for monetary value.",
+    "explanation_ta": "நுகர்வோரின் தேவைகளை அறிந்து, பொருட்கள் மற்றும் சேவைகளைப் பணத்திற்குப் பரிமாற்றம் செய்ய ஊக்குவிப்பவர் சந்தையிடுகையாளர் ஆவார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "What is the primary factor a marketer initially wants to know about the customer in modern marketing?",
+    "question_text_ta": "நவீன சந்தையியலில் ஒரு சந்தையிடுகையாளர் வாடிக்கையாளரைப் பற்றி முதன்மையாகத் தெரிந்துகொள்ள விரும்புவது எது?",
+    "options": [
+      { "key": "A", "text": "Needs of the customers (வாடிக்கையாளர்களின் தேவைகள்)" },
+      { "key": "B", "text": "Qualification of the customer" },
+      { "key": "C", "text": "Background of the customer" },
+      { "key": "D", "text": "Quality of the product" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern marketing starts with discovering the unsatisfied needs, wants, and desires of prospective customers before creating products.",
+    "explanation_ta": "நவீன சந்தையியல் வாடிக்கையாளர்களின் தேவைகளையும் விருப்பங்களையும் அறிவதிலிருந்தே தொடங்குகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Who is considered the king or supreme in the modern market?",
+    "question_text_ta": "நவீன சந்தையில் அரசனாக அல்லது முதன்மையானவராகக் கருதப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Customer / Consumer (வாடிக்கையாளர் / நுகர்வோர்)" },
+      { "key": "B", "text": "Seller" },
+      { "key": "C", "text": "Wholesaler" },
+      { "key": "D", "text": "Retailer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In modern customer-oriented marketing philosophy, 'Customer is the King' and all business activities revolve around consumer satisfaction.",
+    "explanation_ta": "நவீன சந்தையியலில் 'வாடிக்கையாளரே அரசன்'; அனைத்து வணிக நடவடிக்கைகளும் வாடிக்கையாளரின் திருப்தியை நோக்கியே திட்டமிடப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "The Spot Market is classified on the basis of which criteria?",
+    "question_text_ta": "ரொக்கச் சந்தை (Spot Market) எந்த வகைப்பாட்டின் அடிப்படையில் பிரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Transaction (பரிவர்த்தனை அடிப்படையில்)" },
+      { "key": "B", "text": "Commodity" },
+      { "key": "C", "text": "Regulation" },
+      { "key": "D", "text": "Time" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On the basis of transactions, markets are categorized into Spot (Cash) Markets, where payment and physical delivery happen immediately, and Forward Markets.",
+    "explanation_ta": "பரிவர்த்தனைகளின் அடிப்படையில் சந்தைகள் உடனடி பணப் பட்டுவாடா நடக்கும் ரொக்கச் சந்தை மற்றும் எதிர்காலத் தீர்வுக்கான முனையச் சந்தை என வகைப்படுத்தப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Which market deals specifically in the purchase and sale of corporate shares, bonds, and government debentures?",
+    "question_text_ta": "நிறுவனப் பங்குகள், பத்திரங்கள் மற்றும் அரசு கடனீட்டுப் பத்திரங்களை வாங்கி விற்கும் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Stock Exchange / Securities Market (பங்குச் சந்தை / பத்திரச் சந்தை)" },
+      { "key": "B", "text": "Manufactured Goods Market" },
+      { "key": "C", "text": "Local Market" },
+      { "key": "D", "text": "Family Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Stock exchanges or securities markets deal specifically in the purchase and sale of corporate equities, debentures, and government bonds.",
+    "explanation_ta": "பங்குச் சந்தை என்பது நிறுவனங்களின் பங்குகள் மற்றும் கடன் பத்திரங்களை வாங்கி விற்கும் ஒரு பிரத்யேக மூலதனச் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "The initial and earliest historical stage of the marketing exchange system was the:",
+    "question_text_ta": "வரலாற்று ரீதியாக சந்தையியல் பரிமாற்ற அமைப்பின் ஆரம்பக் கட்டமாக இருந்தது எது?",
+    "options": [
+      { "key": "A", "text": "Barter System (பண்டமாற்று முறை)" },
+      { "key": "B", "text": "Monopoly system" },
+      { "key": "C", "text": "Exchange to Money" },
+      { "key": "D", "text": "Self producing" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The barter system—the direct exchange of surplus goods for other goods without using money—was the earliest form of trade and market mechanism.",
+    "explanation_ta": "பணம் பயன்பாட்டிற்கு வருவதற்கு முன்பே உபரிப் பொருட்களை மற்றொரு பொருளுக்கு நேரிடையாக மாற்றிக்கொண்ட பண்டமாற்று முறையே சந்தையின் ஆரம்ப நிலையாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market for highly perishable daily necessities like fresh fish, green vegetables, and milk is classified by time as a:",
+    "question_text_ta": "பால், மீன், புதிய காய்கறிகள் போன்ற எளிதில் அழுகும் அத்தியாவசியப் பொருட்களுக்கான சந்தை கால அடிப்படையில் எவ்வாறு வகைப்படுத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Very Short Period Market (மிகக் குறுகிய காலச் சந்தை)" },
+      { "key": "B", "text": "Short Period Market" },
+      { "key": "C", "text": "Long Period Market" },
+      { "key": "D", "text": "Secular Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a very short period market, the supply of commodities is fixed and cannot adjust to fluctuations in demand, as with perishable goods like milk and vegetables.",
+    "explanation_ta": "அழுகும் பொருட்களுக்கு அளிப்பை உடனடியாக மாற்ற முடியாது; சில மணி நேரங்களோ அல்லது ஒரு நாளோ மட்டுமே நீடிக்கும் இச்சந்தை மிகக் குறுகிய காலச் சந்தை எனப்படும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market where dealings are conducted strictly in accordance with statutory rules, framed standard weights, and regulated commission charges is called a:",
+    "question_text_ta": "சட்டப்பூர்வ விதிகள், தரப்படுத்தப்பட்ட எடைகள் மற்றும் நிலையான தரகுக் கட்டணங்களின் கீழ் செயல்படும் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Regulated Market (ஒழுங்குமுறைப்படுத்தப்பட்ட சந்தை)" },
+      { "key": "B", "text": "Unregulated Market" },
+      { "key": "C", "text": "Local Market" },
+      { "key": "D", "text": "Black Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Regulated markets (such as Agricultural Produce Market Committees / APMCs and Stock Exchanges) operate under statutory rules to prevent the exploitation of producers and buyers.",
+    "explanation_ta": "அரசு சட்டங்களின்படி தரப்படுத்தப்பட்ட முறைகளுடன் விவசாயிகளும் நுகர்வோரும் ஏமாற்றப்படாமல் கண்காணிக்கப்படும் சந்தை ஒழுங்குமுறைச் சந்தை எனப்படும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market where goods are bought and sold in very small quantities to final consumers for direct consumption is a:",
+    "question_text_ta": "இறுதி நுகர்வோரின் நேரடிப் பயன்பாட்டிற்காக மிகச் சிறிய அளவில் பொருட்கள் விற்கப்படும் சந்தை:",
+    "options": [
+      { "key": "A", "text": "Retail Market (சில்லறை விற்பனைச் சந்தை)" },
+      { "key": "B", "text": "Wholesale Market" },
+      { "key": "C", "text": "Terminal Market" },
+      { "key": "D", "text": "Primary Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a retail market, goods are sold by retailers in small lots directly to end-consumers for personal, non-business use.",
+    "explanation_ta": "சில்லறைச் சந்தையில் இறுதி நுகர்வோருக்குத் தேவையான சிறிய அளவுகளில் பொருட்கள் நேரடியாக விற்பனை செய்யப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market where large quantities of goods are purchased from manufacturers and sold to retail shopkeepers is called a:",
+    "question_text_ta": "உற்பத்தியாளர்களிடமிருந்து பெருமளவில் பொருட்களை வாங்கி சில்லறை வணிகர்களுக்கு விற்பனை செய்யும் சந்தை:",
+    "options": [
+      { "key": "A", "text": "Wholesale Market (மொத்த விற்பனைச் சந்தை)" },
+      { "key": "B", "text": "Retail Market" },
+      { "key": "C", "text": "Local Market" },
+      { "key": "D", "text": "Spot Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The wholesale market acts as the vital link between manufacturers and retailers, trading goods in large volumes at discounted bulk prices.",
+    "explanation_ta": "மொத்த விற்பனைச் சந்தையில் உற்பத்தியாளர்களிடமிருந்து அதிக எண்ணிக்கையிலான பொருட்கள் வாங்கப்பட்டு சில்லறை வியாபாரிகளுக்கு விற்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "On the basis of importance, the market where primary agricultural producers assemble to sell produce directly to local village collectors or wholesalers is the:",
+    "question_text_ta": "முக்கியத்துவத்தின் அடிப்படையில், விவசாயிகள் தங்களின் விளைபொருட்களை கிராமப்புற வியாபாரிகளுக்கு விற்கும் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Primary Market (முதன்மைச் சந்தை / கிராமச் சந்தை)" },
+      { "key": "B", "text": "Secondary Market" },
+      { "key": "C", "text": "Terminal Market" },
+      { "key": "D", "text": "International Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In commodity distribution, primary markets are primary agricultural assembly centres located in rural areas where farmers sell crops to local aggregators.",
+    "explanation_ta": "கிராமப்புறங்களில் உற்பத்தியாளர்களான விவசாயிகள் தங்கள் விளைச்சலை முதன்முதலாக மொத்த வியாபாரிகளிடம் சேர்க்கும் இடம் முதன்மைச் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A metropolitan trade centre where goods assemble from various hinterlands for final distribution and export to consumer markets is a:",
+    "question_text_ta": "பல்வேறு பகுதிகளிலிருந்தும் பொருட்கள் ஒன்று திரட்டப்பட்டு இறுதி நுகர்வோர் மையங்களுக்கும் ஏற்றுமதிக்கும் அனுப்பப்படும் சந்தை:",
+    "options": [
+      { "key": "A", "text": "Terminal Market (இறுதிச் சந்தை)" },
+      { "key": "B", "text": "Primary Market" },
+      { "key": "C", "text": "Local Market" },
+      { "key": "D", "text": "Family Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A terminal market is a major commercial hub located in port cities or major metropolitan areas where commodities arrive for final consumption, processing, or export.",
+    "explanation_ta": "இறுதிச் சந்தை என்பது பெருநகரங்களிலும் துறைமுகங்களிலும் அமைந்திருக்கும் பெரிய வர்த்தக மையமாகும்; இங்கிருந்து பொருட்கள் நுகர்வுக்கும் ஏற்றுமதிக்கும் பகிர்ந்தளிக்கப்படுகின்றன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market characterized by large numbers of buyers and sellers, homogeneous products, perfect market knowledge, and a uniform price is a:",
+    "question_text_ta": "அதிக எண்ணிக்கையிலான வாங்குபவர் மற்றும் விற்போர், ஒத்த தன்மையுடைய பொருட்கள், மற்றும் ஒரே சீரான விலை கொண்ட சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Perfect Market (நிறைவுப் போட்டிச் சந்தை)" },
+      { "key": "B", "text": "Imperfect Market" },
+      { "key": "C", "text": "Monopoly Market" },
+      { "key": "D", "text": "Oligopoly Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A perfect market satisfies conditions of homogeneous goods, free entry/exit, perfect mobility of factors, and full knowledge, resulting in one single price.",
+    "explanation_ta": "நிறைவுப் போட்டிச் சந்தையில் எண்ணற்ற வாங்குபவரும் விற்போரும் இருப்பர்; பொருட்கள் ஒரே மாதிரியாகவும், சந்தை முழுவதும் ஒரே விலையும் நிலவும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Which of the following entities CANNOT be marketed in modern marketing?",
+    "question_text_ta": "நவீன சந்தையியலில் பின்வருவனவற்றுள் எதனைச் சந்தையிட முடியாது?",
+    "options": [
+      { "key": "A", "text": "None of the above (all can be marketed) (மேற்கண்ட எவையும் அல்ல - அனைத்தையும் சந்தையிட முடியும்)" },
+      { "key": "B", "text": "Services and Experiences" },
+      { "key": "C", "text": "Places, Persons, and Ideas" },
+      { "key": "D", "text": "Physical Goods and Events" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modern marketing extends beyond tangible goods to encompass services, experiences, events, personalities, tourist destinations, properties, organizations, information, and ideas.",
+    "explanation_ta": "நவீன சந்தையியலில் பொருட்கள் மட்டுமல்லாமல் சேவைகள், அனுபவங்கள், நிகழ்வுகள், சுற்றுலா இடங்கள், நபர்கள், மற்றும் கருத்துக்கள் என அனைத்தையுமே சந்தையிட முடியும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Promoting tourist spots like 'Incredible India' or 'Enchanting Tamil Nadu' is an example of marketing a:",
+    "question_text_ta": "'இன்க்ரெடிபிள் இந்தியா' அல்லது 'தமிழ்நாடு சுற்றுலா' போன்ற பிரச்சாரங்கள் எதனைச் சந்தையிடுவதற்கான உதாரணங்களாகும்?",
+    "options": [
+      { "key": "A", "text": "Place / Destination (இடங்களைச் சந்தையிடுதல்)" },
+      { "key": "B", "text": "Physical Product" },
+      { "key": "C", "text": "Manufacturing Machine" },
+      { "key": "D", "text": "Raw Material" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Marketing tourist destinations, investment zones, and cities to attract tourists, business ventures, and residents is categorized as marketing of places.",
+    "explanation_ta": "சுற்றுலாப் பயணிகளையும் முதலீட்டாளர்களையும் ஈர்ப்பதற்காக நகரங்களையும் சுற்றுலாத் தலங்களையும் விளம்பரப்படுத்துவது இடங்களைச் சந்தையிடுதலாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Promoting campaigns like 'Pulse Polio', 'Save Water', or 'Quit Smoking' represents marketing of:",
+    "question_text_ta": "'போலியோ சொட்டு மருந்து', 'மழைநீர் சேகரிப்பு' அல்லது 'புகைபிடித்தலை நிறுத்துங்கள்' போன்ற விழிப்புணர்வு பிரச்சாரங்கள் எதனைச் சந்தையிடுவதாகும்?",
+    "options": [
+      { "key": "A", "text": "Ideas / Social Causes (கருத்துக்கள் / சமூக விழிப்புணர்வு)" },
+      { "key": "B", "text": "Physical Merchandise" },
+      { "key": "C", "text": "Commercial Properties" },
+      { "key": "D", "text": "Industrial raw materials" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Social marketing promotes concepts, philosophies, and behavior-changing civic habits, which is classified as the marketing of ideas.",
+    "explanation_ta": "சமூகத்திற்கு நன்மையளிக்கும் பழக்கவழக்கங்களையும் சிந்தனைகளையும் மக்களிடம் கொண்டு சேர்ப்பது கருத்துக்களைச் சந்தையிடுதல் (Ideas) எனப்படும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "When a marketer constantly experiments with new product designs, novel packaging, and innovative delivery channels, he is fulfilling the role of an:",
+    "question_text_ta": "ஒரு சந்தையிடுகையாளர் தொடர்ந்து புதிய தயாரிப்பு வடிவங்கள், நவீன பேக்கிங் முறைகள் மற்றும் விநியோக வழிகளை உருவாக்கும் போது அவர் எந்தப் பாத்திரத்தை வகிக்கிறார்?",
+    "options": [
+      { "key": "A", "text": "Innovator (புதுமைப்படுத்துபவர்)" },
+      { "key": "B", "text": "Instigator" },
+      { "key": "C", "text": "Integrator" },
+      { "key": "D", "text": "Implementer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As an innovator, the marketer introduces creative improvements in product utility, design, packaging, pricing, and distribution to stay ahead of market competitors.",
+    "explanation_ta": "சந்தை போட்டியில் வெற்றி பெற வாடிக்கையாளர்களைக் கவரும் வகையில் புதிய வடிவமைப்பு மற்றும் சேவைகளை அறிமுகப்படுத்துபவராக சந்தையிடுகையாளர் ஒரு புதுமைப்பித்தனாகத் திகழ்கிறார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "When a marketer initiates new marketing activities and drives consumer demand by launching creative campaigns, he acts as an:",
+    "question_text_ta": "சந்தையிடுகையாளர் புதிய சந்தை நடவடிக்கைகளைத் தொடங்கி, நுகர்வோரிடம் தேவையைத் தூண்டிவிடும் போது அவர் எவ்வாறாகச் செயல்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Instigator (தூண்டுபவர் / தொடங்குபவர்)" },
+      { "key": "B", "text": "Integrator" },
+      { "key": "C", "text": "Implementer" },
+      { "key": "D", "text": "Innovator" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As an instigator, the marketer tracks market shifts, spots latent consumer wants, and triggers the organization into designing and launching responsive products.",
+    "explanation_ta": "சந்தையின் மாற்றங்களை முன்கூட்டியே கணித்து, அதற்கேற்ப நிறுவனத்தின் செயல்பாடுகளைத் தொடங்கி வைத்து தேவையைத் தூண்டுபவராக சந்தையிடுகையாளர் உள்ளார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "When a marketer coordinates customer feedback with internal manufacturing, finance, and engineering divisions, he fulfills the role of an:",
+    "question_text_ta": "வாடிக்கையாளர் கருத்துக்களை நிறுவனத்தின் உற்பத்தி, நிதி மற்றும் பொறியியல் துறைகளுடன் ஒருங்கிணைக்கும் போது சந்தையிடுகையாளர் ஆற்றும் பணி:",
+    "options": [
+      { "key": "A", "text": "Integrator (ஒருங்கிணைப்பாளர்)" },
+      { "key": "B", "text": "Instigator" },
+      { "key": "C", "text": "Innovator" },
+      { "key": "D", "text": "Implementer" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As an integrator, the marketer bridges the external market and the internal departments, synthesizing consumer insights to deliver the right value propositions.",
+    "explanation_ta": "நுகர்வோரின் தேவைகளை நிறுவனத்தின் பல்வேறு துறைகளுடன் இணைத்து, தரமான தயாரிப்புகள் வெளிவர வழிகோலும் ஒரு பாலமாக சந்தையிடுகையாளர் திகழ்கிறார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "When a marketer executes plans, manages ground sales teams, and oversees distribution channels, he is acting as an:",
+    "question_text_ta": "சந்தை திட்டங்களை நடைமுறைப்படுத்தி, விற்பனைப் பிரிவுகளை வழிநடத்தி வாடிக்கையாளருக்குப் பொருட்களைக் கொண்டு சேர்க்கும் போது அவர் ஆற்றும் பணி:",
+    "options": [
+      { "key": "A", "text": "Implementer (செயல்படுத்துபவர்)" },
+      { "key": "B", "text": "Instigator" },
+      { "key": "C", "text": "Innovator" },
+      { "key": "D", "text": "Integrator" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As an implementer, the marketer converts strategic marketing blueprints and campaigns into tangible ground actions and sales results.",
+    "explanation_ta": "தீட்டப்பட்ட திட்டங்களை களத்தில் இறங்கி வெற்றிகரமாக நடைமுறைப்படுத்தி வாடிக்கையாளர்களுக்குப் பொருட்களைக் கொண்டு சேர்ப்பவராக சந்தையிடுகையாளர் இருக்கிறார்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Which of the following is an example of an Imperfect Market?",
+    "question_text_ta": "பின்வருவனவற்றுள் நிறைவற்ற போட்டிச் சந்தைக்கு (Imperfect Market) உதாரணம் எது?",
+    "options": [
+      { "key": "A", "text": "Monopoly, Monopolistic Competition, and Oligopoly (முற்றுரிமை, முற்றுரிமைப் போட்டி, மற்றும் சில்லோர் முற்றுரிமை)" },
+      { "key": "B", "text": "Stock Exchange with homogeneous standardized pricing" },
+      { "key": "C", "text": "Pure bullion spot exchange" },
+      { "key": "D", "text": "Unorganized village barter exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Imperfect markets deviate from perfect competition through differentiated products, price controls, barriers to entry, and advertising influence, as seen in monopolies and oligopolies.",
+    "explanation_ta": "பொருட்கள் வேறுபட்டிருத்தல், விலை மாறுபாடுகள் மற்றும் விளம்பரங்களின் ஆதிக்கம் நிலவும் முற்றுரிமை மற்றும் சில்லோர் முற்றுரிமை சந்தைகள் நிறைவற்ற சந்தைகளாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "A market where business transactions take place strictly between members of a family or a small localized community network is categorized as a:",
+    "question_text_ta": "ஒரு குடும்ப உறுப்பினர்களுக்கு இடையே அல்லது சிறிய உள் சமூக அமைப்பிற்குள் வர்த்தகம் நடைபெறும் சந்தை எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Family Market (குடும்பச் சந்தை)" },
+      { "key": "B", "text": "National Market" },
+      { "key": "C", "text": "Terminal Market" },
+      { "key": "D", "text": "Future Market" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Based on geographical area, when business interactions and exchanges are confined within family members or close familial units, it is classified as a Family Market.",
+    "explanation_ta": "புவியியல் எல்லை அடிப்படையில் வணிகம் குடும்ப உறுப்பினர்களுக்குள்ளேயே அல்லது நெருங்கிய உறவினர்களுக்குள் நடைபெறும் சந்தை குடும்பச் சந்தை எனப்படும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "Which Tamil classic couplet (Kural 472) is referenced in Chapter 13 regarding estimating one's capabilities and business market strengths?",
+    "question_text_ta": "'உடைத்தம் வலிஅறியார் ஊக்கத்தின் ஊக்கி இடைக்கண் முரிந்தார் பலர்' (குறள் 472) உணர்த்தும் முக்கிய வணிகப் பாடம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Many fail in the middle by acting with enthusiasm without assessing their own strength, market capacity, and resources (தம்முடைய வலிமையையும் சந்தையின் நிலையையும் அறியாமல் முனைந்து பாதியிலேயே வீழ்ந்தவர்கள் பலர்)" },
+      { "key": "B", "text": "Profits must be concealed from government taxes" },
+      { "key": "C", "text": "Business can be run without evaluating competition" },
+      { "key": "D", "text": "Borrowing funds blindly is the secret to enterprise" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 472 highlights the importance of market analysis: an entrepreneur must assess his own resources, competitive strength, and market barriers before launching business ventures to avoid failure.",
+    "explanation_ta": "தம் வலிமை, துணை வலிமை, மற்றும் எதிரியின் வலிமையை அறியாமல் ஆர்வ மிகுதியால் மட்டும் செயலில் இறங்குவோர் பாதியிலேயே அழிந்துபோவர் என இக்குறள் சந்தை ஆய்வை வலியுறுத்துகிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "question_text_en": "How does marketing create 'Time, Place, and Possession Utilities' for consumers?",
+    "question_text_ta": "சந்தையியல் எவ்வாறு நுகர்வோருக்கு 'காலப் பயன்பாடு, இடப் பயன்பாடு மற்றும் உடமைப் பயன்பாட்டை' உருவாக்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Warehousing creates time utility, transport creates place utility, and sales transfer ownership to create possession utility (கிடங்குகள் காலப் பயன்பாட்டையும், போக்குவரத்து இடப் பயன்பாட்டையும், விற்பனை உடைமைப் பயன்பாட்டையும் தருகிறது)" },
+      { "key": "B", "text": "By stopping all distribution lines during festivals" },
+      { "key": "C", "text": "By increasing taxes across states" },
+      { "key": "D", "text": "By restricting sales only to producers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Marketing bridges separations: transport moves goods to deficit places (place utility), storage preserves goods until demanded (time utility), and sales contracts transfer title (possession utility).",
+    "explanation_ta": "பொருட்களைத் தேவைப்படும் இடத்திற்குக் கொண்டு செல்வதால் இடப் பயன்பாடும், கிடங்கில் பாதுகாத்து உரிய காலத்தில் தருவதால் காலப் பயன்பாடும், விற்பனை மூலம் உடமைப் பயன்பாடும் உருவாகின்றன."
+  }
+]

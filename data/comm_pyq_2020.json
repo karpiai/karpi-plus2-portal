@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "'Management is a multipurpose organ that manages a business and manages Manager, and manages worker and work'. Who said these words?",
+    "question_text_ta": "“மேலாண்மை என்பது பன்னோக்கு செயல், அது வியாபாரத்தை மேலாண்மை செய்கின்றது. மேலாளரை மேலாண்மை செய்கிறது. மேலும் பணியாளரையும், பணியினையும் மேலாண்மை செய்கிறது” என்று கூறியவர் :",
+    "options": [
+      { "key": "A", "text": "George Odiorne (ஜார்ஜ் ஒடியோர்ன்)" },
+      { "key": "B", "text": "Henry Fayol (ஹென்றி ஃபோயல்)" },
+      { "key": "C", "text": "Peter F. Drucker (பீட்டர் F. டிரக்கர்)" },
+      { "key": "D", "text": "F.W. Taylor (F.W. டேலர்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Peter F. Drucker defined management as a multipurpose organ that manages a business, manages managers, and manages workers and work in his book 'The Practice of Management'.",
+    "explanation_ta": "பீட்டர் F. டிரக்கர் தனது 'மேலாண்மை நடைமுறை' (The Practice of Management) என்ற நூலில் மேலாண்மையை இவ்வாறு வரையறுத்துள்ளார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "NSEI was established in:",
+    "question_text_ta": "NSEI தோற்றுவிக்கப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1997" },
+      { "key": "B", "text": "1990" },
+      { "key": "C", "text": "1992" },
+      { "key": "D", "text": "1998" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The National Stock Exchange of India Limited (NSEI) was incorporated in November 1992 and commenced operations in 1994.",
+    "explanation_ta": "இந்திய தேசிய பங்குச் சந்தை (NSEI) 1992-ஆம் ஆண்டு நவம்பர் மாதம் தோற்றுவிக்கப்பட்டது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "The headquarters of SEBI is:",
+    "question_text_ta": "செபியின் தலைமையகம் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Delhi (டெல்லி)" },
+      { "key": "B", "text": "Calcutta (கல்கத்தா)" },
+      { "key": "C", "text": "Mumbai (மும்பை)" },
+      { "key": "D", "text": "Chennai (சென்னை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Securities and Exchange Board of India (SEBI) has its head office in Mumbai (Bandra Kurla Complex) with regional offices in New Delhi, Kolkata, Chennai, and Ahmedabad.",
+    "explanation_ta": "இந்திய பங்கு மற்றும் பரிவர்த்தனை வாரியத்தின் (SEBI) தலைமையகம் மும்பையில் அமைந்துள்ளது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Assertion (A): Human Resource Management is an intangible function.\nReason (R): This can be measured only by Results.",
+    "question_text_ta": "கூற்று (A): மனிதவள மேலாண்மை என்பது கண்ணுக்கு புலனாகாத செயல்பாடு.\nகாரணம் (R): இதனை முடிவுகளால் மட்டுமே அளவிட முடியும்.",
+    "options": [
+      { "key": "A", "text": "(A) is correct but (R) is incorrect ((A) சரி ஆனால் (R) தவறு)" },
+      { "key": "B", "text": "(A) and (R) are correct and (R) is the correct explanation of (A) ((A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) -க்கு சரியான விளக்கம்)" },
+      { "key": "C", "text": "(A) and (R) are correct and (R) is not the correct explanation of (A) ((A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) -க்கு சரியான விளக்கம் அல்ல)" },
+      { "key": "D", "text": "(A) is incorrect but (R) is correct ((A) தவறு ஆனால் (R) சரி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Human Resource Management is an intangible function because its effectiveness cannot be seen directly; it can only be measured through organizational results such as productivity and employee satisfaction.",
+    "explanation_ta": "மனிதவள மேலாண்மை என்பது கண்ணுக்குப் புலனாகாத ஒரு செயல்பாடு ஆகும்; அதன் செயல்திறனை நிறுவனத்தின் உற்பத்தித்திறன் போன்ற முடிவுகளால் மட்டுமே அளவிட முடியும். எனவே (A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-க்கு சரியான விளக்கமாகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "E-Recruitment is possible only through ________ facility.",
+    "question_text_ta": "இணைய வழி ஆட்சேர்ப்பு என்பது ________ மூலமே சாத்தியம்.",
+    "options": [
+      { "key": "A", "text": "4G" },
+      { "key": "B", "text": "Computer (கணினி)" },
+      { "key": "C", "text": "Internet (இணையம்)" },
+      { "key": "D", "text": "Broadband (அகன்ற வரிசை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "E-Recruitment (online recruitment) relies on the Internet to post job vacancies, receive applications, and screen candidates electronically.",
+    "explanation_ta": "இணைய வழி ஆட்சேர்ப்பு (E-Recruitment) என்பது இணைய (Internet) வசதியின் மூலமே சாத்தியமாகிறது."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "First meeting of Directors should be convened within ________ days from the date of incorporation of the company.",
+    "question_text_ta": "ஒரு நிறுமம் பதிவு செய்யப்பட்ட ________ நாட்களுக்குள் இயக்குநரவை முதற்கூட்டம் கூட்டப்பட வேண்டும்.",
+    "options": [
+      { "key": "A", "text": "50" },
+      { "key": "B", "text": "45" },
+      { "key": "C", "text": "30" },
+      { "key": "D", "text": "60" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Under Section 173(1) of the Companies Act, 2013, every company must hold the first meeting of its Board of Directors within 30 days of the date of its incorporation.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 173(1)-ன் படி, ஒரு நிறுமம் பதிவு செய்யப்பட்ட 30 நாட்களுக்குள் இயக்குநரவையின் முதல் கூட்டம் கூட்டப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "It is the responsibility of a consumer that he must obtain ________ as a proof for the purchase of goods.",
+    "question_text_ta": "நுகர்வோரின் பொறுப்பு என்பது அவர் பெற்றுள்ள ________ ஆவணமே பொருட்களை வாங்கியதற்கான அடையாளமாகும்.",
+    "options": [
+      { "key": "A", "text": "Invoice (இடாப்பு)" },
+      { "key": "B", "text": "Cash Receipt (ரொக்க ரசீது)" },
+      { "key": "C", "text": "Warranty Card (உத்தரவாத அட்டை)" },
+      { "key": "D", "text": "All of these (மேற்காணும் அனைத்தும்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Obtaining a Cash Receipt (or bill) serves as legal proof of purchase and is essential for claiming warranty or filing complaints in consumer redressal forums.",
+    "explanation_ta": "பொருட்களை வாங்கியதற்கான சட்டப்பூர்வ ஆதாரமாக ரொக்க ரசீதைப் (Cash Receipt) பெறுவது நுகர்வோரின் முக்கியப் பொறுப்பாகும்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Which of the below constitutes the essential element of contract of sale?",
+    "question_text_ta": "சரக்கு விற்பனை ஒப்பந்தத்தில் எது முக்கிய உறுப்பாக இருக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Price (விலை)" },
+      { "key": "B", "text": "Two parties (இரு தரப்பினர்)" },
+      { "key": "C", "text": "Transfer of property (சொத்துரிமை மாற்றம்)" },
+      { "key": "D", "text": "All of the above (அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Under the Sale of Goods Act, 1930, a valid contract of sale requires two parties (buyer and seller), transfer of general property (ownership) in goods, and money consideration called price.",
+    "explanation_ta": "சரக்கு விற்பனைச் சட்டம் 1930-ன் படி, இரு தரப்பினர், சொத்துரிமை மாற்றம் மற்றும் விலை ஆகிய அனைத்தும் சரக்கு விற்பனை ஒப்பந்தத்தின் முக்கிய கூறுகளாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Match the following:\n(1) Dalal Street — (i) New York Stock Exchange\n(2) Wall Street — (ii) Canadian Stock Exchange\n(3) Lombard Street — (iii) Bombay Stock Exchange\n(4) Toronto — (iv) London Stock Exchange",
+    "question_text_ta": "பொருத்துக:\n(1) தலால் தெரு — (i) நியூயார்க் பங்கு சந்தை\n(2) வால் தெரு — (ii) கனடிய பங்கு சந்தை\n(3) லம்பார்டு தெரு — (iv) இலண்டன் பங்கு சந்தை\n(4) டொராண்டோ — (iii) பாம்பே பங்கு சந்தை",
+    "options": [
+      { "key": "A", "text": "(1) - (iv), (2) - (ii), (3) - (i), (4) - (iii)" },
+      { "key": "B", "text": "(1) - (i), (2) - (iii), (3) - (ii), (4) - (iv)" },
+      { "key": "C", "text": "(1) - (ii), (2) - (iv), (3) - (iii), (4) - (i)" },
+      { "key": "D", "text": "(1) - (iii), (2) - (i), (3) - (iv), (4) - (ii)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Dalal Street is in Mumbai (Bombay Stock Exchange - iii), Wall Street is in New York (NYSE - i), Lombard Street is in London (London Stock Exchange - iv), and Toronto is the Canadian Stock Exchange (ii).",
+    "explanation_ta": "தலால் தெரு - பாம்பே பங்கு சந்தை (iii), வால் தெரு - நியூயார்க் பங்கு சந்தை (i), லம்பார்டு தெரு - இலண்டன் பங்கு சந்தை (iv), டொராண்டோ - கனடிய பங்கு சந்தை (ii)."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Section 123 of the Negotiable Instruments Act, 1881 deals with:",
+    "question_text_ta": "1881 -ஆம் ஆண்டு இந்திய மாற்றுமுறை ஆவணச்சட்டம் பிரிவு 123 கூறுவது :",
+    "options": [
+      { "key": "A", "text": "General Crossing (பொதுக் கீறலிடல்)" },
+      { "key": "B", "text": "Promissory note (கடனுறுதிச் சீட்டு)" },
+      { "key": "C", "text": "Special Crossing (சிறப்புக் கீறலிடல்)" },
+      { "key": "D", "text": "Bill of Exchange (மாற்றுச் சீட்டு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Section 123 of the Negotiable Instruments Act, 1881 defines General Crossing (drawing two parallel transverse lines across the face of a cheque). Section 124 deals with Special Crossing.",
+    "explanation_ta": "1881-ஆம் ஆண்டு மாற்றுமுறை ஆவணச் சட்டம் பிரிவு 123 பொதுக் கீறலிடல் (General Crossing) பற்றிக் கூறுகிறது. (பிரிவு 124 சிறப்புக் கீறலிடலைக் குறிக்கும்)."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Specify the document which comes under the Negotiable Instruments Act:",
+    "question_text_ta": "மாற்றுமுறை ஆவணச் சட்டத்தின் கீழ் வருவது ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Stock (பங்குத் தொகுதி)" },
+      { "key": "B", "text": "Share Certificate (பங்குச் சான்றிதழ்)" },
+      { "key": "C", "text": "Share (பங்கு)" },
+      { "key": "D", "text": "Share Warrant (பங்குரிமை ஆணை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Share Warrant is a bearer document issued by a public company transferable by mere delivery and is recognized as a negotiable instrument by mercantile usage, unlike shares or share certificates.",
+    "explanation_ta": "பங்குரிமை ஆணை (Share Warrant) என்பது வெறும் ஒப்படைப்பின் மூலம் மாற்றத்தக்க ஆவணமாக இருப்பதால் மாற்றுமுறை ஆவணச் சட்டத்தின் கீழ் வருகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Which is the primary function of Management?",
+    "question_text_ta": "மேலாண்மையின் செயல்பாடுகளில் முதன்மையானது எது?",
+    "options": [
+      { "key": "A", "text": "Decision - making (முடிவெடுத்தல்)" },
+      { "key": "B", "text": "Innovating (புதுமைப்படுத்துதல்)" },
+      { "key": "C", "text": "Controlling (கட்டுப்படுத்துதல்)" },
+      { "key": "D", "text": "Planning (திட்டமிடுதல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Planning is the primary (first) function of management because all other functions—organizing, staffing, directing, and controlling—depend on plans formulated in advance.",
+    "explanation_ta": "திட்டமிடுதல் (Planning) என்பது மேலாண்மையின் முதன்மைப் பணியாகும். மற்ற அனைத்துப் பணிகளும் திட்டமிடுதலையே அடிப்படையாகக் கொண்டுள்ளன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Which of the following is not a correct pair?",
+    "question_text_ta": "கீழே கொடுக்கப்பட்டவைகளில் பொருந்தாத இணை எது?",
+    "options": [
+      { "key": "A", "text": "Forward Market — Future Market (முன்னோக்கிய சந்தை — எதிர்கால சந்தை)" },
+      { "key": "B", "text": "Debt Market — Government Bonds (கடன் சந்தை — அரசுப் பத்திரங்கள்)" },
+      { "key": "C", "text": "Money Market — Commercial Papers (பணச் சந்தை — வணிகத் தாள்கள்)" },
+      { "key": "D", "text": "Equity Market — Debentures (சமநிலை பங்கு சந்தை — கடனீட்டு பத்திரங்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Debentures are debt instruments traded in the Debt Market, not in the Equity Market (which trades equity shares). Hence, 'Equity Market — Debentures' is the incorrect pair.",
+    "explanation_ta": "கடனீட்டு பத்திரங்கள் (Debentures) கடன் சந்தைக்குரியவை; சமநிலை பங்கு சந்தைக்குரியவை அல்ல. எனவே (ஈ) பொருந்தாத இணையாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "The process of eliminating unsuitable candidate is called ________.",
+    "question_text_ta": "பொருத்தமற்ற வேட்பாளரை நீக்குவதற்கான செயல்முறை ________ என அழைக்கப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Induction (தூண்டுதல்)" },
+      { "key": "B", "text": "Selection (தேர்வு)" },
+      { "key": "C", "text": "Recruitment (ஆட்சேர்ப்பு)" },
+      { "key": "D", "text": "Interview (நேர்காணல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Selection is a negative process that screens applicants and eliminates unsuitable candidates to choose the most qualified person for the job.",
+    "explanation_ta": "தேர்வு (Selection) என்பது விண்ணப்பதாரர்களில் தகுதியற்றவர்களை நீக்கி பொருத்தமானவர்களைத் தேர்ந்தெடுக்கும் செயல்முறையாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Stock Exchange Market is also called ________.",
+    "question_text_ta": "பங்கு பரிவர்த்தனை சந்தை மேலும் இவ்வாறு அழைக்கப்படுகிறது :",
+    "options": [
+      { "key": "A", "text": "National Market (தேசிய சந்தை)" },
+      { "key": "B", "text": "Spot Market (களச் சந்தை)" },
+      { "key": "C", "text": "Local Market (உள்ளூர் சந்தை)" },
+      { "key": "D", "text": "Security Market (பாதுகாப்பு சந்தை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Stock Exchange is also known as the Securities Market (or Secondary Market) because existing financial securities such as shares and debentures are bought and sold there.",
+    "explanation_ta": "பங்குகள் மற்றும் கடன் பத்திரங்கள் போன்ற பிணையங்கள் வாங்கப்பட்டு விற்கப்படுவதால் பங்கு பரிவர்த்தனை சந்தை 'பிணையச் சந்தை' (Security Market) என்றும் அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "In the following Variables, which one is not the Variable of Marketing Mix?",
+    "question_text_ta": "கீழே கொடுக்கப்பட்டுள்ள கூறுகளில் சந்தையிடுகை கலவைக்கு தொடர்பு இல்லாத ஒரு கூறு எது?",
+    "options": [
+      { "key": "A", "text": "Price Variable (விலை கூறு)" },
+      { "key": "B", "text": "Place Variable (இடக் கூறு)" },
+      { "key": "C", "text": "Product Variable (பொருள் கூறு)" },
+      { "key": "D", "text": "Program Variable (திட்டக் கூறு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Jerome McCarthy's 4 Ps of Marketing Mix are Product, Price, Place, and Promotion. 'Program Variable' is not one of the 4 Ps.",
+    "explanation_ta": "சந்தையிடுகை கலவையின் 4 கூறுகள்: பொருள் (Product), விலை (Price), இடம் (Place) மற்றும் மேம்பாடு (Promotion). 'திட்டக் கூறு' (Program Variable) இதில் அடங்காது."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "As the consumer is having the rights, they are also having ________.",
+    "question_text_ta": "நுகர்வோரின் உரிமைகள் அவர்கள் கொண்டுள்ள நிலையில் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Duties (கடமைகள்)" },
+      { "key": "B", "text": "Measures (அளவீடுகள்)" },
+      { "key": "C", "text": "Promotion (விற்பனை அதிகப்படுத்துதல்)" },
+      { "key": "D", "text": "Responsibilities (பொறுப்புகள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Along with consumer rights (such as right to safety and information), consumers also carry corresponding responsibilities (such as checking quality marks and demanding a bill).",
+    "explanation_ta": "நுகர்வோருக்கு உரிமைகள் இருப்பதைப் போலவே, அதற்கேற்ற பொறுப்புகளும் (Responsibilities) உள்ளன."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Facilitating functions do not include ________.",
+    "question_text_ta": "வசதிப்பணிகளில் இடம் பெறாதது ________.",
+    "options": [
+      { "key": "A", "text": "Packing (கட்டுமம் செய்தல்)" },
+      { "key": "B", "text": "Financing (நிதியிடல்)" },
+      { "key": "C", "text": "Market information (சந்தை தகவல்)" },
+      { "key": "D", "text": "Transportation (போக்குவரத்து)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Transportation and Storage belong to Functions of Physical Supply, whereas Packing, Financing, Risk-bearing, Grading, and Market Information are Facilitating Functions of marketing.",
+    "explanation_ta": "போக்குவரத்து (Transportation) என்பது இடமாற்றம்/பொருள் வழங்கல் பணிகளில் (Functions of Physical Supply) அடங்கும்; மற்ற மூன்றும் வசதிப் பணிகளாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "________ enables small investors to participate in the investment on share capital of large companies.",
+    "question_text_ta": "பெரிய நிறுவனங்களின் தொழில் மூலதனத்தில் பங்கேற்க சிறிய முதலீட்டாளருக்கு உதவுவது ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Fixed deposits (நிலை வைப்புகள்)" },
+      { "key": "B", "text": "Mutual Funds (பரஸ்பர நிதி)" },
+      { "key": "C", "text": "Shares (பங்குகள்)" },
+      { "key": "D", "text": "Debentures (கடனீட்டு பத்திரங்கள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Mutual Funds pool savings from many small investors and invest them across diversified equity shares and securities of large companies managed by professionals.",
+    "explanation_ta": "பரஸ்பர நிதி (Mutual Funds) சிறிய முதலீட்டாளர்களிடமிருந்து நிதியைத் திரட்டி பெரிய நிறுவனங்களின் பங்குகளில் முதலீடு செய்ய உதவுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "April 2020",
+    "question_text_en": "Find the odd one out:",
+    "question_text_ta": "கீழ்க்கண்டவற்றுள் பொருந்தாத ஒன்றைக் காண்க :",
+    "options": [
+      { "key": "A", "text": "Acquisitions (கையகப்படுத்துதல்)" },
+      { "key": "B", "text": "Upgrading (மேம்படுத்துதல்)" },
+      { "key": "C", "text": "Unsolicited applicants (கோரப்படாத விண்ணப்பதாரர்கள்)" },
+      { "key": "D", "text": "Previous applicants (முந்தைய விண்ணப்பதாரர்கள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Upgrading is an Internal Source of recruitment, whereas Acquisitions/Mergers, Unsolicited applicants, and Previous applicants are External Sources of recruitment.",
+    "explanation_ta": "மேம்படுத்துதல் (Upgrading) என்பது அக வள ஆட்சேர்ப்பு முறையாகும்; மற்ற மூன்றும் புற வள ஆட்சேர்ப்பு முறைகளாகும்."
+  }
+]

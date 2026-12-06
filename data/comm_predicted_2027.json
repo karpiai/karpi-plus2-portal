@@ -1,0 +1,506 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021, 2023 & 2026 asked who developed Scientific Management (Taylor). High probability of testing Henry Fayol's Modern Management or Span of Management next.",
+    "question_text_en": "Who is regarded as the Father of Modern Management?",
+    "question_text_ta": "நவீன மேலாண்மையின் தந்தை என அழைக்கப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "F.W. Taylor (F.W. டேலர்)" },
+      { "key": "B", "text": "Henry Fayol (ஹென்றி ஃபோயல்)" },
+      { "key": "C", "text": "Peter F. Drucker (பீட்டர் F. டிரக்கர்)" },
+      { "key": "D", "text": "Elton Mayo (எல்டன் மேயோ)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Henry Fayol, a French mining engineer who formulated the 14 Principles of Management, is regarded as the Father of Modern Management (whereas F.W. Taylor is the Father of Scientific Management).",
+    "explanation_ta": "மேலாண்மையின் 14 கோட்பாடுகளை வகுத்த பிரெஞ்சு பொறியாளரான ஹென்றி ஃபோயல் (Henry Fayol) 'நவீன மேலாண்மையின் தந்தை' என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2025 tested Planning as primary function, while 2022 tested subsidiary functions. Direct follow-up tests the final/controlling function of management.",
+    "question_text_en": "Which of the following is the last function of management?",
+    "question_text_ta": "பின்வருவனவற்றுள் மேலாண்மையின் இறுதிப் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Planning (திட்டமிடுதல்)" },
+      { "key": "B", "text": "Organising (ஒழுங்கமைத்தல்)" },
+      { "key": "C", "text": "Staffing (பணியமர்த்தல்)" },
+      { "key": "D", "text": "Controlling (கட்டுப்படுத்துதல்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Controlling is the final function of the management process that compares actual performance with planned standards and takes corrective action.",
+    "explanation_ta": "கட்டுப்படுத்துதல் (Controlling) என்பது மேலாண்மைச் செயல்முறையின் இறுதிப் பணியாகும்; இது உண்மையான செயல்பாட்டைத் திட்டமிட்ட இலக்குகளுடன் ஒப்பிட்டுத் திருத்த நடவடிக்கை எடுக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management By Objectives (MBO) and Management By Exception (MBE)",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2024 & 2025 tested MBO origin and first step, and 2026 tested Delegation via MBO. Expect an Assertion–Reason or direct conceptual question on Management By Exception (MBE).",
+    "question_text_en": "Assertion (A): Under Management By Exception (MBE), only significant deviations from standards are brought to the notice of top management.\nReason (R): MBE saves the valuable time of top executives so they can focus on strategic policy decisions.",
+    "question_text_ta": "கூற்று (A): விதிவிலக்கு மேலாண்மையின் (MBE) கீழ், தரநிலைகளிலிருந்து ஏற்படும் முக்கியமான மாறுபாடுகள் மட்டுமே உயர்மட்ட மேலாண்மையின் கவனத்திற்குக் கொண்டு செல்லப்படுகின்றன.\nகாரணம் (R): இது உயர்மட்ட நிர்வாகிகளின் பொன்னான நேரத்தைச் சேமித்து, கொள்கை முடிவுகளில் கவனம் செலுத்த உதவுகிறது.",
+    "options": [
+      { "key": "A", "text": "(A) and (R) are correct and (R) is the correct explanation of (A) ((A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A)-க்கு சரியான விளக்கம்)" },
+      { "key": "B", "text": "(A) and (R) are correct but (R) is not the correct explanation of (A) ((A) மற்றும் (R) இரண்டும் சரி, ஆனால் (R) என்பது (A)-க்கு சரியான விளக்கம் அல்ல)" },
+      { "key": "C", "text": "(A) is correct but (R) is incorrect ((A) சரி ஆனால் (R) தவறு)" },
+      { "key": "D", "text": "(A) is incorrect but (R) is correct ((A) தவறு ஆனால் (R) சரி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management By Exception (MBE) filters out routine matters and escalates only major deviations to top management, thereby conserving executive time for strategic decisions.",
+    "explanation_ta": "விதிவிலக்கு மேலாண்மை (MBE) அன்றாடச் செயல்பாடுகளைத் தவிர்த்து முக்கிய மாறுபாடுகளை மட்டுமே உயர்மட்ட நிர்வாகத்திற்குத் தெரிவிப்பதால், அவர்களின் நேரம் சேமிக்கப்படுகிறது. எனவே கூற்று மற்றும் காரணம் இரண்டும் சரி."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021, 2023 & 2026 tested Secondary Market and Primary Market definitions. The remaining core Book-Back MCQ in Chapter 4 is Spot vs. Forward market timing.",
+    "question_text_en": "Spot Market is a market where the delivery of the financial instrument and payment of cash occurs ________.",
+    "question_text_ta": "களச் சந்தை (Spot Market) என்பது நிதி ஆவணங்களை ஒப்படைப்பதும் ரொக்கம் செலுத்துவதும் ________ நடைபெறும் சந்தையாகும்.",
+    "options": [
+      { "key": "A", "text": "Immediately (உடனடியாக)" },
+      { "key": "B", "text": "In the future (எதிர்காலத்தில்)" },
+      { "key": "C", "text": "Uncertain (நிச்சயமற்றதாக)" },
+      { "key": "D", "text": "After one month (ஒரு மாதத்திற்குப் பிறகு)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In a Spot Market (Cash Market), settlement—delivery of the financial asset and payment of cash—takes place immediately on the spot.",
+    "explanation_ta": "களச் சந்தையில் (Spot Market) நிதி ஆவணங்களை ஒப்படைப்பதும் அதற்கான ரொக்கம் செலுத்துவதும் உடனடியாக (Immediately) நடைபெறும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Capital Market",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 & 2024 tested long-term finance and 2026 tested participants. Next logical Book-Back question in Chapter 5 tests primary market issue methods.",
+    "question_text_en": "Primary market is a market where securities are traded in the ________.",
+    "question_text_ta": "முதல் நிலைச் சந்தை என்பது பத்திரங்கள் ________ விற்கப்படும் சந்தையாகும்.",
+    "options": [
+      { "key": "A", "text": "First time (முதல் முறையாக)" },
+      { "key": "B", "text": "Second time (இரண்டாவது முறையாக)" },
+      { "key": "C", "text": "Three times (மூன்று முறை)" },
+      { "key": "D", "text": "Several times (பல முறை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the Primary Market (New Issue Market), companies issue new securities directly to investors for the very first time to raise fresh capital.",
+    "explanation_ta": "முதல் நிலைச் சந்தையில் நிறுமங்கள் புதிய மூலதனத்தைத் திரட்டுவதற்காகப் பத்திரங்களை முதன்முறையாக (First time) வெளியிட்டு விற்பனை செய்கின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 & 2025 repeated 'Commercial Bank is a major player'. Chapter 6's other high-frequency Book-Back question covers Certificate of Deposit / Treasury Bills.",
+    "question_text_en": "Money market provides ________.",
+    "question_text_ta": "பணச் சந்தை ________ வழங்குகிறது.",
+    "options": [
+      { "key": "A", "text": "Medium-term Funds (நடுத்தர கால நிதி)" },
+      { "key": "B", "text": "Short-term Funds (குறுகிய கால நிதி)" },
+      { "key": "C", "text": "Long-term Funds (நீண்ட கால நிதி)" },
+      { "key": "D", "text": "Shares (பங்குகள்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Money Market is a market for purely short-term funds (maturity up to 1 year) used to meet working capital requirements.",
+    "explanation_ta": "பணச் சந்தை என்பது ஒரு வருடத்திற்கு மிகாத குறுகிய கால நிதியை (Short-term Funds) வழங்கும் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Unit 7 is the #1 most tested unit (9 questions in 6 years). 2025 tested 'Bear' (pessimistic speculator); 2027 is primed to test 'Bull' or 'Stag'.",
+    "question_text_en": "An optimistic speculator who expects a rise in the prices of securities in the future is called ________.",
+    "question_text_ta": "எதிர்காலத்தில் பங்குகளின் விலை உயரும் என எதிர்பார்க்கும் நம்பிக்கையான ஊக வணிகர் ________ என அழைக்கப்படுகிறார்.",
+    "options": [
+      { "key": "A", "text": "Bull (காளை)" },
+      { "key": "B", "text": "Bear (கரடி)" },
+      { "key": "C", "text": "Stag (மான்)" },
+      { "key": "D", "text": "Lame Duck (முட வாத்து)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Bull (Tejiwala) is an optimistic speculator who buys shares expecting their prices to rise so he can sell them later at a profit.",
+    "explanation_ta": "எதிர்காலத்தில் பங்குகளின் விலை உயரும் என எதிர்பார்த்து பங்குகளை வாங்கும் நம்பிக்கையான ஊக வணிகர் 'காளை' (Bull) என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2025 tested SEBI Headquarters (Mumbai) and 2023 tested NSE demat year (1996). Next expected question tests SEBI's statutory year.",
+    "question_text_en": "SEBI was given statutory powers in the year ________.",
+    "question_text_ta": "செபிக்கு (SEBI) சட்டப்பூர்வ அதிகாரம் வழங்கப்பட்ட ஆண்டு ________.",
+    "options": [
+      { "key": "A", "text": "1988" },
+      { "key": "B", "text": "1992" },
+      { "key": "C", "text": "1996" },
+      { "key": "D", "text": "1990" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Although SEBI was initially established as a non-statutory body in April 1988, it was granted statutory powers on 30th January 1992 through the SEBI Act, 1992.",
+    "explanation_ta": "செபி (SEBI) 1988-ஆம் ஆண்டு நிறுவப்பட்டாலும், 1992-ஆம் ஆண்டு இயற்றப்பட்ட செபி சட்டத்தின் மூலம் அதற்குச் சட்டப்பூர்வ அதிகாரம் வழங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Fundamentals of Human Resource Management",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 & 2023 repeated 'Human Resource is an intangible asset'. Chapter 9's companion Book-Back question tests the nature of HRM.",
+    "question_text_en": "Human Resource Management is ________.",
+    "question_text_ta": "மனிதவள மேலாண்மை என்பது ________.",
+    "options": [
+      { "key": "A", "text": "Universally relevant (உலகளாவிய பொருத்தமுடையது)" },
+      { "key": "B", "text": "Result oriented (முடிவுகளை அடிப்படையாகக் கொண்டது)" },
+      { "key": "C", "text": "Integrative tool (ஒருங்கிணைக்கும் கருவி)" },
+      { "key": "D", "text": "All of the above (மேற்கூறிய அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "HRM is universally relevant across all organizations, result-oriented in achieving organizational goals, and serves as an integrative tool aligning employee and company interests.",
+    "explanation_ta": "மனிதவள மேலாண்மை என்பது உலகளாவிய பொருத்தமுடையது, முடிவுகளை அடிப்படையாகக் கொண்டது மற்றும் ஒருங்கிணைக்கும் கருவியாகச் செயல்படுகிறது. எனவே அனைத்தும் சரி."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021, 2022 & 2025 tested Advertisement (External), while 2026 tested Transfer (Internal). Expect an 'Odd one out' or direct question on Poaching/Raiding.",
+    "question_text_en": "Which of the following is NOT an external source of recruitment?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது புற வள ஆட்சேர்ப்பு முறை அல்ல?",
+    "options": [
+      { "key": "A", "text": "Campus Recruitment (வளாக ஆட்சேர்ப்பு)" },
+      { "key": "B", "text": "Employment Exchanges (வேலைவாய்ப்பு அலுவலகங்கள்)" },
+      { "key": "C", "text": "Promotion (பதவி உயர்வு)" },
+      { "key": "D", "text": "Poaching (பிற நிறுவன ஊழியர்களை ஈர்த்தல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Promotion elevates an existing employee to a higher position within the same organization, making it an Internal Source of recruitment, whereas the other three are External Sources.",
+    "explanation_ta": "பதவி உயர்வு (Promotion) என்பது நிறுவனத்திற்கு உள்ளேயே பணிபுரியும் ஊழியர்களுக்கு வழங்கப்படும் அக வள ஆட்சேர்ப்பு முறையாகும்; மற்ற மூன்றும் புற வள முறைகளாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Employee Selection Process",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2022 asked Selection definition, 2024 asked Placement, and 2026 asked Negative process. Next untouched Book-Back item in Chapter 11 is Selection Tests.",
+    "question_text_en": "Which test is conducted to measure a candidate's capacity to learn new skills and reasoning ability?",
+    "question_text_ta": "விண்ணப்பதாரரின் புதிய திறன்களைக் கற்கும் திறன் மற்றும் பகுத்தறியும் ஆற்றலை அளவிட நடத்தப்படும் சோதனை எது?",
+    "options": [
+      { "key": "A", "text": "Aptitude Test (திறனாய்வுச் சோதனை)" },
+      { "key": "B", "text": "Personality Test (ஆளுமைச் சோதனை)" },
+      { "key": "C", "text": "Interest Test (ஆர்வச் சோதனை)" },
+      { "key": "D", "text": "Trade Test (தொழில் திறன் சோதனை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Aptitude Test measures an applicant's latent potential, numerical/verbal reasoning, and capacity to learn new job-related skills.",
+    "explanation_ta": "திறனாய்வுச் சோதனை (Aptitude Test) என்பது ஒரு விண்ணப்பதாரரின் புதிய திறன்களைக் கற்றுக்கொள்ளும் ஆற்றலையும் பகுத்தறியும் திறனையும் அளவிடுகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 asked training classification, 2024 asked Apprenticeship, and 2025 asked Off-the-job location. Next prime target is Vestibule Training.",
+    "question_text_en": "Training conducted in an artificial work environment using duplicate machinery away from the actual production floor is called ________.",
+    "question_text_ta": "உண்மையான உற்பத்தி இடத்திற்கு வெளியே மாதிரி இயந்திரங்களைக் கொண்டு செயற்கையான பணிச்சூழலில் அளிக்கப்படும் பயிற்சி ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Coaching Method (பயிற்றுவித்தல் முறை)" },
+      { "key": "B", "text": "Vestibule Training (தொழிற்சாலைக்குள் பயிற்சி / மாதிரிப் பணிமனைப் பயிற்சி)" },
+      { "key": "C", "text": "Job Rotation (வேலைச் சுழற்சி)" },
+      { "key": "D", "text": "Internship Training (உள்ளுறைப் பயிற்சி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Vestibule Training is an Off-the-Job training method where employees learn on equipment identical to what they will use on the job, inside a simulated training center.",
+    "explanation_ta": "மாதிரிப் பணிமனைப் பயிற்சி (Vestibule Training) என்பது உண்மையான பணிச்சூழலைப் போன்ற மாதிரி அமைப்பில் பணியாளர்களுக்கு அளிக்கப்படும் பணி வழியற்ற பயிற்சியாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Unit 13 is tied for #1 most tested unit (9 questions). Expect a classification question on Market based on Area or Time.",
+    "question_text_en": "The market where goods are bought and sold within the geographical boundaries of a country is known as ________.",
+    "question_text_ta": "ஒரு நாட்டின் புவியியல் எல்லைக்குள் பொருட்கள் வாங்கப்பட்டு விற்கப்படும் சந்தை ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Local Market (உள்ளூர் சந்தை)" },
+      { "key": "B", "text": "National Market (தேசிய சந்தை)" },
+      { "key": "C", "text": "International Market (பன்னாட்டுச் சந்தை)" },
+      { "key": "D", "text": "Family Market (குடும்பச் சந்தை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A National Market covers the entire geographical territory of a single nation where goods are demanded and supplied nationwide.",
+    "explanation_ta": "ஒரு நாட்டின் முழுப் புவியியல் எல்லைக்குள் பொருட்கள் வாங்கப்பட்டு விற்கப்படும் சந்தை 'தேசிய சந்தை' (National Market) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2023 asked 'not a variable of marketing mix', and 2026 asked 'main element (Product)'. Next logical Book-Back MCQ tests Grading or Standardization.",
+    "question_text_en": "Classification of standardized products into well-defined classes or groups on the basis of quality and size is called ________.",
+    "question_text_ta": "தரப்படுத்தப்பட்ட பொருட்களை தரம் மற்றும் அளவின் அடிப்படையில் வகைப்படுத்துவது ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Grading (தரப்படுத்துதல்)" },
+      { "key": "B", "text": "Branding (வணிகக் குறியிடுதல்)" },
+      { "key": "C", "text": "Packaging (கட்டுமம் செய்தல்)" },
+      { "key": "D", "text": "Pricing (விலையிடல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Grading is the process of sorting and classifying standardized goods into distinct grades or lots according to established quality, size, or weight specifications.",
+    "explanation_ta": "தரம், அளவு மற்றும் எடையின் அடிப்படையில் பொருட்களைப் பல்வேறு பிரிவுகளாக வகைப்படுத்துவது 'தரப்படுத்துதல்' (Grading) எனப்படும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Recent Trends in Marketing",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested Social Marketing and Green Marketing. Chapter 15's remaining core Book-Back MCQ is Niche Marketing or Viral Marketing.",
+    "question_text_en": "Selling goods and services directly to consumers through digital networks and the internet is known as ________.",
+    "question_text_ta": "இணையம் மற்றும் மின்னணு வலையமைப்புகள் மூலம் நுகர்வோருக்கு நேரடியாகப் பொருட்களை விற்பனை செய்வது ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "E-Tailing (மின்னணு சில்லறை விற்பனை)" },
+      { "key": "B", "text": "Niche Marketing (தனியிடச் சந்தையிடல்)" },
+      { "key": "C", "text": "Ambush Marketing (மறைமுகச் சந்தையிடல்)" },
+      { "key": "D", "text": "Guerrilla Marketing (கொரில்லா சந்தையிடல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E-Tailing (Electronic Retailing) refers to the sale of retail goods and services directly to consumers over the Internet.",
+    "explanation_ta": "இணையத்தின் வழியாக நுகர்வோருக்கு நேரடியாகச் சில்லறை விற்பனை செய்வது 'மின்னணு சில்லறை விற்பனை' (E-Tailing) என அழைக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021, 2023 & 2025 tested Father of Consumer Movement (Ralph Nader), and 2026 tested COPRA 1986. Next expected question tests Caveat Emptor vs. Caveat Venditor.",
+    "question_text_en": "The Latin maxim 'Caveat Emptor' means ________.",
+    "question_text_ta": "'கேவியட் எம்டர்' (Caveat Emptor) என்ற இலத்தீன் சொல்லின் பொருள் ________.",
+    "options": [
+      { "key": "A", "text": "Let the seller beware (விற்பவர் எச்சரிக்கையாக இருக்கட்டும்)" },
+      { "key": "B", "text": "Let the buyer beware (வாங்குபவர் எச்சரிக்கையாக இருக்கட்டும்)" },
+      { "key": "C", "text": "Customer is the king (வாடிக்கையாளரே மன்னர்)" },
+      { "key": "D", "text": "Consumer is always right (நுகர்வோர் எப்போதும் சரியானவர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "'Caveat Emptor' translates to 'Let the buyer beware', meaning the buyer must examine goods carefully before purchase. Modern consumerism shifted this toward 'Caveat Venditor' (Let the seller beware).",
+    "explanation_ta": "'கேவியட் எம்டர்' (Caveat Emptor) என்பதன் பொருள் 'வாங்குபவர் எச்சரிக்கையாக இருக்கட்டும்' (Let the buyer beware) என்பதாகும்."
+  },
+  {
+    "chapter_no": 17,
+    "chapter_name": "Rights, Duties & Responsibilities of Consumers",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Cash Receipt and Responsibilities, while 2026 tested John F. Kennedy's rights. Next target is ISI / AGMARK quality certification marks.",
+    "question_text_en": "Which certification mark is used to assure quality standards for agricultural and food products in India?",
+    "question_text_ta": "இந்தியாவில் வேளாண்மை மற்றும் உணவுப் பொருட்களின் தரத்தை உறுதிப்படுத்தப் பயன்படுத்தப்படும் சான்றிதழ் முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "ISI" },
+      { "key": "B", "text": "AGMARK (அக்மார்க்)" },
+      { "key": "C", "text": "HALLMARK (ஹால்மார்க்)" },
+      { "key": "D", "text": "ISO" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "AGMARK is the certification mark employed on agricultural products in India (ISI is for industrial goods, and Hallmark is for gold/silver jewellery).",
+    "explanation_ta": "வேளாண்மை மற்றும் உணவுப் பொருட்களின் தரத்தை உறுதிப்படுத்த இந்தியாவில் 'அக்மார்க்' (AGMARK) முத்திரை பயன்படுத்தப்படுகிறது."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested National Commission Chairman (Supreme Court Judge) and 2025 tested District Forum Chairman (District Judge). The exact missing link in the 3-tier sequence is State Commission!",
+    "question_text_en": "Who is the President/Chairman of the State Consumer Disputes Redressal Commission?",
+    "question_text_ta": "மாநில நுகர்வோர் குறைதீர் ஆணையத்தின் தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "District Judge (மாவட்ட நீதிபதி)" },
+      { "key": "B", "text": "Serving or retired Judge of a High Court (உயர் நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வு பெற்ற நீதிபதி)" },
+      { "key": "C", "text": "Judge of the Supreme Court (உச்ச நீதிமன்ற நீதிபதி)" },
+      { "key": "D", "text": "Chief Minister of the State (மாநில முதலமைச்சர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Following the 3-tier consumer redressal hierarchy: District Forum is headed by a District Judge (asked in 2025), State Commission by a High Court Judge, and National Commission by a Supreme Court Judge (asked in 2023).",
+    "explanation_ta": "மாநில நுகர்வோர் குறைதீர் ஆணையத்தின் தலைவராக உயர் நீதிமன்றத்தின் பணியிலுள்ள அல்லது ஓய்வு பெற்ற நீதிபதி நியமிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 19,
+    "chapter_name": "Environmental Factors",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2023 tested Macro Environment (uncontrollable) and 2024/2026 tested Internal & External types. Next logical question tests VUCA acronym.",
+    "question_text_en": "In the context of business environment, VUCA stands for Volatility, Uncertainty, Complexity, and ________.",
+    "question_text_ta": "வணிகச் சூழலில் VUCA என்பது நிலையற்ற தன்மை (Volatility), நிச்சயமற்ற தன்மை (Uncertainty), சிக்கலான தன்மை (Complexity) மற்றும் ________ ஆகியவற்றைக் குறிக்கிறது.",
+    "options": [
+      { "key": "A", "text": "Ambiguity (தெளிவற்ற தன்மை)" },
+      { "key": "B", "text": "Authority (அதிகாரம்)" },
+      { "key": "C", "text": "Accountability (பொறுப்புடைமை)" },
+      { "key": "D", "text": "Adaptability (மாற்றத்திற்கு ஏற்ப மாறுதல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "VUCA stands for Volatility, Uncertainty, Complexity, and Ambiguity—describing the rapidly changing external business environment.",
+    "explanation_ta": "VUCA என்பதன் விரிவாக்கம்: Volatility (நிலையற்ற தன்மை), Uncertainty (நிச்சயமற்ற தன்மை), Complexity (சிக்கலான தன்மை) மற்றும் Ambiguity (தெளிவற்ற தன்மை)."
+  },
+  {
+    "chapter_no": 20,
+    "chapter_name": "Liberalisation, Privatisation and Globalisation",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 tested Liberalisation, 2023 tested Globalisation, 2025 tested GST, and 2026 tested Privatisation. Next prime question tests GST Council or New Economic Policy components.",
+    "question_text_en": "Who is the Chairman of the Goods and Services Tax (GST) Council in India?",
+    "question_text_ta": "இந்தியாவில் சரக்கு மற்றும் சேவை வரி (GST) கவுன்சிலின் தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Prime Minister of India (இந்தியப் பிரதமர்)" },
+      { "key": "B", "text": "Union Finance Minister (மத்திய நிதியமைச்சர்)" },
+      { "key": "C", "text": "Governor of RBI (இந்திய ரிசர்வ் வங்கி ஆளுநர்)" },
+      { "key": "D", "text": "President of India (இந்தியக் குடியரசுத் தலைவர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under Article 279A of the Indian Constitution, the Union Finance Minister serves as the Chairperson of the GST Council.",
+    "explanation_ta": "இந்திய அரசியலமைப்புச் சட்டம் பிரிவு 279A-ன் படி, மத்திய நிதியமைச்சர் (Union Finance Minister) ஜி.எஸ்.டி. கவுன்சிலின் தலைவராகச் செயல்படுகிறார்."
+  },
+  {
+    "chapter_no": 21,
+    "chapter_name": "The Sale of Goods Act, 1930",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020, 2021 & 2026 all asked 'essential elements of contract of sale'. Next untouched Book-Back question in Chapter 21 tests Condition vs. Warranty.",
+    "question_text_en": "A stipulation essential to the main purpose of the contract of sale, the breach of which gives rise to a right to treat the contract as repudiated, is called ________.",
+    "question_text_ta": "விற்பனை ஒப்பந்தத்தின் முக்கிய நோக்கத்திற்கு அத்தியாவசியமான நிபந்தனை மீறப்படும்போது ஒப்பந்தத்தையே ரத்து செய்யும் உரிமையைத் தருவது ________ எனப்படும்.",
+    "options": [
+      { "key": "A", "text": "Warranty (நம்புறுதி)" },
+      { "key": "B", "text": "Condition (நிபந்தனை)" },
+      { "key": "C", "text": "Guarantee (உத்தரவாதம்)" },
+      { "key": "D", "text": "Indemnity (ஈட்டுறுதி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under Section 12(2) of the Sale of Goods Act, 1930, a 'Condition' is a stipulation essential to the main purpose of the contract, whereas a 'Warranty' is collateral to the main purpose.",
+    "explanation_ta": "சரக்கு விற்பனைச் சட்டம் 1930 பிரிவு 12(2)-ன் படி, ஒப்பந்தத்தின் முக்கிய நோக்கத்திற்கு அடிப்படையானது 'நிபந்தனை' (Condition) ஆகும்; இதனை மீறினால் ஒப்பந்தத்தையே ரத்து செய்யலாம்."
+  },
+  {
+    "chapter_no": 22,
+    "chapter_name": "The Negotiable Instruments Act, 1881",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Section 123 (General Crossing) and 2026 tested Section 6 (Cheque). Following the exact Section pattern, Section 4 (Promissory Note) or Section 5 (Bill of Exchange) is due.",
+    "question_text_en": "Section 4 of the Negotiable Instruments Act, 1881 deals with ________.",
+    "question_text_ta": "1881-ஆம் ஆண்டு மாற்றுமுறை ஆவணச் சட்டம் பிரிவு 4 எதைப் பற்றிக் கூறுகிறது?",
+    "options": [
+      { "key": "A", "text": "Promissory Note (கடனுறுதிச் சீட்டு)" },
+      { "key": "B", "text": "Bill of Exchange (மாற்றுச் சீட்டு)" },
+      { "key": "C", "text": "Cheque (காசோலை)" },
+      { "key": "D", "text": "Special Crossing (சிறப்புக் கீறலிடல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the Negotiable Instruments Act, 1881: Section 4 defines Promissory Note, Section 5 defines Bill of Exchange, and Section 6 defines Cheque.",
+    "explanation_ta": "மாற்றுமுறை ஆவணச் சட்டம் 1881-ன் படி பிரிவு 4 'கடனுறுதிச் சீட்டு' (Promissory Note) பற்றிக் கூறுகிறது."
+  },
+  {
+    "chapter_no": 23,
+    "chapter_name": "Elements of Entrepreneurship",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2026 asked 'which is not a commercial function (Organising)'. Next expected question distinguishes Entrepreneur vs. Intrapreneur.",
+    "question_text_en": "An employee of a large corporation who is given freedom and financial support to create new products and innovations within the organization is called ________.",
+    "question_text_ta": "ஒரு பெரிய நிறுவனத்தில் பணிபுரிந்துகொண்டே அந்நிறுவனத்திற்குள்ளேயே புதிய பொருட்களையும் புதுமைகளையும் உருவாக்கச் சுதந்திரம் அளிக்கப்படும் ஊழியர் ________ எனப்படுவார்.",
+    "options": [
+      { "key": "A", "text": "Intrapreneur (அகத் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Drone Entrepreneur (மந்தமான தொழில் முனைவோர்)" },
+      { "key": "C", "text": "Fabian Entrepreneur (காலம் தாழ்த்தும் தொழில் முனைவோர்)" },
+      { "key": "D", "text": "Promoter (தோற்றுவிப்பாளர்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An Intrapreneur is an internal entrepreneur who innovates and develops new ventures inside an existing company without bearing personal financial risk.",
+    "explanation_ta": "நிறுவனத்திற்குள்ளேயே இருந்துகொண்டு புதிய சிந்தனைகளையும் புதுமைகளையும் செயல்படுத்துபவர் 'அகத் தொழில் முனைவோர்' (Intrapreneur) என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2024 tested Fabian Entrepreneur and 2025 tested Trading Entrepreneur. The remaining classic Clarence Danhof category is Imitative or Drone Entrepreneur.",
+    "question_text_en": "Entrepreneurs who refuse to adopt opportunities to make changes in production methods even at the cost of reduced returns or losses are called ________.",
+    "question_text_ta": "இலாபம் குறைந்தாலும் அல்லது நட்டம் ஏற்பட்டாலும் உற்பத்தி முறைகளில் மாற்றங்களைச் செய்ய மறுக்கும் தொழில் முனைவோர் ________ என அழைக்கப்படுகின்றனர்.",
+    "options": [
+      { "key": "A", "text": "Innovative Entrepreneurs (புதுமைப் படைக்கும் தொழில் முனைவோர்)" },
+      { "key": "B", "text": "Imitative Entrepreneurs (மாதிரியைப் பின்பற்றும் தொழில் முனைவோர்)" },
+      { "key": "C", "text": "Fabian Entrepreneurs (காலம் தாழ்த்தும் பழமை விரும்பி தொழில் முனைவோர்)" },
+      { "key": "D", "text": "Drone Entrepreneurs (மந்தமான தொழில் முனைவோர்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Drone Entrepreneurs are laggards who rigidly stick to traditional methods and refuse to adopt changes even when suffering losses.",
+    "explanation_ta": "நட்டம் ஏற்பட்டாலும் கூடத் தங்கள் பாரம்பரிய உற்பத்தி முறைகளை மாற்றிக்கொள்ள மறுப்பவர்கள் 'மந்தமான தொழில் முனைவோர்' (Drone Entrepreneurs) எனப்படுவர்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2024 & 2026 tested Make in India, and 2025 tested National Skill Development Mission (July 2015). Next prime scheme is Startup India or Digital India.",
+    "question_text_en": "The 'Startup India' initiative was launched by the Government of India in ________.",
+    "question_text_ta": "இந்திய அரசால் 'ஸ்டார்ட் அப் இந்தியா' (Startup India) திட்டம் தொடங்கப்பட்ட ஆண்டு ________.",
+    "options": [
+      { "key": "A", "text": "January 2016 (ஜனவரி 2016)" },
+      { "key": "B", "text": "September 2014 (செப்டம்பர் 2014)" },
+      { "key": "C", "text": "July 2015 (ஜூலை 2015)" },
+      { "key": "D", "text": "August 2018 (ஆகஸ்டு 2018)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Startup India was launched on 16th January 2016 to promote innovation, bank financing, and simplified registration for new startups in India.",
+    "explanation_ta": "புதிய தொழில் முனைவோரை ஊக்குவிப்பதற்காக 'ஸ்டார்ட் அப் இந்தியா' திட்டம் ஜனவரி 2016-ஆம் ஆண்டு தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 26,
+    "chapter_name": "Companies Act, 2013",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 & 2024 repeated Bonus Shares. Next untouched Book-Back question in Chapter 26 tests Right Shares or Minimum/Maximum members in a Private Company.",
+    "question_text_en": "Under the Companies Act, 2013, what is the maximum number of members permitted in a Private Limited Company (excluding present and past employees)?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013-ன் படி, ஒரு தனியார் நிறுமத்தில் இருக்கக்கூடிய அதிகபட்ச உறுப்பினர்களின் எண்ணிக்கை எவ்வளவு?",
+    "options": [
+      { "key": "A", "text": "50" },
+      { "key": "B", "text": "100" },
+      { "key": "C", "text": "200" },
+      { "key": "D", "text": "Unlimited (வரம்பற்றது)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Under Section 2(68) of the Companies Act, 2013, a Private Company must have a minimum of 2 members and a maximum of 200 members (increased from 50 under the old 1956 Act).",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 2(68)-ன் படி, ஒரு தனியார் நிறுமத்தில் குறைந்தபட்சம் 2 உறுப்பினர்களும் அதிகபட்சம் 200 உறுப்பினர்களும் இருக்கலாம்."
+  },
+  {
+    "chapter_no": 27,
+    "chapter_name": "Company Management",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 & 2023 asked minimum directors in Public Co (3), and 2022 asked Private Co (2). The exact next step in Section 149(1) is maximum directors without special resolution (15).",
+    "question_text_en": "Under Section 149(1) of the Companies Act, 2013, what is the maximum number of Directors a company can appoint without passing a special resolution?",
+    "question_text_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி, சிறப்புத் தீர்மானம் நிறைவேற்றாமல் ஒரு நிறுமம் நியமிக்கக்கூடிய அதிகபட்ச இயக்குநர்களின் எண்ணிக்கை எவ்வளவு?",
+    "options": [
+      { "key": "A", "text": "10" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "15" },
+      { "key": "D", "text": "20" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Section 149(1) specifies a minimum of 3 directors for a public company, 2 for a private company, 1 for an OPC, and a maximum of 15 directors (which can be exceeded only by passing a special resolution).",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 149(1)-ன் படி, சிறப்புத் தீர்மானம் இன்றி ஒரு நிறுமம் அதிகபட்சம் 15 இயக்குநர்களை நியமிக்கலாம்."
+  },
+  {
+    "chapter_no": 28,
+    "chapter_name": "Company Secretary",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 asked first Board meeting (30 days), 2022 asked Statutory Meeting, 2024 asked first AGM (18 months), and 2026 asked non-shareholder meeting. Next target is Special Resolution majority (75%).",
+    "question_text_en": "A Special Resolution requires the approval of not less than ________ of the votes cast by members entitled to vote.",
+    "question_text_ta": "ஒரு சிறப்புத் தீர்மானம் (Special Resolution) நிறைவேற்றப்பட வாக்களிக்கும் தகுதியுடைய உறுப்பினர்களின் வாக்குகளில் குறைந்தபட்சம் ________ பெரும்பான்மை தேவை.",
+    "options": [
+      { "key": "A", "text": "51% (Simple Majority / சாதாரண பெரும்பான்மை)" },
+      { "key": "B", "text": "60%" },
+      { "key": "C", "text": "75% (Three-fourths Majority / நான்கில் மூன்று பங்கு)" },
+      { "key": "D", "text": "100% (Unanimous / ஒருமனதாக)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Under Section 114(2) of the Companies Act, 2013, a Special Resolution requires the votes cast in favor to be at least three times (75%) the number of votes cast against it.",
+    "explanation_ta": "நிறுமச் சட்டம் 2013 பிரிவு 114(2)-ன் படி, சிறப்புத் தீர்மானம் நிறைவேற்றப்பட வாக்களித்த உறுப்பினர்களில் குறைந்தபட்சம் 75% (நான்கில் மூன்று பங்கு) ஆதரவு தேவை."
+  }
+]

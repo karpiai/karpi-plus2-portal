@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the order and degree of the differential equation [1 + (dy/dx)²]^(2/3) = d²y/dx²?",
+    "question_text_ta": "[1 + (dy/dx)²]^(2/3) = d²y/dx² என்ற வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி முறையே:",
+    "options": [
+      { "key": "A", "text": "Order = 2, Degree = 3 (வரிசை = 2, படி = 3)" },
+      { "key": "B", "text": "Order = 2, Degree = 2" },
+      { "key": "C", "text": "Order = 1, Degree = 2" },
+      { "key": "D", "text": "Order = 3, Degree = 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cubing both sides to remove the fractional exponent yields [1 + (dy/dx)²]² = (d²y/dx²)³. The highest derivative is d²y/dx² (order 2), and its power is 3 (degree 3).",
+    "explanation_ta": "பின்ன அடுக்கை நீக்க இருபுறமும் கனப்படுத்த [1 + (dy/dx)²]² = (d²y/dx²)³ கிடைக்கும்; இதில் உயர்ந்த வகைக்கெழு d²y/dx² (வரிசை 2) மற்றும் அதன் அடுக்கு 3 (படி 3) ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the degree of the differential equation d²y/dx² + sin(dy/dx) = 0?",
+    "question_text_ta": "d²y/dx² + sin(dy/dx) = 0 என்ற வகைக்கெழுச் சமன்பாட்டின் படி என்ன?",
+    "options": [
+      { "key": "A", "text": "Not defined (வரையறுக்கப்படவில்லை / பல்லுறுப்புக் கோவை அல்ல)" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "2" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The differential equation cannot be expressed as a polynomial equation in its derivatives because of the term sin(dy/dx). Therefore, its degree is not defined.",
+    "explanation_ta": "sin(dy/dx) என்ற உறுப்பு உள்ளதால் இச்சமன்பாட்டை வகைக்கெழுக்களின் பல்லுறுப்புக் கோவையாக எழுத இயலாது; எனவே இதன் படி வரையறுக்கப்படவில்லை."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the order of the differential equation of the family of all circles having their centers on the x-axis and passing through the origin?",
+    "question_text_ta": "ஆதிப்புள்ளி வழியே செல்வதும், x-அச்சின் மீது மையத்தைக் கொண்டதுமான வட்டங்களின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டின் வரிசை என்ன?",
+    "options": [
+      { "key": "A", "text": "1 (ஒரு தன்னிச்சை மாறிலி உள்ளதால்)" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Circles centered at (a, 0) and passing through (0, 0) have radius a: (x - a)² + y² = a² => x² + y² - 2ax = 0. Since there is only one independent arbitrary constant 'a', the differential equation is of order 1.",
+    "explanation_ta": "வட்டங்களின் சமன்பாடு x² + y² - 2ax = 0; இதில் 'a' என்ற ஒரேயொரு தன்னிச்சை மாறிலி உள்ளதால் வகைக்கெழுச் சமன்பாட்டின் வரிசை 1 ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "The differential equation representing the family of curves y = A e^{2x} + B e^{-2x}, where A and B are arbitrary constants, is:",
+    "question_text_ta": "A, B என்பன தன்னிச்சை மாறிலிகள் எனில், y = A e^{2x} + B e^{-2x} என்ற வளைவரைத் தொகுதியைக் குறிக்கும் வகைக்கெழுச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "d²y/dx² - 4y = 0" },
+      { "key": "B", "text": "d²y/dx² + 4y = 0" },
+      { "key": "C", "text": "d²y/dx² - 2y = 0" },
+      { "key": "D", "text": "d²y/dx² + 2y = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "dy/dx = 2A e^{2x} - 2B e^{-2x}. Differentiating again: d²y/dx² = 4A e^{2x} + 4B e^{-2x} = 4(A e^{2x} + B e^{-2x}) = 4y. Hence, d²y/dx² - 4y = 0.",
+    "explanation_ta": "dy/dx = 2A e^{2x} - 2B e^{-2x}; d²y/dx² = 4(A e^{2x} + B e^{-2x}) = 4y => d²y/dx² - 4y = 0."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "How many arbitrary constants appear in the general solution and particular solution of a differential equation of order 3 respectively?",
+    "question_text_ta": "வரிசை 3 கொண்ட ஒரு வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு மற்றும் குறிப்பிட்ட தீர்வில் உள்ள தன்னிச்சை மாறிலிகளின் எண்ணிக்கை முறையே:",
+    "options": [
+      { "key": "A", "text": "3 and 0 (பொதுத் தீர்வில் 3, குறிப்பிட்ட தீர்வில் 0)" },
+      { "key": "B", "text": "3 and 3" },
+      { "key": "C", "text": "0 and 3" },
+      { "key": "D", "text": "3 and 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The general solution of an n-th order differential equation contains exactly n arbitrary constants (here 3). A particular solution is obtained by assigning specific values to these constants, leaving 0 arbitrary constants.",
+    "explanation_ta": "n-ஆம் வரிசை சமன்பாட்டின் பொதுத் தீர்வில் n மாறிலிகள் (இங்கு 3) இருக்கும்; குறிப்பிட்ட தீர்வில் தன்னிச்சை மாறிலிகள் எதுவும் இருக்காது (0)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "The differential equation of all non-vertical straight lines in a plane is:",
+    "question_text_ta": "ஒரு தளத்தில் உள்ள அனைத்து செங்குத்தற்ற நேர்கோடுகளின் வகைக்கெழுச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "d²y/dx² = 0" },
+      { "key": "B", "text": "dy/dx = 0" },
+      { "key": "C", "text": "d²x/dy² = 0" },
+      { "key": "D", "text": "d³y/dx³ = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The family of non-vertical straight lines is y = mx + c with two arbitrary constants m and c. Differentiating gives dy/dx = m, and differentiating again gives d²y/dx² = 0.",
+    "explanation_ta": "செங்குத்தற்ற நேர்கோடுகளின் சமன்பாடு y = mx + c; இருமுறை வகையிட dy/dx = m மற்றும் d²y/dx² = 0 கிடைக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the general solution of the variable separable differential equation dy/dx = e^{x - y}?",
+    "question_text_ta": "dy/dx = e^{x - y} என்ற மாறிகள் பிரிக்கக்கூடிய வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "e^y = e^x + c" },
+      { "key": "B", "text": "e^y = e^{-x} + c" },
+      { "key": "C", "text": "e^{-y} = e^x + c" },
+      { "key": "D", "text": "e^x + e^y = c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "dy/dx = e^x · e^{-y} => e^y dy = e^x dx. Integrating both sides: ∫ e^y dy = ∫ e^x dx => e^y = e^x + c.",
+    "explanation_ta": "e^y dy = e^x dx என மாறிகளைப் பிரித்து தொகையிட e^y = e^x + c என்ற பொதுத் தீர்வு கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the general solution of the differential equation dy/dx = (1 + y²) / (1 + x²)?",
+    "question_text_ta": "dy/dx = (1 + y²) / (1 + x²) என்ற வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு:",
+    "options": [
+      { "key": "A", "text": "tan⁻¹y - tan⁻¹x = c" },
+      { "key": "B", "text": "tan⁻¹y + tan⁻¹x = c" },
+      { "key": "C", "text": "y = x + c" },
+      { "key": "D", "text": "log(1 + y²) = log(1 + x²) + c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Separating variables: dy / (1 + y²) = dx / (1 + x²). Integrating both sides: ∫ dy / (1 + y²) = ∫ dx / (1 + x²) => tan⁻¹y = tan⁻¹x + c => tan⁻¹y - tan⁻¹x = c.",
+    "explanation_ta": "மாறிகளைப் பிரிக்க dy / (1 + y²) = dx / (1 + x²); தொகையிட tan⁻¹y = tan⁻¹x + c => tan⁻¹y - tan⁻¹x = c."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "Solve the differential equation dy/dx = (4x + y + 1)² by substitution:",
+    "question_text_ta": "dy/dx = (4x + y + 1)² என்ற வகைக்கெழுச் சமன்பாட்டின் தீர்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "4x + y + 1 = 2 tan(2x + c)" },
+      { "key": "B", "text": "4x + y + 1 = tan(2x + c)" },
+      { "key": "C", "text": "4x + y + 1 = 2 tan(4x + c)" },
+      { "key": "D", "text": "4x + y + 1 = 4 tan(x + c)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let u = 4x + y + 1. Then du/dx = 4 + dy/dx => dy/dx = du/dx - 4. Substituting: du/dx - 4 = u² => du/dx = u² + 4 => du / (u² + 2²) = dx. Integrating gives (1/2) tan⁻¹(u/2) = x + c' => tan⁻¹(u/2) = 2x + c => u/2 = tan(2x + c) => u = 2 tan(2x + c) => 4x + y + 1 = 2 tan(2x + c).",
+    "explanation_ta": "u = 4x + y + 1 எனப் பிரதியிட du / (u² + 4) = dx; தொகையிட (1/2) tan⁻¹(u/2) = x + c' => 4x + y + 1 = 2 tan(2x + c) ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "Which substitution is used to transform a homogeneous differential equation dy/dx = f(y/x) into variable separable form?",
+    "question_text_ta": "dy/dx = f(y/x) என்ற சமபடித்தான வகைக்கெழுச் சமன்பாட்டை மாறிகள் பிரிக்கத்தக்க வடிவிற்கு மாற்றப் பயன்படும் பிரதியீடு எது?",
+    "options": [
+      { "key": "A", "text": "y = v x (dy/dx = v + x dv/dx)" },
+      { "key": "B", "text": "x = v y" },
+      { "key": "C", "text": "y = v / x" },
+      { "key": "D", "text": "y = v + x" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a homogeneous differential equation of degree 0 in y/x, the standard substitution is y = vx, which implies dy/dx = v + x (dv/dx), separating variables v and x.",
+    "explanation_ta": "சமபடித்தான சமன்பாட்டைத் தீர்க்க y = vx என்ற பிரதியீட்டைப் பயன்படுத்த வேண்டும்; dy/dx = v + x (dv/dx) என மாறும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the general solution of the homogeneous differential equation (x² + y²) dx - 2xy dy = 0?",
+    "question_text_ta": "(x² + y²) dx - 2xy dy = 0 என்ற சமபடித்தான வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு:",
+    "options": [
+      { "key": "A", "text": "x² - y² = c x" },
+      { "key": "B", "text": "x² + y² = c x" },
+      { "key": "C", "text": "x² - y² = c y" },
+      { "key": "D", "text": "x + y = c x²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "dy/dx = (x² + y²) / 2xy. Put y = vx => v + x dv/dx = (1 + v²)/2v => x dv/dx = (1 - v²)/2v => [2v / (1 - v²)] dv = dx / x. Integrating: -ln|1 - v²| = ln|x| + ln c' => ln|x(1 - v²)| = ln c => x(1 - y²/x²) = c => x² - y² = cx.",
+    "explanation_ta": "y = vx எனப் பிரதியிட [2v / (1 - v²)] dv = dx / x; தொகையிட -log(1 - v²) = log x + log c' => x(1 - y²/x²) = c => x² - y² = cx."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the integrating factor (I.F.) for the first-order linear differential equation dy/dx + P(x) y = Q(x)?",
+    "question_text_ta": "dy/dx + P(x) y = Q(x) என்ற முதல் வரிசை நேரியல் வகைக்கெழுச் சமன்பாட்டின் தொகையீட்டுக் காரணி (Integrating Factor) என்ன?",
+    "options": [
+      { "key": "A", "text": "e^{∫ P dx}" },
+      { "key": "B", "text": "e^{-∫ P dx}" },
+      { "key": "C", "text": "∫ P dx" },
+      { "key": "D", "text": "e^{∫ Q dx}" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Multiplying by I.F. = e^{∫ P dx} converts the left side into the exact derivative d/dx (y · e^{∫ P dx}), leading directly to the solution y · (I.F.) = ∫ Q · (I.F.) dx + c.",
+    "explanation_ta": "I.F. = e^{∫ P dx} என்ற தொகையீட்டுக் காரணியால் பெருக்கும் போது இடதுபுறம் d/dx (y · e^{∫ P dx}) என்ற சரியான வகைக்கெழுவாக மாறுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the integrating factor of the differential equation dy/dx + y cot x = 2 cos x?",
+    "question_text_ta": "dy/dx + y cot x = 2 cos x என்ற வகைக்கெழுச் சமன்பாட்டின் தொகையீட்டுக் காரணி என்ன?",
+    "options": [
+      { "key": "A", "text": "sin x" },
+      { "key": "B", "text": "cos x" },
+      { "key": "C", "text": "log(sin x)" },
+      { "key": "D", "text": "cosec x" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here P = cot x. I.F. = e^{∫ P dx} = e^{∫ cot x dx} = e^{ln(sin x)} = sin x.",
+    "explanation_ta": "P = cot x; I.F. = e^{∫ cot x dx} = e^{log(sin x)} = sin x ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the integrating factor of the linear differential equation dy/dx + (2/x) y = x²?",
+    "question_text_ta": "dy/dx + (2/x) y = x² என்ற நேரியல் வகைக்கெழுச் சமன்பாட்டின் தொகையீட்டுக் காரணி என்ன?",
+    "options": [
+      { "key": "A", "text": "x²" },
+      { "key": "B", "text": "2x" },
+      { "key": "C", "text": "x" },
+      { "key": "D", "text": "log x" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here P = 2/x. I.F. = e^{∫ (2/x) dx} = e^{2 ln x} = e^{ln(x²)} = x².",
+    "explanation_ta": "P = 2/x; I.F. = e^{∫ (2/x) dx} = e^{2 log x} = e^{log(x²)} = x² ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the general solution of the differential equation dy/dx + y / x = x²?",
+    "question_text_ta": "dy/dx + y / x = x² என்ற சமன்பாட்டின் பொதுத் தீர்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "y x = x⁴ / 4 + c" },
+      { "key": "B", "text": "y = x³ / 3 + c" },
+      { "key": "C", "text": "y x² = x⁴ / 4 + c" },
+      { "key": "D", "text": "y x = x³ / 3 + c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P = 1/x, Q = x². I.F. = e^{∫ (1/x) dx} = e^{ln x} = x. Solution: y · (I.F.) = ∫ Q · (I.F.) dx + c => y · x = ∫ x² · x dx + c = ∫ x³ dx + c = x⁴/4 + c.",
+    "explanation_ta": "I.F. = x; தீர்வு y · x = ∫ x² · x dx + c = ∫ x³ dx + c => y x = x⁴ / 4 + c ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the integrating factor of the linear differential equation in x: dx/dy + P(y) x = Q(y)?",
+    "question_text_ta": "x-ல் அமைந்த நேரியல் வகைக்கெழுச் சமன்பாடு dx/dy + P(y) x = Q(y)-ன் தொகையீட்டுக் காரணி என்ன?",
+    "options": [
+      { "key": "A", "text": "e^{∫ P dy}" },
+      { "key": "B", "text": "e^{∫ P dx}" },
+      { "key": "C", "text": "e^{-∫ P dy}" },
+      { "key": "D", "text": "e^{∫ Q dy}" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When the differential equation is linear with dependent variable x and independent variable y, the integrating factor is I.F. = e^{∫ P(y) dy}, and solution is x · (I.F.) = ∫ Q · (I.F.) dy + c.",
+    "explanation_ta": "dx/dy வடிவில் உள்ள நேரியல் சமன்பாட்டிற்கு தொகையீட்டுக் காரணி I.F. = e^{∫ P dy} ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the integrating factor of the differential equation (1 - y²) dx/dy + y x = a y?",
+    "question_text_ta": "(1 - y²) dx/dy + y x = a y என்ற சமன்பாட்டின் தொகையீட்டுக் காரணி என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / √(1 - y²)" },
+      { "key": "B", "text": "√(1 - y²)" },
+      { "key": "C", "text": "1 - y²" },
+      { "key": "D", "text": "log(1 - y²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dividing by (1 - y²): dx/dy + [y / (1 - y²)] x = ay / (1 - y²). Here P = y / (1 - y²). ∫ P dy = -(1/2) ln|1 - y²| = ln(1 / √(1 - y²)). I.F. = e^{ln(1 / √(1 - y²))} = 1 / √(1 - y²).",
+    "explanation_ta": "P = y / (1 - y²); ∫ P dy = -(1/2) log(1 - y²); எனவே I.F. = 1 / √(1 - y²) ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "According to the Law of Natural Growth and Decay, the rate of change of a population P with respect to time t is proportional to P itself. What is its mathematical equation?",
+    "question_text_ta": "இயற்கை வளர்ச்சி மற்றும் தேய்வு விதியின்படி, மக்கள் தொகை P-ன் மாறுவீதம் P-க்கு நேர்விகிதத்தில் இருக்கும் என்பதை குறிக்கும் கணிதச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "dP/dt = k P (where k is a constant)" },
+      { "key": "B", "text": "dP/dt = k / P" },
+      { "key": "C", "text": "d²P/dt² = k P" },
+      { "key": "D", "text": "dP/dt = k t" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The rate of growth is directly proportional to the current population P: dP/dt ∝ P => dP/dt = kP, which integrates to the exponential growth law P(t) = P₀ e^{kt}.",
+    "explanation_ta": "மக்கள் தொகை வளர்ச்சி வீதம் dP/dt ∝ P => dP/dt = kP ஆகும்; இதன் தீர்வு P(t) = P₀ e^{kt}."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "Newton's Law of Cooling states that the rate of change of temperature T of an object is proportional to the difference between T and the surrounding temperature T_s. The governing differential equation is:",
+    "question_text_ta": "நியூட்டனின் குளிர்வு விதியின்படி பொருளின் வெப்பநிலை T மற்றும் சுற்றுப்புற வெப்பநிலை T_s ஆகியவற்றின் வேறுபாட்டிற்கு ஏற்ப அமையும் வகைக்கெழுச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "dT/dt = -k (T - T_s) (where k > 0)" },
+      { "key": "B", "text": "dT/dt = -k (T + T_s)" },
+      { "key": "C", "text": "dT/dt = -k T" },
+      { "key": "D", "text": "dT/dt = -k (T_s - T)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Temperature decreases with time towards the ambient environment: dT/dt ∝ -(T - T_s) => dT/dt = -k(T - T_s), leading to T(t) = T_s + C e^{-kt}.",
+    "explanation_ta": "குளிர்ச்சியடையும் வீதமானது வெப்பநிலை வேறுபாட்டிற்கு எதிர்க்குறி விகிதத்தில் அமையும்: dT/dt = -k(T - T_s); தீர்வு T - T_s = C e^{-kt}."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "A radioactive substance disintegrates at a rate proportional to the amount present. If half of the original amount disappears in 1600 years, what is its half-life period T_{1/2}?",
+    "question_text_ta": "கதிரியக்கப் பொருள் சிதைவடையும் வீதம் அதில் எஞ்சியுள்ள அளவுக்கு நேர்விகிதத்தில் உள்ளது; அதன் தொடக்க அளவில் பாதி அழிய 1600 ஆண்டுகள் ஆகிறது எனில், அதன் அரை ஆயுட்காலம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1600 years (1600 ஆண்டுகள்)" },
+      { "key": "B", "text": "800 years" },
+      { "key": "C", "text": "3200 years" },
+      { "key": "D", "text": "2400 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, the half-life period is the exact time required for half the original quantity of a radioactive material to decay. Hence, T_{1/2} = 1600 years.",
+    "explanation_ta": "வரையறைப்படி தொடக்க அளவில் பாதி சிதைவடையத் தேவைப்படும் காலமே அரை ஆயுட்காலமாகும்; எனவே T_{1/2} = 1600 ஆண்டுகள்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "The population of a city increases at a rate proportional to the population at that instant. If the population doubles in 50 years, in how many years will it become 4 times the initial population?",
+    "question_text_ta": "ஒரு நகரத்தின் மக்கள் தொகை வளர்ச்சி வீதம் அப்போதைய மக்கள் தொகைக்கு நேர்விகிதத்தில் உள்ளது; 50 ஆண்டுகளில் மக்கள் தொகை இருமடங்காகிறது எனில், நான்கு மடங்காக எத்தனை ஆண்டுகள் ஆகும்?",
+    "options": [
+      { "key": "A", "text": "100 years (100 ஆண்டுகள்)" },
+      { "key": "B", "text": "150 years" },
+      { "key": "C", "text": "75 years" },
+      { "key": "D", "text": "200 years" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P(t) = P₀ e^{kt}. When t = 50, P = 2 P₀ => e^{50k} = 2. For P = 4 P₀: e^{kt} = 4 = 2² = (e^{50k})² = e^{100k} => t = 100 years.",
+    "explanation_ta": "P = P₀ e^{kt}; 50 ஆண்டுகளில் 2 மடங்கு என்பதால் e^{50k} = 2; 4 மடங்கு என்பது 2² = e^{100k} என்பதால் காலம் t = 100 ஆண்டுகள் ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the differential equation of the family of parabolas y² = 4ax, where a is an arbitrary parameter?",
+    "question_text_ta": "y² = 4ax என்ற பரவளையத் தொகுதியின் வகைக்கெழுச் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "2x (dy/dx) - y = 0" },
+      { "key": "B", "text": "2x (dy/dx) + y = 0" },
+      { "key": "C", "text": "x (dy/dx) - 2y = 0" },
+      { "key": "D", "text": "d²y/dx² = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Differentiating y² = 4ax: 2y(dy/dx) = 4a => 4a = 2y(dy/dx). Substituting 4a back into y² = 4ax: y² = [2y(dy/dx)] x => y = 2x(dy/dx) => 2x(dy/dx) - y = 0.",
+    "explanation_ta": "2y(dy/dx) = 4a; இதை y² = 4ax சமன்பாட்டில் பிரதியிட y² = 2xy (dy/dx) => 2x(dy/dx) - y = 0."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the differential equation of the family of all straight lines passing through the origin (y = mx)?",
+    "question_text_ta": "ஆதிப்புள்ளி வழியே செல்லும் அனைத்து நேர்கோடுகளின் (y = mx) வகைக்கெழுச் சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "x (dy/dx) - y = 0" },
+      { "key": "B", "text": "x (dy/dx) + y = 0" },
+      { "key": "C", "text": "y (dy/dx) - x = 0" },
+      { "key": "D", "text": "d²y/dx² = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "y = mx => dy/dx = m. Eliminating m by substituting m = y/x yields dy/dx = y/x => x(dy/dx) - y = 0.",
+    "explanation_ta": "y = mx => dy/dx = m; m = y/x எனப் பிரதியிட dy/dx = y/x => x(dy/dx) - y = 0."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "What is the general solution of the differential equation dy/dx + y tan x = sec x?",
+    "question_text_ta": "dy/dx + y tan x = sec x என்ற வகைக்கெழுச் சமன்பாட்டின் பொதுத் தீர்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "y sec x = tan x + c" },
+      { "key": "B", "text": "y cos x = sin x + c" },
+      { "key": "C", "text": "y tan x = sec x + c" },
+      { "key": "D", "text": "y = sin x + c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "P = tan x, Q = sec x. I.F. = e^{∫ tan x dx} = e^{ln(sec x)} = sec x. Solution: y · sec x = ∫ sec x · sec x dx + c = ∫ sec²x dx + c = tan x + c.",
+    "explanation_ta": "I.F. = sec x; தீர்வு y · sec x = ∫ sec²x dx + c => y sec x = tan x + c ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "question_text_en": "A pot of boiling water at 100 °C is removed from fire and placed in a room with constant ambient temperature of 20 °C. If it cools to 60 °C in 10 minutes, what will its temperature be after 20 minutes?",
+    "question_text_ta": "100 °C வெப்பநிலையிலுள்ள கொதிக்கும் நீர் 20 °C வெப்பநிலையுள்ள அறையில் வைக்கப்படுகிறது; 10 நிமிடங்களில் அது 60 °C ஆகக் குளிர்ந்தால், 20 நிமிடங்களுக்குப் பிறகு அதன் வெப்பநிலை என்ன?",
+    "options": [
+      { "key": "A", "text": "40 °C" },
+      { "key": "B", "text": "30 °C" },
+      { "key": "C", "text": "45 °C" },
+      { "key": "D", "text": "50 °C" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "T - T_s = C e^{-kt} with T_s = 20. At t = 0: 100 - 20 = 80 = C. At t = 10: 60 - 20 = 40 = 80 e^{-10k} => e^{-10k} = 1/2. At t = 20: T - 20 = 80 e^{-20k} = 80(e^{-10k})² = 80(1/2)² = 80/4 = 20 => T = 20 + 20 = 40 °C.",
+    "explanation_ta": "T - 20 = 80 e^{-kt}; 10 நிமிடத்தில் T - 20 = 40 => e^{-10k} = 1/2; 20 நிமிடத்தில் T - 20 = 80(1/4) = 20 => T = 40 °C ஆகும்."
+  }
+]

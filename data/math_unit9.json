@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Evaluate the limit of the sum: lim_{n → ∞} ∑_{r=1}^n [1 / (n + r)].",
+    "question_text_ta": "கூட்டலின் எல்லை மதிப்பைக் காண்க: lim_{n → ∞} ∑_{r=1}^n [1 / (n + r)].",
+    "options": [
+      { "key": "A", "text": "log 2" },
+      { "key": "B", "text": "log 3" },
+      { "key": "C", "text": "1 / 2" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rewrite as lim_{n → ∞} (1/n) ∑_{r=1}^n [1 / (1 + r/n)]. This represents the Riemann sum ∫₀¹ [1 / (1 + x)] dx = [log(1 + x)]₀¹ = log 2 - log 1 = log 2.",
+    "explanation_ta": "இத்தொடரை lim_{n → ∞} (1/n) ∑ [1 / (1 + r/n)] = ∫₀¹ [1 / (1 + x)] dx = [log(1 + x)]₀¹ = log 2 என எழுதலாம்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the value of the definite integral ∫_{-π/2}^{π/2} (x³ + x cos x + tan⁵x + 1) dx?",
+    "question_text_ta": "∫_{-π/2}^{π/2} (x³ + x cos x + tan⁵x + 1) dx என்ற வரையறுத்த தொகையீட்டின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "π" },
+      { "key": "B", "text": "0" },
+      { "key": "C", "text": "2π" },
+      { "key": "D", "text": "π / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The functions x³, x cos x, and tan⁵x are odd functions, so their integrals over [-π/2, π/2] vanish to 0. The remaining constant term yields ∫_{-π/2}^{π/2} 1 dx = [x]_{-π/2}^{π/2} = π/2 - (-π/2) = π.",
+    "explanation_ta": "x³, x cos x, மற்றும் tan⁵x ஆகியவை ஒற்றைச் சார்புகள் என்பதால் அவற்றின் தொகையீடு பூச்சியமாகும்; எஞ்சிய உறுப்பு ∫_{-π/2}^{π/2} 1 dx = π ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the value of the definite integral ∫₀^{π/2} [√sin x / (√sin x + √cos x)] dx?",
+    "question_text_ta": "∫₀^{π/2} [√sin x / (√sin x + √cos x)] dx என்ற தொகையீட்டின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "π / 4" },
+      { "key": "B", "text": "π / 2" },
+      { "key": "C", "text": "π" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using property ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx: I = ∫₀^{π/2} [√cos x / (√cos x + √sin x)] dx. Adding both expressions: 2I = ∫₀^{π/2} 1 dx = π/2 => I = π/4.",
+    "explanation_ta": "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx பண்பின்படி இரு சமன்பாடுகளையும் கூட்ட 2I = [x]₀^{π/2} = π/2 => I = π/4 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the value of the definite integral ∫₀^π [x sin x / (1 + cos²x)] dx?",
+    "question_text_ta": "∫₀^π [x sin x / (1 + cos²x)] dx என்ற தொகையீட்டின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "π² / 4" },
+      { "key": "B", "text": "π² / 2" },
+      { "key": "C", "text": "π / 4" },
+      { "key": "D", "text": "π²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using property ∫₀ᵃ x f(x) dx = (a/2) ∫₀ᵃ f(x) dx when f(a - x) = f(x): Here f(π - x) = sin(π - x)/(1 + cos²(π - x)) = sin x / (1 + cos²x). Thus I = (π/2) ∫₀^π [sin x / (1 + cos²x)] dx = (π/2) [-tan⁻¹(cos x)]₀^π = (π/2) [tan⁻¹(1) - (-tan⁻¹(1))] = (π/2)(π/2) = π²/4.",
+    "explanation_ta": "பண்பின்படி I = (π/2) ∫₀^π [sin x / (1 + cos²x)] dx; cos x = t எனப் பிரதியிட I = (π/2) [tan⁻¹(1) - (-tan⁻¹(1))] = π²/4 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Using Bernoulli's formula, what is the value of ∫ x² e^{2x} dx?",
+    "question_text_ta": "பெர்னோலியின் சூத்திரத்தைப் பயன்படுத்தி ∫ x² e^{2x} dx-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "(e^{2x} / 2) [x² - x + 1/2] + c" },
+      { "key": "B", "text": "(e^{2x} / 4) [x² - 2x + 2] + c" },
+      { "key": "C", "text": "e^{2x} [x² - 2x + 2] + c" },
+      { "key": "D", "text": "(e^{2x} / 2) [x² + x + 1] + c" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let u = x², u' = 2x, u'' = 2, u''' = 0. v = e^{2x}, v₁ = e^{2x}/2, v₂ = e^{2x}/4, v₃ = e^{2x}/8. By Bernoulli: ∫ u v dx = u v₁ - u' v₂ + u'' v₃ = x²(e^{2x}/2) - 2x(e^{2x}/4) + 2(e^{2x}/8) + c = (e^{2x}/2)[x² - x + 1/2] + c.",
+    "explanation_ta": "பெர்னோலி சூத்திரப்படி u v₁ - u' v₂ + u'' v₃ = x²(e^{2x}/2) - 2x(e^{2x}/4) + 2(e^{2x}/8) + c = (e^{2x}/2)[x² - x + 1/2] + c."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Evaluate the improper integral ∫₀^∞ e^{-3x} dx:",
+    "question_text_ta": "இயல்பு மாறா தொகையீடு ∫₀^∞ e^{-3x} dx-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 3" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "∞ (diverges)" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "∫₀^∞ e^{-3x} dx = lim_{b → ∞} [-e^{-3x} / 3]₀ᵇ = lim_{b → ∞} [(-e^{-3b}/3) - (-1/3)] = 0 + 1/3 = 1/3.",
+    "explanation_ta": "lim_{b → ∞} [-e^{-3x} / 3]₀ᵇ = [0 - (-1/3)] = 1/3 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the reduction formula for I_n = ∫₀^{π/2} sinⁿx dx (where n ≥ 2)?",
+    "question_text_ta": "I_n = ∫₀^{π/2} sinⁿx dx (n ≥ 2) என்ற தொகையீட்டின் குறைப்புச் சூத்திரம் (Reduction formula) என்ன?",
+    "options": [
+      { "key": "A", "text": "I_n = [(n - 1) / n] I_{n - 2}" },
+      { "key": "B", "text": "I_n = [n / (n - 1)] I_{n - 2}" },
+      { "key": "C", "text": "I_n = [(n - 2) / n] I_{n - 1}" },
+      { "key": "D", "text": "I_n = (1 / n) I_{n - 1}" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Integrating by parts gives the classical Wallis reduction formula: I_n = [(n - 1) / n] I_{n - 2}.",
+    "explanation_ta": "பகுதித் தொகையீட்டு முறையின்படி குறைப்புச் சூத்திரம் I_n = [(n - 1) / n] I_{n - 2} ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Using Wallis' formula, what is the value of ∫₀^{π/2} sin⁵x dx?",
+    "question_text_ta": "வாலிஸின் சூத்திரத்தைப் பயன்படுத்தி ∫₀^{π/2} sin⁵x dx-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "8 / 15" },
+      { "key": "B", "text": "4 / 15" },
+      { "key": "C", "text": "2 / 5" },
+      { "key": "D", "text": "8π / 15" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since n = 5 is odd: ∫₀^{π/2} sin⁵x dx = (4/5) × (2/3) × 1 = 8/15.",
+    "explanation_ta": "n = 5 ஒற்றைப்படை எண் என்பதால் வாலிஸ் சூத்திரப்படி (4/5) × (2/3) × 1 = 8/15 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Using Wallis' formula, what is the value of ∫₀^{π/2} cos⁶x dx?",
+    "question_text_ta": "வாலிஸின் சூத்திரத்தைப் பயன்படுத்தி ∫₀^{π/2} cos⁶x dx-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "5π / 32" },
+      { "key": "B", "text": "5 / 16" },
+      { "key": "C", "text": "5π / 16" },
+      { "key": "D", "text": "15π / 32" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since n = 6 is even, the product terminates with a multiplying factor of π/2: (5/6) × (3/4) × (1/2) × (π/2) = 15π / 96 = 5π / 32.",
+    "explanation_ta": "n = 6 இரட்டைப்படை எண் என்பதால் (5/6) × (3/4) × (1/2) × (π/2) = 5π / 32 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the value of ∫₀^{π/2} sin⁴x cos²x dx?",
+    "question_text_ta": "∫₀^{π/2} sin⁴x cos²x dx-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "π / 32" },
+      { "key": "B", "text": "π / 16" },
+      { "key": "C", "text": "3π / 32" },
+      { "key": "D", "text": "1 / 32" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Here m = 4, n = 2 (both even). Formula gives: [(m - 1)(m - 3)...(n - 1)...] / [(m + n)(m + n - 2)...] × (π/2) = [(3 × 1) × 1] / [6 × 4 × 2] × (π/2) = [3 / 48] × (π/2) = (1/16)(π/2) = π/32.",
+    "explanation_ta": "m மற்றும் n இரட்டைப்படை எண்கள் என்பதால் [(3 × 1) × 1] / [6 × 4 × 2] × (π/2) = π/32 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "The Gamma function Γ(n) for n > 0 is defined by the improper integral:",
+    "question_text_ta": "n > 0-க்கு காமா சார்பு Γ(n) எந்த இயல்பு மாறா தொகையீட்டால் வரையறுக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Γ(n) = ∫₀^∞ x^{n - 1} e^{-x} dx" },
+      { "key": "B", "text": "Γ(n) = ∫₀^∞ xⁿ e^{-x} dx" },
+      { "key": "C", "text": "Γ(n) = ∫₀¹ x^{n - 1} e^{-x} dx" },
+      { "key": "D", "text": "Γ(n) = ∫₀^∞ x^{n - 1} e^{x} dx" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By definition, the Gamma function is given by the convergent improper integral Γ(n) = ∫₀^∞ x^{n - 1} e^{-x} dx for n > 0.",
+    "explanation_ta": "வரையறைப்படி காமா சார்பு Γ(n) = ∫₀^∞ x^{n - 1} e^{-x} dx (n > 0) ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "For any positive integer n, Γ(n) is equal to:",
+    "question_text_ta": "ஏதேனும் ஒரு மிகை முழு எண் n-க்கு Γ(n)-ன் மதிப்பு எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "(n - 1)!" },
+      { "key": "B", "text": "n!" },
+      { "key": "C", "text": "(n + 1)!" },
+      { "key": "D", "text": "n(n - 1)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using the recurrence relation Γ(n) = (n - 1)Γ(n - 1) and Γ(1) = 1, for positive integers Γ(n) = (n - 1)!.",
+    "explanation_ta": "மீள்வரு தொடர்புப்படி மிகை முழு எண்களுக்கு Γ(n) = (n - 1)! ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the exact value of Γ(1/2)?",
+    "question_text_ta": "Γ(1/2)-ன் துல்லியமான மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "√π" },
+      { "key": "B", "text": "π" },
+      { "key": "C", "text": "π / 2" },
+      { "key": "D", "text": "√(π/2)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Γ(1/2) = ∫₀^∞ x^{-1/2} e^{-x} dx. Substituting x = u² gives 2 ∫₀^∞ e^{-u²} du = 2 (√π / 2) = √π.",
+    "explanation_ta": "x = u² எனப் பிரதியிட்டு தீர்க்கும்போது Γ(1/2) = √π எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "Evaluate the integral ∫₀^∞ x⁴ e^{-2x} dx using the Gamma function:",
+    "question_text_ta": "காமா சார்பைப் பயன்படுத்தி ∫₀^∞ x⁴ e^{-2x} dx-ன் மதிப்பைக் காண்க:",
+    "options": [
+      { "key": "A", "text": "3 / 4" },
+      { "key": "B", "text": "24 / 16" },
+      { "key": "C", "text": "3 / 8" },
+      { "key": "D", "text": "3 / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using the standard formula ∫₀^∞ xⁿ e^{-ax} dx = n! / a^{n + 1}: Here n = 4 and a = 2. Value = 4! / 2⁵ = 24 / 32 = 3/4.",
+    "explanation_ta": "∫₀^∞ xⁿ e^{-ax} dx = n! / a^{n + 1} சூத்திரப்படி 4! / 2⁵ = 24 / 32 = 3/4 ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the total area enclosed by the ellipse x² / a² + y² / b² = 1?",
+    "question_text_ta": "x² / a² + y² / b² = 1 என்ற நீள்வட்டத்தினால் அடைபடும் மொத்தப் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "π a b" },
+      { "key": "B", "text": "2π a b" },
+      { "key": "C", "text": "4π a b" },
+      { "key": "D", "text": "π (a² + b²)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Total area = 4 × (Area in first quadrant) = 4 ∫₀ᵃ (b/a)√(a² - x²) dx = 4 (b/a) [π a² / 4] = π a b.",
+    "explanation_ta": "முதல் காற்பகுதி பரப்பை 4-ஆல் பெருக்க 4 × [(b/a) (πa²/4)] = π a b சதுர அலகுகள் ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the area of the region bounded by the parabola y² = 4x and the line x = 1?",
+    "question_text_ta": "y² = 4x என்ற பரவளையம் மற்றும் x = 1 என்ற கோட்டினால் அடைபடும் அரங்கத்தின் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "8 / 3 sq. units (8/3 சதுர அலகுகள்)" },
+      { "key": "B", "text": "4 / 3 sq. units" },
+      { "key": "C", "text": "16 / 3 sq. units" },
+      { "key": "D", "text": "8 sq. units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Area is symmetric about x-axis: A = 2 ∫₀¹ y dx = 2 ∫₀¹ 2√x dx = 4 [ (2/3) x^{3/2} ]₀¹ = 8/3 sq. units.",
+    "explanation_ta": "வளைவரை x-அச்சைப் பொறுத்து சமச்சீரானது: பரப்பளவு = 2 ∫₀¹ 2√x dx = 4(2/3) = 8/3 சதுர அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the area enclosed between the two standard parabolas y² = 4ax and x² = 4ay?",
+    "question_text_ta": "y² = 4ax மற்றும் x² = 4ay என்ற இரு பரவளையங்களுக்கு இடைப்பட்ட பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "16 a² / 3" },
+      { "key": "B", "text": "8 a² / 3" },
+      { "key": "C", "text": "4 a² / 3" },
+      { "key": "D", "text": "16 a²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Points of intersection are (0, 0) and (4a, 4a). Area = ∫₀^{4a} [2√(ax) - x²/(4a)] dx = [ 2√a (2/3) x^{3/2} - x³/(12a) ]₀^{4a} = (4/3)√a (8a^{3/2}) - 64a³/(12a) = (32/3)a² - (16/3)a² = 16a²/3.",
+    "explanation_ta": "வெட்டும் புள்ளிகள் (0, 0) மற்றும் (4a, 4a); பரப்பளவு = ∫₀^{4a} [2√(ax) - x²/(4a)] dx = 16a²/3 சதுர அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the area of the region bounded by the line y = 2x + 1, the x-axis, and the ordinates x = 1 and x = 3?",
+    "question_text_ta": "y = 2x + 1 என்ற கோடு, x-அச்சு மற்றும் x = 1, x = 3 ஆகிய கோடுகளால் அடைபடும் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "10 sq. units" },
+      { "key": "B", "text": "8 sq. units" },
+      { "key": "C", "text": "12 sq. units" },
+      { "key": "D", "text": "14 sq. units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A = ∫₁³ (2x + 1) dx = [x² + x]₁³ = (3² + 3) - (1² + 1) = 12 - 2 = 10 sq. units.",
+    "explanation_ta": "பரப்பளவு A = ∫₁³ (2x + 1) dx = [x² + x]₁³ = (9 + 3) - (1 + 1) = 12 - 2 = 10 சதுர அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the area of one complete loop/arch of the sine wave y = sin x between x = 0 and x = π?",
+    "question_text_ta": "x = 0 முதல் x = π வரை y = sin x என்ற சைன் வளைவரையின் ஒரு வில்லினால் அடைபடும் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "2 sq. units" },
+      { "key": "B", "text": "1 sq. unit" },
+      { "key": "C", "text": "π sq. units" },
+      { "key": "D", "text": "4 sq. units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A = ∫₀^π sin x dx = [-cos x]₀^π = -cos π - (-cos 0) = -(-1) + 1 = 1 + 1 = 2 sq. units.",
+    "explanation_ta": "பரப்பளவு A = ∫₀^π sin x dx = [-cos x]₀^π = 1 - (-1) = 2 சதுர அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the volume of the solid generated by revolving the region bounded by y = √x, the x-axis, and x = 4 about the x-axis?",
+    "question_text_ta": "y = √x, x-அச்சு மற்றும் x = 4 ஆகியவற்றால் அடைபடும் அரங்கம் x-அச்சைச் சுற்றி சுழற்றப்படுவதால் உருவாகும் திண்மத்தின் கனஅளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "8π cu. units (8π கன அலகுகள்)" },
+      { "key": "B", "text": "16π cu. units" },
+      { "key": "C", "text": "4π cu. units" },
+      { "key": "D", "text": "32π cu. units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Volume V = π ∫₀⁴ y² dx = π ∫₀⁴ (√x)² dx = π ∫₀⁴ x dx = π [x² / 2]₀⁴ = π(16/2) = 8π cu. units.",
+    "explanation_ta": "கனஅளவு V = π ∫₀⁴ y² dx = π ∫₀⁴ x dx = π [x²/2]₀⁴ = 8π கன அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the volume of the solid generated by revolving the ellipse x² / a² + y² / b² = 1 about its major axis (x-axis)?",
+    "question_text_ta": "x² / a² + y² / b² = 1 என்ற நீள்வட்டத்தை அதன் நெட்டச்சைச் (x-அச்சு) சுற்றி சுழற்றும்போது உருவாகும் நீள்வளையத் திண்மத்தின் கனஅளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "(4/3) π a b²" },
+      { "key": "B", "text": "(4/3) π a² b" },
+      { "key": "C", "text": "(2/3) π a b²" },
+      { "key": "D", "text": "π² a b" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "V = π ∫_{-a}^a y² dx = 2π ∫₀ᵃ b²(1 - x²/a²) dx = 2π b² [x - x³/(3a²)]₀ᵃ = 2π b² (2a/3) = (4/3) π a b².",
+    "explanation_ta": "கனஅளவு V = π ∫_{-a}^a y² dx = 2π b² [x - x³/(3a²)]₀ᵃ = (4/3) π a b² கன அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the volume of the sphere of radius r obtained by revolving the circular region x² + y² ≤ r² about the x-axis?",
+    "question_text_ta": "x² + y² = r² என்ற வட்டத்தை x-அச்சைச் சுற்றி சுழற்றும்போது உருவாகும் கோளத்தின் கனஅளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "(4/3) π r³" },
+      { "key": "B", "text": "(2/3) π r³" },
+      { "key": "C", "text": "2 π r³" },
+      { "key": "D", "text": "(4/3) π² r³" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "V = π ∫_{-r}^r y² dx = 2π ∫₀ʳ (r² - x²) dx = 2π [r²x - x³/3]₀ʳ = 2π (2r³/3) = (4/3) π r³.",
+    "explanation_ta": "கோளத்தின் கனஅளவு V = 2π ∫₀ʳ (r² - x²) dx = 2π(2r³/3) = (4/3) π r³ ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the area of the region bounded by y = x³ and the lines y = 0, x = 0, and x = 2?",
+    "question_text_ta": "y = x³ என்ற வளைவரை, y = 0, x = 0 மற்றும் x = 2 ஆகியவற்றால் அடைபடும் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "4 sq. units" },
+      { "key": "B", "text": "8 sq. units" },
+      { "key": "C", "text": "2 sq. units" },
+      { "key": "D", "text": "16 sq. units" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A = ∫₀² x³ dx = [x⁴ / 4]₀² = 16 / 4 = 4 sq. units.",
+    "explanation_ta": "பரப்பளவு A = ∫₀² x³ dx = [x⁴/4]₀² = 16/4 = 4 சதுர அலகுகள்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the value of ∫₀^a f(x) dx + ∫₀^a f(2a - x) dx?",
+    "question_text_ta": "∫₀^a f(x) dx + ∫₀^a f(2a - x) dx-ன் தொகுப்பு மதிப்பு எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "∫₀^{2a} f(x) dx" },
+      { "key": "B", "text": "2 ∫₀^a f(x) dx" },
+      { "key": "C", "text": "0" },
+      { "key": "D", "text": "∫₀^a f(x) dx" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By substitution t = 2a - x, the second integral ∫₀^a f(2a - x) dx becomes ∫_a^{2a} f(t) dt. Adding them: ∫₀^a f(x) dx + ∫_a^{2a} f(x) dx = ∫₀^{2a} f(x) dx.",
+    "explanation_ta": "இரண்டாவது தொகையீட்டில் t = 2a - x எனப் பிரதியிட அது ∫_a^{2a} f(x) dx ஆக மாறுகிறது; எனவே கூடுதல் ∫₀^{2a} f(x) dx ஆகும்."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "question_text_en": "What is the volume of the cone of base radius r and height h formed by revolving the line y = (r/h)x about the x-axis from x = 0 to x = h?",
+    "question_text_ta": "y = (r/h)x என்ற கோட்டை x = 0 முதல் x = h வரை x-அச்சைச் சுற்றி சுழற்றும்போது உருவாகும் கூம்பின் கனஅளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "(1/3) π r² h" },
+      { "key": "B", "text": "π r² h" },
+      { "key": "C", "text": "(2/3) π r² h" },
+      { "key": "D", "text": "(1/2) π r² h" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "V = π ∫₀ʰ y² dx = π ∫₀ʰ (r²/h²) x² dx = π (r²/h²) [x³ / 3]₀ʰ = π (r²/h²) (h³/3) = (1/3) π r² h.",
+    "explanation_ta": "கூம்பின் கனஅளவு V = π ∫₀ʰ (r²/h²) x² dx = π(r²/h²)(h³/3) = (1/3) π r² h ஆகும்."
+  }
+]

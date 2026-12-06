@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "According to Werner's coordination theory, secondary valency of a central metal ion corresponds to its:",
+    "question_text_ta": "வெர்னரின் அணைவுக் கோட்பாட்டின்படி மைய உலோக அயனியின் இரண்டாம் நிலை இணைதிறன் எதனைக் குறிக்கிறது?",
+    "options": [
+      { "key": "A", "text": "Oxidation state" },
+      { "key": "B", "text": "Coordination number (அணைவு எண்)" },
+      { "key": "C", "text": "Magnetic moment" },
+      { "key": "D", "text": "Electronegativity" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Primary valency corresponds to the oxidation state and is ionizable, whereas secondary valency corresponds to the coordination number and is non-ionizable and directional.",
+    "explanation_ta": "முதல்நிலை இணைதிறன் ஆக்சிஜனேற்ற எண்ணையும் (அயனியாகும் தன்மை), இரண்டாம் நிலை இணைதிறன் அணைவு எண்ணையும் (அயனியாகாத் தன்மை மற்றும் திசைப்பண்பு) குறிக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "When 1 mole of [Co(NH₃)₅Cl]Cl₂ is treated with excess aqueous silver nitrate (AgNO₃), how many moles of AgCl precipitate are formed?",
+    "question_text_ta": "1 மோல் [Co(NH₃)₅Cl]Cl₂ சேர்மத்துடன் அதிகளவு AgNO₃ கரைசலைச் சேர்க்கும்போது உருவாகும் AgCl வீழ்படிவின் மோல் எண்ணிக்கை என்ன?",
+    "options": [
+      { "key": "A", "text": "1 mole" },
+      { "key": "B", "text": "2 moles (2 மோல்கள் AgCl)" },
+      { "key": "C", "text": "3 moles" },
+      { "key": "D", "text": "Zero" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Only the two chloride ions outside the coordination sphere are ionizable: [Co(NH₃)₅Cl]Cl₂ → [Co(NH₃)₅Cl]²⁺ + 2Cl⁻. Thus, 2 moles of AgCl precipitate are formed.",
+    "explanation_ta": "அணைவுக் கோளத்திற்கு வெளியே உள்ள 2 குளோரைடு அயனிகள் மட்டுமே அயனியாகி வீழ்படிவாகும்: [Co(NH₃)₅Cl]Cl₂ + 2AgNO₃ → 2AgCl↓ + [Co(NH₃)₅Cl](NO₃)₂."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the coordination number of Cobalt in the complex ion [Co(en)₃]³⁺ (where en = ethylenediamine)?",
+    "question_text_ta": "[Co(en)₃]³⁺ அணைவு அயனியில் கோபால்ட்டின் அணைவு எண் என்ன? (en = எத்திலீன் டைஅமீன்)",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "4" },
+      { "key": "C", "text": "6 (அணைவு எண் 6)" },
+      { "key": "D", "text": "12" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Ethylenediamine (en) is a bidentate ligand containing two donor nitrogen atoms. With 3 bidentate ligands, total coordinate bonds = 3 × 2 = 6.",
+    "explanation_ta": "எத்திலீன் டைஅமீன் (en) என்பது இருமுனை ஈனி (bidentate ligand); 3 இருமுனை ஈனிகள் 3 × 2 = 6 ஈதல் சகப்பிணைப்புகளை உருவாக்குவதால் அணைவு எண் 6 ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "A monodentate ligand that possesses two different donor atoms and can coordinate to the central metal through either atom is called an:",
+    "question_text_ta": "இரண்டு வெவ்வேறு ஈதல் அணுக்களைக் கொண்டு, இரண்டில் ஏதேனும் ஒரு அணுவின் மூலம் மைய உலோகத்துடன் இணையும் ஒருமுனை ஈனி எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Ambidentate ligand (இருவழிப் பிணைப்பு ஈனி / எ.கா. NO₂⁻, SCN⁻)" },
+      { "key": "B", "text": "Chelating ligand" },
+      { "key": "C", "text": "Polydentate ligand" },
+      { "key": "D", "text": "Bridging ligand" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ambidentate ligands like NO₂⁻ (nitro via N, nitrito via O) and SCN⁻ (thiocyanato via S, isothiocyanato via N) can bind through either donor atom, causing linkage isomerism.",
+    "explanation_ta": "NO₂⁻ மற்றும் SCN⁻ போன்ற ஈனிகள் இருவேறு அணுக்கள் வழியே இணையக்கூடியவை; இவை இருவழிப் பிணைப்பு ஈனிகள் (Ambidentate ligands) எனப்படும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the correct IUPAC name of the coordination compound [Pt(NH₃)₂(NO₂)Cl]?",
+    "question_text_ta": "[Pt(NH₃)₂(NO₂)Cl] என்ற அணைவுச் சேர்மத்தின் சரியான IUPAC பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "Diamminechloridonitrito-N-platinum(II)" },
+      { "key": "B", "text": "Diamminechloronitroplatinum(IV)" },
+      { "key": "C", "text": "Diamminechloridonitrito-N-platinate(II)" },
+      { "key": "D", "text": "Chloridodiamminenitritoplatinum(II)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ligands are named alphabetically: diammine, chlorido, nitrito-N. Oxidation state of Pt is x + 2(0) + (-1) + (-1) = 0 => x = +2. Name: Diamminechloridonitrito-N-platinum(II).",
+    "explanation_ta": "ஈனிகள் அகரவரிசையில் பெயரிடப்படுகின்றன: diammine, chlorido, nitrito-N; பிளாட்டினத்தின் ஆக்சிஜனேற்ற எண் +2. எனவே சரியான பெயர்: Diamminechloridonitrito-N-platinum(II)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the IUPAC name for potassium hexacyanidoferrate(III), K₃[Fe(CN)₆]?",
+    "question_text_ta": "K₃[Fe(CN)₆] என்ற அணைவுச் சேர்மத்தின் சரியான IUPAC பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "Potassium hexacyanidoferrate(III) (பொட்டாசியம் ஹெக்சாசயனிடோஃபெர்ரேட்(III))" },
+      { "key": "B", "text": "Potassium hexacyanoiron(III)" },
+      { "key": "C", "text": "Tripotassium hexacyanoferrate(II)" },
+      { "key": "D", "text": "Potassium hexacyanidoferrate(II)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The cation is Potassium. The complex anion has 6 cyanido ligands and Fe in +3 oxidation state (3(+1) + x + 6(-1) = 0 => x = +3). Suffix 'ate' is appended to Fe: Potassium hexacyanidoferrate(III).",
+    "explanation_ta": "அணைவு எதிரயனியாக இருப்பதால் இரும்பு 'ஃபெர்ரேட்' என முடியும்; ஆக்சிஜனேற்ற எண் +3; எனவே பொட்டாசியம் ஹெக்சாசயனிடோஃபெர்ரேட்(III) என்பது சரியான பெயர்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "The pair of compounds [Co(NH₃)₅SO₄]Br and [Co(NH₃)₅Br]SO₄ exhibits which type of structural isomerism?",
+    "question_text_ta": "[Co(NH₃)₅SO₄]Br மற்றும் [Co(NH₃)₅Br]SO₄ ஆகிய இரு சேர்மங்களும் எவ்வகை மாற்றியத்திற்கு எடுத்துக்காட்டுகளாகும்?",
+    "options": [
+      { "key": "A", "text": "Ionization isomerism (அயனியாதல் மாற்றியம்)" },
+      { "key": "B", "text": "Hydrate isomerism" },
+      { "key": "C", "text": "Linkage isomerism" },
+      { "key": "D", "text": "Coordination isomerism" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ionization isomers yield different ions in aqueous solution: the first gives Br⁻ (yellow ppt with AgNO₃) and the second gives SO₄²⁻ (white ppt with BaCl₂).",
+    "explanation_ta": "இவை நீர்க்கரைசலில் வெவ்வேறு அயனிகளைத் தருகின்றன (ஒன்று Br⁻ அயனியையும் மற்றொன்று SO₄²⁻ அயனியையும் தருகிறது); எனவே இவை அயனியாதல் மாற்றியங்கள் ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Which type of isomerism is shown by [Co(NH₃)₅(NO₂)]Cl₂ and [Co(NH₃)₅(ONO)]Cl₂?",
+    "question_text_ta": "[Co(NH₃)₅(NO₂)]Cl₂ மற்றும் [Co(NH₃)₅(ONO)]Cl₂ ஆகியவை வெளிப்படுத்தும் மாற்றியம் எது?",
+    "options": [
+      { "key": "A", "text": "Linkage isomerism (இணைப்பு மாற்றியம்)" },
+      { "key": "B", "text": "Coordination isomerism" },
+      { "key": "C", "text": "Hydrate isomerism" },
+      { "key": "D", "text": "Geometrical isomerism" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Linkage isomerism arises when an ambidentate ligand (NO₂⁻) coordinates to the central atom via nitrogen (-NO₂) in one isomer (yellow) and via oxygen (-ONO) in the other (red).",
+    "explanation_ta": "இருவழிப் பிணைப்பு ஈனியான NO₂⁻ அணைவில் நைட்ரஜன் (-NO₂) வழியாகவோ அல்லது ஆக்சிஜன் (-ONO) வழியாகவோ இணைவதால் இணைப்பு மாற்றியம் (Linkage isomerism) தோன்றுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "The complex [Co(NH₃)₆][Cr(CN)₆] and its isomer [Cr(NH₃)₆][Co(CN)₆] exhibit:",
+    "question_text_ta": "[Co(NH₃)₆][Cr(CN)₆] மற்றும் [Cr(NH₃)₆][Co(CN)₆] ஆகிய சேர்மங்கள் வெளிப்படுத்தும் மாற்றியம் எது?",
+    "options": [
+      { "key": "A", "text": "Coordination isomerism (அணைவு மாற்றியம்)" },
+      { "key": "B", "text": "Ionization isomerism" },
+      { "key": "C", "text": "Optical isomerism" },
+      { "key": "D", "text": "Solvate isomerism" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Coordination isomerism occurs in compounds containing both complex cation and complex anion due to the interchange of ligands between different metal centers.",
+    "explanation_ta": "நேரயனி மற்றும் எதிரயனி இரண்டும் அணைவுகளாக இருக்கும் போது உலோக மையங்களுக்கிடையே ஈனிகள் பரிமாறிக்கொள்ளப்படுவதால் அணைவு மாற்றியம் ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Which of the following octahedral complexes can exhibit facial (fac) and meridional (mer) geometrical isomerism?",
+    "question_text_ta": "முகப்பு (fac) மற்றும் நெடுவரைக் கோட்டு (mer) வடிவ மாற்றியங்களை வெளிப்படுத்தக்கூடிய எண்முகி அணைவு எது?",
+    "options": [
+      { "key": "A", "text": "[Ma₃b₃] type (e.g., [Co(NH₃)₃(NO₂)₃])" },
+      { "key": "B", "text": "[Ma₄b₂] type" },
+      { "key": "C", "text": "[M(AA)₃] type" },
+      { "key": "D", "text": "[Ma₅b] type" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "[Ma₃b₃] complexes form facial (fac) isomers when 3 identical ligands occupy corners of the same octahedral triangular face, and meridional (mer) isomers when they lie around the meridian plane.",
+    "explanation_ta": "[Ma₃b₃] வகை அணைவுகளில் (எ.கா. [Co(NH₃)₃(NO₂)₃]) மூன்று ஒத்த ஈனிகள் எண்முகியின் ஒரே முக்கோண முகப்பில் அமைந்தால் fac-மாற்றியமும், நடுவரைத் தளத்தில் அமைந்தால் mer-மாற்றியமும் தோன்றும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Which of the following complex ions is optically active (chiral) and resolves into non-superimposable d- and l-enantiomers?",
+    "question_text_ta": "பின்வருவனவற்றுள் ஒளிசுழற்றும் பண்புடையதும், d- மற்றும் l-இணைகளாகப் பிரிக்கப்படக்கூடிய அணைவு அயனி எது?",
+    "options": [
+      { "key": "A", "text": "[Co(en)₃]³⁺ (ட்ரிஸ்-எத்திலீன்டைஅமீன்கோபால்ட்(III))" },
+      { "key": "B", "text": "trans-[Co(NH₃)₄Cl₂]⁺" },
+      { "key": "C", "text": "[Ni(CN)₄]²⁻" },
+      { "key": "D", "text": "trans-[Pt(NH₃)₂Cl₂]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "[Co(en)₃]³⁺ lacks a plane or center of symmetry, making it asymmetric and existing as a pair of non-superimposable mirror-image enantiomers (dextro and laevo).",
+    "explanation_ta": "[Co(en)₃]³⁺ அணைவு சமச்சீர் தளம் அல்லது சமச்சீர் மையத்தைக் கொண்டிருக்காததால் ஒளிசுழற்றும் பண்பைப் பெற்று d- மற்றும் l-மாற்றியங்களாகக் காணப்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "According to Valence Bond Theory (VBT), the diamagnetic square-planar complex [Ni(CN)₄]²⁻ involves which hybridisation of Ni²⁺?",
+    "question_text_ta": "இணைதிறன் பிணைப்புக் கொள்கையின்படி (VBT) [Ni(CN)₄]²⁻ என்ற டயாகாந்த சதுர சமதள அணைவில் Ni²⁺ அயனியின் இனக்கலப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "dsp² (சதுர சமதளம்)" },
+      { "key": "B", "text": "sp³ (நான்முகி)" },
+      { "key": "C", "text": "sp³d" },
+      { "key": "D", "text": "d²sp³" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "CN⁻ is a strong field ligand that forces pairing of the two 3d⁸ electrons of Ni²⁺, leaving one 3d orbital vacant for dsp² hybridization, giving square-planar diamagnetic geometry.",
+    "explanation_ta": "CN⁻ வலிமைமிகு ஈனி என்பதால் Ni²⁺ (3d⁸) எலக்ட்ரான்களை இணை சேர்த்து ஒரு உள் 3d ஆர்பிட்டாலைக் காலியாக்குகிறது; எனவே dsp² இனக்கலப்பால் சதுர சமதள வடிவம் பெறுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the magnetic property and hybridization of the paramagnetic tetrahedral complex [NiCl₄]²⁻?",
+    "question_text_ta": "[NiCl₄]²⁻ என்ற பாராகாந்த நான்முகி அணைவின் இனக்கலப்பு மற்றும் காந்தப்பண்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "sp³ hybridization, paramagnetic with 2 unpaired electrons (sp³, 2 இணையாகா எலக்ட்ரான்கள்)" },
+      { "key": "B", "text": "dsp² hybridization, diamagnetic" },
+      { "key": "C", "text": "d²sp³ hybridization, paramagnetic" },
+      { "key": "D", "text": "sp³d² hybridization, diamagnetic" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cl⁻ is a weak field ligand and cannot cause pairing of 3d⁸ electrons in Ni²⁺. The complex uses outer 4s and 4p orbitals (sp³), leaving 2 unpaired electrons (paramagnetic, μ = 2.83 BM).",
+    "explanation_ta": "Cl⁻ வலிமைகுறை ஈனி என்பதால் எலக்ட்ரான்கள் இணையாகாமல் 2 தனித்த எலக்ட்ரான்களுடன் sp³ இனக்கலப்பு அடைந்து பாராகாந்த நான்முகி அமைப்பைத் தருகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "In an octahedral crystal field, how do the five degenerate d-orbitals split in energy?",
+    "question_text_ta": "எண்முகி படிகப்புலத்தில் ஐந்து d-ஆர்பிட்டால்கள் எவ்வாறு ஆற்றல் பிளவடைகின்றன?",
+    "options": [
+      { "key": "A", "text": "Three lower-energy t₂g orbitals (d_xy, d_yz, d_zx) and two higher-energy eg orbitals (d_x²-y², d_z²)" },
+      { "key": "B", "text": "Two lower-energy eg orbitals and three higher-energy t₂g orbitals" },
+      { "key": "C", "text": "Four lower-energy and one higher-energy orbital" },
+      { "key": "D", "text": "All five orbitals remain degenerate" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ligands approach along x, y, and z axes, repelling axial d_x²-y² and d_z² orbitals into higher energy (eg) by +0.6 Δo, while non-axial d_xy, d_yz, and d_zx stabilize into lower energy (t₂g) by -0.4 Δo.",
+    "explanation_ta": "ஈனிகள் அச்சுகளின் வழியே நெருங்குவதால் அச்சிலுள்ள ஆர்பிட்டால்கள் (eg) அதிக ஆற்றலுக்கும், அச்சுகளுக்கு இடையே உள்ள ஆர்பிட்டால்கள் (t₂g) குறைந்த ஆற்றலுக்கும் பிளவடைகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the relationship between crystal field splitting in a tetrahedral field (Δ_t) and an octahedral field (Δ_o) for identical ligands and metal-ligand distances?",
+    "question_text_ta": "ஒத்த ஈனிகள் மற்றும் தூரங்களுக்கு நான்முகி படிகப்புல பிளத்தல் ஆற்றல் (Δ_t) மற்றும் எண்முகி பிளத்தல் ஆற்றல் (Δ_o) இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "Δ_t = (4/9) Δ_o" },
+      { "key": "B", "text": "Δ_t = (9/4) Δ_o" },
+      { "key": "C", "text": "Δ_t = (1/2) Δ_o" },
+      { "key": "D", "text": "Δ_t = 2 Δ_o" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Because there are only 4 ligands instead of 6 and none point directly at d-orbitals, tetrahedral splitting is smaller: Δ_t = (4/9) Δ_o.",
+    "explanation_ta": "நான்முகியில் 4 ஈனிகள் மட்டுமே இருப்பதாலும் அவை ஆர்பிட்டால்களை நேரடியாக நோக்காமல் இருப்பதாலும் Δ_t = (4/9) Δ_o என்ற தொடர்பு கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "According to the spectrochemical series, which of the following ligands produces the strongest crystal field splitting (strongest field ligand)?",
+    "question_text_ta": "படிகப்புல நிறமாலை வரிசைப்படி பின்வருவனவற்றுள் மிக அதிக படிகப்புல பிளப்பை ஏற்படுத்தும் வலிமைமிகு ஈனி எது?",
+    "options": [
+      { "key": "A", "text": "I⁻" },
+      { "key": "B", "text": "H₂O" },
+      { "key": "C", "text": "NH₃" },
+      { "key": "D", "text": "CO (கார்பனைல் ஈனி / கார்பன் மோனாக்சைடு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In the spectrochemical series: I⁻ < Br⁻ < S²⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ < CO. Carbon monoxide (CO) is the strongest field ligand due to synergic back-bonding.",
+    "explanation_ta": "நிறமாலை வேதி வரிசையில் I⁻ < Cl⁻ < F⁻ < H₂O < NH₃ < CN⁻ < CO; இதில் கார்பன் மோனாக்சைடு (CO) மிக வலிமையான ஈனியாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "For a d⁴ transition metal ion in an octahedral complex, pairing of electrons will occur to form a low-spin complex (t₂g⁴ eg⁰) under which condition?",
+    "question_text_ta": "எண்முகி அணைவில் d⁴ அயனி குறைந்த சுழற்சி அணைவை (t₂g⁴ eg⁰) உருவாக்க தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "Δ_o > P (படிகப்புல பிளத்தல் ஆற்றல் > இணைசேர் ஆற்றல்)" },
+      { "key": "B", "text": "Δ_o < P" },
+      { "key": "C", "text": "Δ_o = P" },
+      { "key": "D", "text": "Δ_o = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When crystal field splitting Δ_o is greater than pairing energy P (Δ_o > P), it is energetically favorable for the 4th electron to pair up in t₂g, producing a low-spin configuration.",
+    "explanation_ta": "படிகப்புல பிளத்தல் ஆற்றல் (Δ_o) இணைசேர் ஆற்றலை (P) விட அதிகமாக இருக்கும் போது (Δ_o > P), 4-வது எலக்ட்ரான் t₂g ஆர்பிட்டாலில் இணையாகி குறைந்த சுழற்சி அணைவு உருவாகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the Crystal Field Stabilization Energy (CFSE) of a high-spin d⁶ octahedral complex in terms of Δ_o?",
+    "question_text_ta": "உயர் சுழற்சி d⁶ எண்முகி அணைவின் படிகப்புல நிலைப்படுத்தும் ஆற்றல் (CFSE) என்ன?",
+    "options": [
+      { "key": "A", "text": "-0.4 Δ_o" },
+      { "key": "B", "text": "-2.4 Δ_o" },
+      { "key": "C", "text": "-0.6 Δ_o" },
+      { "key": "D", "text": "Zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "High-spin d⁶ configuration is t₂g⁴ eg². CFSE = [4 × (-0.4) + 2 × (+0.6)] Δ_o = [-1.6 + 1.2] Δ_o = -0.4 Δ_o.",
+    "explanation_ta": "உயர் சுழற்சி d⁶ அமைப்பானது t₂g⁴ eg² ஆகும். CFSE = [4(-0.4) + 2(0.6)] Δ_o = [-1.6 + 1.2] Δ_o = -0.4 Δ_o."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "In metal carbonyls like Ni(CO)₄ and Fe(CO)₅, the synergic bond between metal and CO consists of:",
+    "question_text_ta": "உலோக கார்பனைல்களில் (எ.கா. Ni(CO)₄) உலோகத்திற்கும் CO-க்கும் இடையே உள்ள சினெர்ஜிக் பிணைப்பு எதனை உள்ளடக்கியது?",
+    "options": [
+      { "key": "A", "text": "A σ-bond formed by donation of lone pair from C to metal and a π-back bond from filled metal d-orbital to empty π* orbital of CO (σ மற்றும் π-பின்பிணைப்பு)" },
+      { "key": "B", "text": "Pure ionic bonding only" },
+      { "key": "C", "text": "A single covalent bond only" },
+      { "key": "D", "text": "Hydrogen bonding" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Synergic bonding involves CO donating its lone pair to a vacant metal hybrid orbital (C→M σ-bond) while filled metal d-orbitals back-donate into vacant π* anti-bonding orbitals of CO (M→C π-bond).",
+    "explanation_ta": "கார்பனிலிருந்து உலோகத்திற்கு ஒரு σ-பிணைப்பும், நிரம்பிய உலோக d-ஆர்பிட்டாலிலிருந்து CO-ன் காலியான π* ஆர்பிட்டாலுக்கு π-பின்பிணைப்பும் உருவாகி பிணைப்பை வலிமைப்படுத்துகின்றன."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the oxidation state of the central metal atom in homoleptic carbonyls Fe(CO)₅ and Ni(CO)₄?",
+    "question_text_ta": "Fe(CO)₅ மற்றும் Ni(CO)₄ ஆகிய உலோக கார்பனைல்களில் மைய உலோகத்தின் ஆக்சிஜனேற்ற நிலை என்ன?",
+    "options": [
+      { "key": "A", "text": "Zero (0 / பூஜ்ஜிய ஆக்சிஜனேற்ற நிலை)" },
+      { "key": "B", "text": "+2" },
+      { "key": "C", "text": "+3" },
+      { "key": "D", "text": "+5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Carbon monoxide is a neutral ligand (charge = 0), so the central transition metal in homoleptic neutral metal carbonyls has an oxidation state of zero.",
+    "explanation_ta": "கார்பன் மோனாக்சைடு மின்சுமையற்ற நடுநிலை ஈனி என்பதால் உலோக கார்பனைல்களில் மைய உலோகத்தின் ஆக்சிஜனேற்ற எண் பூஜ்ஜியம் (0) ஆகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Chlorophyll, the green photosynthetic pigment in plants, is a coordination complex containing which central metal ion?",
+    "question_text_ta": "தாவரங்களில் ஒளிச்சேர்க்கைக்கு உதவும் பச்சையத்தில் (குளோரோபில்) காணப்படும் மைய உலோக அயனி எது?",
+    "options": [
+      { "key": "A", "text": "Magnesium (Mg²⁺ / மெக்னீசியம்)" },
+      { "key": "B", "text": "Iron (Fe²⁺)" },
+      { "key": "C", "text": "Cobalt (Co³⁺)" },
+      { "key": "D", "text": "Copper (Cu²⁺)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Chlorophyll is a porphyrin coordination complex coordinated with a central Magnesium (Mg²⁺) ion.",
+    "explanation_ta": "பச்சையம் (Chlorophyll) என்பது மெக்னீசியம் (Mg²⁺) அயனியை மையமாகக் கொண்டுள்ள போர்பைரின் அணைவுச் சேர்மமாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Vitamin B₁₂ (Cyanocobalamin), essential for red blood cell production, contains which central metal ion?",
+    "question_text_ta": "ரத்த சிவப்பணுக்கள் உற்பத்திக்குத் தேவையான வைட்டமின் B₁₂-ல் உள்ள மைய உலோக அயனி எது?",
+    "options": [
+      { "key": "A", "text": "Cobalt (Co³⁺ / கோபால்ட்)" },
+      { "key": "B", "text": "Magnesium (Mg²⁺)" },
+      { "key": "C", "text": "Iron (Fe²⁺)" },
+      { "key": "D", "text": "Zinc (Zn²⁺)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vitamin B₁₂ (cyanocobalamin) is an octahedral coordination complex of Cobalt (Co³⁺) surrounded by a corrin ring ligand.",
+    "explanation_ta": "வைட்டமின் B₁₂ என்பது கோபால்ட் (Co³⁺) அயனியைக் கொண்ட ஒரு முக்கியமான அணைவுச் சேர்மமாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Which platinum coordination complex is widely used as an effective anticancer drug for chemotherapy?",
+    "question_text_ta": "புற்றுநோய் மருத்துவ சிகிச்சையில் மிகச் சிறந்த கீமோதெரபி மருந்தாகப் பயன்படும் பிளாட்டினம் அணைவுச் சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "cis-[Pt(NH₃)₂Cl₂] (Cis-platin / சிஸ்-பிளாட்டின்)" },
+      { "key": "B", "text": "trans-[Pt(NH₃)₂Cl₂]" },
+      { "key": "C", "text": "[Pt(en)₂]Cl₂" },
+      { "key": "D", "text": "K₂[PtCl₄]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "cis-Diamminedichloridoplatinum(II), known as Cis-platin, binds to cancer cell DNA and prevents its replication. The trans isomer is biologically inactive.",
+    "explanation_ta": "சிஸ்-பிளாட்டின் (cis-[Pt(NH₃)₂Cl₂]) புற்றுநோய் செல்களின் DNA நகலெடுப்பைத் தடுத்து புற்றுநோய் எதிர்ப்பு மருந்தாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "Which chelating agent is clinically administered to treat acute and chronic Lead (Pb) poisoning in humans?",
+    "question_text_ta": "மனித உடலில் காரீய (Lead) நச்சுத்தன்மையை நீக்க மருத்துவத்தில் பயன்படுத்தப்படும் ஈனி எது?",
+    "options": [
+      { "key": "A", "text": "EDTA (Ca-EDTA chelate / எத்திலீன் டைஅமீன் டெட்ரா அசிட்டேட்)" },
+      { "key": "B", "text": "Oxalate" },
+      { "key": "C", "text": "Dimethylglyoxime (DMG)" },
+      { "key": "D", "text": "Dipyridyl" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Calcium disodium EDTA (Ca-EDTA²⁻) is administered in lead poisoning; the toxic Pb²⁺ ions displace Ca²⁺ to form a soluble, stable, excretable [Pb(EDTA)]²⁻ chelate complex.",
+    "explanation_ta": "EDTA ஈனியானது உடலில் உள்ள நச்சு காரீயத்துடன் (Pb²⁺) இணைந்து நிலைப்புத்தன்மை கொண்ட கரையக்கூடிய அணைவை உருவாக்கி சிறுநீர் வழியே நச்சை வெளியேற்றுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "question_text_en": "What is the denticity and charge of the polydentate ligand EDTA?",
+    "question_text_ta": "EDTA ஈனியின் ஈதல் முனைத்தன்மை (Denticity) மற்றும் அதன் மின்சுமை என்ன?",
+    "options": [
+      { "key": "A", "text": "Hexadentate ligand with charge -4 (அறுமுனை ஈனி, -4 மின்சுமை)" },
+      { "key": "B", "text": "Tetradentate ligand with charge -2" },
+      { "key": "C", "text": "Bidentate ligand with charge -1" },
+      { "key": "D", "text": "Tridentate ligand with charge 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "EDTA⁴⁻ (ethylenediaminetetraacetate) contains two donor nitrogen atoms and four carboxylate oxygen atoms, making it a hexadentate ligand with a charge of -4.",
+    "explanation_ta": "EDTA⁴⁻ இரண்டு நைட்ரஜன் மற்றும் நான்கு ஆக்சிஜன் ஈதல் அணுக்களைக் கொண்டுள்ளதால் இது -4 மின்சுமை கொண்ட ஓர் அறுமுனை (Hexadentate) ஈனியாகும்."
+  }
+]

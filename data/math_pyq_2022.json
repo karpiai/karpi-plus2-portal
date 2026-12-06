@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $f(x) = 2x$ for $0 ≤ x ≤ a$ and $f(x) = 0$ otherwise is a probability density function of a random variable, then the value of $a$ is:",
+    "question_text_ta": "$f(x) = 2x$ ($0 ≤ x ≤ a$) மற்றும் $f(x) = 0$ (பிற மதிப்புகளுக்கு) என்பது ஒரு சமவாய்ப்பு மாறியின் நிகழ்தகவு அடர்த்தி சார்பு எனில், $a$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For a valid probability density function, $∫_{-∞}^{∞} f(x)\\,dx = 1 ⇒ ∫_{0}^{a} 2x\\,dx = 1 ⇒ [x^2]_{0}^{a} = 1 ⇒ a^2 = 1$. Since $a > 0$, $a = 1$.",
+    "explanation_ta": "நிகழ்தகவு அடர்த்தி சார்பின் பண்பின்படி $∫_{0}^{a} 2x\\,dx = 1 ⇒ [x^2]_{0}^{a} = 1 ⇒ a^2 = 1$. $a > 0$ என்பதால் $a = 1$."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the following is not true in the case of discrete random variable $X$?",
+    "question_text_ta": "$X$ என்பது தனிநிலை சமவாய்ப்பு மாறியாக இருக்கும் போது கீழ்க்காணும் கூற்றுகளில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "$\\lim_{x → ∞} F(x) = F(∞) = 1$" },
+      { "key": "B", "text": "$0 ≤ F(x) ≤ 1$ for all $x ∈ ℝ$ ($0 ≤ F(x) ≤ 1$, அனைத்து $x ∈ ℝ$)" },
+      { "key": "C", "text": "$F(x)$ is real valued decreasing function. ($F(x)$ என்பது மெய்மதிப்புடைய குறையும் சார்பு.)" },
+      { "key": "D", "text": "$\\lim_{x → -∞} F(x) = F(-∞) = 0$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The cumulative distribution function $F(x) = P(X ≤ x)$ is always a monotonically non-decreasing (increasing) function of $x$, never a decreasing function. Hence statement (C) is false.",
+    "explanation_ta": "குவிவு பரவல் சார்பு $F(x) = P(X ≤ x)$ எப்போதும் ஒரு கூடும் சார்பாகும் (non-decreasing function); குறையும் சார்பு அல்ல. எனவே (C) தவறான கூற்றாகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $f(x) = \\frac{x}{x + 1}$ then its differential is:",
+    "question_text_ta": "$f(x) = \\frac{x}{x + 1}$ எனில், அதன் வகையீடு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{x + 1}\\,dx$" },
+      { "key": "B", "text": "$\\frac{-1}{(x + 1)^2}\\,dx$" },
+      { "key": "C", "text": "$\\frac{-1}{x + 1}\\,dx$" },
+      { "key": "D", "text": "$\\frac{1}{(x + 1)^2}\\,dx$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using the quotient rule, $f'(x) = \\frac{(x + 1)(1) - x(1)}{(x + 1)^2} = \\frac{1}{(x + 1)^2}$. Therefore, the differential is $df = f'(x)\\,dx = \\frac{1}{(x + 1)^2}\\,dx$.",
+    "explanation_ta": "வகுத்தல் விதிப்படி $f'(x) = \\frac{(x + 1)(1) - x(1)}{(x + 1)^2} = \\frac{1}{(x + 1)^2}$. எனவே வகையீடு $df = \\frac{1}{(x + 1)^2}\\,dx$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The value of $∫_{0}^{1} x(1 - x)^{99}\\,dx$ is:",
+    "question_text_ta": "$∫_{0}^{1} x(1 - x)^{99}\\,dx$-இன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{10010}$" },
+      { "key": "B", "text": "$\\frac{1}{11000}$" },
+      { "key": "C", "text": "$\\frac{1}{10001}$" },
+      { "key": "D", "text": "$\\frac{1}{10100}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using $∫_{0}^{a} f(x)\\,dx = ∫_{0}^{a} f(a - x)\\,dx$, we get $∫_{0}^{1} (1 - x) x^{99}\\,dx = ∫_{0}^{1} (x^{99} - x^{100})\\,dx = \\left[\\frac{x^{100}}{100} - \\frac{x^{101}}{101}\\right]_{0}^{1} = \\frac{1}{100} - \\frac{1}{101} = \\frac{1}{10100}$.",
+    "explanation_ta": "வரையறுத்த தொகையிடல் பண்புபடி $∫_{0}^{1} (1 - x) x^{99}\\,dx = \\left[\\frac{x^{100}}{100} - \\frac{x^{101}}{101}\\right]_{0}^{1} = \\frac{1}{100} - \\frac{1}{101} = \\frac{1}{10100}$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The principal value of $\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right)$ is:",
+    "question_text_ta": "$\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right)$-ன் முதன்மை மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{2}$" },
+      { "key": "B", "text": "$\\frac{π}{3}$" },
+      { "key": "C", "text": "$\\frac{5π}{6}$" },
+      { "key": "D", "text": "$\\frac{π}{6}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Since $\\cos\\left(\\frac{π}{6}\\right) = \\frac{\\sqrt{3}}{2}$ and $\\frac{π}{6} ∈ [0, π]$, the principal value of $\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right)$ is $\\frac{π}{6}$.",
+    "explanation_ta": "$\\cos\\left(\\frac{π}{6}\\right) = \\frac{\\sqrt{3}}{2}$ மற்றும் $\\frac{π}{6} ∈ [0, π]$ என்பதால் முதன்மை மதிப்பு $\\frac{π}{6}$ ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $A = [2\\; 3 ;\\; 5\\; -2]$ be such that $λ A^{-1} = A$, then $λ$ is:",
+    "question_text_ta": "$A = [2\\; 3 ;\\; 5\\; -2]$ மற்றும் $λ A^{-1} = A$ எனில், $λ$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$19$" },
+      { "key": "B", "text": "$17$" },
+      { "key": "C", "text": "$21$" },
+      { "key": "D", "text": "$14$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Given $λ A^{-1} = A ⇒ A^2 = λ I$. Computing $A^2 = [2\\; 3 ;\\; 5\\; -2][2\\; 3 ;\\; 5\\; -2] = [4 + 15\\;\\; 6 - 6 ;\\; 10 - 10\\;\\; 15 + 4] = [19\\; 0 ;\\; 0\\; 19] = 19 I$. Thus $λ = 19$.",
+    "explanation_ta": "$λ A^{-1} = A ⇒ A^2 = λ I$. இங்கு $A^2 = [19\\; 0 ;\\; 0\\; 19] = 19 I$ என்பதால் $λ = 19$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $α$, $β$ and $γ$ are the zeros of $x^3 + p x^2 + q x + r$, then $∑ \\frac{1}{α}$ is:",
+    "question_text_ta": "$x^3 + p x^2 + q x + r$-ன் $α, β$ மற்றும் $γ$ என்பவை பூச்சியமாக்கிகள் எனில் $∑ \\frac{1}{α}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{q}{r}$" },
+      { "key": "B", "text": "$-\\frac{q}{r}$" },
+      { "key": "C", "text": "$-\\frac{q}{p}$" },
+      { "key": "D", "text": "$-\\frac{p}{r}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By Vieta's formulas, $αβ + βγ + γα = q$ and $αβγ = -r$. Therefore, $∑ \\frac{1}{α} = \\frac{1}{α} + \\frac{1}{β} + \\frac{1}{γ} = \\frac{αβ + βγ + γα}{αβγ} = \\frac{q}{-r} = -\\frac{q}{r}$.",
+    "explanation_ta": "வியட்டா சூத்திரப்படி $αβ + βγ + γα = q$ மற்றும் $αβγ = -r$. எனவே $∑ \\frac{1}{α} = \\frac{αβ + βγ + γα}{αβγ} = -\\frac{q}{r}$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $(1 + i)(1 + 2i)(1 + 3i)···(1 + ni) = x + iy$ then the value of $2 · 5 · 10 ··· (1 + n^2)$ is:",
+    "question_text_ta": "$(1 + i)(1 + 2i)(1 + 3i)···(1 + ni) = x + iy$ எனில் $2 · 5 · 10 ··· (1 + n^2)$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$x^2 + y^2$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$1 + n^2$" },
+      { "key": "D", "text": "$i$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Taking modulus on both sides and squaring: $|1 + i|^2 |1 + 2i|^2 |1 + 3i|^2 ··· |1 + ni|^2 = |x + iy|^2 ⇒ (1^2 + 1^2)(1^2 + 2^2)(1^2 + 3^2)···(1^2 + n^2) = x^2 + y^2 ⇒ 2 · 5 · 10 ··· (1 + n^2) = x^2 + y^2$.",
+    "explanation_ta": "இருபுறமும் மட்டு மதிப்பு எடுத்து வர்க்கப்படுத்த $|1 + i|^2 |1 + 2i|^2 ··· |1 + ni|^2 = |x + iy|^2 ⇒ 2 · 5 · 10 ··· (1 + n^2) = x^2 + y^2$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The minimum value of the function $|3 - x| + 9$ is:",
+    "question_text_ta": "$|3 - x| + 9$ என்ற சார்பின் குறைந்த மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$6$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$9$" },
+      { "key": "D", "text": "$3$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Since $|3 - x| ≥ 0$ for all $x ∈ ℝ$ and achieves its minimum value of $0$ at $x = 3$, the minimum value of $|3 - x| + 9$ is $0 + 9 = 9$.",
+    "explanation_ta": "அனைத்து $x ∈ ℝ$-க்கும் $|3 - x| ≥ 0$ (மற்றும் $x = 3$-இல் $|3 - x| = 0$) என்பதால் $|3 - x| + 9$-ன் குறைந்த மதிப்பு $0 + 9 = 9$ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The value of $∑_{n=1}^{12} i^n$ is:",
+    "question_text_ta": "$∑_{n=1}^{12} i^n$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$0$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$-1$" },
+      { "key": "D", "text": "$i$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The sum of any four consecutive integer powers of $i$ is zero ($i^1 + i^2 + i^3 + i^4 = i - 1 - i + 1 = 0$). Since $12$ is a multiple of $4$, $∑_{n=1}^{12} i^n = 0 + 0 + 0 = 0$.",
+    "explanation_ta": "$i$-ன் தொடர்ச்சியான நான்கு அடுக்குகளின் கூடுதல் பூஜ்ஜியம் என்பதால், $12$ உறுப்புகளின் கூடுதல் $∑_{n=1}^{12} i^n = 0$ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If the vectors $2î - ĵ + 3k̂$, $3î + 2ĵ + k̂$, $î + mĵ + 4k̂$ are coplanar, then the value of $m$ is:",
+    "question_text_ta": "$2î - ĵ + 3k̂$, $3î + 2ĵ + k̂$, $î + mĵ + 4k̂$ என்ற வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில், $m$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$-2$" },
+      { "key": "D", "text": "$-3$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For coplanar vectors, the scalar triple product is zero: $\\det [2\\; -1\\; 3 ;\\; 3\\; 2\\; 1 ;\\; 1\\; m\\; 4] = 0 ⇒ 2(8 - m) + 1(12 - 1) + 3(3m - 2) = 0 ⇒ 16 - 2m + 11 + 9m - 6 = 0 ⇒ 7m + 21 = 0 ⇒ m = -3$.",
+    "explanation_ta": "வெக்டர்கள் ஒரு தள வெக்டர்கள் என்பதால் திசையிலி முப்பெருக்கல் சுழியாகும்: $2(8 - m) + 1(12 - 1) + 3(3m - 2) = 0 ⇒ 7m + 21 = 0 ⇒ m = -3$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The general equation of a circle with centre $(-3, -4)$ and radius $3$ units is:",
+    "question_text_ta": "மையம் $(-3, -4)$ மற்றும் ஆரம் $3$ அலகுகள் கொண்ட வட்டத்தின் பொது வடிவச் சமன்பாடு :",
+    "options": [
+      { "key": "A", "text": "$x^2 + y^2 - 6x + 8y - 16 = 0$" },
+      { "key": "B", "text": "$x^2 + y^2 - 6x - 8y + 16 = 0$" },
+      { "key": "C", "text": "$x^2 + y^2 + 6x - 8y + 16 = 0$" },
+      { "key": "D", "text": "$x^2 + y^2 + 6x + 8y + 16 = 0$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using $(x - h)^2 + (y - k)^2 = r^2$ with $(h, k) = (-3, -4)$ and $r = 3$: $(x + 3)^2 + (y + 4)^2 = 9 ⇒ x^2 + 6x + 9 + y^2 + 8y + 16 = 9 ⇒ x^2 + y^2 + 6x + 8y + 16 = 0$.",
+    "explanation_ta": "வட்டத்தின் சமன்பாடு $(x + 3)^2 + (y + 4)^2 = 3^2 ⇒ x^2 + y^2 + 6x + 8y + 16 = 0$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The solution of $\\frac{dy}{dx} + p(x)y = 0$ is:",
+    "question_text_ta": "$\\frac{dy}{dx} + p(x)y = 0$-ன் தீர்வு :",
+    "options": [
+      { "key": "A", "text": "$x = c e^{-∫ p\\,dy}$" },
+      { "key": "B", "text": "$y = c e^{∫ p\\,dx}$" },
+      { "key": "C", "text": "$x = c e^{∫ p\\,dy}$" },
+      { "key": "D", "text": "$y = c e^{-∫ p\\,dx}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Separating variables gives $\\frac{dy}{y} = -p(x)\\,dx$. Integrating both sides yields $\\log y = -∫ p\\,dx + \\log c ⇒ y = c e^{-∫ p\\,dx}$. (Repeated from May 2021).",
+    "explanation_ta": "மாறிகளைப் பிரிக்க $\\frac{dy}{y} = -p(x)\\,dx$. தொகையிட $y = c e^{-∫ p\\,dx}$ கிடைக்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The value of $∫_{0}^{∞} e^{-3x} x^2\\,dx$ is:",
+    "question_text_ta": "$∫_{0}^{∞} e^{-3x} x^2\\,dx$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{4}{27}$" },
+      { "key": "B", "text": "$\\frac{7}{27}$" },
+      { "key": "C", "text": "$\\frac{2}{27}$" },
+      { "key": "D", "text": "$\\frac{5}{27}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Using the Gamma integral formula $∫_{0}^{∞} e^{-ax} x^n\\,dx = \\frac{n!}{a^{n+1}}$ with $n = 2$ and $a = 3$, we get $\\frac{2!}{3^{2+1}} = \\frac{2}{27}$.",
+    "explanation_ta": "காமா தொகையீட்டுச் சூத்திரம் $∫_{0}^{∞} e^{-ax} x^n\\,dx = \\frac{n!}{a^{n+1}}$-ன் படி, $n = 2, a = 3$ எனப் பிரதியிட $\\frac{2!}{3^3} = \\frac{2}{27}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The point of inflection of the curve $y = (x - 1)^3$ is:",
+    "question_text_ta": "$y = (x - 1)^3$ என்ற வளைவரையின் வளைவு மாற்றப்புள்ளி :",
+    "options": [
+      { "key": "A", "text": "$(1, 0)$" },
+      { "key": "B", "text": "$(0, 0)$" },
+      { "key": "C", "text": "$(1, 1)$" },
+      { "key": "D", "text": "$(0, 1)$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$\\frac{dy}{dx} = 3(x - 1)^2$ and $\\frac{d^2 y}{dx^2} = 6(x - 1)$. Setting $\\frac{d^2 y}{dx^2} = 0 ⇒ x = 1$, where $\\frac{d^2 y}{dx^2}$ changes sign. At $x = 1$, $y = (1 - 1)^3 = 0$, so the point of inflection is $(1, 0)$.",
+    "explanation_ta": "$\\frac{d^2 y}{dx^2} = 6(x - 1) = 0 ⇒ x = 1$. இங்கு குழிவுத்தன்மை மாறுவதால் மற்றும் $x = 1$-இல் $y = 0$ என்பதால் வளைவு மாற்றப்புள்ளி $(1, 0)$ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The angle between the lines $\\frac{x - 4}{2} = \\frac{y}{1} = \\frac{z + 1}{-2}$ and $\\frac{x - 1}{4} = \\frac{y + 1}{-4} = \\frac{z - 2}{2}$ is:",
+    "question_text_ta": "$\\frac{x - 4}{2} = \\frac{y}{1} = \\frac{z + 1}{-2}$ மற்றும் $\\frac{x - 1}{4} = \\frac{y + 1}{-4} = \\frac{z - 2}{2}$ என்ற இரு நேர்க்கோடுகளுக்கு இடைப்பட்ட கோணம் :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{2}$" },
+      { "key": "B", "text": "$\\frac{π}{4}$" },
+      { "key": "C", "text": "$\\frac{2π}{3}$" },
+      { "key": "D", "text": "$\\frac{π}{3}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Direction ratios of the two lines are $(2, 1, -2)$ and $(4, -4, 2)$. Their dot product is $(2)(4) + (1)(-4) + (-2)(2) = 8 - 4 - 4 = 0$. Since the dot product is zero, the lines are perpendicular ($θ = \\frac{π}{2}$).",
+    "explanation_ta": "இரு கோடுகளின் திசை விகிதங்கள் $(2, 1, -2)$ மற்றும் $(4, -4, 2)$. இவற்றின் புள்ளிப் பெருக்கல் $2(4) + 1(-4) + (-2)(2) = 8 - 4 - 4 = 0$ என்பதால் இரு கோடுகளும் செங்குத்தானவை ($\\frac{π}{2}$)."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the following is a binary operation on $ℕ$?",
+    "question_text_ta": "பின்வருபவைகளில் எது $ℕ$-ன் மீது ஓர் ஈருறுப்புச் செயலி ஆகும்?",
+    "options": [
+      { "key": "A", "text": "Multiplication (பெருக்கல்)" },
+      { "key": "B", "text": "Division (வகுத்தல்)" },
+      { "key": "C", "text": "Subtraction (கழித்தல்)" },
+      { "key": "D", "text": "All the above (அனைத்தும்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For any two natural numbers $a, b ∈ ℕ$, their product $a × b$ is always a natural number in $ℕ$, so multiplication satisfies closure on $ℕ$ (whereas subtraction and division can produce negative or fractional numbers outside $ℕ$).",
+    "explanation_ta": "இரு இயல் எண்களின் பெருக்கற்பலன் எப்போதும் ஒரு இயல் எண்ணாகவே ($ℕ$) இருக்கும் என்பதால் பெருக்கல் மட்டுமே $ℕ$-ன் மீது ஈருறுப்புச் செயலியாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "Which one of the following is incorrect?",
+    "question_text_ta": "கீழ்க்காணும் கூற்றுகளில் எது உண்மையல்ல?",
+    "options": [
+      { "key": "A", "text": "If $A$ is a square matrix of order $n$, and $λ$ is a scalar, then $\\text{Adj}(λA) = λ^n (\\text{Adj}\\, A)$. ($A$ என்பது $n$ வரிசையுடைய ஒரு சதுர அணி மற்றும் $λ$ என்பது ஒரு திசையிலி எனில் $\\text{Adj}(λA) = λ^n (\\text{Adj}\\, A)$.)" },
+      { "key": "B", "text": "Adjoint of a symmetric matrix is also a symmetric matrix. (ஒரு சமச்சீர் அணியின் சேர்ப்பு அணி சமச்சீராக இருக்கும்.)" },
+      { "key": "C", "text": "$A(\\text{Adj}\\, A) = (\\text{Adj}\\, A)A = |A|I$." },
+      { "key": "D", "text": "Adjoint of a diagonal matrix is also a diagonal matrix. (ஒரு மூலைவிட்ட அணியின் சேர்ப்பு அணி மூலைவிட்ட அணியாக இருக்கும்.)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a square matrix $A$ of order $n$ and scalar $λ$, the correct identity is $\\text{Adj}(λA) = λ^{n-1}(\\text{Adj}\\, A)$—not $λ^n(\\text{Adj}\\, A)$. Hence statement (A) is incorrect.",
+    "explanation_ta": "$n$ வரிசையுடைய சதுர அணிக்கு $\\text{Adj}(λA) = λ^{n-1}(\\text{Adj}\\, A)$ என்பதே சரியான பண்பாகும். எனவே $\\text{Adj}(λA) = λ^n(\\text{Adj}\\, A)$ என்பது உண்மையல்ல."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "If $\\sin x$ is the integrating factor of the linear differential equation $\\frac{dy}{dx} + Py = Q$, then $P$ is:",
+    "question_text_ta": "$\\frac{dy}{dx} + Py = Q$ எனும் நேரியல் வகைக்கெழுச் சமன்பாட்டின் தொகையீட்டுக் காரணி $\\sin x$ எனில், $P$ என்பது :",
+    "options": [
+      { "key": "A", "text": "$\\tan x$" },
+      { "key": "B", "text": "$\\log \\sin x$" },
+      { "key": "C", "text": "$\\cot x$" },
+      { "key": "D", "text": "$\\cos x$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Integrating factor $\\text{I.F.} = e^{∫ P\\,dx} = \\sin x ⇒ ∫ P\\,dx = \\log(\\sin x)$. Differentiating with respect to $x$ gives $P = \\frac{\\cos x}{\\sin x} = \\cot x$.",
+    "explanation_ta": "தொகைக் காரணி $e^{∫ P\\,dx} = \\sin x ⇒ ∫ P\\,dx = \\log(\\sin x)$. இருபுறமும் வகைப்படுத்த $P = \\frac{\\cos x}{\\sin x} = \\cot x$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PYQ",
+    "exam_year": "May 2022",
+    "question_text_en": "The length of the latus rectum of the parabola $x^2 = 24y$ is:",
+    "question_text_ta": "$x^2 = 24y$ என்ற பரவளையத்தின் செவ்வகலநீளம் :",
+    "options": [
+      { "key": "A", "text": "$8$" },
+      { "key": "B", "text": "$24$" },
+      { "key": "C", "text": "$6$" },
+      { "key": "D", "text": "$12$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Comparing $x^2 = 24y$ with the standard parabola equation $x^2 = 4ay$, the length of the latus rectum is $4a = 24$.",
+    "explanation_ta": "திட்டச் சமன்பாடு $x^2 = 4ay$-உடன் ஒப்பிட, பரவளையத்தின் செவ்வகல நீளம் $4a = 24$ ஆகும்."
+  }
+]

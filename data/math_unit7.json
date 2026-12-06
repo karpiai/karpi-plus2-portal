@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "A particle moves along a straight line according to the law s(t) = 2t³ - 9t² + 12t - 4. At what times t is the particle momentarily at rest?",
+    "question_text_ta": "ஒரு துகள் நேர்கோட்டில் s(t) = 2t³ - 9t² + 12t - 4 என்ற விதியின்படி இயங்குகிறது எனில், எந்த நேரங்களில் துகள் கணநேர ஓய்வு நிலைக்கு வரும்?",
+    "options": [
+      { "key": "A", "text": "t = 1 s and t = 2 s (1 வினாடி மற்றும் 2 வினாடிகள்)" },
+      { "key": "B", "text": "t = 2 s and t = 3 s" },
+      { "key": "C", "text": "t = 0 s and t = 1 s" },
+      { "key": "D", "text": "t = 3 s and t = 4 s" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The particle is at rest when its velocity v(t) = ds/dt = 0. Here, v(t) = 6t² - 18t + 12 = 6(t² - 3t + 2) = 6(t - 1)(t - 2) = 0. Thus, t = 1 s and t = 2 s.",
+    "explanation_ta": "திசைவேகம் v(t) = ds/dt = 0 எனும்போது துகள் ஓய்வு நிலையை அடையும்; v(t) = 6(t - 1)(t - 2) = 0 என்பதால் t = 1 வினாடி மற்றும் t = 2 வினாடிகள் ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "A spherical balloon is being inflated so that its volume increases at a constant rate of 40 cm³/s. What is the rate of increase of its radius when the radius is 8 cm?",
+    "question_text_ta": "ஒரு கோள வடிவ பலூனின் கனஅளவு வினாடிக்கு 40 cm³ என்ற சீரான வீதத்தில் அதிகரிக்கிறது எனில், ஆரம் 8 cm ஆக இருக்கும் போது அதன் ஆரம் அதிகரிக்கும் வீதம் என்ன?",
+    "options": [
+      { "key": "A", "text": "5 / (32π) cm/s" },
+      { "key": "B", "text": "5 / (16π) cm/s" },
+      { "key": "C", "text": "1 / (8π) cm/s" },
+      { "key": "D", "text": "5 / (64π) cm/s" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Volume of sphere V = (4/3)πr³. Differentiating with respect to time: dV/dt = 4πr²(dr/dt). Given dV/dt = 40 and r = 8: 40 = 4π(8)²(dr/dt) => 40 = 256π(dr/dt) => dr/dt = 40 / (256π) = 5 / (32π) cm/s.",
+    "explanation_ta": "கோளத்தின் கனஅளவு V = (4/3)πr³; dV/dt = 4πr²(dr/dt); 40 = 4π(64)(dr/dt) => dr/dt = 40 / (256π) = 5 / (32π) cm/s."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the slope of the tangent to the curve y = x³ - 3x + 2 at the point where x = 2?",
+    "question_text_ta": "y = x³ - 3x + 2 என்ற வளைவரைக்கு x = 2 என்ற புள்ளியில் வரையப்படும் தொடுகோட்டின் சாய்வு என்ன?",
+    "options": [
+      { "key": "A", "text": "9" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "6" },
+      { "key": "D", "text": "3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The slope of the tangent is m = dy/dx. Here, dy/dx = 3x² - 3. At x = 2: m = 3(2)² - 3 = 12 - 3 = 9.",
+    "explanation_ta": "தொடுகோட்டின் சாய்வு m = dy/dx = 3x² - 3; x = 2 எனப் பிரதியிட m = 3(4) - 3 = 9 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the equation of the normal to the curve y = x² at the point (1, 1)?",
+    "question_text_ta": "y = x² என்ற வளைவரைக்கு (1, 1) என்ற புள்ளியில் வரையப்படும் செங்கோட்டின் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "x + 2y - 3 = 0" },
+      { "key": "B", "text": "2x - y - 1 = 0" },
+      { "key": "C", "text": "2x + y - 3 = 0" },
+      { "key": "D", "text": "x - 2y + 1 = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "dy/dx = 2x, so at (1, 1), slope of tangent is m = 2. The slope of the normal is -1/m = -1/2. Equation of normal: y - 1 = (-1/2)(x - 1) => 2y - 2 = -x + 1 => x + 2y - 3 = 0.",
+    "explanation_ta": "தொடுகோட்டின் சாய்வு m = 2; செங்கோட்டின் சாய்வு -1/2; செங்கோட்டின் சமன்பாடு y - 1 = (-1/2)(x - 1) => x + 2y - 3 = 0."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "Two curves y = f(x) and y = g(x) intersect orthogonally (at right angles) if and only if their slopes m₁ and m₂ at the point of intersection satisfy:",
+    "question_text_ta": "இரு வளைவரைகள் வெட்டிக்கொள்ளும் புள்ளியில் செங்குத்தாக வெட்டிக் கொள்ள தேவையான மற்றும் போதுமான நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "m₁ · m₂ = -1 (சாய்வுகளின் பெருக்கற்பலன் -1)" },
+      { "key": "B", "text": "m₁ = m₂" },
+      { "key": "C", "text": "m₁ · m₂ = 1" },
+      { "key": "D", "text": "m₁ + m₂ = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The angle θ between two curves is given by tan θ = |(m₁ - m₂) / (1 + m₁m₂)|. The curves intersect orthogonally (θ = π/2) when the denominator vanishes, i.e., m₁ · m₂ = -1.",
+    "explanation_ta": "கோணம் θ = 90° எனும்போது tan 90° = ∞, எனவே பகுதி 1 + m₁m₂ = 0 => m₁ · m₂ = -1 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the acute angle of intersection between the curves y = x² and y = (x - 2)² at the point (1, 1)?",
+    "question_text_ta": "y = x² மற்றும் y = (x - 2)² என்ற வளைவரைகள் (1, 1) என்ற புள்ளியில் வெட்டிக்கொள்ளும் குறுங்கோணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "tan⁻¹(4/3)" },
+      { "key": "B", "text": "tan⁻¹(3/4)" },
+      { "key": "C", "text": "π / 4" },
+      { "key": "D", "text": "tan⁻¹(1/2)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For y = x², dy/dx = 2x => m₁ = 2(1) = 2. For y = (x - 2)², dy/dx = 2(x - 2) => m₂ = 2(1 - 2) = -2. Then tan θ = |(m₁ - m₂) / (1 + m₁m₂)| = |(2 - (-2)) / (1 + (2)(-2))| = |4 / (1 - 4)| = 4/3. Thus, θ = tan⁻¹(4/3).",
+    "explanation_ta": "m₁ = 2, m₂ = -2; tan θ = |(2 - (-2)) / (1 - 4)| = 4/3; எனவே கோணம் θ = tan⁻¹(4/3) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "Which of the following conditions is NOT required for the application of Rolle's Theorem on a function f(x) in [a, b]?",
+    "question_text_ta": "f(x) என்ற சார்பிற்கு [a, b] இடைவெளியில் ரோலின் தேற்றத்தைப் (Rolle's Theorem) பயன்படுத்த பின்வருவனவற்றுள் தேவைப்படாத நிபந்தனை எது?",
+    "options": [
+      { "key": "A", "text": "f''(x) must exist in (a, b) (இரண்டாம் வகைக்கெழு இருக்க வேண்டும் என்பது தவறான தேவை)" },
+      { "key": "B", "text": "f(x) is continuous on the closed interval [a, b]" },
+      { "key": "C", "text": "f(x) is differentiable on the open interval (a, b)" },
+      { "key": "D", "text": "f(a) = f(b)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rolle's theorem requires: (i) f is continuous on [a, b], (ii) f is differentiable on (a, b), and (iii) f(a) = f(b). Existence of the second derivative f''(x) is not required.",
+    "explanation_ta": "ரோலின் தேற்றத்திற்கு தொடர்ச்சி, வகையிடத்தக்க தன்மை மற்றும் f(a) = f(b) ஆகியவை மட்டுமே நிபந்தனைகள்; இரண்டாம் வகைக்கெழு தேவை இல்லை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the value of c guaranteed by Rolle's Theorem for the function f(x) = x² - 4x + 3 in the interval [1, 3]?",
+    "question_text_ta": "[1, 3] என்ற இடைவெளியில் f(x) = x² - 4x + 3 என்ற சார்பிற்கு ரோலின் தேற்றப்படி அமையும் புள்ளி c-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "c = 2" },
+      { "key": "B", "text": "c = 1.5" },
+      { "key": "C", "text": "c = 2.5" },
+      { "key": "D", "text": "c = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f(1) = 0 and f(3) = 0, so f(1) = f(3). By Rolle's theorem, there exists c ∈ (1, 3) such that f'(c) = 0. Here, f'(x) = 2x - 4 => 2c - 4 = 0 => c = 2 ∈ (1, 3).",
+    "explanation_ta": "f(1) = f(3) = 0; f'(c) = 2c - 4 = 0 => 2c = 4 => c = 2 ∈ (1, 3) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "According to Lagrange's Mean Value Theorem, if f(x) is continuous on [a, b] and differentiable on (a, b), then there exists at least one point c ∈ (a, b) such that:",
+    "question_text_ta": "லெக்ராஞ்சியின் இடைமதிப்புத் தேற்றத்தின்படி c ∈ (a, b) என்ற புள்ளியில் f'(c) எதற்குச் சமமாக அமையும்?",
+    "options": [
+      { "key": "A", "text": "f'(c) = (f(b) - f(a)) / (b - a)" },
+      { "key": "B", "text": "f'(c) = 0" },
+      { "key": "C", "text": "f'(c) = (f(a) + f(b)) / 2" },
+      { "key": "D", "text": "f'(c) = (b - a) / (f(b) - f(a))" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lagrange's Mean Value Theorem states that the instantaneous rate of change at some point c equals the average rate of change over [a, b]: f'(c) = [f(b) - f(a)] / (b - a).",
+    "explanation_ta": "லெக்ராஞ்சியின் தேற்றப்படி வளைவரையின் ஏதேனும் ஒரு புள்ளியில் வரையப்படும் தொடுகோடு முனைகளை இணைக்கும் நாணிற்கு இணையாக இருக்கும்: f'(c) = [f(b) - f(a)] / (b - a)."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "Find the value of c in (1, 2) that satisfies Lagrange's Mean Value Theorem for f(x) = x³ on [1, 2]:",
+    "question_text_ta": "[1, 2] இடைவெளியில் f(x) = x³ என்ற சார்பிற்கு லெக்ராஞ்சியின் இடைமதிப்புத் தேற்றத்தை நிறைவு செய்யும் c-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "√(7/3)" },
+      { "key": "B", "text": "7 / 3" },
+      { "key": "C", "text": "√3" },
+      { "key": "D", "text": "3 / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f(1) = 1, f(2) = 8. Average rate = (8 - 1) / (2 - 1) = 7. Derivative f'(x) = 3x², so f'(c) = 3c² = 7 => c² = 7/3 => c = √(7/3) ≈ 1.528 ∈ (1, 2).",
+    "explanation_ta": "[f(2) - f(1)] / (2 - 1) = (8 - 1)/1 = 7; f'(c) = 3c² = 7 => c = √(7/3) ∈ (1, 2) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the Maclaurin series expansion of e^x valid for all real numbers x?",
+    "question_text_ta": "அனைத்து மெய்யெண்கள் x-க்கும் e^x-ன் மெக்லாரனின் தொடர் விரிவு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 + x + x²/2! + x³/3! + ... + xⁿ/n! + ..." },
+      { "key": "B", "text": "1 - x + x²/2! - x³/3! + ..." },
+      { "key": "C", "text": "x - x³/3! + x⁵/5! - ..." },
+      { "key": "D", "text": "1 - x²/2! + x⁴/4! - ..." }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For f(x) = e^x, f^(n)(0) = 1 for all n ≥ 0. The Maclaurin series is ∑ [f^(n)(0) xⁿ / n!] = 1 + x + x²/2! + x³/3! + ...",
+    "explanation_ta": "f(x) = e^x சார்பிற்கு f^(n)(0) = 1; எனவே மெக்லாரன் தொடர் 1 + x + x²/2! + x³/3! + ... ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the Maclaurin series expansion for sin x?",
+    "question_text_ta": "sin x என்ற சார்பின் மெக்லாரனின் தொடர் விரிவு என்ன?",
+    "options": [
+      { "key": "A", "text": "x - x³/3! + x⁵/5! - x⁷/7! + ..." },
+      { "key": "B", "text": "1 - x²/2! + x⁴/4! - x⁶/6! + ..." },
+      { "key": "C", "text": "x + x³/3! + x⁵/5! + ..." },
+      { "key": "D", "text": "x - x²/2 + x³/3 - ..." }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since sin x is an odd function, its Maclaurin series contains only odd powers of x with alternating signs: x - x³/3! + x⁵/5! - x⁷/7! + ...",
+    "explanation_ta": "sin x என்பது ஒற்றைச் சார்பு என்பதால் அதன் மெக்லாரன் தொடர் x-ன் ஒற்றைப்படை அடுக்குகளைக் கொண்டிருக்கும்: x - x³/3! + x⁵/5! - ..."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "Evaluate the limit using l'Hôpital's Rule: lim_{x → 0} (sin x - x) / x³.",
+    "question_text_ta": "எல்'ஹாபிடாலின் (l'Hôpital) விதியைப் பயன்படுத்தி lim_{x → 0} (sin x - x) / x³-ன் மதிப்பைக் காண்க:",
+    "options": [
+      { "key": "A", "text": "-1 / 6" },
+      { "key": "B", "text": "1 / 6" },
+      { "key": "C", "text": "0" },
+      { "key": "D", "text": "-1 / 3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "This is of indeterminate form 0/0. Applying l'Hôpital's rule: lim (cos x - 1) / (3x²) [still 0/0]. Applying again: lim (-sin x) / (6x) [still 0/0]. Applying a third time: lim (-cos x) / 6 = -1/6.",
+    "explanation_ta": "0/0 வடிவம் என்பதால் எல்'ஹாபிடாலின் விதியை மூன்று முறை தொடர்ச்சியாகப் பயன்படுத்த (-cos 0)/6 = -1/6 எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the value of the limit lim_{x → ∞} (1 + 1/x)^x?",
+    "question_text_ta": "lim_{x → ∞} (1 + 1/x)^x என்ற எல்லையின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "e" },
+      { "key": "B", "text": "1" },
+      { "key": "C", "text": "∞" },
+      { "key": "D", "text": "e²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "This is an indeterminate form 1^∞. Let y = (1 + 1/x)^x => ln y = x ln(1 + 1/x) = ln(1 + 1/x) / (1/x). Applying l'Hôpital's rule gives limit 1. Thus y = e¹ = e.",
+    "explanation_ta": "இது 1^∞ வடிவம்; மடக்கை எடுத்து எல்'ஹாபிடால் விதியைப் பயன்படுத்த எல்லை மதிப்பு 1 கிடைக்கும்; எனவே y = e ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "On which interval is the function f(x) = 2x³ - 9x² + 12x + 5 strictly increasing?",
+    "question_text_ta": "f(x) = 2x³ - 9x² + 12x + 5 என்ற சார்பு எந்த இடைவெளியில் திட்டமாக கூடும் சார்பாகும்?",
+    "options": [
+      { "key": "A", "text": "(-∞, 1) ∪ (2, ∞)" },
+      { "key": "B", "text": "(1, 2)" },
+      { "key": "C", "text": "(-∞, 2)" },
+      { "key": "D", "text": "(1, ∞)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f'(x) = 6x² - 18x + 12 = 6(x - 1)(x - 2). For strictly increasing, f'(x) > 0, which occurs when x < 1 or x > 2, i.e., (-∞, 1) ∪ (2, ∞).",
+    "explanation_ta": "f'(x) = 6(x - 1)(x - 2) > 0 எனில் x < 1 அல்லது x > 2; எனவே திட்டமாக கூடும் இடைவெளி (-∞, 1) ∪ (2, ∞) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the local maximum value of the function f(x) = 4x³ - 18x² + 24x - 7?",
+    "question_text_ta": "f(x) = 4x³ - 18x² + 24x - 7 என்ற சார்பின் இடஞ்சார்ந்த பெரும மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "3 (at x = 1)" },
+      { "key": "B", "text": "-1 (at x = 2)" },
+      { "key": "C", "text": "7" },
+      { "key": "D", "text": "5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "f'(x) = 12x² - 36x + 24 = 12(x² - 3x + 2) = 12(x - 1)(x - 2) = 0 => x = 1, 2. f''(x) = 24x - 36. At x = 1: f''(1) = -12 < 0 (local maximum). Maximum value = f(1) = 4(1) - 18(1) + 24(1) - 7 = 3.",
+    "explanation_ta": "f'(x) = 0 => x = 1, 2; f''(1) = -12 < 0 என்பதால் x = 1-ல் இடஞ்சார்ந்த பெருமம் அடையும்; பெரும மதிப்பு f(1) = 4 - 18 + 24 - 7 = 3."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the critical point of the function f(x) = x^(2/3)?",
+    "question_text_ta": "f(x) = x^(2/3) என்ற சார்பின் நிலைப்புள்ளி (Critical point) எது?",
+    "options": [
+      { "key": "A", "text": "x = 0 (where derivative fails to exist / வகைக்கெழு காண இயலாத புள்ளி)" },
+      { "key": "B", "text": "x = 1" },
+      { "key": "C", "text": "x = 2/3" },
+      { "key": "D", "text": "No critical points exist" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A critical number is a point in the domain where f'(x) = 0 or f'(x) does not exist. Here, f'(x) = (2/3)x^(-1/3) = 2 / (3 x^(1/3)), which is undefined at x = 0. Since 0 is in the domain, x = 0 is a critical point.",
+    "explanation_ta": "f'(x) = 2 / (3 x^(1/3)) என்பது x = 0-ல் வரையறுக்கப்படவில்லை; ஆனால் x = 0 சார்பகத்தில் உள்ளதால் x = 0 நிலைப்புள்ளியாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "A function y = f(x) is concave upward (convex) on an interval (a, b) if:",
+    "question_text_ta": "f(x) என்ற சார்பு (a, b) இடைவெளியில் மேல்நோக்கி குழிவானதாக (Concave upward) அமைய நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "f''(x) > 0 for all x ∈ (a, b)" },
+      { "key": "B", "text": "f''(x) < 0 for all x ∈ (a, b)" },
+      { "key": "C", "text": "f'(x) = 0" },
+      { "key": "D", "text": "f''(x) = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the concavity test, if f''(x) > 0 for all x in an interval, the graph of f lies above its tangent lines and is concave upward.",
+    "explanation_ta": "f''(x) > 0 எனில் வளைவரை மேல்நோக்கி குழிவானது (Concave upward) எனப்படும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the point of inflection of the cubic curve y = x³ - 3x² + 4?",
+    "question_text_ta": "y = x³ - 3x² + 4 என்ற வளைவரையின் வளைவு மாற்றப் புள்ளி (Point of inflection) என்ன?",
+    "options": [
+      { "key": "A", "text": "(1, 2)" },
+      { "key": "B", "text": "(0, 4)" },
+      { "key": "C", "text": "(2, 0)" },
+      { "key": "D", "text": "(1, 0)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "y' = 3x² - 6x, y'' = 6x - 6. Setting y'' = 0 gives 6x - 6 = 0 => x = 1. Since y'' changes sign from negative (x < 1) to positive (x > 1), x = 1 is a point of inflection. y(1) = 1 - 3 + 4 = 2. Point is (1, 2).",
+    "explanation_ta": "y'' = 6x - 6 = 0 => x = 1; x = 1-ல் y'' குறி மாறுவதால் வளைவு மாற்றப் புள்ளி (1, y(1)) = (1, 2) ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "Find two positive numbers whose sum is 20 and whose product is maximum:",
+    "question_text_ta": "கூடுதல் 20 மற்றும் பெருக்கற்பலன் பெருமமாக அமையக்கூடிய இரு மிகை எண்கள் யாவை?",
+    "options": [
+      { "key": "A", "text": "10 and 10" },
+      { "key": "B", "text": "12 and 8" },
+      { "key": "C", "text": "15 and 5" },
+      { "key": "D", "text": "14 and 6" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let numbers be x and 20 - x. Product P(x) = x(20 - x) = 20x - x². P'(x) = 20 - 2x = 0 => x = 10. P''(x) = -2 < 0 (maximum). Both numbers are 10.",
+    "explanation_ta": "எண்கள் x மற்றும் 20 - x என்க; P(x) = 20x - x²; P'(x) = 20 - 2x = 0 => x = 10; எனவே எண்கள் 10 மற்றும் 10 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the maximum area of a rectangle that can be inscribed in a circle of radius r?",
+    "question_text_ta": "ஆரம் r கொண்ட வட்டத்தில் பொறிக்கப்படக்கூடிய செவ்வகத்தின் பெருமப் பரப்பளவு என்ன?",
+    "options": [
+      { "key": "A", "text": "2 r² (when it is a square of side r√2)" },
+      { "key": "B", "text": "r²" },
+      { "key": "C", "text": "4 r²" },
+      { "key": "D", "text": "π r²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a rectangle with sides x and y inscribed in a circle of radius r, x² + y² = (2r)² = 4r². Area A = xy. Maximizing A² = x²(4r² - x²) yields x = y = r√2 (a square). Maximum Area = (r√2)(r√2) = 2r².",
+    "explanation_ta": "வட்டத்தில் பொறிக்கப்படும் பெருமப் பரப்பளவு கொண்ட செவ்வகம் ஒரு சதுரமாகும் (பக்கம் r√2); அதன் பரப்பளவு = (r√2)² = 2r²."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What is the equation of the horizontal asymptote of the rational function f(x) = (3x² + 5) / (2x² - 1)?",
+    "question_text_ta": "f(x) = (3x² + 5) / (2x² - 1) என்ற விகிதமுறு சார்பின் கிடைமட்டத் தொலைத்தொடுகோட்டின் (Horizontal asymptote) சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "y = 3 / 2" },
+      { "key": "B", "text": "y = 0" },
+      { "key": "C", "text": "x = 3 / 2" },
+      { "key": "D", "text": "y = -5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Horizontal asymptote is found by taking limits as x → ±∞: lim_{x → ∞} (3x² + 5) / (2x² - 1) = lim (3 + 5/x²) / (2 - 1/x²) = 3/2. Thus, y = 3/2.",
+    "explanation_ta": "x → ∞ எனும்போது எல்லை மதிப்பு 3/2 ஆக அமைவதால் கிடைமட்டத் தொலைத்தொடுகோடு y = 3/2 ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "What are the vertical asymptotes of the rational function f(x) = 1 / (x² - 9)?",
+    "question_text_ta": "f(x) = 1 / (x² - 9) என்ற சார்பின் நிலைக்குத்துத் தொலைத்தொடுகோடுகள் (Vertical asymptotes) எவை?",
+    "options": [
+      { "key": "A", "text": "x = 3 and x = -3 (x = ±3)" },
+      { "key": "B", "text": "y = 3 and y = -3" },
+      { "key": "C", "text": "x = 9" },
+      { "key": "D", "text": "y = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vertical asymptotes occur where the denominator is zero and the numerator is non-zero: x² - 9 = 0 => x = ±3.",
+    "explanation_ta": "பகுதி பூச்சியமாகும் இடங்களில் நிலைக்குத்துத் தொலைத்தொடுகோடுகள் அமையும்: x² - 9 = 0 => x = ±3."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "The curve y = x³ - 3x is symmetric about:",
+    "question_text_ta": "y = x³ - 3x என்ற வளைவரை எதனைப் பொறுத்து சமச்சீரானது?",
+    "options": [
+      { "key": "A", "text": "The origin (ஆதிப்புள்ளி / ஒற்றைச் சார்பு)" },
+      { "key": "B", "text": "The y-axis (y-அச்சு)" },
+      { "key": "C", "text": "The x-axis" },
+      { "key": "D", "text": "The line y = x" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Replacing (x, y) with (-x, -y): -y = (-x)³ - 3(-x) = -x³ + 3x => y = x³ - 3x, which returns the original equation. Since f(-x) = -f(x), it is an odd function symmetric about the origin.",
+    "explanation_ta": "f(-x) = -f(x) என்றவாறு இது ஓர் ஒற்றைச் சார்பாக உள்ளதால் ஆதிப்புள்ளியைப் (Origin) பொறுத்து சமச்சீரானது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "question_text_en": "A slant (oblique) asymptote y = mx + c exists for a rational function P(x)/Q(x) if and only if:",
+    "question_text_ta": "P(x)/Q(x) என்ற விகிதமுறு சார்பிற்கு சாய்வுத் தொலைத்தொடுகோடு (Slant asymptote) அமைய நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "The degree of numerator P(x) is exactly one greater than the degree of denominator Q(x) (தொகுதியின் படி பகுதியின் படியை விட 1 அதிகமாக இருத்தல்)" },
+      { "key": "B", "text": "The degrees of P(x) and Q(x) are equal" },
+      { "key": "C", "text": "The degree of denominator is greater than numerator" },
+      { "key": "D", "text": "P(x) and Q(x) have common linear factors" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A rational function has a slant asymptote if the degree of the polynomial in the numerator exceeds the degree of the denominator by exactly 1, found by polynomial long division.",
+    "explanation_ta": "தொகுதியின் படியானது பகுதியின் படியை விட சரியாக 1 அதிகமாக இருக்கும் போது நீள்வகுத்தல் மூலம் சாய்வுத் தொலைத்தொடுகோடு y = mx + c பெறப்படுகிறது."
+  }
+]

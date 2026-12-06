@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "A square matrix $A$ of order $n$ has inverse if and only if:",
+    "question_text_ta": "$n$ வரிசையுடைய ஒரு சதுர அணிக்கு நேர்மாறு காணத் தேவையான மற்றும் போதுமான நிபந்தனை :",
+    "options": [
+      { "key": "A", "text": "$ρ(A) > n$" },
+      { "key": "B", "text": "$ρ(A) = n$" },
+      { "key": "C", "text": "$ρ(A) ≠ n$" },
+      { "key": "D", "text": "$ρ(A) < n$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A square matrix $A$ of order $n$ is invertible (non-singular, $|A| ≠ 0$) if and only if it has full rank, i.e., $ρ(A) = n$.",
+    "explanation_ta": "$n$ வரிசையுடைய ஒரு சதுர அணி $A$-க்கு நேர்மாறு காணத் தேவையான மற்றும் போதுமான நிபந்தனை அதன் அணித்தரம் $ρ(A) = n$ என்பதாகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Distance from the origin to the plane $3x - 6y + 2z + 7 = 0$ is:",
+    "question_text_ta": "ஆதிப்புள்ளியிலிருந்து $3x - 6y + 2z + 7 = 0$ என்ற தளத்திற்கு உள்ள தொலைவு :",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$3$" },
+      { "key": "D", "text": "$1$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The perpendicular distance from the origin $(0, 0, 0)$ to the plane $ax + by + cz + d = 0$ is $\\frac{|d|}{\\sqrt{a^2 + b^2 + c^2}} = \\frac{|7|}{\\sqrt{3^2 + (-6)^2 + 2^2}} = \\frac{7}{\\sqrt{9 + 36 + 4}} = \\frac{7}{7} = 1$.",
+    "explanation_ta": "ஆதிப்புள்ளியிலிருந்து தளத்திற்கு உள்ள செங்குத்துத் தொலைவு $= \\frac{|7|}{\\sqrt{3^2 + (-6)^2 + 2^2}} = \\frac{7}{\\sqrt{49}} = \\frac{7}{7} = 1$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "If $3\\cos^{-1} x = \\cos^{-1}(4x^3 - 3x)$, then:",
+    "question_text_ta": "$3\\cos^{-1} x = \\cos^{-1}(4x^3 - 3x)$ எனில் :",
+    "options": [
+      { "key": "A", "text": "$x ∈ (\\frac{1}{2}, 1)$" },
+      { "key": "B", "text": "$x ∈ [\\frac{1}{2}, 1]$" },
+      { "key": "C", "text": "$x ∈ (-∞, 1]$" },
+      { "key": "D", "text": "$x ∈ [\\frac{1}{2}, ∞)$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Let $\\cos^{-1} x = θ$. For $3θ = \\cos^{-1}(\\cos 3θ)$ to hold in the principal branch $[0, π]$, we require $0 ≤ 3θ ≤ π ⇒ 0 ≤ θ ≤ \\frac{π}{3} ⇒ \\cos\\left(\\frac{π}{3}\\right) ≤ \\cos θ ≤ \\cos 0 ⇒ \\frac{1}{2} ≤ x ≤ 1$, i.e., $x ∈ [\\frac{1}{2}, 1]$.",
+    "explanation_ta": "$\\cos^{-1} x = θ$ எனில் $0 ≤ 3θ ≤ π ⇒ 0 ≤ θ ≤ \\frac{π}{3} ⇒ \\frac{1}{2} ≤ x ≤ 1$, அதாவது $x ∈ [\\frac{1}{2}, 1]$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The general solution of the differential equation $\\frac{dy}{dx} = \\frac{y}{x}$ is:",
+    "question_text_ta": "$\\frac{dy}{dx} = \\frac{y}{x}$ எனும் வகைக்கெழு சமன்பாட்டின் பொதுத் தீர்வு :",
+    "options": [
+      { "key": "A", "text": "$y = kx$" },
+      { "key": "B", "text": "$xy = k$" },
+      { "key": "C", "text": "$\\log y = kx$" },
+      { "key": "D", "text": "$y = k \\log x$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Separating variables gives $\\frac{dy}{y} = \\frac{dx}{x}$. Integrating both sides yields $\\log|y| = \\log|x| + \\log|k| ⇒ y = kx$.",
+    "explanation_ta": "மாறிகளைப் பிரிக்க $\\frac{dy}{y} = \\frac{dx}{x}$. இருபுறமும் தொகையிட $\\log y = \\log x + \\log k ⇒ y = kx$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The number of normals that can be drawn from a point to the parabola $y^2 = 4ax$ is:",
+    "question_text_ta": "கொடுக்கப்பட்ட புள்ளியிலிருந்து $y^2 = 4ax$ என்ற பரவளையத்திற்கு வரையப்படும் செங்கோடுகளின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$1$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The equation of a normal with slope $m$ to $y^2 = 4ax$ passing through $(x_1, y_1)$ is $a m^3 + (2a - x_1)m + y_1 = 0$, which is a cubic equation in $m$ and hence has $3$ roots (at most $3$ normals).",
+    "explanation_ta": "ஒரு புள்ளியிலிருந்து பரவளையத்திற்கு வரையப்படும் செங்கோட்டின் சாய்வு $m$-இல் முப்படிச் சமன்பாடு அமைவதால் அதிகபட்சம் $3$ செங்கோடுகள் வரையலாம்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "If $a⃗$ and $b⃗$ are parallel vectors then $[a⃗, c⃗, b⃗]$ is equal to:",
+    "question_text_ta": "$a⃗$ மற்றும் $b⃗$ என்பன இணை வெக்டர்கள் எனில் $[a⃗, c⃗, b⃗]$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$-1$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "If two vectors in a scalar triple product are parallel (collinear), then the three vectors are coplanar and their scalar triple product $[a⃗, c⃗, b⃗] = 0$.",
+    "explanation_ta": "திசையிலி முப்பெருக்கலில் இரு வெக்டர்கள் இணையாக இருந்தால் மூன்று வெக்டர்களும் ஒரு தள வெக்டர்களாக அமையும்; எனவே $[a⃗, c⃗, b⃗] = 0$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The number of real numbers in $[0, 2π]$ satisfying $\\sin^4 x - 2\\sin^2 x + 1 = 0$ is:",
+    "question_text_ta": "$[0, 2π]$-ல் $\\sin^4 x - 2\\sin^2 x + 1 = 0$-யை நிறைவு செய்யும் மெய்யெண்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$∞$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$\\sin^4 x - 2\\sin^2 x + 1 = 0 ⇒ (\\sin^2 x - 1)^2 = 0 ⇒ \\sin^2 x = 1 ⇒ \\sin x = ±1$. In the interval $[0, 2π]$, $\\sin x = 1$ at $x = \\frac{π}{2}$ and $\\sin x = -1$ at $x = \\frac{3π}{2}$, giving $2$ real solutions.",
+    "explanation_ta": "$(\\sin^2 x - 1)^2 = 0 ⇒ \\sin x = ±1$. $[0, 2π]$ இடைவெளியில் $x = \\frac{π}{2}$ மற்றும் $x = \\frac{3π}{2}$ என $2$ மெய்யெண் தீர்வுகள் உள்ளன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Suppose that $X$ takes on one of the values $0, 1, 2$. If for some constant $k$, $P(X = i) = k P(X = i - 1)$ for $i = 1, 2$ and $P(X = 0) = \\frac{1}{7}$ then the value of $k$ is:",
+    "question_text_ta": "$0, 1$ மற்றும் $2$ ஆகிய மதிப்புகளில் ஒன்றை $X$ கொள்கிறது என்க. ஏதோ ஒரு மாறிலி $k$-க்கு, $P(X = i) = k P(X = i - 1)$, $i = 1, 2$ மற்றும் $P(X = 0) = \\frac{1}{7}$ எனில் $k$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Here $P(X = 0) = \\frac{1}{7}$, $P(X = 1) = \\frac{k}{7}$, and $P(X = 2) = \\frac{k^2}{7}$. Since total probability equals $1$: $\\frac{1 + k + k^2}{7} = 1 ⇒ k^2 + k - 6 = 0 ⇒ (k + 3)(k - 2) = 0$. Since probabilities are non-negative, $k = 2$.",
+    "explanation_ta": "மொத்த நிகழ்தகவு $1$ என்பதால் $\\frac{1}{7} + \\frac{k}{7} + \\frac{k^2}{7} = 1 ⇒ k^2 + k - 6 = 0 ⇒ (k + 3)(k - 2) = 0$. நிகழ்தகவு எதிர்குறியாக இருக்காது என்பதால் $k = 2$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The maximum value of the function $x^2 e^{-2x}$, $x > 0$ is:",
+    "question_text_ta": "$x^2 e^{-2x}$, $x > 0$ என்ற சார்பின் பெரும மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{e^2}$" },
+      { "key": "B", "text": "$\\frac{1}{e}$" },
+      { "key": "C", "text": "$\\frac{4}{e^4}$" },
+      { "key": "D", "text": "$\\frac{1}{2e}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Let $f(x) = x^2 e^{-2x}$. Then $f'(x) = 2x e^{-2x} - 2x^2 e^{-2x} = 2x(1 - x)e^{-2x}$. Setting $f'(x) = 0$ for $x > 0$ gives $x = 1$, where $f''(1) < 0$ (local maximum). Thus the maximum value is $f(1) = 1^2 e^{-2(1)} = \\frac{1}{e^2}$.",
+    "explanation_ta": "$f'(x) = 2x(1 - x)e^{-2x} = 0 ⇒ x = 1$ ($x > 0$-க்கு). $x = 1$-இல் சார்பு பெரும மதிப்பை அடைவதால் பெரும மதிப்பு $f(1) = 1^2 e^{-2} = \\frac{1}{e^2}$."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The operation $*$ defined by $a * b = \\frac{ab}{7}$ is not a binary operation on:",
+    "question_text_ta": "$*$ என்ற ஈருறுப்புச் செயலி $a * b = \\frac{ab}{7}$ என வரையறுக்கப்படுகிறது. $*$ எதன் மீது ஈருறுப்புச் செயலி ஆகாது?",
+    "options": [
+      { "key": "A", "text": "$ℝ$" },
+      { "key": "B", "text": "$ℚ^+$" },
+      { "key": "C", "text": "$ℂ$" },
+      { "key": "D", "text": "$ℤ$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For $a = 1, b = 2 ∈ ℤ$, $1 * 2 = \\frac{2}{7} ∉ ℤ$, so closure fails on $ℤ$. (Repeated from September 2020).",
+    "explanation_ta": "முழுக்களின் கணம் $ℤ$-இல் $1 * 2 = \\frac{2}{7} ∉ ℤ$ என்பதால் அடைவுப் பண்பு நிறைவு பெறவில்லை; எனவே $ℤ$-ன் மீது $*$ ஈருறுப்புச் செயலி ஆகாது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The area between $y^2 = 4x$ and its latus rectum is:",
+    "question_text_ta": "$y^2 = 4x$ என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் இடையே உள்ள பரப்பானது :",
+    "options": [
+      { "key": "A", "text": "$\\frac{8}{3}$" },
+      { "key": "B", "text": "$\\frac{2}{3}$" },
+      { "key": "C", "text": "$\\frac{5}{3}$" },
+      { "key": "D", "text": "$\\frac{4}{3}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Comparing $y^2 = 4x$ with $y^2 = 4ax$ gives $a = 1$. The latus rectum is $x = 1$. Area $= 2 ∫_{0}^{1} 2\\sqrt{x}\\,dx = 4 \\left[\\frac{x^{3/2}}{3/2}\\right]_{0}^{1} = \\frac{8}{3}$.",
+    "explanation_ta": "$y^2 = 4x$-இல் $a = 1$ மற்றும் செவ்வகலம் $x = 1$. பரப்பு $= 2 ∫_{0}^{1} 2\\sqrt{x}\\,dx = \\frac{8}{3}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Angle between the curves $y^2 = x$ and $x^2 = y$ at the origin is:",
+    "question_text_ta": "ஆதியில் $y^2 = x$ மற்றும் $x^2 = y$ என்ற வளைவரைகளுக்கு இடைப்பட்ட கோணம் :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{2}$" },
+      { "key": "B", "text": "$\\tan^{-1}\\left(\\frac{3}{4}\\right)$" },
+      { "key": "C", "text": "$\\frac{π}{4}$" },
+      { "key": "D", "text": "$\\tan^{-1}\\left(\\frac{4}{3}\\right)$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At $(0, 0)$, the tangents to $y^2 = x$ and $x^2 = y$ are the y-axis and x-axis respectively, which are perpendicular ($\\frac{π}{2}$). (Repeated from September 2020).",
+    "explanation_ta": "ஆதியில் இரு பரவளையங்களின் தொடுகோடுகளும் ஆய அச்சுகளாக அமைவதால் அவற்றிற்கு இடைப்பட்ட கோணம் $\\frac{π}{2}$ ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "If $|\\text{adj}(\\text{adj}\\, A)| = |A|^{16}$, then the order of the square matrix $A$ is:",
+    "question_text_ta": "$|\\text{adj}(\\text{adj}\\, A)| = |A|^{16}$ எனில், சதுர அணி $A$-ன் வரிசையானது :",
+    "options": [
+      { "key": "A", "text": "$2$" },
+      { "key": "B", "text": "$3$" },
+      { "key": "C", "text": "$5$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "For a non-singular square matrix $A$ of order $n$, $|\\text{adj}(\\text{adj}\\, A)| = |A|^{(n-1)^2}$. Equating powers gives $(n - 1)^2 = 16 ⇒ n - 1 = 4 ⇒ n = 5$.",
+    "explanation_ta": "$n$ வரிசையுடைய சதுர அணிக்கு $|\\text{adj}(\\text{adj}\\, A)| = |A|^{(n-1)^2}$. இங்கு $(n - 1)^2 = 16 ⇒ n - 1 = 4 ⇒ n = 5$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The value of $\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^8 + \\left(\\frac{1 - i}{\\sqrt{2}}\\right)^8$ is:",
+    "question_text_ta": "$\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^8 + \\left(\\frac{1 - i}{\\sqrt{2}}\\right)^8$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$8$" },
+      { "key": "B", "text": "$4$" },
+      { "key": "C", "text": "$2$" },
+      { "key": "D", "text": "$6$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In polar form, $\\frac{1 + i}{\\sqrt{2}} = \\cos\\frac{π}{4} + i\\sin\\frac{π}{4}$ and $\\frac{1 - i}{\\sqrt{2}} = \\cos\\frac{π}{4} - i\\sin\\frac{π}{4}$. By De Moivre's theorem, raising both to the $8^{\\text{th}}$ power gives $2\\cos\\left(8 × \\frac{π}{4}\\right) = 2\\cos(2π) = 2(1) = 2$.",
+    "explanation_ta": "டி மாய்வரின் தேற்றப்படி $(\\cos\\frac{π}{4} + i\\sin\\frac{π}{4})^8 + (\\cos\\frac{π}{4} - i\\sin\\frac{π}{4})^8 = 2\\cos(2π) = 2$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "If $|z| = 1$, then the value of $\\frac{1 + z}{1 + z̄}$ is:",
+    "question_text_ta": "$|z| = 1$ எனில் $\\frac{1 + z}{1 + z̄}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{z}$" },
+      { "key": "B", "text": "$z$" },
+      { "key": "C", "text": "$1$" },
+      { "key": "D", "text": "$z̄$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Since $|z| = 1 ⇒ z z̄ = 1 ⇒ z̄ = \\frac{1}{z}$, we get $\\frac{1 + z}{1 + 1/z} = z$. (Repeated from May 2021).",
+    "explanation_ta": "$|z| = 1 ⇒ z̄ = \\frac{1}{z}$ என்பதால் $\\frac{1 + z}{1 + 1/z} = z$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The abscissa of the point on the curve $f(x) = \\sqrt{8 - 2x}$ at which the slope of the tangent is $-0.25$?",
+    "question_text_ta": "$f(x) = \\sqrt{8 - 2x}$ என்ற வளைவரையின் எந்த $x$-ஆயத்தொலைவில் வரையப்பட்ட தொடுகோட்டின் சாய்வு $-0.25$ ஆக இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "$-2$" },
+      { "key": "B", "text": "$-8$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$-4$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Slope $f'(x) = \\frac{-2}{2\\sqrt{8 - 2x}} = \\frac{-1}{\\sqrt{8 - 2x}}$. Setting $f'(x) = -0.25 = -\\frac{1}{4} ⇒ \\sqrt{8 - 2x} = 4 ⇒ 8 - 2x = 16 ⇒ -2x = 8 ⇒ x = -4$.",
+    "explanation_ta": "தொடுகோட்டின் சாய்வு $f'(x) = \\frac{-1}{\\sqrt{8 - 2x}} = -\\frac{1}{4} ⇒ \\sqrt{8 - 2x} = 4 ⇒ 8 - 2x = 16 ⇒ x = -4$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The value of $∫_{0}^{π/3} \\tan x\\, dx$ is:",
+    "question_text_ta": "$∫_{0}^{π/3} \\tan x\\, dx$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$-\\log 2$" },
+      { "key": "B", "text": "$\\log 2$" },
+      { "key": "C", "text": "$-\\log 3$" },
+      { "key": "D", "text": "$\\log 3$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$∫_{0}^{π/3} \\tan x\\, dx = [\\log|\\sec x|]_{0}^{π/3} = \\log(\\sec\\frac{π}{3}) - \\log(\\sec 0) = \\log 2 - \\log 1 = \\log 2$.",
+    "explanation_ta": "$∫_{0}^{π/3} \\tan x\\, dx = [\\log|\\sec x|]_{0}^{π/3} = \\log 2 - \\log 1 = \\log 2$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The number of positive zeros of the polynomial $∑_{r=0}^{n} {}^n C_r (-1)^r x^r$ is:",
+    "question_text_ta": "$∑_{r=0}^{n} {}^n C_r (-1)^r x^r$ எனும் பல்லுறுப்புக் கோவையின் மிகையெண் பூச்சியமாக்கிகளின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$< n$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$r$" },
+      { "key": "D", "text": "$n$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "By the Binomial theorem, $∑_{r=0}^{n} {}^n C_r (-1)^r x^r = (1 - x)^n$. Setting $(1 - x)^n = 0$ gives $x = 1$ repeated $n$ times, so there are $n$ positive zeros.",
+    "explanation_ta": "ஈருறுப்புத் தேற்றப்படி $∑_{r=0}^{n} {}^n C_r (-1)^r x^r = (1 - x)^n$. இதன் மூலம் $x = 1$ என்பது $n$ முறை வருவதால் மிகையெண் பூச்சியமாக்கிகளின் எண்ணிக்கை $n$ ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "The principal value of $\\sin^{-1}\\left(-\\frac{1}{2}\\right)$ is:",
+    "question_text_ta": "$\\sin^{-1}\\left(-\\frac{1}{2}\\right)$-ன் முதன்மை மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$-\\frac{π}{6}$" },
+      { "key": "B", "text": "$0$" },
+      { "key": "C", "text": "$-\\frac{π}{2}$" },
+      { "key": "D", "text": "$\\frac{π}{2}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since $\\sin\\left(-\\frac{π}{6}\\right) = -\\frac{1}{2}$ and $-\\frac{π}{6} ∈ [-\\frac{π}{2}, \\frac{π}{2}]$, the principal value of $\\sin^{-1}\\left(-\\frac{1}{2}\\right)$ is $-\\frac{π}{6}$.",
+    "explanation_ta": "$\\sin\\left(-\\frac{π}{6}\\right) = -\\frac{1}{2}$ மற்றும் $-\\frac{π}{6} ∈ [-\\frac{π}{2}, \\frac{π}{2}]$ என்பதால் முதன்மை மதிப்பு $-\\frac{π}{6}$ ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "April 2023",
+    "question_text_en": "Area of the greatest rectangle inscribed in the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is:",
+    "question_text_ta": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ என்ற நீள்வட்டத்தினுள் வரையப்படும் மிகப் பெரிய செவ்வகத்தின் பரப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\sqrt{ab}$" },
+      { "key": "B", "text": "$2ab$" },
+      { "key": "C", "text": "$\\frac{a}{b}$" },
+      { "key": "D", "text": "$ab$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For a rectangle inscribed in $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with vertex $(a\\cos θ, b\\sin θ)$, its area is $A = (2a\\cos θ)(2b\\sin θ) = 2ab\\sin 2θ$, which attains its maximum value of $2ab$ when $θ = \\frac{π}{4}$.",
+    "explanation_ta": "நீள்வட்டத்தினுள் வரையப்படும் செவ்வகத்தின் பரப்பு $A = 2ab\\sin 2θ$. $θ = \\frac{π}{4}$ எனும்போது இதன் பெருமப் பரப்பு $2ab$ ஆகும்."
+  }
+]

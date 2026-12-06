@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The modern concept of marketing emphasizes which of the following?",
+    "question_text_ta": "நவீன சந்தையியல் கருத்து பின்வருவனவற்றுள் எதனை முதன்மையாக வலியுறுத்துகிறது?",
+    "options": [
+      { "key": "A", "text": "Customer satisfaction (வாடிக்கையாளர் திருப்தி)" },
+      { "key": "B", "text": "Maximizing production quantity" },
+      { "key": "C", "text": "Aggressive sales persuasion" },
+      { "key": "D", "text": "Price skimming only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The modern marketing concept focuses on determining the needs, wants, and values of target markets and delivering customer satisfaction better than competitors.",
+    "explanation_ta": "நவீன சந்தையியல் நுகர்வோரின் தேவைகளையும் விருப்பங்களையும் அறிந்து, வாடிக்கையாளர் திருப்தியை அடைவதையே தன் முதன்மை நோக்கமாகக் கொண்டுள்ளது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The traditional concept of marketing focused mainly on:",
+    "question_text_ta": "பாரம்பரிய சந்தையியல் கருத்து எதன் மீது மட்டுமே கவனம் செலுத்தியது?",
+    "options": [
+      { "key": "A", "text": "Physical transfer of goods from producers to consumers (பொருட்களை உற்பத்தியாளரிடமிருந்து நுகர்வோருக்கு மாற்றுதல்)" },
+      { "key": "B", "text": "Customer delight and lifetime relationship" },
+      { "key": "C", "text": "Social welfare and environmental protection" },
+      { "key": "D", "text": "E-commerce digital advertising" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Traditionally, marketing was viewed narrowly as the physical process of buying and selling and transferring ownership of goods from seller to buyer.",
+    "explanation_ta": "பாரம்பரியக் கண்ணோட்டத்தில் சந்தையியல் என்பது உற்பத்தி செய்த பொருட்களை நுகர்வோருக்கு விற்று மாற்றித் தருவதை மட்டுமே குறித்தது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Who defined marketing as 'the performance of business activities that direct the flow of goods and services from producer to consumer or user'?",
+    "question_text_ta": "'உற்பத்தியாளரிடமிருந்து நுகர்வோருக்கு பொருட்கள் மற்றும் சேவைகள் செல்வதை வழிநடத்தும் வணிக நடவடிக்கைகளின் செயல்பாடே சந்தையியல்' என வரையறுத்த அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "American Marketing Association (அமெரிக்க சந்தையியல் சங்கம்)" },
+      { "key": "B", "text": "World Trade Organization" },
+      { "key": "C", "text": "Federal Trade Commission" },
+      { "key": "D", "text": "International Chamber of Commerce" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The American Marketing Association (AMA) formulated this classic definition highlighting the physical and commercial flow of goods and services.",
+    "explanation_ta": "அமெரிக்க சந்தையியல் சங்கம் (AMA) பொருட்கள் மற்றும் சேவைகள் உற்பத்தியாளரிடமிருந்து நுகர்வோரைச் சென்றடையும் வணிகச் செயல்பாடுகளைச் சந்தையியல் என வரையறுத்தது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Who is revered as the Father of Modern Marketing?",
+    "question_text_ta": "நவீன சந்தையியலின் தந்தை என அழைக்கப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Philip Kotler (பிலிப் கோட்லர்)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "E. Jerome McCarthy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Professor Philip Kotler is widely revered as the Father of Modern Marketing for his seminal textbooks, frameworks, and strategic marketing concepts.",
+    "explanation_ta": "சந்தையியலின் அடிப்படைக் கோட்பாடுகளையும் நவீன உத்திகளையும் வகுத்த பிலிப் கோட்லர் நவீன சந்தையியலின் தந்தை எனப் போற்றப்படுகிறார்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Who originally coined the phrase 'Marketing Mix' in 1953?",
+    "question_text_ta": "1953 ஆம் ஆண்டில் 'சந்தையியல் கலவை' (Marketing Mix) என்ற சொற்றொடரை முதன்முதலில் உருவாக்கியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Neil H. Borden (நீல் எச். பார்டன்)" },
+      { "key": "B", "text": "E. Jerome McCarthy" },
+      { "key": "C", "text": "Philip Kotler" },
+      { "key": "D", "text": "Peter Drucker" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Neil H. Borden first introduced the phrase 'Marketing Mix' in his 1953 presidential address to the American Marketing Association.",
+    "explanation_ta": "1953-ல் அமெரிக்க சந்தையியல் சங்கத்தில் உரையாற்றிய பேராசிரியர் நீல் எச். பார்டன் முதன்முதலில் 'சந்தையியல் கலவை' என்ற சொற்றொடரை உருவாக்கினார்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Who classified the marketing mix variables into the popular '4 Ps' framework?",
+    "question_text_ta": "சந்தையியல் கலவையின் மாறிகளை புகழ்பெற்ற '4 P' (4Ps) என வகைப்படுத்தியவர் யார்?",
+    "options": [
+      { "key": "A", "text": "E. Jerome McCarthy (இ. ஜெரோம் மெக்கார்த்தி)" },
+      { "key": "B", "text": "Neil H. Borden" },
+      { "key": "C", "text": "Philip Kotler" },
+      { "key": "D", "text": "Adam Smith" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "E. Jerome McCarthy synthesized Borden's multi-element mix into the structured '4 Ps': Product, Price, Place, and Promotion.",
+    "explanation_ta": "இ. ஜெரோம் மெக்கார்த்தி சந்தையியல் கூறுகளை தயாரிப்பு (Product), விலை (Price), இடம் (Place), மற்றும் மேம்பாடு (Promotion) என 4P-களாக எளிமைப்படுத்தினார்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which of the following is NOT one of the traditional 4 Ps of the marketing mix?",
+    "question_text_ta": "பின்வருவனவற்றுள் பாரம்பரிய 4P சந்தையியல் கலவையில் இடம் பெறாதது எது?",
+    "options": [
+      { "key": "A", "text": "Production (உற்பத்தி - இது 4P அல்ல)" },
+      { "key": "B", "text": "Product (தயாரிப்பு)" },
+      { "key": "C", "text": "Price (விலை)" },
+      { "key": "D", "text": "Place (இடம்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The 4 Ps of marketing mix are Product, Price, Place, and Promotion. 'Production' is a manufacturing function, not a marketing mix element.",
+    "explanation_ta": "தயாரிப்பு, விலை, இடம், மற்றும் மேம்பாடு ஆகியவையே 4P-கள் ஆகும்; உற்பத்தி (Production) என்பது இதில் இடம்பெறாது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The element of the marketing mix that generates revenue for the enterprise, while all other elements incur costs, is:",
+    "question_text_ta": "சந்தையியல் கலவையில் மற்ற அனைத்து கூறுகளும் செலவை ஏற்படுத்தும் போது, நிறுவனத்திற்கு வருவாயை ஈட்டித் தரும் ஒரே கூறு எது?",
+    "options": [
+      { "key": "A", "text": "Price (விலை)" },
+      { "key": "B", "text": "Product" },
+      { "key": "C", "text": "Place" },
+      { "key": "D", "text": "Promotion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Price is the sole revenue-generating variable in the marketing mix; Product, Place (distribution), and Promotion represent operational cost centers.",
+    "explanation_ta": "தயாரிப்பு, இடம், மேம்பாடு ஆகியவை நிறுவனத்திற்குச் செலவை உண்டாக்கும் போது, வருவாயைத் தேடித் தரும் ஒரே கூறு 'விலை' ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The physical distribution channels that make the product available at the right place, time, and quantity to consumers represent:",
+    "question_text_ta": "பொருட்கள் சரியான இடத்தில், சரியான நேரத்தில், தேவையான அளவில் நுகர்வோரைச் சென்றடையச் செய்யும் விநியோக வழித்தடங்கள் எந்தக் கூறைக் குறிக்கின்றன?",
+    "options": [
+      { "key": "A", "text": "Place / Physical Distribution (இடம் / விநியோகம்)" },
+      { "key": "B", "text": "Product" },
+      { "key": "C", "text": "Price" },
+      { "key": "D", "text": "Promotion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Place refers to distribution channels, transport, warehousing, and inventory management that ensure goods are accessible to customers at target markets.",
+    "explanation_ta": "'இடம்' (Place) என்பது போக்குவரத்து, கிடங்கு மேலாண்மை மற்றும் இடைத்தரகர்கள் மூலம் பொருட்களை நுகர்வோரின் இருப்பிடத்திற்குக் கொண்டு சேர்க்கும் பணியாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Advertising, personal selling, sales promotion, and public relations collectively constitute which element of the marketing mix?",
+    "question_text_ta": "விளம்பரம், நேர்முக விற்பனை, விற்பனை மேம்பாடு, மற்றும் மக்கள் தொடர்பு ஆகியவை இணைந்து சந்தையியல் கலவையின் எந்தக் கூறாக அமைகின்றன?",
+    "options": [
+      { "key": "A", "text": "Promotion Mix (மேம்பாட்டுக் கலவை)" },
+      { "key": "B", "text": "Product Mix" },
+      { "key": "C", "text": "Price Mix" },
+      { "key": "D", "text": "Place Mix" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Promotion element comprises promotional tools—advertising, personal selling, public relations, direct marketing, and sales promotions—used to persuade buyers.",
+    "explanation_ta": "விளம்பரம், விற்பனையாளர் மூலம் விற்றல், தள்ளுபடி சலுகைகள் போன்றவை மேம்பாட்டுக் கலவையின் (Promotion Mix) முக்கியக் கருவிகளாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "In service marketing, which three additional 'Ps' were added by Booms and Bitner to expand the framework to 7 Ps?",
+    "question_text_ta": "சேவைச் சந்தையியலில் பூம்ஸ் மற்றும் பிட்னர் ஆகியோரால் பாரம்பரிய 4P-களுடன் சேர்க்கப்பட்ட கூடுதல் மூன்று 'P' (7Ps) யாவை?",
+    "options": [
+      { "key": "A", "text": "People, Process, and Physical Evidence (பணியாளர்கள், செயல்முறை, மற்றும் புறச்சூழல் / சான்றுகள்)" },
+      { "key": "B", "text": "Planning, Profit, and Purpose" },
+      { "key": "C", "text": "Packaging, Positioning, and Performance" },
+      { "key": "D", "text": "Power, Politics, and Public opinion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Due to the intangible nature of services, Booms and Bitner expanded the traditional 4 Ps to 7 Ps by adding People, Process, and Physical Evidence.",
+    "explanation_ta": "சேவைகளின் புலனாகாத் தன்மைக்காக பூம்ஸ் மற்றும் பிட்னர் பணியாளர்கள் (People), செயல்முறை (Process), மற்றும் புறச்சூழல் சான்றுகள் (Physical evidence) என மேலும் 3P-களைச் சேர்த்தனர்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "According to Robert Lauterborn, the customer-centric 4 Cs that correspond to the seller's 4 Ps are:",
+    "question_text_ta": "ராபர்ட் லாட்டர்பார்னின் கூற்றுப்படி, விற்பனையாளரின் 4P-களுக்கு இணையான வாடிக்கையாளர் மைய 4C-கள் யாவை?",
+    "options": [
+      { "key": "A", "text": "Customer Solution, Customer Cost, Convenience, and Communication (வாடிக்கையாளர் தீர்வு, செலவு, சௌகரியம், மற்றும் தகவல் தொடர்பு)" },
+      { "key": "B", "text": "Capital, Credit, Cash, and Cheque" },
+      { "key": "C", "text": "Company, Competitor, Channel, and Contract" },
+      { "key": "D", "text": "Creativity, Capacity, Control, and Care" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Lauterborn matched Product to Customer Solution, Price to Customer Cost, Place to Convenience, and Promotion to Communication.",
+    "explanation_ta": "தயாரிப்பு = வாடிக்கையாளர் தீர்வு, விலை = வாடிக்கையாளர் செலவு, இடம் = சௌகரியம், மேம்பாடு = தகவல் தொடர்பு என 4C கட்டமைப்பை லாட்டர்பார்ன் உருவாக்கினார்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The Production Concept of marketing was prevalent during which era?",
+    "question_text_ta": "உற்பத்திக் கருத்து (Production Concept) எந்தக் காலகட்டத்தில் வணிக உலகில் ஆதிக்கம் செலுத்தியது?",
+    "options": [
+      { "key": "A", "text": "Industrial Revolution era (தொழிற்புரட்சி காலகட்டம்)" },
+      { "key": "B", "text": "Great Depression of 1930s" },
+      { "key": "C", "text": "Late 20th century digital era" },
+      { "key": "D", "text": "Post-globalization period" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "During the Industrial Revolution, demand exceeded supply; hence, the production concept assumed consumers favored products that were widely available and inexpensive.",
+    "explanation_ta": "தொழிற்புரட்சி காலத்தில் தேவை அதிகமாகவும் உற்பத்தி குறைவாகவும் இருந்ததால், மலிவான விலையில் பெருமளவில் உற்பத்தி செய்வதே முதன்மையாகக் கருதப்பட்டது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which marketing philosophy assumes that consumers will favor products offering the highest quality, performance, and innovative features?",
+    "question_text_ta": "உயர்ந்த தரம், சிறந்த செயல்திறன் மற்றும் புதுமையான அம்சங்களைக் கொண்ட தயாரிப்புகளையே நுகர்வோர் விரும்புவர் எனக் கூறும் கருத்து எது?",
+    "options": [
+      { "key": "A", "text": "Product Concept (பொருள் / தயாரிப்புக் கருத்து)" },
+      { "key": "B", "text": "Selling Concept" },
+      { "key": "C", "text": "Production Concept" },
+      { "key": "D", "text": "Societal Marketing Concept" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Product Concept focuses on continuous engineering improvements and product superiority, assuming quality alone automatically creates market demand.",
+    "explanation_ta": "பொருளின் தரமும் செயல்பாடும் மிகச் சிறப்பாக இருந்தால் வாடிக்கையாளர்கள் தாமாகவே வாங்குவார்கள் என்ற நம்பிக்கை பொருள் கருத்து (Product Concept) எனப்படும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The Selling Concept asserts that goods will not be bought in sufficient volumes unless the enterprise undertakes:",
+    "question_text_ta": "நிறுவனம் எதனை மேற்கொள்ளாத வரை நுகர்வோர் பொருட்களைத் தாமாகவே வாங்க மாட்டார்கள் என விற்பனைக் கருத்து (Selling Concept) கூறுகிறது?",
+    "options": [
+      { "key": "A", "text": "Aggressive selling and heavy promotion efforts (தீவிர விற்பனை முயற்சி மற்றும் விளம்பரங்கள்)" },
+      { "key": "B", "text": "Customer satisfaction research" },
+      { "key": "C", "text": "Strict environmental preservation" },
+      { "key": "D", "text": "Free product returns" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Selling Concept assumes buyers show buying inertia; hence, companies must deploy aggressive salesmanship, advertising, and incentives to push goods.",
+    "explanation_ta": "கட்டாயப்படுத்தி விற்பனை உத்திகளையும் விளம்பரங்களையும் பயன்படுத்தினால் மட்டுமே வாடிக்கையாளர்கள் பொருட்களை வாங்குவர் என்பதே விற்பனைக் கருத்தாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which marketing philosophy balances company profits, consumer want satisfaction, and long-term public welfare?",
+    "question_text_ta": "நிறுவனத்தின் இலாபம், வாடிக்கையாளரின் தேவை, மற்றும் சமூகத்தின் நீண்டகால நலன் ஆகிய மூன்றையும் சமநிலைப்படுத்தும் சந்தையியல் கருத்து எது?",
+    "options": [
+      { "key": "A", "text": "Societal Marketing Concept (சமூக சந்தையியல் கருத்து)" },
+      { "key": "B", "text": "Selling Concept" },
+      { "key": "C", "text": "Production Concept" },
+      { "key": "D", "text": "Product Concept" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Societal Marketing Concept holds that marketers must satisfy consumer needs in ways that preserve or enhance social well-being and ecological sustainability.",
+    "explanation_ta": "சுற்றுச்சூழலைப் பாதுகாத்து, சமுதாய நலனைக் கருத்தில் கொண்டு வாடிக்கையாளர் தேவைகளை நிறைவு செய்வதே சமூக சந்தையியல் கருத்தாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The basic distinction between Selling and Marketing is that Selling focuses on ______ whereas Marketing focuses on ______.",
+    "question_text_ta": "விற்பனை மற்றும் சந்தையியலுக்கு இடையேயான அடிப்படை வேறுபாடு என்னவென்றால், விற்பனை ______-ல் கவனம் செலுத்துகிறது; சந்தையியல் ______-ல் கவனம் செலுத்துகிறது.",
+    "options": [
+      { "key": "A", "text": "Seller's needs; Buyer's needs (விற்பனையாளரின் தேவைகள்; வாங்குபவரின் தேவைகள்)" },
+      { "key": "B", "text": "Customer satisfaction; Factory production" },
+      { "key": "C", "text": "Public welfare; Product patenting" },
+      { "key": "D", "text": "Long-term relationships; Quick stock dumping" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As Theodore Levitt noted, Selling focuses on the seller's need to convert products into cash, while Marketing focuses on satisfying the needs of the buyer.",
+    "explanation_ta": "தியோடர் லெவிட் கூற்றுப்படி, விற்பனை என்பது பொருளைப் பணமாக்கும் விற்பனையாளரின் தேவையையும், சந்தையியல் என்பது வாடிக்கையாளரின் தேவையையும் மையமாகக் கொண்டுள்ளது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Grading and standardization in agricultural and manufactured marketing functions facilitate:",
+    "question_text_ta": "வேளாண் மற்றும் உற்பத்திப் பொருட்களில் தரப்படுத்துதலும் தரம் பிரித்தலும் (Standardization and Grading) எதற்கு உதவுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Sale of commodities by description without physical inspection (பொருட்களை நேரில் பார்க்காமலேயே விவரக்குறிப்பு அடிப்படையில் விற்பனை செய்ய)" },
+      { "key": "B", "text": "Immediate price inflation" },
+      { "key": "C", "text": "Disposing of expired items" },
+      { "key": "D", "text": "Elimination of transport channels" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Standardization ensures uniformity of size, weight, and quality, allowing commodities to be traded confidently by grade or brand without prior physical examination.",
+    "explanation_ta": "பொருட்கள் குறிப்பிட்ட தரநிலைகளின்படி பிரிக்கப்பட்டிருந்தால், அவற்றை நேரில் திறந்து பார்க்காமலேயே மாதிரிகள் அல்லது பெயரைக் கொண்டு எளிதாக வர்த்தகம் செய்ய முடியும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which auxiliary function of marketing protects goods from damage, spoilage, theft, and price drops during the transit period between production and sale?",
+    "question_text_ta": "உற்பத்திக்கும் விற்பனைக்கும் இடைப்பட்ட காலத்தில் பொருட்கள் சேதமடைதல், கெட்டுப்போதல் மற்றும் விலை வீழ்ச்சியிலிருந்து பாதுகாக்கும் சந்தையியல் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Storage and Warehousing (சேமிப்பு மற்றும் கிடங்கில் பாதுகாத்தல்)" },
+      { "key": "B", "text": "Advertising" },
+      { "key": "C", "text": "Direct Selling" },
+      { "key": "D", "text": "Sales Promotion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Storage preserves commodities until required by consumers, balancing seasonal production with continuous consumption and creating time utility.",
+    "explanation_ta": "கிடங்குப் பணி பொருட்களை உரிய காலத்தில் நுகர்வோருக்கு வழங்கும் வரை பாதுகாப்பாக வைத்து காலப் பயன்பாட்டை உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "The function of marketing that bears unpredictable financial hazards like fire, flood, theft, price fluctuation, and bad debts is:",
+    "question_text_ta": "தீவிபத்து, திருட்டு, விலை வீழ்ச்சி போன்ற எதிர்பாராத நிதி அபாயங்களை ஏற்றுக்கொள்ளும் சந்தையியல் பணி எது?",
+    "options": [
+      { "key": "A", "text": "Risk Bearing (இடர்களை ஏற்றல்)" },
+      { "key": "B", "text": "Pricing" },
+      { "key": "C", "text": "Grading" },
+      { "key": "D", "text": "Standardization" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Risk bearing involves absorbing potential losses from market price shifts, natural disasters, damage in transit, or shifts in customer taste through insurance and reserves.",
+    "explanation_ta": "பொருட்களின் விற்பனையில் ஏற்படும் எதிர்பாராத நஷ்டங்கள், விபத்துகள் மற்றும் சேதங்களை ஏற்று நிர்வகிப்பது இடர்களை ஏற்றல் பணியாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "How does marketing improve the overall standard of living in a nation?",
+    "question_text_ta": "சந்தையியல் எவ்வாறு ஒரு நாட்டின் மக்களின் வாழ்க்கைத்தரத்தை உயர்த்துகிறது?",
+    "options": [
+      { "key": "A", "text": "By offering a wide variety of quality goods and services at reasonable prices, creating employment (தரமான பொருட்களை நியாயமான விலையில் வழங்கி வேலைவாய்ப்புகளைப் பெருக்குவதன் மூலம்)" },
+      { "key": "B", "text": "By stopping all foreign trade" },
+      { "key": "C", "text": "By enforcing rationing of daily foods" },
+      { "key": "D", "text": "By prohibiting retail discounts" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As Paul Mazur noted, 'Marketing is the delivery of a standard of living to society' by creating employment, lowering production costs, and supplying diverse goods.",
+    "explanation_ta": "சந்தையியல் சமூகத்திற்குத் தரமான வாழ்க்கைத்தரத்தை வழங்குகிறது; எண்ணற்ற பொருட்களை நியாயமான விலையில் மக்களுக்குக் கொண்டு சேர்த்து வேலைவாய்ப்பையும் கூட்டுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which of the following is considered the core nucleus or foundation around which all other marketing mix variables rotate?",
+    "question_text_ta": "மற்ற அனைத்து சந்தையியல் கலவை கூறுகளும் எதனை மையமாகக் கொண்டு சுழல்கின்றன?",
+    "options": [
+      { "key": "A", "text": "Product (தயாரிப்பு / பொருள்)" },
+      { "key": "B", "text": "Billboard" },
+      { "key": "C", "text": "Trade credit" },
+      { "key": "D", "text": "Transport truck" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Without a product that fulfills a customer want, pricing, distribution channels, and promotional campaigns cannot exist; hence, Product is the starting point.",
+    "explanation_ta": "வாடிக்கையாளரின் தேவையை நிறைவு செய்யும் 'தயாரிப்பு' இல்லையென்றால் விலை, இடம் மற்றும் மேம்பாடு என எவையும் செயல்பட முடியாது; எனவே தயாரிப்பே மையக்கருவாகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Which classic Tamil couplet (Kural 511) introduces Chapter 14 regarding balancing goodness and flaws before taking action?",
+    "question_text_ta": "'நன்மையும் தீமையும் நாடி நலம்செய்த தன்மையான் ஆளப் படும்' (குறள் 511) உணர்த்தும் நிர்வாகத் தத்துவம் எது?",
+    "options": [
+      { "key": "A", "text": "Weigh both the benefits and shortcomings carefully, and choose the course that produces greater good (நன்மைகளையும் தீமைகளையும் சீர்தூக்கி ஆராய்ந்து அதிக நன்மை தருவதைத் தேர்ந்தெடுக்க வேண்டும்)" },
+      { "key": "B", "text": "Business should avoid taking any operational steps" },
+      { "key": "C", "text": "Shortcuts are always better than hard planning" },
+      { "key": "D", "text": "Prices should be fixed without accounting costs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 511 advises that a wise decision-maker balances positive benefits against adverse consequences, adopting decisions that maximize collective welfare.",
+    "explanation_ta": "ஒரு செயலின் நன்மைகளையும் தீமைகளையும் நன்கு ஆராய்ந்து, நன்மையைத் தரும் வழியையே மேலாளர் தேர்ந்தெடுக்க வேண்டும் என இக்குறள் கூறுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "What is the primary function of marketing research in modern business decision-making?",
+    "question_text_ta": "நவீன வணிக முடிவெடுத்தலில் சந்தையியல் ஆய்வின் (Marketing Research) முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Systematic collection, recording, and analysis of data about consumer preferences and market trends (நுகர்வோர் விருப்பங்கள் மற்றும் சந்தை நிலவரங்கள் குறித்த தரவுகளைத் திரட்டி ஆராய்தல்)" },
+      { "key": "B", "text": "Auditing company income tax records" },
+      { "key": "C", "text": "Printing product packaging labels" },
+      { "key": "D", "text": "Repairing factory equipment" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Marketing research systematically gathers, analyzes, and interprets data regarding consumer behavior, competitors, and market trends to minimize commercial risks.",
+    "explanation_ta": "வாடிக்கையாளர்களின் மாறிவரும் ரசனைகள், போட்டியாளர்களின் பலம் மற்றும் சந்தைப் போக்குகளை முன்கூட்டியே ஆராய்ந்து திட்டமிட சந்தையியல் ஆய்வு உதவுகிறது."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Marketing and Marketing Mix",
+    "question_text_en": "Packaging is often termed the 'Silent Salesman' in marketing because:",
+    "question_text_ta": "சந்தையியலில் தயாரிப்புகளின் பேக்கிங் (Packaging) 'மௌன விற்பனையாளர்' என அழைக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Its attractive design, branding, and color convey product value and persuade buyers without verbal sales talk (கவர்ச்சிகரமான வடிவம் மற்றும் தகவல்கள் மூலம் பேசாமலேயே வாடிக்கையாளரை வாங்கத் தூண்டுவதால்)" },
+      { "key": "B", "text": "Packages make no sound when moved" },
+      { "key": "C", "text": "It completely replaces store retail staff" },
+      { "key": "D", "text": "It is printed exclusively without words" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "On retail shelves, eye-catching packaging protects the contents, displays nutritional and price facts, builds brand recognition, and attracts consumers silently.",
+    "explanation_ta": "கண்கவர் பேக்கிங் பொருட்களைப் பாதுகாப்பதுடன், கடை அலமாரிகளில் வாடிக்கையாளர்களின் கவனத்தை ஈர்த்து அவர்களை வாங்கத் தூண்டும் 'மௌன விற்பனையாளராக' செயல்படுகிறது."
+  }
+]

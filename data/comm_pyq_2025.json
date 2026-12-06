@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which is gateway to internet?",
+    "question_text_ta": "இணையத்திற்கு நுழைவு வாயில் என்பது ________",
+    "options": [
+      { "key": "A", "text": "Modem (மோடம்)" },
+      { "key": "B", "text": "Portal (போர்டல்)" },
+      { "key": "C", "text": "Webinar (வெபினார்)" },
+      { "key": "D", "text": "CPU (சிபியு)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In the context of E-Recruitment (Chapter 10, Book Back Q4), a Portal (Job Portal) serves as the gateway to the Internet, connecting job seekers and employers online.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 10), இணையத்திற்கு நுழைவு வாயிலாகச் செயல்படுவது 'போர்டல்' (Portal) ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Introduction to Financial Markets",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Financial Market facilitates business firms ________.",
+    "question_text_ta": "நிதிச் சந்தை, வணிக நிறுவனங்களுக்கு ________ உதவுகிறது.",
+    "options": [
+      { "key": "A", "text": "To make more sales (விற்பனையை அதிகரிப்பதற்கு)" },
+      { "key": "B", "text": "To raise funds (நிதிகளை திரட்டுவதற்கு)" },
+      { "key": "C", "text": "To minimize fund requirement (நிதித் தேவையை குறைப்பதற்கு)" },
+      { "key": "D", "text": "To recruit workers (பணியாட்களை தேர்வு செய்வதற்கு)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A Financial Market acts as an intermediary that channels savings from households and investors to business firms, facilitating them to raise short-term and long-term funds.",
+    "explanation_ta": "நிதிச் சந்தை வணிக நிறுவனங்களுக்குத் தேவையான குறுகிய மற்றும் நீண்ட கால நிதிகளைத் திரட்டுவதற்கு (To raise funds) உதவுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Which is the primary function of Management?",
+    "question_text_ta": "மேலாண்மையின் செயல்பாடுகளில் முதன்மையானது எது?",
+    "options": [
+      { "key": "A", "text": "Planning (திட்டமிடுதல்)" },
+      { "key": "B", "text": "Innovating (புதுமைப்படுத்துதல்)" },
+      { "key": "C", "text": "Decision-making (முடிவெடுத்தல்)" },
+      { "key": "D", "text": "Controlling (கட்டுப்படுத்துதல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Planning is the primary (first) function of management upon which all subsequent functions—organising, staffing, directing, and controlling—are built.",
+    "explanation_ta": "திட்டமிடுதல் (Planning) என்பது மேலாண்மையின் முதன்மைப் பணியாகும்; மற்ற அனைத்துப் பணிகளும் இதனையே அடிப்படையாகக் கொண்டுள்ளன."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The Headquarters of SEBI is ________.",
+    "question_text_ta": "செபியின் தலைமையகம் ________ ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Chennai (சென்னை)" },
+      { "key": "B", "text": "Calcutta (கல்கத்தா)" },
+      { "key": "C", "text": "Delhi (தில்லி)" },
+      { "key": "D", "text": "Mumbai (மும்பை)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The Securities and Exchange Board of India (SEBI) is headquartered in Mumbai (Bandra Kurla Complex).",
+    "explanation_ta": "இந்திய பங்கு மற்றும் பரிவர்த்தனை வாரியத்தின் (SEBI) தலைமையகம் மும்பையில் (Mumbai) அமைந்துள்ளது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Securities Exchange Board of India (SEBI)",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Registering and controlling the functioning of collective investment schemes is called as ________.",
+    "question_text_ta": "கூட்டு முதலீட்டு திட்டங்களின் செயல்பாட்டை பதிவு செய்தல் மற்றும் கட்டுப்படுத்துதல் ________ எனப்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "Rematerialisation (மறுபுறத்தோற்றமற்ற பத்திரங்கள்)" },
+      { "key": "B", "text": "Mutual funds (பரஸ்பர நிதிகள்)" },
+      { "key": "C", "text": "Dematerialization (புறத்தோற்றமற்ற பத்திரங்கள்)" },
+      { "key": "D", "text": "Listing (பட்டியல்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Under SEBI's regulatory functions (Chapter 8, Book Back Q2), registering and regulating the working of collective investment schemes—including Mutual Funds—is a key function of SEBI.",
+    "explanation_ta": "பரஸ்பர நிதிகள் (Mutual funds) உள்ளடக்கிய கூட்டு முதலீட்டுத் திட்டங்களின் செயல்பாடுகளைப் பதிவு செய்தல் மற்றும் கட்டுப்படுத்துதல் செபியின் முக்கியப் பணியாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "When the NSEI was established?",
+    "question_text_ta": "NSEI தோற்றுவிக்கப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "1998" },
+      { "key": "B", "text": "1990" },
+      { "key": "C", "text": "1997" },
+      { "key": "D", "text": "1992" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The National Stock Exchange of India Limited (NSEI) was established in November 1992.",
+    "explanation_ta": "இந்திய தேசிய பங்குச் சந்தை (NSEI) 1992-ஆம் ஆண்டு தோற்றுவிக்கப்பட்டது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Who is the Father of Consumer Movement?",
+    "question_text_ta": "நுகர்வோர் இயக்கத்தின் தந்தை யார்?",
+    "options": [
+      { "key": "A", "text": "Ralph Nader (ரால்ப் நாடர்)" },
+      { "key": "B", "text": "Mahatma Gandhi (மகாத்மா காந்தி)" },
+      { "key": "C", "text": "Jawaharlal Nehru (ஜவஹர்லால் நேரு)" },
+      { "key": "D", "text": "Mr. John F. Kennedy (ஜான் எப். கென்னடி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ralph Nader is recognized worldwide as the Father of the Consumer Movement for his consumer advocacy campaigns.",
+    "explanation_ta": "நுகர்வோர் உரிமைகளுக்காகப் போராடிய ரால்ப் நாடர் (Ralph Nader) 'நுகர்வோர் இயக்கத்தின் தந்தை' என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The market for buying and selling of Commercial Bills of Exchange is known as a ________.",
+    "question_text_ta": "வணிக மாற்றுச்சீட்டுகளை வாங்குவதற்கும் விற்பதற்குமான சந்தையை ________ என்று அழைக்கலாம்.",
+    "options": [
+      { "key": "A", "text": "Commercial Bill Market (வணிக இரசீது சந்தை)" },
+      { "key": "B", "text": "Commercial Paper Market (வணிகத்தாள் சந்தை)" },
+      { "key": "C", "text": "Capital Market (மூலதனச் சந்தை)" },
+      { "key": "D", "text": "Treasury Bill Market (கருவூல இரசீது சந்தை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Commercial Bill Market is a sub-market of the money market where short-term commercial bills of exchange drawn by sellers on buyers are bought, sold, and discounted.",
+    "explanation_ta": "வணிக மாற்றுச்சீட்டுகளை வாங்கி விற்கும் மற்றும் தள்ளுபடி செய்யும் பணச் சந்தைப் பிரிவு 'வணிக இரசீது சந்தை' (Commercial Bill Market) எனப்படும்."
+  },
+  {
+    "chapter_no": 20,
+    "chapter_name": "Liberalisation, Privatisation and Globalisation",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "GST stands for ________.",
+    "question_text_ta": "ஜி.எஸ்.டி. என்பது ________",
+    "options": [
+      { "key": "A", "text": "Goods and Sales Tax (சரக்கு மற்றும் விற்பனை வரி)" },
+      { "key": "B", "text": "Goods and Social Tax (சரக்கு மற்றும் சமூக வரி)" },
+      { "key": "C", "text": "Goods and Salary Tax (சரக்கு மற்றும் ஊதிய வரி)" },
+      { "key": "D", "text": "Goods and Service Tax (சரக்கு மற்றும் சேவை வரி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "GST stands for Goods and Service Tax, a comprehensive indirect tax levied on the supply of goods and services across India (implemented on 1st July 2017).",
+    "explanation_ta": "ஜி.எஸ்.டி. (GST) என்பதன் விரிவாக்கம் 'சரக்கு மற்றும் சேவை வரி' (Goods and Service Tax) ஆகும்."
+  },
+  {
+    "chapter_no": 18,
+    "chapter_name": "Grievance Redressal Mechanism",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The Chairman of the District Forum is ________.",
+    "question_text_ta": "மாவட்ட மன்றத்தின் தலைவர் யார்?",
+    "options": [
+      { "key": "A", "text": "High Court judge (உயர் நீதிமன்ற நீதிபதி)" },
+      { "key": "B", "text": "Supreme Court judge (உச்ச நீதிமன்ற நீதிபதி)" },
+      { "key": "C", "text": "District judge (மாவட்ட நீதிபதி)" },
+      { "key": "D", "text": "None of the above (மேலே குறிப்பிட்ட எவரும் இல்லை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A person who is, or has been, or is qualified to be a District Judge is appointed as the President/Chairman of the District Consumer Disputes Redressal Forum.",
+    "explanation_ta": "மாவட்ட நுகர்வோர் குறைதீர் மன்றத்தின் (District Forum) தலைவராக மாவட்ட நீதிபதி (District Judge) அல்லது அதற்கான தகுதி உடையவர் நியமிக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Employee Training Method",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Off the job training is given ________.",
+    "question_text_ta": "பணி வழியற்ற பயிற்சி எங்கு அளிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Outside the factory (தொழிற்சாலைக்கு வெளியே)" },
+      { "key": "B", "text": "In the classroom (வகுப்பறையில்)" },
+      { "key": "C", "text": "In the playground (விளையாட்டு மைதானத்தில்)" },
+      { "key": "D", "text": "On off days (வேலையில்லா நாட்களில்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Off-the-Job training is conducted away from the actual workplace or outside the factory (such as in training institutes, seminars, or simulation centers) so trainees can focus without production pressure.",
+    "explanation_ta": "பணி வழியற்ற பயிற்சி (Off the job training) என்பது உண்மையான பணிச்சூழலுக்கு அப்பாற்பட்டு தொழிற்சாலைக்கு வெளியே (Outside the factory) அளிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Principles of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Management is an ________.",
+    "question_text_ta": "மேலாண்மை என்பது ஒரு ________",
+    "options": [
+      { "key": "A", "text": "Art and Science (கலை மற்றும் அறிவியல்)" },
+      { "key": "B", "text": "Art (கலை)" },
+      { "key": "C", "text": "Art or Science (கலை அல்லது அறிவியல்)" },
+      { "key": "D", "text": "Science (அறிவியல்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Management is both an Art and a Science because it relies on organized theoretical knowledge as well as practical managerial skill.",
+    "explanation_ta": "மேலாண்மை என்பது கோட்பாடுகளைக் கொண்ட அறிவியலாகவும், நடைமுறைத் திறன் கொண்ட கலையாகவும் திகழ்கிறது (கலை மற்றும் அறிவியல்)."
+  },
+  {
+    "chapter_no": 24,
+    "chapter_name": "Types of Entrepreneurs",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Find the odd one out in the context of Trading Entrepreneur.",
+    "question_text_ta": "வணிகத்தொழில் முனைவோரைச் சாராத பணியைக் கண்டறிக.",
+    "options": [
+      { "key": "A", "text": "Buying (வாங்கல்)" },
+      { "key": "B", "text": "Selling (விற்பனை)" },
+      { "key": "C", "text": "Manufacturing (தயாரிப்பு)" },
+      { "key": "D", "text": "Commission (கழிவு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "A Trading Entrepreneur undertakes trading activities—buying, selling, and earning commission/margin—and does not engage in Manufacturing (which is carried out by Industrial/Manufacturing Entrepreneurs).",
+    "explanation_ta": "வணிகத் தொழில் முனைவோர் பொருட்களை வாங்குதல், விற்பனை செய்தல் மற்றும் கழிவு பெறுதல் ஆகிய பணிகளை மேற்கொள்கிறார்; 'தயாரிப்பு' (Manufacturing) என்பது தொழில் துறை முனைவோரின் பணியாகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Concept of Market and Marketer",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Who is Supreme in the market?",
+    "question_text_ta": "சந்தையில் உயர்நிலையில் இருப்பவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Wholesaler (மொத்த விற்பனையாளர்)" },
+      { "key": "B", "text": "Customer (வாடிக்கையாளர்)" },
+      { "key": "C", "text": "Retailer (சில்லறை விற்பனையாளர்)" },
+      { "key": "D", "text": "Seller (விற்பனையாளர்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In modern marketing, the Customer is supreme ('Customer is King') because all business strategies are designed around satisfying customer needs.",
+    "explanation_ta": "நவீன சந்தையில் 'வாடிக்கையாளரே மன்னர்' (Customer is Supreme) ஆவார்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Money Market",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "A major player in the money market is the ________.",
+    "question_text_ta": "பணச்சந்தையில் முக்கிய பங்காற்றும் அமைப்பு ________",
+    "options": [
+      { "key": "A", "text": "State Bank of India (பாரத ஸ்டேட் வங்கி)" },
+      { "key": "B", "text": "Commercial Bank (வணிக வங்கி)" },
+      { "key": "C", "text": "Central Bank (மைய வங்கி)" },
+      { "key": "D", "text": "Reserve Bank of India (இந்திய ரிசர்வ் வங்கி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "According to the TN Class 12 Commerce Samacheer Kalvi textbook (Chapter 6, Book Back Q4), Commercial Banks are the major players in the money market.",
+    "explanation_ta": "தமிழ்நாடு 12-ஆம் வகுப்பு வணிகவியல் பாடப்புத்தகத்தின்படி (அத்தியாயம் 6), வணிக வங்கிகள் (Commercial Bank) பணச் சந்தையில் முக்கிய பங்காற்றும் அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Functions of Management",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Planning is a ________ function.",
+    "question_text_ta": "திட்டமிடல் என்பது ________ செயல்பாடு ஆகும்.",
+    "options": [
+      { "key": "A", "text": "Selective (தேர்ந்தெடுக்கப்பட்ட)" },
+      { "key": "B", "text": "Pervasive (பரவலான/ஊடுருவலான)" },
+      { "key": "C", "text": "Both (a) and (b) ((அ) மற்றும் (ஆ) இரண்டும்)" },
+      { "key": "D", "text": "None of the above (மேலே உள்ள எதுவும் இல்லை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Planning is a pervasive function because it is required at all levels of management (top, middle, and lower) and across all departments of an organization.",
+    "explanation_ta": "திட்டமிடல் என்பது மேலாண்மையின் அனைத்து நிலைகளிலும் (உயர், நடுத்தர மற்றும் கீழ் நிலை) மற்றும் அனைத்துத் துறைகளிலும் பரவலாகக் காணப்படும் 'பரவலான/ஊடுருவலான' (Pervasive) செயல்பாடாகும்."
+  },
+  {
+    "chapter_no": 25,
+    "chapter_name": "Government Schemes for Entrepreneurial Development",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "National Skill Development Mission was unveiled in ________.",
+    "question_text_ta": "தேசியத் திறன் அபிவிருத்தி குறிக்கோள் ஆரம்பிக்கப்பட்ட ஆண்டு :",
+    "options": [
+      { "key": "A", "text": "July 2015 (ஜூலை 2015)" },
+      { "key": "B", "text": "June 2000 (ஜூன் 2000)" },
+      { "key": "C", "text": "May 2010 (மே 2010)" },
+      { "key": "D", "text": "August 2008 (ஆகஸ்டு 2008)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The National Skill Development Mission (Skill India Mission) was officially launched by the Government of India in July 2015.",
+    "explanation_ta": "தேசியத் திறன் அபிவிருத்தி இயக்கம் (National Skill Development Mission) ஜூலை 2015-ஆம் ஆண்டு தொடங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "A Pessimistic speculator is ________.",
+    "question_text_ta": "நம்பிக்கையற்ற ஊக வணிகர்கள் என்பவர் :",
+    "options": [
+      { "key": "A", "text": "Bull (காளை)" },
+      { "key": "B", "text": "Stag (மான்)" },
+      { "key": "C", "text": "Lame Duck (முட வாத்து)" },
+      { "key": "D", "text": "Bear (கரடி)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "A Bear (Mandiwala) is a pessimistic speculator who expects security prices to fall in the future and sells securities short in order to buy them back later at a lower price.",
+    "explanation_ta": "எதிர்காலத்தில் பங்குகளின் விலை குறையும் என எதிர்பார்க்கும் நம்பிக்கையற்ற ஊக வணிகர் 'கரடி' (Bear) என அழைக்கப்படுகிறார்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Management By Objectives (MBO) and Management By Exception (MBE)",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "MBO is popularised in the USA by ________.",
+    "question_text_ta": "குறியிலக்கு மேலாண்மையானது ________ என்பவரால் அமெரிக்காவில் பிரபலபடுத்தப்பட்டது.",
+    "options": [
+      { "key": "A", "text": "Henry Fayol (ஹென்றி பயோல்)" },
+      { "key": "B", "text": "Prof. Reddin (பேராசிரியர் ரெட்டின்)" },
+      { "key": "C", "text": "F.W. Taylor (எப்.டபிள்யூ. டெய்லர்)" },
+      { "key": "D", "text": "George Odiorne (ஜார்ஜ் ஓடியோர்ன்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "While Peter Drucker coined the concept of Management By Objectives (MBO) in 1954, Prof. George Odiorne popularized and developed it systematically in the USA.",
+    "explanation_ta": "குறியிலக்கு மேலாண்மையை (MBO) அமெரிக்காவில் பிரபலப்படுத்தியவர் பேராசிரியர் ஜார்ஜ் ஓடியோர்ன் (George Odiorne) ஆவார்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Recruitment Methods",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Advertisement is a ________ source of recruitment.",
+    "question_text_ta": "விளம்பரம் என்பது ஒரு ________ ஆட்சேர்ப்பு வளமாகும்.",
+    "options": [
+      { "key": "A", "text": "Agent (முகவர்)" },
+      { "key": "B", "text": "Internal (அக வளங்கள்)" },
+      { "key": "C", "text": "Outsourcing (புறத்திறனீட்டல்)" },
+      { "key": "D", "text": "External (புற வளங்கள்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Advertisement attracts applicants from outside the organization and is therefore an External source of recruitment.",
+    "explanation_ta": "விளம்பரம் என்பது நிறுவனத்திற்கு வெளியே உள்ள விண்ணப்பதாரர்களை ஈர்க்கும் புற வள (External) ஆட்சேர்ப்பு முறையாகும்."
+  }
+]

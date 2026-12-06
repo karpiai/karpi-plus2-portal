@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In the combination of logic gates where input $A$ passes through a NOT gate and combines with $B$ in a NOR gate, whose output together with input $C$ feeds into a NAND gate, write the Boolean equation for output $Y$ in terms of inputs $A, B, C$:",
+    "question_text_ta": "உள்ளீடு $A$ ஒரு NOT கேட்டிற்கும், அதன் வெளியீடு மற்றும் $B$ ஒரு NOR கேட்டிற்கும், அதன் வெளியீடு மற்றும் $C$ ஒரு NAND கேட்டிற்கும் இணைக்கப்பட்டுள்ள லாஜிக் கேட்டுகளின் சேர்க்கையில், வெளியீடு $Y$-க்கான பூலியன் சமன்பாடு :",
+    "options": [
+      { "key": "A", "text": "$\\overline{A}B\\overline{C}$" },
+      { "key": "B", "text": "$A\\overline{B}C$" },
+      { "key": "C", "text": "$\\overline{A} + \\overline{B} + \\overline{C}$" },
+      { "key": "D", "text": "$\\overline{A} + B + \\overline{C}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Output of NOT gate is $\\overline{A}$. Output of NOR gate with inputs $\\overline{A}$ and $B$ is $Y_1 = \\overline{\\overline{A} + B}$. Feeding $Y_1$ and $C$ into the NAND gate gives $Y = \\overline{Y_1 \\cdot C} = \\overline{Y_1} + \\overline{C} = (\\overline{A} + B) + \\overline{C} = \\overline{A} + B + \\overline{C}$.",
+    "explanation_ta": "NOT கேட்டின் வெளியீடு $\\overline{A}$. NOR கேட்டின் வெளியீடு $Y_1 = \\overline{\\overline{A} + B}$. NAND கேட்டின் வெளியீடு $Y = \\overline{Y_1 \\cdot C} = \\overline{Y_1} + \\overline{C} = \\overline{A} + B + \\overline{C}$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If a material having intensity of magnetisation $500\\text{ A m}^{-1}$ is placed in a magnetising field of $1000\\text{ A m}^{-1}$, then the susceptibility of the material is:",
+    "question_text_ta": "$500\\text{ A m}^{-1}$ காந்தமாக்கு செறிவு கொண்ட பொருளினை $1000\\text{ A m}^{-1}$ மதிப்புடைய காந்தமாக்கு புலத்தில் வைக்கும்போது அப்பொருளின் காந்த ஏற்புத்திறன் மதிப்பு யாது?",
+    "options": [
+      { "key": "A", "text": "$0.2$" },
+      { "key": "B", "text": "$0.8$" },
+      { "key": "C", "text": "$0.7$" },
+      { "key": "D", "text": "$0.5$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Magnetic susceptibility $\\chi_m = \\frac{M}{H} = \\frac{500\\text{ A m}^{-1}}{1000\\text{ A m}^{-1}} = 0.5$.",
+    "explanation_ta": "காந்த ஏற்புத்திறன் $\\chi_m = \\frac{M}{H} = \\frac{500}{1000} = 0.5$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Electromagnetic Induction and Alternating Current",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In a transformer, the number of turns in the primary and the secondary are $410$ and $1230$ respectively. If the current in primary is $6\\text{ A}$, then that in the secondary coil is:",
+    "question_text_ta": "ஒரு மின்மாற்றியில் முதன்மை மற்றும் துணைச் சுற்றுகளில் முறையே $410$ மற்றும் $1230$ சுற்றுகள் உள்ளன. முதன்மைச்சுருளில் உள்ள மின்னோட்டம் $6\\text{ A}$ எனில், துணைச் சுருளின் மின்னோட்டமானது :",
+    "options": [
+      { "key": "A", "text": "$12\\text{ A}$" },
+      { "key": "B", "text": "$2\\text{ A}$" },
+      { "key": "C", "text": "$1\\text{ A}$" },
+      { "key": "D", "text": "$18\\text{ A}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For an ideal transformer, $\\frac{I_s}{I_p} = \\frac{N_p}{N_s} \\Rightarrow I_s = 6 \\times \\frac{410}{1230} = 6 \\times \\frac{1}{3} = 2\\text{ A}$. (Repeated from May 2021).",
+    "explanation_ta": "மின்மாற்றியில் $\\frac{I_s}{I_p} = \\frac{N_p}{N_s} \\Rightarrow I_s = 6 \\times \\frac{410}{1230} = 2\\text{ A}$."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Current Electricity",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In Joule's heating law, when $R$ and $t$ are constant, if $H$ is taken along the $y$-axis and $I^2$ along the $x$-axis, the graph is:",
+    "question_text_ta": "ஜூலின் வெப்ப விதியில், $R$ மற்றும் $t$ மாறிலிகளாக உள்ளது. $H$-ஐ $y$ அச்சிலும் $I^2$-ஐ $x$ அச்சிலும் கொண்டு வரையப்பட்ட வரைபடம் ஒரு :",
+    "options": [
+      { "key": "A", "text": "circle (வட்டம்)" },
+      { "key": "B", "text": "straight line (நேர்க்கோடு)" },
+      { "key": "C", "text": "ellipse (நீள்வட்டம்)" },
+      { "key": "D", "text": "parabola (பரவளையம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By Joule's law, $H = I^2 R t$. When $R$ and $t$ are constants, $H \\propto I^2$, which is of the linear form $y = mx$. Hence, plotting $H$ against $I^2$ yields a straight line passing through the origin.",
+    "explanation_ta": "ஜூலின் வெப்ப விதிப்படி $H = I^2 R t$. $R$ மற்றும் $t$ மாறிலிகள் என்பதால் $H \\propto I^2$ ($y = mx$ வடிவம்). எனவே இது ஒரு நேர்க்கோடாகும் (straight line)."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Electromagnetic Waves",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The dimension of $\\frac{1}{\\mu_0 \\epsilon_0}$ is:",
+    "question_text_ta": "$\\frac{1}{\\mu_0 \\epsilon_0}$-ன் பரிமாணம் :",
+    "options": [
+      { "key": "A", "text": "$[\\text{L}^{-1}\\text{T}]$" },
+      { "key": "B", "text": "$[\\text{LT}^{-1}]$" },
+      { "key": "C", "text": "$[\\text{L}^{-2}\\text{T}^2]$" },
+      { "key": "D", "text": "$[\\text{L}^2\\text{T}^{-2}]$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The speed of electromagnetic waves in vacuum is $c = \\frac{1}{\\sqrt{\\mu_0 \\epsilon_0}} \\Rightarrow \\frac{1}{\\mu_0 \\epsilon_0} = c^2$. Therefore, its dimension is $[\\text{LT}^{-1}]^2 = [\\text{L}^2\\text{T}^{-2}]$.",
+    "explanation_ta": "வெற்றிடத்தில் மின்காந்த அலையின் திசைவேகம் $c = \\frac{1}{\\sqrt{\\mu_0 \\epsilon_0}} \\Rightarrow \\frac{1}{\\mu_0 \\epsilon_0} = c^2$. எனவே இதன் பரிமாணம் $[\\text{LT}^{-1}]^2 = [\\text{L}^2\\text{T}^{-2}]$."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "\"Ski wax\" is an application of nano product in the field of:",
+    "question_text_ta": "'ஸ்கி மெழுகு' என்பது நானோ பொருளின் பயன்பாடு ஆகும். அது பயன்படும் துறை :",
+    "options": [
+      { "key": "A", "text": "Sports (விளையாட்டு)" },
+      { "key": "B", "text": "Medicine (மருத்துவம்)" },
+      { "key": "C", "text": "Automotive industry (வாகன தொழிற்சாலை)" },
+      { "key": "D", "text": "Textile (ஜவுளி)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nanotechnology-based ski wax reduces friction on snow and improves gliding performance, which is a direct application in the field of Sports.",
+    "explanation_ta": "பனிச்சறுக்குப் பலகைகளில் உராய்வைக் குறைக்கப் பயன்படும் 'ஸ்கி மெழுகு' (Ski wax) விளையாட்டுத் (Sports) துறையில் நானோ பொருளின் பயன்பாடாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "An electric dipole is placed at an alignment angle of $30^\\circ$ with an electric field of $2 \\times 10^5\\text{ N C}^{-1}$. It experiences a torque equal to $8\\text{ N m}$. The charge on the dipole if the dipole length is $1\\text{ cm}$ is:",
+    "question_text_ta": "$2 \\times 10^5\\text{ N C}^{-1}$ மதிப்புள்ள மின்புலத்தில் $30^\\circ$ ஒருங்கமைவு கோணத்தில் மின் இருமுனை ஒன்று வைக்கப்பட்டுள்ளது. அதன் மீது செயல்படும் திருப்பு விசையின் மதிப்பு $8\\text{ N m}$. மின் இருமுனையின் நீளம் $1\\text{ cm}$ எனில் அதிலுள்ள ஒரு மின் துகளின் மின்னூட்ட மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$5\\text{ mC}$" },
+      { "key": "B", "text": "$4\\text{ mC}$" },
+      { "key": "C", "text": "$7\\text{ mC}$" },
+      { "key": "D", "text": "$8\\text{ mC}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Torque $\\tau = pE\\sin\\theta = (q \\cdot 2a)E\\sin\\theta$. Here $\\tau = 8\\text{ N m}$, $2a = 1\\text{ cm} = 10^{-2}\\text{ m}$, $E = 2 \\times 10^5\\text{ N C}^{-1}$, and $\\sin 30^\\circ = 0.5$. Thus, $q = \\frac{8}{10^{-2} \\times 2 \\times 10^5 \\times 0.5} = \\frac{8}{10^3} = 8 \\times 10^{-3}\\text{ C} = 8\\text{ mC}$.",
+    "explanation_ta": "திருப்புவிசை $\\tau = (q \\cdot 2a)E\\sin\\theta$. எனவே $q = \\frac{8}{10^{-2} \\times 2 \\times 10^5 \\times \\sin 30^\\circ} = \\frac{8}{10^3} = 8\\text{ mC}$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Ray Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "For light incident from air on a slab of refractive index $2$, the maximum possible angle of refraction is:",
+    "question_text_ta": "காற்றிலிருந்து ஒளிவிலகல் எண் $2$ கொண்ட கண்ணாடிப் பட்டகத்தின் மீது ஒளி விழுகிறது எனில், சாத்தியமான பெரும விலகுகோணத்தின் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "$60^\\circ$" },
+      { "key": "B", "text": "$30^\\circ$" },
+      { "key": "C", "text": "$90^\\circ$" },
+      { "key": "D", "text": "$45^\\circ$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By Snell's law, $1 \\cdot \\sin 90^\\circ = 2 \\sin r_{\\max} \\Rightarrow \\sin r_{\\max} = \\frac{1}{2} \\Rightarrow r_{\\max} = 30^\\circ$. (Repeated from April 2023).",
+    "explanation_ta": "ஸ்நெல் விதிப்படி $1 \\cdot \\sin 90^\\circ = 2 \\sin r_{\\max} \\Rightarrow \\sin r_{\\max} = \\frac{1}{2} \\Rightarrow r_{\\max} = 30^\\circ$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Atomic and Nuclear Physics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "A radioactive element has $N_0$ number of nuclei at $t = 0$. The number of nuclei remaining after half of a half-life (that is, at time $t = \\frac{1}{2}T_{1/2}$) is:",
+    "question_text_ta": "$t = 0$ நேரத்தில் கதிரியக்க தனிமம் ஒன்றிலுள்ள அணுக்கருக்களின் எண்ணிக்கை $N_0$. அரை ஆயுட்காலத்தில் பாதியளவு காலம் ($t = \\frac{1}{2}T_{1/2}$) ஆகும்போது உள்ள அணுக்கருக்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$\\frac{N_0}{4}$" },
+      { "key": "B", "text": "$\\frac{N_0}{2}$" },
+      { "key": "C", "text": "$\\frac{N_0}{8}$" },
+      { "key": "D", "text": "$\\frac{N_0}{\\sqrt{2}}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using $N = N_0 \\left(\\frac{1}{2}\\right)^{t / T_{1/2}}$, substituting $t = \\frac{1}{2}T_{1/2}$ gives $N = N_0 \\left(\\frac{1}{2}\\right)^{1/2} = \\frac{N_0}{\\sqrt{2}}$. (Repeated from September 2020).",
+    "explanation_ta": "கதிரியக்கச் சிதைவு விதிப்படி $N = N_0 \\left(\\frac{1}{2}\\right)^{1/2} = \\frac{N_0}{\\sqrt{2}}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Calculate the distance upto which ray optics is a good approximation for light of wavelength $500\\text{ nm}$ falls on an aperture of width $0.5\\text{ mm}$:",
+    "question_text_ta": "$500\\text{ nm}$ அலைநீளம் உடைய ஒளி $0.5\\text{ mm}$ அகலமுடைய துளையின் வழியே செல்லும் போது விளிம்பு விளைவு அடைகிறது. இந்நிகழ்வில் கதிர் ஒளியியலைப் பயன்படுத்தும் தொலைவினைக் காண்க :",
+    "options": [
+      { "key": "A", "text": "$20\\text{ cm}$" },
+      { "key": "B", "text": "$25\\text{ m}$" },
+      { "key": "C", "text": "$25\\text{ cm}$" },
+      { "key": "D", "text": "$30\\text{ cm}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Fresnel distance $z = \\frac{a^2}{2\\lambda} = \\frac{(0.5 \\times 10^{-3}\\text{ m})^2}{2 \\times 500 \\times 10^{-9}\\text{ m}} = \\frac{0.25 \\times 10^{-6}}{10^{-6}} = 0.25\\text{ m} = 25\\text{ cm}$.",
+    "explanation_ta": "ஃபிரெனெல் தொலைவு $z = \\frac{a^2}{2\\lambda} = \\frac{(0.5 \\times 10^{-3})^2}{2 \\times 500 \\times 10^{-9}} = 0.25\\text{ m} = 25\\text{ cm}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "First diffraction minimum due to a single slit of width $1.0 \\times 10^{-5}\\text{ cm}$ is at $30^\\circ$. Then wavelength of light used is:",
+    "question_text_ta": "$1.0 \\times 10^{-5}\\text{ cm}$ அகலம் கொண்ட ஒற்றைப் பிளவினால் ஏற்படும் விளிம்பு விளைவின் முதல் சிறுமம் $30^\\circ$ எனில், பயன்படுத்தப்படும் ஒளியின் அலைநீளம் என்ன?",
+    "options": [
+      { "key": "A", "text": "$600\\text{ \\AA}$" },
+      { "key": "B", "text": "$400\\text{ \\AA}$" },
+      { "key": "C", "text": "$700\\text{ \\AA}$" },
+      { "key": "D", "text": "$500\\text{ \\AA}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "For the first minimum ($n = 1$), $a \\sin\\theta = \\lambda$. Here $a = 1.0 \\times 10^{-5}\\text{ cm} = 1.0 \\times 10^{-7}\\text{ m}$ and $\\theta = 30^\\circ$. Thus, $\\lambda = (1.0 \\times 10^{-7}\\text{ m}) \\times \\sin 30^\\circ = 0.5 \\times 10^{-7}\\text{ m} = 500 \\times 10^{-10}\\text{ m} = 500\\text{ \\AA}$.",
+    "explanation_ta": "முதல் சிறுமத்திற்கான நிபந்தனை $a \\sin\\theta = \\lambda$. இங்கு $a = 10^{-7}\\text{ m}$ மற்றும் $\\theta = 30^\\circ$ என்பதால் $\\lambda = 10^{-7} \\times 0.5 = 0.5 \\times 10^{-7}\\text{ m} = 500\\text{ \\AA}$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Electrostatics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "A thin conducting spherical shell of radius $R$ has a charge $Q$ which is uniformly distributed on its surface. How does the electrostatic potential $V$ vary with distance $r$ from the centre of the shell?",
+    "question_text_ta": "$R$ ஆரமுடைய மின்கடத்துப் பொருளாலான, மெல்லிய கோளகக் கூட்டின் பரப்பில் $Q$ மின்னூட்ட அளவுள்ள மின்துகள்கள் சீராகப் பரவியுள்ளன எனில், மையத்திலிருந்து $r$ தொலைவைப் பொறுத்து நிலை மின்னழுத்தம் $V$ எவ்வாறு மாறுபடும்?",
+    "options": [
+      { "key": "A", "text": "Increases linearly from $0$ to $R$, then decreases linearly ($r=0$ முதல் $R$ வரை நேர்க்கோட்டில் அதிகரித்துப் பின் குறையும்)" },
+      { "key": "B", "text": "Zero inside ($r < R$), jumps at $r = R$, and decreases as $1/r$ outside ($r < R$-ல் சுழி, $r > R$-ல் $1/r$ எனக் குறையும்)" },
+      { "key": "C", "text": "Increases linearly inside ($r < R$) and decreases hyperbolically ($1/r$) outside ($r > R$)" },
+      { "key": "D", "text": "Constant ($V = \\frac{1}{4\\pi\\epsilon_0}\\frac{Q}{R}$) inside ($r \\le R$) and decreases hyperbolically ($V \\propto \\frac{1}{r}$) outside ($r > R$)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Inside a uniformly charged conducting spherical shell ($r \\le R$), the electric field is zero, so the electrostatic potential remains constant at $V = \\frac{1}{4\\pi\\epsilon_0}\\frac{Q}{R}$. Outside ($r > R$), it decreases hyperbolically as $V = \\frac{1}{4\\pi\\epsilon_0}\\frac{Q}{r}$ (represented by graph (d)).",
+    "explanation_ta": "மின்னூட்டம் பெற்ற கோளகக் கூட்டின் உள்ளே ($r \\le R$) மின்புலம் சுழி என்பதால் மின்னழுத்தம் மாறிலியாகவும் ($V = \\frac{1}{4\\pi\\epsilon_0}\\frac{Q}{R}$), வெளியே ($r > R$) தொலைவிற்கு எதிர்த்தகவில் ($V \\propto \\frac{1}{r}$) குறைவதாகவும் அமையும் (வரைபடம் d)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Dual Nature of Radiation and Matter",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "In photoelectric emission, a radiation whose frequency is $4$ times threshold frequency of a certain metal is incident on the metal. Then, the maximum possible velocity of the emitted electron will be:",
+    "question_text_ta": "ஒளிமின் உமிழ்வு நிகழ்வில், ஒரு குறிப்பிட்ட உலோகத்தின் பயன்தொடக்க அதிர்வெண்ணை விட $4$ மடங்கு அதிர்வெண் கொண்ட கதிர்வீச்சு அந்த உலோகப்பரப்பில் படும்போது, வெளிப்படும் எலக்ட்ரானின் பெரும திசைவேகமானது :",
+    "options": [
+      { "key": "A", "text": "$2\\sqrt{\\frac{h\\nu_0}{m}}$" },
+      { "key": "B", "text": "$\\sqrt{\\frac{h\\nu_0}{m}}$" },
+      { "key": "C", "text": "$\\sqrt{\\frac{h\\nu_0}{2m}}$" },
+      { "key": "D", "text": "$\\sqrt{\\frac{6h\\nu_0}{m}}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "By Einstein's photoelectric equation, $\\frac{1}{2}mv_{\\max}^2 = h\\nu - h\\nu_0$. Given $\\nu = 4\\nu_0$, we get $\\frac{1}{2}mv_{\\max}^2 = 4h\\nu_0 - h\\nu_0 = 3h\\nu_0 \\Rightarrow v_{\\max} = \\sqrt{\\frac{6h\\nu_0}{m}}$.",
+    "explanation_ta": "ஐன்ஸ்டீனின் ஒளிமின் சமன்பாடு $\\frac{1}{2}mv_{\\max}^2 = h\\nu - h\\nu_0$. இங்கு $\\nu = 4\\nu_0$ என்பதால் $\\frac{1}{2}mv_{\\max}^2 = 3h\\nu_0 \\Rightarrow v_{\\max} = \\sqrt{\\frac{6h\\nu_0}{m}}$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "To obtain sustained oscillation in an oscillator:",
+    "question_text_ta": "ஓர் அலை இயற்றியில் தொடர்ச்சியான அலைவுகள் ஏற்பட :",
+    "options": [
+      { "key": "A", "text": "Feedback factor must be unity (பின்னூட்ட மாறிலி ஒன்றாக இருக்க வேண்டும்)" },
+      { "key": "B", "text": "Phase shift must be $0$ or $2\\pi$ (கட்ட மாற்றம் சுழி அல்லது $2\\pi$-யாக இருக்க வேண்டும்)" },
+      { "key": "C", "text": "Feedback should be positive (நேர் பின்னூட்டம் இருக்க வேண்டும்)" },
+      { "key": "D", "text": "All the above (மேற்கூறிய அனைத்தும்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "According to the Barkhausen conditions for sustained oscillations, the feedback must be positive, the loop gain (feedback factor) $|A\\beta| = 1$, and the total phase shift around the loop must be $0$ or $2\\pi$.",
+    "explanation_ta": "பார்க்ஹவுசன் நிபந்தனைகளின்படி, தொடர்ச்சியான அலைவுகள் ஏற்பட நேர் பின்னூட்டம், பின்னூட்ட மாறிலி $1$ மற்றும் கட்ட மாற்றம் $0$ அல்லது $2\\pi$ ஆகிய அனைத்தும் தேவை."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Wave Optics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The transverse nature of light is shown in:",
+    "question_text_ta": "ஒளியின் குறுக்கலைப் பண்பினை வெளிப்படுத்தும் நிகழ்வு :",
+    "options": [
+      { "key": "A", "text": "scattering (ஒளிச்சிதறல்)" },
+      { "key": "B", "text": "interference (குறுக்கீட்டு விளைவு)" },
+      { "key": "C", "text": "polarisation (தளவிளைவு)" },
+      { "key": "D", "text": "diffraction (விளிம்பு விளைவு)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Polarisation occurs exclusively in transverse waves and therefore demonstrates the transverse nature of light. (Repeated in 2022, 2024, and 2025).",
+    "explanation_ta": "தளவிளைவு (Polarisation) குறுக்கலைகளில் மட்டுமே நிகழும் என்பதால் இது ஒளியின் குறுக்கலைப் பண்பை வெளிப்படுத்துகிறது."
+  }
+]

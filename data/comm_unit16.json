@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The term 'Consumerism' was first coined in which year by business analysts?",
+    "question_text_ta": "'நுகர்வோரியல்' (Consumerism) என்ற சொல் வணிக ஆய்வாளர்களால் முதன்முதலில் எந்த ஆண்டில் உருவாக்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1960 (1960 ஆம் ஆண்டு)" },
+      { "key": "B", "text": "1950" },
+      { "key": "C", "text": "1970" },
+      { "key": "D", "text": "1986" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The term 'consumerism' was first coined in 1960 by business analysts in the United States to describe consumer movements and collective advocacy against unfair trade practices.",
+    "explanation_ta": "நுகர்வோரியல் (Consumerism) என்ற சொல் 1960 ஆம் ஆண்டில் அமெரிக்க வணிக ஆய்வாளர்களால் நுகர்வோர் இயக்கங்களையும் விழிப்புணர்வையும் விவரிக்க முதன்முதலில் உருவாக்கப்பட்டது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Who is recognized as the 'Father of Consumer Movement' in the modern world?",
+    "question_text_ta": "நவீன உலகில் 'நுகர்வோர் இயக்கத்தின் தந்தை' எனப் போற்றப்படுபவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Ralph Nader (ரால்ப் நாடர்)" },
+      { "key": "B", "text": "John F. Kennedy" },
+      { "key": "C", "text": "Peter F. Drucker" },
+      { "key": "D", "text": "Philip Kotler" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ralph Nader, an American political activist and lawyer, is revered globally as the Father of the Consumer Movement for championing consumer protection laws and automobile safety standards.",
+    "explanation_ta": "அமெரிக்க சட்ட வல்லுநரான ரால்ப் நாடர் நுகர்வோர் பாதுகாப்புச் சட்டங்கள் மற்றும் நுகர்வோர் உரிமைப் போராட்டங்களை முன்னெடுத்ததால் 'நுகர்வோர் இயக்கத்தின் தந்தை' எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Which US President declared the historic 'Consumer Bill of Rights' in his special address to Congress on March 15, 1962?",
+    "question_text_ta": "மார்ச் 15, 1962 அன்று அமெரிக்க நாடாளுமன்றத்தில் வரலாற்றுச் சிறப்புமிக்க 'நுகர்வோர் உரிமைகள் மசோதா'வை பிரகடனம் செய்த அமெரிக்க அதிபர் யார்?",
+    "options": [
+      { "key": "A", "text": "John F. Kennedy (ஜான் எஃப். கென்னடி)" },
+      { "key": "B", "text": "Abraham Lincoln" },
+      { "key": "C", "text": "Franklin D. Roosevelt" },
+      { "key": "D", "text": "Theodore Roosevelt" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "President John F. Kennedy proclaimed the four basic consumer rights (Right to Safety, Right to be Informed, Right to Choose, and Right to be Heard) on March 15, 1962.",
+    "explanation_ta": "அமெரிக்க அதிபர் ஜான் எஃப். கென்னடி மார்ச் 15, 1962 அன்று நான்கு அடிப்படை நுகர்வோர் உரிமைகளைப் பிரகடனம் செய்தார்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "World Consumer Rights Day is celebrated internationally every year on:",
+    "question_text_ta": "உலக நுகர்வோர் உரிமைகள் தினம் சர்வதேச அளவில் ஆண்டுதோறும் எந்த நாளில் கொண்டாடப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "March 15 (மார்ச் 15)" },
+      { "key": "B", "text": "December 24" },
+      { "key": "C", "text": "January 26" },
+      { "key": "D", "text": "October 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "World Consumer Rights Day is commemorated annually on March 15, commemorating President John F. Kennedy's 1962 declaration of consumer rights.",
+    "explanation_ta": "ஜான் எஃப். கென்னடியின் நுகர்வோர் உரிமைப் பிரகடனத்தை நினைவுகூரும் வகையில் ஆண்டுதோறும் மார்ச் 15 உலக நுகர்வோர் தினமாகக் கொண்டாடப்படுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "National Consumer Rights Day is observed in India on which date every year?",
+    "question_text_ta": "இந்தியாவில் தேசிய நுகர்வோர் தினம் ஆண்டுதோறும் எந்த நாளில் அனுசரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "December 24 (டிசம்பர் 24)" },
+      { "key": "B", "text": "March 15" },
+      { "key": "C", "text": "August 15" },
+      { "key": "D", "text": "November 26" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In India, National Consumer Day is celebrated on December 24, as the Consumer Protection Act, 1986, received Presidential assent on this day in 1986.",
+    "explanation_ta": "இந்திய நுகர்வோர் பாதுகாப்புச் சட்டம் 1986 டிசம்பர் 24 அன்று குடியரசுத் தலைவரின் ஒப்புதலைப் பெற்றதால், அந்நாள் தேசிய நுகர்வோர் தினமாக அனுசரிக்கப்படுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The legal maxim 'Caveat Emptor' literally means:",
+    "question_text_ta": "'கேவியட் எம்ப்டார்' (Caveat Emptor) என்ற சட்ட பழமொழியின் நேரடிப் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Let the buyer beware (வாங்குபவரே விழித்திரு)" },
+      { "key": "B", "text": "Let the seller beware" },
+      { "key": "C", "text": "Let the manufacturer beware" },
+      { "key": "D", "text": "Let the state beware" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Caveat Emptor is a traditional common law principle that shifts the burden of assessing quality and suitability onto the buyer before purchasing goods.",
+    "explanation_ta": "கேவியட் எம்ப்டார் என்பது பொருட்களை வாங்கும் முன் அதன் தரம் மற்றும் குறைபாடுகளைப் பற்றி வாங்குபவரே எச்சரிக்கையாக இருக்க வேண்டும் என்பதைக் குறிக்கும் சட்ட விதியாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Under modern customer-oriented marketing laws, the doctrine of 'Caveat Emptor' (Let the buyer beware) has been replaced by:",
+    "question_text_ta": "நவீன சந்தையியல் சட்டங்களின்படி 'வாங்குபவரே விழித்திரு' என்ற பழைய விதிமுறைக்கு மாற்றாக வந்துள்ள புதிய கோட்பாடு எது?",
+    "options": [
+      { "key": "A", "text": "Caveat Venditor - Let the seller beware (விற்பனையாளரே விழித்திரு)" },
+      { "key": "B", "text": "Caveat Actor" },
+      { "key": "C", "text": "Quid Pro Quo" },
+      { "key": "D", "text": "Res Ipsa Loquitur" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumer protection laws have transitioned the market standard from 'Caveat Emptor' to 'Caveat Venditor' (Let the seller beware), holding sellers accountable for product defects.",
+    "explanation_ta": "தற்காலத்தில் வாங்குபவரைக் காட்டிலும் பொருட்களின் பாதுகாப்பு மற்றும் தரத்திற்கு விற்பனையாளரே முழுப் பொறுப்பு என்ற 'விற்பனையாளரே விழித்திரு' (Caveat Venditor) விதி நடைமுறைக்கு வந்துள்ளது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Who defined consumerism as 'an organized social movement of citizens and government to strengthen the rights and powers of buyers in relation to sellers'?",
+    "question_text_ta": "'விற்பனையாளருடன் ஒப்பிடுகையில் வாங்குபவர்களின் உரிமைகள் மற்றும் அதிகாரங்களை வலுப்படுத்துவதற்கான குடிமக்கள் மற்றும் அரசாங்கத்தின் ஒழுங்கமைக்கப்பட்ட சமூக இயக்கமே நுகர்வோரியல்' என வரையறுத்தவர் யார்?",
+    "options": [
+      { "key": "A", "text": "Philip Kotler (பிலிப் கோட்லர்)" },
+      { "key": "B", "text": "Peter F. Drucker" },
+      { "key": "C", "text": "Henry Fayol" },
+      { "key": "D", "text": "George Odiorne" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Professor Philip Kotler framed this comprehensive definition of consumerism as an organized collective movement advocating buyer rights.",
+    "explanation_ta": "பிலிப் கோட்லர் நுகர்வோரியலை நுகர்வோரின் உரிமைகளையும் அதிகாரங்களையும் வலுப்படுத்த குடிமக்களும் அரசும் முன்னெடுக்கும் ஒரு கூட்டு சமூக இயக்கம் என வரையறுத்தார்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Consumerism can be best described as an all-pervasive social movement that is:",
+    "question_text_ta": "நுகர்வோரியல் என்பது எத்தகைய ஒரு சமூக இயக்கமாக விவரிக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Democratic, peaceful, and protective of consumer welfare (ஜனநாயகப்பூர்வமான, அமைதியான மற்றும் நுகர்வோர் நலன் காக்கும் இயக்கம்)" },
+      { "key": "B", "text": "Violent and anti-industrial" },
+      { "key": "C", "text": "Restricted strictly to government bureaucrats" },
+      { "key": "D", "text": "An opposition movement against all private businesses" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Consumerism is an organized, democratic, and constructive movement seeking fair market conduct, honest advertising, and product safety through peaceful and legal avenues.",
+    "explanation_ta": "நுகர்வோரியல் என்பது வணிகத்திற்கு எதிரானதல்ல; அது நியாயமான வணிக நடைமுறைகளையும் நுகர்வோர் பாதுகாப்பையும் வலியுறுத்தும் அமைதியான ஜனநாயக இயக்கமாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Which of the following is considered the primary root cause behind the rise of consumerism?",
+    "question_text_ta": "நுகர்வோரியல் தோன்றுவதற்கு அடிப்படையாக அமைந்த முதன்மைக் காரணம் எது?",
+    "options": [
+      { "key": "A", "text": "Consumer exploitation through adulteration, spurious goods, and deceptive advertising (கலப்படம், போலியான பொருட்கள் மற்றும் ஏமாற்று விளம்பரங்கள் மூலம் நுகர்வோர் சுரண்டப்படுதல்)" },
+      { "key": "B", "text": "Abundant supply of high quality goods at zero prices" },
+      { "key": "C", "text": "Absolute honesty of all retail traders" },
+      { "key": "D", "text": "Complete absence of defective products in markets" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Unfair trade practices such as rampant food adulteration, underweight measures, misleading ads, black marketing, and defective goods necessitated the consumer protection movement.",
+    "explanation_ta": "கலப்படம், போலிப் பொருட்கள், தவறான விளம்பரங்கள், பதுக்கல் மற்றும் அளவு குறைபாடுகள் போன்றவற்றால் நுகர்வோர் ஏமாற்றப்பட்டதே நுகர்வோர் இயக்கம் தோன்ற முக்கியக் காரணமாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Which of the following was NOT among the original four consumer rights proclaimed by John F. Kennedy in 1962?",
+    "question_text_ta": "1962-ல் ஜான் எஃப். கென்னடி பிரகடனம் செய்த நான்கு அடிப்படை நுகர்வோர் உரிமைகளில் சேராத ஒன்று எது?",
+    "options": [
+      { "key": "A", "text": "Right to Free Goods and Services (இலவசப் பொருட்கள் மற்றும் சேவைகளைப் பெறும் உரிமை - இது நுகர்வோர் உரிமை அல்ல)" },
+      { "key": "B", "text": "Right to Safety (பாதுகாப்பிற்கான உரிமை)" },
+      { "key": "C", "text": "Right to be Informed (தகவல் அறியும் உரிமை)" },
+      { "key": "D", "text": "Right to Choose (தேர்ந்தெடுக்கும் உரிமை)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The original four rights declared by President Kennedy were the Right to Safety, Right to be Informed, Right to Choose, and Right to be Heard. 'Right to free goods' is not a consumer right.",
+    "explanation_ta": "கென்னடி அறிவித்த 4 உரிமைகள்: பாதுகாப்பு உரிமை, தகவல் பெறும் உரிமை, தேர்ந்தெடுக்கும் உரிமை, மற்றும் முறையிடும் உரிமை; இலவசப் பொருட்களைப் பெறும் உரிமை என்பது இதில் இல்லை."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right of consumers to be protected against the marketing of goods and services which are hazardous to life and property is called:",
+    "question_text_ta": "உயிருக்கும் உடைமைக்கும் ஆபத்தை விளைவிக்கும் அபாயகரமான பொருட்கள் மற்றும் சேவைகளின் சந்தைப்படுத்துதலுக்கு எதிராகப் பாதுகாக்கப்படும் உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to Safety (பாதுகாப்பிற்கான உரிமை)" },
+      { "key": "B", "text": "Right to Choose" },
+      { "key": "C", "text": "Right to Consumer Education" },
+      { "key": "D", "text": "Right to Representation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Safety ensures protection from products, production processes, and services that are hazardous to health, well-being, or life (e.g., adulterated food, unsafe electrical appliances).",
+    "explanation_ta": "உயிருக்கும் உடல்நலத்திற்கும் தீங்கு விளைவிக்கும் நச்சுப் பொருட்கள் மற்றும் தரமற்ற மின்சாதனங்களுக்கு எதிராக நுகர்வோரைப் பாதுகாப்பது 'பாதுகாப்பிற்கான உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to be assured of the quality, quantity, potency, purity, standard, and price of goods to protect against unfair trade practices is the:",
+    "question_text_ta": "நியாயமற்ற வர்த்தக நடைமுறைகளில் இருந்து பாதுகாத்துக் கொள்ள ஒரு பொருளின் தரம், அளவு, தூய்மை மற்றும் விலையைத் தெரிந்துகொள்ளும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to be Informed (தகவல் அறியும் உரிமை)" },
+      { "key": "B", "text": "Right to Healthy Environment" },
+      { "key": "C", "text": "Right to Seek Redressal" },
+      { "key": "D", "text": "Right to Bargain" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to be Informed obliges manufacturers to disclose essential product parameters on labels and packaging, shielding buyers from deception.",
+    "explanation_ta": "தயாரிப்பின் தரம், காலாவதி தேதி, பயன்படுத்தும் முறை மற்றும் விலை ஆகிய அனைத்துத் தகவல்களையும் நுகர்வோர் அறியும் உரிமையே 'தகவல் அறியும் உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to be assured access to a variety of goods and services at competitive and fair prices is the:",
+    "question_text_ta": "போட்டி விலையில் பல்வேறு வகையான பொருட்கள் மற்றும் சேவைகளை நியாயமான விலையில் பெற்றுக்கொள்ளும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Choose (தேர்ந்தெடுக்கும் உரிமை)" },
+      { "key": "B", "text": "Right to Redressal" },
+      { "key": "C", "text": "Right to Safety" },
+      { "key": "D", "text": "Right to Education" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Choose guarantees consumers access to a range of alternative goods and services in a competitive market without monopolistic coercion.",
+    "explanation_ta": "முற்றுரிமை ஆதிக்கமின்றி பலதரப்பட்ட மாற்றுப் பொருட்களில் தனக்கு விருப்பமானதைத் தேர்ந்தெடுத்து வாங்கும் சுதந்திரமே 'தேர்ந்தெடுக்கும் உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to receive due consideration in appropriate forums and voice grievances against unfair trade practices is the:",
+    "question_text_ta": "பொருத்தமான மன்றங்களில் நுகர்வோர் தங்கள் கருத்துக்களைத் தெரிவிக்கவும் நியாயமற்ற நடைமுறைகளுக்கு எதிராகக் குரல் கொடுக்கவும் உள்ள உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to be Heard / Right to Representation (கருத்துத் தெரிவிக்கும் / முறையிடும் உரிமை)" },
+      { "key": "B", "text": "Right to Safety" },
+      { "key": "C", "text": "Right to Price Skimming" },
+      { "key": "D", "text": "Right to Boycott" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to be Heard ensures consumer interests receive sympathetic consideration in government policies and adjudication before consumer dispute redressal agencies.",
+    "explanation_ta": "நுகர்வோர் தங்களின் குறைகளையும் கருத்துக்களையும் அரசு மற்றும் நுகர்வோர் அமைப்புகளிடம் கொண்டு சென்று நீதி பெற வழிசெய்வதே 'முறையிடும் உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to seek legal remedies, compensation, and fair settlement against genuine grievances, substandard goods, or exploitation is the:",
+    "question_text_ta": "நியாயமற்ற வர்த்தகம் மற்றும் தரமற்ற பொருட்களால் ஏற்படும் இழப்புகளுக்கு இழப்பீடு மற்றும் நிவாரணம் கோரும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to Seek Redressal (பரிகாரம் / நிவாரணம் தேடும் உரிமை)" },
+      { "key": "B", "text": "Right to be Informed" },
+      { "key": "C", "text": "Right to Choose" },
+      { "key": "D", "text": "Right to Basic Needs" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Seek Redressal entitles consumers to compensation, refund, or replacement when subjected to exploitation, defective products, or deficient services.",
+    "explanation_ta": "பாதிக்கப்பட்ட நுகர்வோர் குறைபாடுகளுக்கு ஏற்ப நட்டஈடு, பணத்தைத் திரும்பப் பெறுதல் அல்லது பொருளை மாற்றித் தரக் கோரும் உரிமையே 'பரிகாரம் தேடும் உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to acquire the knowledge and skills necessary to be an informed, vigilant consumer throughout life is called:",
+    "question_text_ta": "வாழ்நாள் முழுவதும் விழிப்புணர்வுள்ள நுகர்வோராகத் திகழத் தேவையான அறிவையும் திறன்களையும் பெறுவதற்கான உரிமை:",
+    "options": [
+      { "key": "A", "text": "Right to Consumer Education (நுகர்வோர் கல்விக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Basic Services" },
+      { "key": "C", "text": "Right to Low Prices" },
+      { "key": "D", "text": "Right to Free Legal Aid" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to Consumer Education ensures consumers gain lifelong awareness regarding rights, remedies, standards, and legal safeguards through educational curricula and public campaigns.",
+    "explanation_ta": "தங்களின் உரிமைகள், ஏமாற்று வழிகள் மற்றும் சட்டப் பாதுகாப்புகள் குறித்து அறிந்து கொள்ளும் வகையில் நுகர்வோருக்கு விழிப்புணர்வை ஏற்படுத்துவது 'நுகர்வோர் கல்வி உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right of every human being to basic survival essentials like adequate food, clothing, shelter, health care, and sanitation is categorized internationally as:",
+    "question_text_ta": "போதுமான உணவு, உடை, உறைவிடம், சுகாதாரம் போன்ற உயிர்வாழ்வதற்குரிய அடிப்படைத் தேவைகளைப் பெறுவது எந்த நுகர்வோர் உரிமையாகும்?",
+    "options": [
+      { "key": "A", "text": "Right to Basic Needs (அடிப்படைத் தேவைகளுக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Choose" },
+      { "key": "C", "text": "Right to be Informed" },
+      { "key": "D", "text": "Right to Seek Redressal" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Added by Consumers International, the Right to Basic Needs guarantees equitable access to fundamental goods and services essential for dignified human survival.",
+    "explanation_ta": "உணவு, உடை, உறைவிடம், கல்வி, குடிநீர் போன்ற வாழ்வின் அடிப்படைத் தேவைகள் அனைவருக்கும் தடையின்றி கிடைப்பதை உறுதி செய்வது 'அடிப்படைத் தேவைகளுக்கான உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The right to live and work in an environment that is neither threatening nor degraded, and which protects current and future generations, is the:",
+    "question_text_ta": "தற்கால மற்றும் எதிர்கால சந்ததியினரின் நலனைக் கருத்தில் கொண்டு மாசற்ற ஆரோக்கியமான சூழலில் வாழும் உரிமை எது?",
+    "options": [
+      { "key": "A", "text": "Right to a Healthy Environment (ஆரோக்கியமான சூழலுக்கான உரிமை)" },
+      { "key": "B", "text": "Right to Safety" },
+      { "key": "C", "text": "Right to be Heard" },
+      { "key": "D", "text": "Right to Education" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Right to a Healthy Environment protects consumers against environmental degradation, toxic pollution, and corporate ecological destruction.",
+    "explanation_ta": "சுற்றுச்சூழல் சீர்கேடு மற்றும் காற்று, நீர் மாசுபாட்டிலிருந்து தற்காத்து சுத்தமான சூழலில் வாழும் உரிமையே 'ஆரோக்கியமான சூழலுக்கான உரிமை' ஆகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Which of the following is considered a core civic duty and responsibility of every consumer?",
+    "question_text_ta": "ஒவ்வொரு நுகர்வோரின் அடிப்படைக் கடமை மற்றும் பொறுப்பாகக் கருதப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Insisting on cash receipts, warranty cards, and checking certification marks like ISI and AGMARK (ரசீதுகளைக் கட்டாயம் பெறுதல் மற்றும் ISI, அக்மார்க் போன்ற தர முத்திரைகளைச் சரிபார்த்தல்)" },
+      { "key": "B", "text": "Purchasing smuggled and unbilled goods to avoid paying tax" },
+      { "key": "C", "text": "Trusting deceptive advertisements blindly" },
+      { "key": "D", "text": "Refusing to file complaints when cheated" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Vigilant consumers fulfill duties by demanding cash memos, checking certification logos (ISI, Agmark, Hallmarking), reading labels carefully, and asserting their legal rights.",
+    "explanation_ta": "பொருட்களை வாங்கும் போது முறையான ரசீதுகளைக் கேட்டுப் பெறுதல், தர முத்திரைகளைச் சரிபார்த்தல், மற்றும் விழிப்புணர்வுடன் செயல்படுதல் நுகர்வோரின் தலையாய கடமையாகும்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Why is consumerism described as a 'collective movement' rather than an isolated individual effort?",
+    "question_text_ta": "நுகர்வோரியல் என்பது தனிநபர் முயற்சி என்பதை விட 'ஒரு கூட்டு இயக்கம்' என விவரிக்கப்படக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "An individual consumer is powerless against organized corporate cartels; collective consumer power brings statutory reforms (ஒற்றை நுகர்வோரை விட ஒன்றுதிரண்ட நுகர்வோர் அமைப்புகளே வலிமையான நிறுவனங்களை எதிர்க்க முடியும்)" },
+      { "key": "B", "text": "Individuals are banned from going to shops alone" },
+      { "key": "C", "text": "Government laws prohibit individual shopping" },
+      { "key": "D", "text": "Producers deal only with registered public crowds" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Isolated individual buyers lack bargaining muscle against giant corporations; organized consumer associations provide collective power to enforce ethical business conduct.",
+    "explanation_ta": "தனியொரு நுகர்வோரால் பெரும் வணிகக் குழுமங்களின் அநீதிகளைத் தட்டிக் கேட்பது கடினம்; நுகர்வோர் அனைவரும் அமைப்பாக ஒன்று திரளும் போதே குரல் வலிமை பெறுகிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "What is the primary role of Voluntary Consumer Organizations (VCOs) like consumer protection councils?",
+    "question_text_ta": "நுகர்வோர் பாதுகாப்பு அமைப்புகள் போன்ற தன்னார்வ நுகர்வோர் அமைப்புகளின் (VCOs) முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Conducting comparative product testing, spreading consumer literacy, and providing legal aid to victims (பொருட்களின் தரத்தை ஆய்வு செய்தல், விழிப்புணர்வை ஏற்படுத்துதல் மற்றும் பாதிக்கப்பட்டோருக்கு சட்ட உதவி வழங்குதல்)" },
+      { "key": "B", "text": "Setting maximum retail prices for wholesale food grains" },
+      { "key": "C", "text": "Running private manufacturing factories" },
+      { "key": "D", "text": "Printing legal tender currency for consumers" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Voluntary Consumer Organizations conduct independent laboratory tests on consumer products, publish awareness literature, and assist victims in filing consumer court complaints.",
+    "explanation_ta": "தன்னார்வ நுகர்வோர் அமைப்புகள் ஆய்வகங்கள் மூலம் பொருட்களின் தரத்தை சோதித்து வெளியிடுவதுடன், ஏமாற்றப்பட்ட நுகர்வோருக்கு இலவச சட்ட ஆலோசனைகளையும் வழங்குகின்றன."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "Which classic Tamil couplet (Kural 120) introduces Chapter 16, emphasizing the virtue of impartial fairness and justice in trade?",
+    "question_text_ta": "'வாணிகம் செய்வார்க்கு வாணிகம் பேணிப் பிறவும் தமபோல் செயின்' (குறள் 120) உணர்த்தும் முக்கிய வணிக நெறிமுறை எது?",
+    "options": [
+      { "key": "A", "text": "True traders protect their business by treating the property and interests of others as scrupulously as their own (பிறர் பொருளையும் தம்கைப் பொருள் போல் கருதிச் செயல்படுவதே வணிகரின் சிறந்த அறமாகும்)" },
+      { "key": "B", "text": "Traders must maximize personal wealth through any deceptive means" },
+      { "key": "C", "text": "Traders should sell goods exclusively on credit without receipts" },
+      { "key": "D", "text": "Merchants should avoid paying taxes to the crown" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 120 dictates that genuine commerce consists of treating others' goods and interests as conscientiously as one's own, forming the philosophical basis for consumerism.",
+    "explanation_ta": "பிறர் பொருளையும் தம் பொருள் போலக் கருதி நேர்மையுடன் வணிகம் செய்வதே வணிகர்களின் உண்மையான வணிக நெறியாகும் என்று வள்ளுவர் நுகர்வோர் நலனை வலியுறுத்துகிறார்."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "In consumer protection, which standard certification mark certifies the safety and quality of industrial manufactured electrical appliances in India?",
+    "question_text_ta": "இந்தியாவில் உற்பத்தி செய்யப்படும் மின்சாதனங்களின் பாதுகாப்பு மற்றும் தரத்தை உறுதிப்படுத்தும் முக்கிய தர முத்திரை எது?",
+    "options": [
+      { "key": "A", "text": "ISI Mark (Bureau of Indian Standards / ஐஎஸ்ஐ முத்திரை)" },
+      { "key": "B", "text": "AGMARK" },
+      { "key": "C", "text": "FPO Mark" },
+      { "key": "D", "text": "Silk Mark" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The ISI mark awarded by the Bureau of Indian Standards (BIS) certifies compliance with Indian quality and electrical safety benchmarks for industrial and consumer goods.",
+    "explanation_ta": "இந்திய தர நிர்ணய அமைவனத்தால் (BIS) வழங்கப்படும் ISI முத்திரை தொழிற்சாலை தயாரிப்புகள் மற்றும் வீட்டு மின்சாதனங்களின் பாதுகாப்புத் தரத்திற்கு உத்தரவாதம் அளிக்கிறது."
+  },
+  {
+    "chapter_no": 16,
+    "chapter_name": "Consumerism",
+    "question_text_en": "The certification mark 'AGMARK' is used in India to guarantee the quality of which category of products?",
+    "question_text_ta": "இந்தியாவில் 'அக்மார்க்' (AGMARK) தர முத்திரை எந்த வகையான பொருட்களின் தரத்தை உறுதிப்படுத்தப் பயன்படுத்தப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Agricultural and food products (விவசாயம் மற்றும் உணவுப் பொருட்கள்)" },
+      { "key": "B", "text": "Electronic computers and television sets" },
+      { "key": "C", "text": "Pure gold ornaments" },
+      { "key": "D", "text": "Motor vehicles and tyres" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "AGMARK is a statutory quality certification mark employed on agricultural and livestock food products (e.g., honey, ghee, spices, pulses) in India.",
+    "explanation_ta": "அக்மார்க் (AGMARK) என்பது நெய், எண்ணெய், மசாலாப் பொருட்கள், தானியங்கள் போன்ற விவசாய விளைபொருட்களின் தூய்மை மற்றும் தரத்தை உறுதி செய்யும் முத்திரையாகும்."
+  }
+]

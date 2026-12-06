@@ -1,0 +1,542 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2025 tested cyanide leaching of gold/silver, 2021 tested Van-Arkel refining, 2023 & 2024 tested Hall-Heroult & electrolytic refining, and 2026 tested electrochemical extraction. Next high-yield Book-Back MCQ in Chapter 1 is Ellingham diagram / auto-reduction or froth flotation collector/depressant.",
+    "question_text_en": "In the froth flotation process, sodium cyanide ($\\text{NaCN}$) acts as a ________ to prevent $\\text{ZnS}$ from forming froth when separating $\\text{PbS}$ from $\\text{ZnS}$.",
+    "question_text_ta": "நுரைமிதப்பு முறையில் $\\text{PbS}$ மற்றும் $\\text{ZnS}$ தாதுக்களைப் பிரித்தெடுக்கும்போது, $\\text{ZnS}$ நுரையுடன் வருவதைத் தடுக்க சோடியம் சயனைடு ($\\text{NaCN}$) ஒரு ________ ஆகச் செயல்படுகிறது.",
+    "options": [
+      { "key": "A", "text": "collector (சேகரிப்பான்)" },
+      { "key": "B", "text": "frother (நுரை உருவாக்கி)" },
+      { "key": "C", "text": "depressant (குறைப்பான்)" },
+      { "key": "D", "text": "flux (இளக்கி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Sodium cyanide ($\\text{NaCN}$) selectively forms a soluble complex $\\text{Na}_2[\\text{Zn(CN)}_4]$ on the surface of $\\text{ZnS}$, preventing it from coming into the froth and thus acting as a depressant.",
+    "explanation_ta": "சோடியம் சயனைடு ($\\text{NaCN}$) $\\text{ZnS}$ மேற்பரப்பில் $\\text{Na}_2[\\text{Zn(CN)}_4]$ அணைவை உருவாக்கி அது நுரையுடன் வருவதைத் தடுப்பதால் 'குறைப்பானாக' (depressant) செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 tested Bauxite composition. Expect a direct Book-Back question on Ellingham diagram slope ($\\Delta G^\\circ$ vs $T$) or Mond's process volatile complex.",
+    "question_text_en": "In the Mond process for refining nickel, the volatile intermediate compound formed when impure nickel reacts with carbon monoxide at $350\\text{ K}$ is:",
+    "question_text_ta": "நிக்கலைத் தூய்மையாக்கும் மான்ட் முறையில், மாசு கலந்த நிக்கல் $350\\text{ K}$ வெப்பநிலையில் கார்பன் மோனாக்சைடுடன் வினைபுரிந்து உருவாகும் எளிதில் ஆவியாகும் இடைநிலைச் சேர்மம் :",
+    "options": [
+      { "key": "A", "text": "$[\\text{Ni(CO)}_4]$" },
+      { "key": "B", "text": "$[\\text{Ni(CN)}_4]^{2-}$" },
+      { "key": "C", "text": "$\\text{NiCO}_3$" },
+      { "key": "D", "text": "$\\text{NiO}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Mond's process, impure nickel heated with $\\text{CO}$ at $350\\text{ K}$ forms volatile tetracarbonylnickel(0), $[\\text{Ni(CO)}_4]$, which decomposes at $460\\text{ K}$ to yield pure nickel.",
+    "explanation_ta": "மான்ட் முறையில் மாசு கலந்த நிக்கல் $350\\text{ K}$ வெப்பநிலையில் $\\text{CO}$-உடன் வினைபுரிந்து எளிதில் ஆவியாகும் நிக்கல் டெட்ராகார்பனைலை ($[\\text{Ni(CO)}_4]$) உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020, 2022 & 2025 tested Borax and Boric acid, 2021 & 2024 tested carbon allotrope hybridisation, and 2026 tested Group 13 $+1$ oxidation state stability. Next prime target is Diborane bonding (3c-2e banana bonds) or Silicates classification.",
+    "question_text_en": "In diborane ($\\text{B}_2\\text{H}_6$), the number of two-centre two-electron ($2c\\text{-}2e$) bonds and three-centre two-electron ($3c\\text{-}2e$) banana bonds respectively are:",
+    "question_text_ta": "டைபோரேன் ($\\text{B}_2\\text{H}_6$) மூலக்கூறில் உள்ள இரு-மைய இரு-எலக்ட்ரான் ($2c\\text{-}2e$) பிணைப்புகள் மற்றும் மூன்று-மைய இரு-எலக்ட்ரான் ($3c\\text{-}2e$) வாழைப்பழப் பிணைப்புகளின் எண்ணிக்கை முறையே :",
+    "options": [
+      { "key": "A", "text": "$4$ and $2$ ($4$ மற்றும் $2$)" },
+      { "key": "B", "text": "$2$ and $4$ ($2$ மற்றும் $4$)" },
+      { "key": "C", "text": "$6$ and $2$ ($6$ மற்றும் $2$)" },
+      { "key": "D", "text": "$4$ and $4$ ($4$ மற்றும் $4$)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diborane ($\\text{B}_2\\text{H}_6$) has $4$ terminal $\\text{B}-\\text{H}$ normal covalent bonds ($2c\\text{-}2e$) and $2$ bridging $\\text{B}-\\text{H}-\\text{B}$ banana bonds ($3c\\text{-}2e$).",
+    "explanation_ta": "டைபோரேன் மூலக்கூறில் $4$ விளிம்புநிலை $\\text{B}-\\text{H}$ சாதாரண சகப்பிணைப்புகளும் ($2c\\text{-}2e$), $2$ பாலம் அமைக்கும் $\\text{B}-\\text{H}-\\text{B}$ வாழைப்பழப் பிணைப்புகளும் ($3c\\text{-}2e$) உள்ளன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2026 tested inert pair effect in Group 13 ($\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$). Expect the analogous Group 14 $+2$ oxidation state stability order ($\\text{Ge} < \\text{Sn} < \\text{Pb}$).",
+    "question_text_en": "Among Group 14 elements, the stability of the $+2$ oxidation state increases in the order:",
+    "question_text_ta": "14-ஆம் தொகுதி தனிமங்களில் $+2$ ஆக்சிஜனேற்ற நிலையின் நிலைப்புத்தன்மை அதிகரிக்கும் வரிசை :",
+    "options": [
+      { "key": "A", "text": "$\\text{Pb} < \\text{Sn} < \\text{Ge}$" },
+      { "key": "B", "text": "$\\text{Ge} < \\text{Sn} < \\text{Pb}$" },
+      { "key": "C", "text": "$\\text{Sn} < \\text{Ge} < \\text{Pb}$" },
+      { "key": "D", "text": "$\\text{Ge} < \\text{Pb} < \\text{Sn}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Due to the inert pair effect down Group 14, the $ns^2$ electrons become increasingly inert toward bonding, making the lower $+2$ oxidation state progressively more stable: $\\text{Ge}^{2+} < \\text{Sn}^{2+} < \\text{Pb}^{2+}$.",
+    "explanation_ta": "மந்த இணை விளைவின் காரணமாக 14-ஆம் தொகுதியில் கீழே செல்லச் செல்ல $+2$ ஆக்சிஜனேற்ற நிலையின் நிலைப்புத்தன்மை $\\text{Ge} < \\text{Sn} < \\text{Pb}$ என்ற வரிசையில் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021 & 2026 tested Xenon fluorides/hydrolysis, 2024 tested $\\text{HX}$ acid strength, and 2025 tested $\\text{F}_2$ vs $\\text{Cl}_2$ bond dissociation energy. Next prime target is interhalogen shape/hybridisation ($\\text{BrF}_5$, $\\text{IF}_7$) or oxoacids of phosphorus/sulphur.",
+    "question_text_en": "The hybridisation of central iodine atom and molecular geometry of $\\text{IF}_7$ are respectively:",
+    "question_text_ta": "$\\text{IF}_7$ மூலக்கூறில் உள்ள மைய அயோடின் அணுவின் இனக்கலப்பு மற்றும் மூலக்கூறு வடிவம் முறையே :",
+    "options": [
+      { "key": "A", "text": "$sp^3d^2$, square pyramidal ($sp^3d^2$, சதுர பிரமிடு)" },
+      { "key": "B", "text": "$sp^3d^3$, pentagonal bipyramidal ($sp^3d^3$, ஐங்கோண இருபிரமிடு)" },
+      { "key": "C", "text": "$sp^3d$, T-shaped ($sp^3d$, T-வடிவம்)" },
+      { "key": "D", "text": "$sp^3d^2$, octahedral ($sp^3d^2$, எண்முகி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In $\\text{IF}_7$, iodine has $7$ bond pairs and $0$ lone pairs ($7$ electron pairs total), resulting in $sp^3d^3$ hybridisation and a pentagonal bipyramidal geometry.",
+    "explanation_ta": "$\\text{IF}_7$ மூலக்கூறில் மைய அயோடின் அணு $7$ பிணைப்பு இரட்டைகளைக் கொண்டுள்ளதால் $sp^3d^3$ இனக்கலப்பும், ஐங்கோண இருபிரமிடு (pentagonal bipyramidal) வடிவமும் பெறுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Phosphine smoke screen. Expect a direct Book-Back question on basicity of oxoacids of phosphorus ($\\text{H}_3\\text{PO}_2$, $\\text{H}_3\\text{PO}_3$, $\\text{H}_3\\text{PO}_4$).",
+    "question_text_en": "The basicity of orthophosphorous acid ($\\text{H}_3\\text{PO}_3$) is:",
+    "question_text_ta": "ஆர்த்தோபாஸ்பரஸ் அமிலத்தின் ($\\text{H}_3\\text{PO}_3$) காரத்துவம் :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$3$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In $\\text{H}_3\\text{PO}_3$, phosphorus is bonded to one $=\\text{O}$, two $-\\text{OH}$ groups, and one $-\\text{H}$ atom directly. Only the two hydrogen atoms attached to oxygen ($-\\text{OH}$) are ionizable, so its basicity is $2$ (dibasic).",
+    "explanation_ta": "$\\text{H}_3\\text{PO}_3$ அமைப்பில் இரண்டு $-\\text{OH}$ தொகுதிகள் மட்டுமே உள்ளதால் இரண்டு $\\text{H}^+$ அயனிகளை மட்டுமே வழங்க இயலும்; எனவே இதன் காரத்துவம் $2$ ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020, 2022 & 2023 tested Lanthanoid/Actinoid position & $+3$ oxidation state, 2024 & 2025 tested $\\text{KMnO}_4$ and $\\text{K}_2\\text{Cr}_2\\text{O}_7$ redox reactions, and 2026 tested $3d$ unpaired electrons. Next prime target is chromyl chloride test or spin-only magnetic moment calculation.",
+    "question_text_en": "Which of the following ions is colourless in aqueous solution?",
+    "question_text_ta": "பின்வரும் அயனிகளில் நீர்க்கரைசலில் நிறமற்றதாக இருப்பது எது?",
+    "options": [
+      { "key": "A", "text": "$\\text{Ti}^{3+}$" },
+      { "key": "B", "text": "$\\text{Cu}^{2+}$" },
+      { "key": "C", "text": "$\\text{Sc}^{3+}$" },
+      { "key": "D", "text": "$\\text{Fe}^{2+}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "$\\text{Sc}^{3+}$ has an empty $3d^0$ configuration with zero unpaired electrons, so $d\\text{-}d$ electronic transitions cannot occur and its aqueous solution is colourless (whereas $\\text{Ti}^{3+}$ is $3d^1$, $\\text{Cu}^{2+}$ is $3d^9$, and $\\text{Fe}^{2+}$ is $3d^6$).",
+    "explanation_ta": "$\\text{Sc}^{3+}$ அயனி $3d^0$ எலக்ட்ரான் அமைப்பைப் பெற்றிருப்பதால் இணையாகாத எலக்ட்ரான்கள் இல்லை; எனவே $d\\text{-}d$ இடப்பெயர்ச்சி நிகழாததால் இது நிறமற்றதாக உள்ளது."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2024 tested $\\text{KMnO}_4$ + oxalic acid and 2025 tested $\\text{K}_2\\text{Cr}_2\\text{O}_7$ + $\\text{KI}$. Next logical Book-Back MCQ is $\\text{KMnO}_4$ in neutral/faintly alkaline medium ($\\text{MnO}_4^- \\rightarrow \\text{MnO}_2$).",
+    "question_text_en": "In neutral or faintly alkaline medium, potassium permanganate ($\\text{KMnO}_4$) oxidizes iodide ion ($\\text{I}^-$) to:",
+    "question_text_ta": "நடுநிலை அல்லது லேசான கார ஊடகத்தில், பொட்டாசியம் பெர்மாங்கனேட் ($\\text{KMnO}_4$) அயோடைடு அயனியை ($\\text{I}^-$) எவ்வாறு ஆக்சிஜனேற்றம் அடையச் செய்கிறது?",
+    "options": [
+      { "key": "A", "text": "$\\text{I}_2$" },
+      { "key": "B", "text": "$\\text{IO}_3^-$" },
+      { "key": "C", "text": "$\\text{IO}_4^-$" },
+      { "key": "D", "text": "$\\text{IO}^-$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In neutral or faintly alkaline medium, $\\text{KMnO}_4$ oxidizes iodide ($\\text{I}^-$) to iodate ($\\text{IO}_3^-$): $2\\text{MnO}_4^- + \\text{H}_2\\text{O} + \\text{I}^- \\rightarrow 2\\text{MnO}_2 + 2\\text{OH}^- + \\text{IO}_3^-$ (whereas in acidic medium it oxidizes $\\text{I}^-$ to $\\text{I}_2$).",
+    "explanation_ta": "நடுநிலை அல்லது லேசான கார ஊடகத்தில் $\\text{KMnO}_4$ அயோடைடு அயனியை ($\\text{I}^-$) 'அயோடேட் அயனியாக' ($\\text{IO}_3^-$) ஆக்சிஜனேற்றம் அடையச் செய்கிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2026 tested fac-mer & square planar isomerism, 2021 & 2024 tested coordination number & IUPAC name, 2022 & 2025 tested oxidation number, and 2023 tested magnetic moment. Next prime target is VBT geometry/hybridisation of $[\\text{Ni(CN)}_4]^{2-}$ vs $[\\text{NiCl}_4]^{2-}$ or linkage isomerism.",
+    "question_text_en": "According to Valence Bond Theory (VBT), the hybridisation and geometry of $[\\text{Ni(CN)}_4]^{2-}$ are respectively:",
+    "question_text_ta": "இணைதிற பிணைப்புக் கொள்கையின்படி (VBT), $[\\text{Ni(CN)}_4]^{2-}$ அணைவின் இனக்கலப்பு மற்றும் வடிவம் முறையே :",
+    "options": [
+      { "key": "A", "text": "$sp^3$, tetrahedral ($sp^3$, நான்முகி)" },
+      { "key": "B", "text": "$dsp^2$, square planar ($dsp^2$, தளச்சதுரம்)" },
+      { "key": "C", "text": "$d^2sp^3$, octahedral ($d^2sp^3$, எண்முகி)" },
+      { "key": "D", "text": "$sp^3d^2$, octahedral ($sp^3d^2$, எண்முகி)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In $[\\text{Ni(CN)}_4]^{2-}$, $\\text{Ni}^{2+}$ ($3d^8$) undergoes electron pairing under the influence of the strong-field $\\text{CN}^-$ ligand, vacating one $3d$ orbital to undergo $dsp^2$ hybridisation and form a diamagnetic square planar complex.",
+    "explanation_ta": "வலிமை மிகு ஈனியான $\\text{CN}^-$ முன்னிலையில் $\\text{Ni}^{2+}$ ($3d^8$) எலக்ட்ரான்கள் இரட்டையாகி $dsp^2$ இனக்கலப்பிற்கு உட்படுவதால் $[\\text{Ni(CN)}_4]^{2-}$ 'தளச்சதுர' (square planar) வடிவத்தைப் பெறுகிறது."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Structural isomerism (ionisation, linkage, hydrate, coordination) is heavily tested in Part-II/III and primed for a 1-mark MCQ in 2027.",
+    "question_text_en": "The pair of complexes $[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ and $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ exhibit:",
+    "question_text_ta": "$[\\text{Co(NH}_3)_5\\text{Br}]\\text{SO}_4$ மற்றும் $[\\text{Co(NH}_3)_5\\text{SO}_4]\\text{Br}$ ஆகிய அணைவுச் சேர்மங்கள் வெளிப்படுத்தும் மாற்றியம் :",
+    "options": [
+      { "key": "A", "text": "Linkage isomerism (இணைப்பு மாற்றியம்)" },
+      { "key": "B", "text": "Ionisation isomerism (அயனியாதல் மாற்றியம்)" },
+      { "key": "C", "text": "Hydrate isomerism (நீரேற்ற மாற்றியம்)" },
+      { "key": "D", "text": "Coordination isomerism (அணைவு மாற்றியம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The two complexes have the same molecular formula but exchange an anionic ligand ($\\text{Br}^-$ vs $\\text{SO}_4^{2-}$) between the coordination sphere and the ionization sphere, giving different ions in solution—known as Ionisation isomerism.",
+    "explanation_ta": "இவ்விரு அணைவுகளும் ஒரே மூலக்கூறு வாய்ப்பாட்டைப் பெற்றிருந்தாலும் கரைசலில் வெவ்வேறு அயனிகளைத் தருவதால் இவை 'அயனியாதல் மாற்றியத்தை' (Ionisation isomerism) வெளிப்படுத்துகின்றன."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested BCC packing efficiency, 2021–2023 & 2026 tested crystal defects, 2024 tested monoclinic parameters, and 2025 tested $\\text{CaF}_2$ coordination number. Next prime target is number of atoms per unit cell ($Z$) or radius-edge length relation in FCC/BCC.",
+    "question_text_en": "The total number of atoms present per unit cell in a Face Centred Cubic (FCC) lattice is:",
+    "question_text_ta": "முகப்புமைய கனச்சதுர (FCC) அலகுக்கூட்டில் காணப்படும் மொத்த அணுக்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$6$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In an FCC unit cell, there are $8$ corner atoms (each contributing $\\frac{1}{8}$) and $6$ face-centred atoms (each contributing $\\frac{1}{2}$): $N = \\left(8 \\times \\frac{1}{8}\\right) + \\left(6 \\times \\frac{1}{2}\\right) = 1 + 3 = 4$.",
+    "explanation_ta": "முகப்புமைய கனச்சதுர (FCC) அலகுக்கூட்டில் உள்ள மொத்த அணுக்களின் எண்ணிக்கை $N = \\left(8 \\times \\frac{1}{8}\\right) + \\left(6 \\times \\frac{1}{2}\\right) = 1 + 3 = 4$ ஆகும்."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2026 tested Frenkel defect density. Expect Schottky defect example ($\\text{AgBr}$ shows both Schottky and Frenkel defects).",
+    "question_text_en": "Which of the following ionic crystals exhibits BOTH Schottky and Frenkel defects?",
+    "question_text_ta": "பின்வரும் அயனிப் படிகங்களில் ஷாட்கி மற்றும் ஃபிரங்கல் ஆகிய இரு குறைபாடுகளையும் காட்டுவது எது?",
+    "options": [
+      { "key": "A", "text": "$\\text{NaCl}$" },
+      { "key": "B", "text": "$\\text{CsCl}$" },
+      { "key": "C", "text": "$\\text{AgBr}$" },
+      { "key": "D", "text": "$\\text{ZnS}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Silver bromide ($\\text{AgBr}$) exhibits both Schottky defect (due to equal cation/anion vacancies) and Frenkel defect (due to the small size of the $\\text{Ag}^+$ ion moving into interstitial sites).",
+    "explanation_ta": "சில்வர் புரோமைடு ($\\text{AgBr}$) ஷாட்கி மற்றும் ஃபிரங்கல் ஆகிய இரு படிகக் குறைபாடுகளையும் வெளிப்படுத்துகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2024 repeated $k$ unit ($\\text{s}^{-1}$), 2021 tested Arrhenius plot, 2022 & 2026 tested half-life, 2023 tested activation energy, and 2025 tested stoichiometric rate. Next prime target is unit of zero-order or second-order rate constant.",
+    "question_text_en": "The unit of rate constant $k$ for a zero-order reaction is:",
+    "question_text_ta": "பூஜ்ஜிய வகை வினையின் வினைவேக மாறிலி $k$-இன் அலகு :",
+    "options": [
+      { "key": "A", "text": "$\\text{s}^{-1}$" },
+      { "key": "B", "text": "$\\text{mol L}^{-1}\\text{ s}^{-1}$" },
+      { "key": "C", "text": "$\\text{L mol}^{-1}\\text{ s}^{-1}$" },
+      { "key": "D", "text": "$\\text{L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For a zero-order reaction ($n = 0$), $\\text{Rate} = k[A]^0 = k$, so the unit of rate constant $k$ is identical to the unit of reaction rate: $\\text{mol L}^{-1}\\text{ s}^{-1}$.",
+    "explanation_ta": "பூஜ்ஜிய வகை வினையில் வினைவேக மாறிலி $k$-இன் அலகு வினைவேகத்தின் அலகிற்குச் சமமாக $\\text{mol L}^{-1}\\text{ s}^{-1}$ ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Half-life dependence on initial concentration ($t_{1/2} \\propto [A_0]^{1-n}$) is a core Samacheer Kalvi Book-Back MCQ.",
+    "question_text_en": "For a first-order reaction, the half-life period ($t_{1/2}$) is:",
+    "question_text_ta": "முதல் வகை வினையின் அரை வாழ் காலம் ($t_{1/2}$) :",
+    "options": [
+      { "key": "A", "text": "directly proportional to initial concentration (தொடக்கச் செறிவிற்கு நேர்த்தகவில் இருக்கும்)" },
+      { "key": "B", "text": "inversely proportional to initial concentration (தொடக்கச் செறிவிற்கு எதிர்த்தகவில் இருக்கும்)" },
+      { "key": "C", "text": "independent of initial concentration (தொடக்கச் செறிவைச் சார்ந்ததல்ல)" },
+      { "key": "D", "text": "proportional to square of initial concentration (தொடக்கச் செறிவின் இருமடிக்கு நேர்த்தகவில் இருக்கும்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "For a first-order reaction, $t_{1/2} = \\frac{0.693}{k}$, which depends only on the rate constant $k$ and is completely independent of the initial reactant concentration $[A_0]$.",
+    "explanation_ta": "முதல் வகை வினையின் அரை வாழ் காலம் $t_{1/2} = \\frac{0.693}{k}$ என்பதால் இது வினைபடுபொருளின் தொடக்கச் செறிவைச் சார்ந்ததல்ல (independent of initial concentration)."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 & 2022 tested Bronsted conjugate pairs, 2021 tested $\\text{pH}=0$, 2023 tested common ion effect, 2025 tested $K_w$ at $40^\\circ\\text{C}$, and 2026 tested $\\text{pH}$ of weak acid-strong base salt. Next prime target is Solubility Product ($K_{sp}$) relation for $\\text{AB}_2$ or $\\text{A}_2\\text{B}_3$ type salts.",
+    "question_text_en": "If $s$ is the molar solubility of $\\text{Ag}_2\\text{CrO}_4$ in water, its solubility product $K_{sp}$ is given by:",
+    "question_text_ta": "நீரில் $\\text{Ag}_2\\text{CrO}_4$-இன் மோலார் கரைதிறன் $s$ எனில், அதன் கரைதிறன் பெருக்கம் $K_{sp}$ :",
+    "options": [
+      { "key": "A", "text": "$s^2$" },
+      { "key": "B", "text": "$4s^3$" },
+      { "key": "C", "text": "$27s^4$" },
+      { "key": "D", "text": "$108s^5$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$\\text{Ag}_2\\text{CrO}_4(s) \\rightleftharpoons 2\\text{Ag}^+(aq) + \\text{CrO}_4^{2-}(aq)$. Here $[\\text{Ag}^+] = 2s$ and $[\\text{CrO}_4^{2-}] = s$, so $K_{sp} = (2s)^2(s) = 4s^3$.",
+    "explanation_ta": "$\\text{Ag}_2\\text{CrO}_4 \\rightleftharpoons 2\\text{Ag}^+ + \\text{CrO}_4^{2-}$. எனவே கரைதிறன் பெருக்கம் $K_{sp} = (2s)^2(s) = 4s^3$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2026 tested weak acid + strong base salt $\\text{pH}$. Expect the complementary strong acid + weak base salt ($\\text{NH}_4\\text{Cl}$) $\\text{pH}$ formula.",
+    "question_text_en": "Which of the following aqueous salt solutions will have a $\\text{pH}$ less than $7$?",
+    "question_text_ta": "பின்வரும் உப்பு நீர்க்கரைசல்களில் எதன் $\\text{pH}$ மதிப்பு $7$-ஐ விடக் குறைவாக இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "$\\text{NaCl}$" },
+      { "key": "B", "text": "$\\text{CH}_3\\text{COONa}$" },
+      { "key": "C", "text": "$\\text{NH}_4\\text{Cl}$" },
+      { "key": "D", "text": "$\\text{Na}_2\\text{CO}_3$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Ammonium chloride ($\\text{NH}_4\\text{Cl}$) is a salt of a strong acid ($\\text{HCl}$) and a weak base ($\\text{NH}_4\\text{OH}$). Cationic hydrolysis produces excess $\\text{H}_3\\text{O}^+$ ions, making the solution acidic ($\\text{pH} < 7$).",
+    "explanation_ta": "அம்மோனியம் குளோரைடு ($\\text{NH}_4\\text{Cl}$) வலிமை மிகு அமிலம் ($\\text{HCl}$) மற்றும் வலிமை குறைந்த காரம் ($\\text{NH}_4\\text{OH}$) ஆகியவற்றால் உருவான உப்பு என்பதால் இதன் நீர்க்கரைசல் அமிலத்தன்மை கொண்டது ($\\text{pH} < 7$)."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2021, 2022 & 2025 repeated Faraday constant, 2023 tested SHE emf, 2024 tested primary cells, and 2026 tested molar conductivity numerical. Next prime target is Kohlrausch's law or effect of dilution on specific vs molar conductivity.",
+    "question_text_en": "On dilution of an electrolytic solution, specific conductance ($\\kappa$) ________ and molar conductance ($\\Lambda_m$) ________.",
+    "question_text_ta": "ஒரு மின்பகுளிக் கரைசலை நீர்க்கச் செய்யும்போது, நியம கடத்துத்திறன் ($\\kappa$) ________ மற்றும் மோலார் கடத்துத்திறன் ($\\Lambda_m$) ________.",
+    "options": [
+      { "key": "A", "text": "increases, decreases (அதிகரிக்கிறது, குறைகிறது)" },
+      { "key": "B", "text": "decreases, increases (குறைகிறது, அதிகரிக்கிறது)" },
+      { "key": "C", "text": "increases, increases (அதிகரிக்கிறது, அதிகரிக்கிறது)" },
+      { "key": "D", "text": "decreases, decreases (குறைகிறது, குறைகிறது)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Upon dilution, the number of ions per unit volume decreases, so specific conductance ($\\kappa$) decreases; however, the total volume containing $1\\text{ mole}$ of electrolyte increases significantly, so molar conductance ($\\Lambda_m = \\kappa \\cdot V$) increases.",
+    "explanation_ta": "கரைசலை நீர்க்கச் செய்யும்போது ஓரலகு பருமனில் உள்ள அயனிகளின் எண்ணிக்கை குறைவதால் நியம கடத்துத்திறன் ($\\kappa$) குறைகிறது; ஆனால் $1$ மோல் மின்பகுளியைக் கொண்ட கரைசலின் பருமன் அதிகரிப்பதால் மோலார் கடத்துத்திறன் ($\\Lambda_m$) அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Faraday's first law mass/charge calculation is a high-frequency Samacheer Kalvi MCQ.",
+    "question_text_en": "How many Faradays of electricity are required to deposit $1\\text{ mole}$ of aluminium from molten $\\text{Al}_2\\text{O}_3$?",
+    "question_text_ta": "உருகிய $\\text{Al}_2\\text{O}_3$-இலிருந்து $1$ மோல் அலுமினியத்தைப் படிய வைக்கத் தேவைப்படும் மின்னூட்டத்தின் அளவு எத்தனை ஃபாரடேக்கள்?",
+    "options": [
+      { "key": "A", "text": "$1\\text{ F}$" },
+      { "key": "B", "text": "$2\\text{ F}$" },
+      { "key": "C", "text": "$3\\text{ F}$" },
+      { "key": "D", "text": "$6\\text{ F}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The reduction half-reaction is $\\text{Al}^{3+} + 3e^- \\rightarrow \\text{Al}(s)$. Since $3\\text{ moles}$ of electrons are needed per mole of $\\text{Al}$, $3\\text{ Faradays}$ ($3\\text{ F}$) of electricity are required.",
+    "explanation_ta": "ஒடுக்க அரைவினை: $\\text{Al}^{3+} + 3e^- \\rightarrow \\text{Al}(s)$. $1$ மோல் அலுமினியத்தைப் படிய வைக்க $3$ மோல் எலக்ட்ரான்கள் தேவைப்படுவதால் $3\\text{ F}$ மின்னூட்டம் தேவைப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Unit 10 is the #1 most tested unit in Chemistry (8 questions in 6 years!). 2025 & 2026 tested Hardy-Schulze coagulation, and 2021–2023 tested colloid types. Next prime target is physisorption vs chemisorption enthalpy ($\\Delta H_{\\text{ads}}$) or Freundlich isotherm.",
+    "question_text_en": "Which of the following is a characteristic of physical adsorption (physisorption)?",
+    "question_text_ta": "பின்வருவனவற்றுள் இயற்புறப்பரப்பு கவர்தலின் (Physisorption) பண்பு எது?",
+    "options": [
+      { "key": "A", "text": "High heat of adsorption ($200\\text{–}400\\text{ kJ mol}^{-1}$) (அதிக பரப்பு கவர்தல் வெப்பம்)" },
+      { "key": "B", "text": "Irreversible in nature (மீளாத் தன்மை கொண்டது)" },
+      { "key": "C", "text": "Increases with increase in temperature (வெப்பநிலை அதிகரிக்கும்போது அதிகரிக்கிறது)" },
+      { "key": "D", "text": "Forms multimolecular layers at high pressure (அதிக அழுத்தத்தில் பல மூலக்கூறு அடுக்குகளை உருவாக்குகிறது)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Physisorption involves weak van der Waals forces with low enthalpy of adsorption ($20\\text{–}40\\text{ kJ mol}^{-1}$), is reversible, decreases with temperature, and forms multimolecular layers on the adsorbent surface under high pressure.",
+    "explanation_ta": "இயற்புறப்பரப்பு கவர்தல் வலிமை குறைந்த வாண்டர்வால்ஸ் விசைகளால் நிகழ்வதால் அதிக அழுத்தத்தில் பல மூலக்கூறு அடுக்குகளை (multimolecular layers) உருவாக்குகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Enzyme catalysis (invertase, zymase, urease) is a classic Book-Back MCQ in Chapter 10.",
+    "question_text_en": "The enzyme that converts glucose into ethyl alcohol and carbon dioxide is:",
+    "question_text_ta": "குளுக்கோஸை எத்தில் ஆல்கஹால் மற்றும் கார்பன் டை ஆக்சைடாக மாற்றும் நொதி :",
+    "options": [
+      { "key": "A", "text": "Invertase (இன்வர்டேஸ்)" },
+      { "key": "B", "text": "Zymase (சைமேஸ்)" },
+      { "key": "C", "text": "Diastase (டயாஸ்டேஸ்)" },
+      { "key": "D", "text": "Urease (யூரியேஸ்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Zymase (present in yeast) catalyzes the fermentation of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) into ethanol ($2\\text{C}_2\\text{H}_5\\text{OH}$) and carbon dioxide ($2\\text{CO}_2$). (Invertase hydrolyzes sucrose into glucose and fructose).",
+    "explanation_ta": "ஈஸ்ட்டில் உள்ள 'சைமேஸ்' (Zymase) நொதி குளுக்கோஸை எத்தில் ஆல்கஹால் மற்றும் கார்பன் டை ஆக்சைடாக நொதிக்கச் செய்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Williamson synthesis, 2021 tested Phenol + neutral $\\text{FeCl}_3$, 2022 tested glycol + $\\text{HIO}_4$, 2025 tested nitrophenol acidity, and 2026 tested Lucas reagent. Next prime target is Reimer-Tiemann / Kolbe reaction product or Victor Meyer test colours.",
+    "question_text_en": "In the Victor Meyer's test, a primary alcohol gives a ________ colouration upon addition of excess $\\text{KOH}$.",
+    "question_text_ta": "விக்டர் மேயர் சோதனையில், ஓரிணைய ஆல்கஹால் அதிகளவு $\\text{KOH}$ சேர்க்கும்போது தரும் நிறம் :",
+    "options": [
+      { "key": "A", "text": "Blood red (இரத்தச் சிவப்பு)" },
+      { "key": "B", "text": "Blue (நீலம்)" },
+      { "key": "C", "text": "Colourless (நிறமற்றது)" },
+      { "key": "D", "text": "Violet (ஊதா)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Victor Meyer's test, primary alcohols form nitrolic acid which dissolves in alkali to give a blood red colour, secondary alcohols give a blue colour (pseudonitrole), and tertiary alcohols remain colourless (RBC rule).",
+    "explanation_ta": "விக்டர் மேயர் சோதனையில் ஓரிணைய ஆல்கஹால் இரத்தச் சிவப்பு (Blood red) நிறத்தையும், ஈரிணைய ஆல்கஹால் நீல நிறத்தையும் தருகின்றன; மூவிணைய ஆல்கஹால் நிறமற்றதாக இருக்கும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Reimer-Tiemann reaction (phenol + $\\text{CHCl}_3$ + $\\text{NaOH} \\rightarrow$ salicylaldehyde) is one of the highest-frequency organic conversions in TN Board exams.",
+    "question_text_en": "When phenol is treated with chloroform ($\\text{CHCl}_3$) and aqueous $\\text{NaOH}$ followed by acidification, the major product formed is:",
+    "question_text_ta": "பீனால், குளோரோஃபார்ம் ($\\text{CHCl}_3$) மற்றும் நீர்த்த $\\text{NaOH}$ உடன் வினைபுரிந்து அமிலமாக்கப்படும்போது உருவாகும் முதன்மை விளைபொருள் :",
+    "options": [
+      { "key": "A", "text": "Salicylic acid (சாலிசிலிக் அமிலம்)" },
+      { "key": "B", "text": "Salicylaldehyde (சாலிசிலால்டிஹைடு)" },
+      { "key": "C", "text": "Benzoic acid (பென்சாயிக் அமிலம்)" },
+      { "key": "D", "text": "Picric acid (பிக்ரிக் அமிலம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "This is the Reimer-Tiemann reaction, which introduces a formyl ($-\\text{CHO}$) group at the ortho position of phenol to yield 2-hydroxybenzaldehyde (Salicylaldehyde).",
+    "explanation_ta": "ரீமர்-டீமன் வினையில் பீனால் குளோரோஃபார்ம் மற்றும் $\\text{NaOH}$ உடன் வினைபுரிந்து 'சாலிசிலால்டிஹைடை' (Salicylaldehyde) முதன்மை விளைபொருளாகத் தருகிறது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2022 & 2024 repeated cyanohydrin nucleophilic addition, 2023 tested DIBAL-H, 2025 tested $\\text{PCl}_5$, and 2026 tested formaldehyde + $\\text{NH}_3$ (urotropine). Next prime target is HVZ reaction ($\\alpha$-halogenation) or Cannizzaro / Aldol requirement.",
+    "question_text_en": "Which of the following compounds does NOT undergo Aldol condensation?",
+    "question_text_ta": "பின்வரும் சேர்மங்களில் ஆல்டால் குறுக்க வினைக்கு உட்படாத சேர்மம் எது?",
+    "options": [
+      { "key": "A", "text": "Acetaldehyde (அசிட்டால்டிஹைடு)" },
+      { "key": "B", "text": "Acetone (அசிட்டோன்)" },
+      { "key": "C", "text": "Benzaldehyde (பென்சால்டிஹைடு)" },
+      { "key": "D", "text": "Propanal (புரப்பனல்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Aldol condensation requires at least one $\\alpha$-hydrogen atom. Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) has no $\\alpha$-hydrogen atom and therefore does not undergo Aldol condensation (instead it undergoes Cannizzaro reaction).",
+    "explanation_ta": "ஆல்டால் குறுக்க வினைக்கு குறைந்தபட்சம் ஒரு $\\alpha$-ஹைட்ரஜன் அணு அவசியம். பென்சால்டிஹைடில் ($\\text{C}_6\\text{H}_5\\text{CHO}$) $\\alpha$-ஹைட்ரஜன் இல்லாததால் இது ஆல்டால் குறுக்க வினைக்கு உட்படாது."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Hell-Volhard-Zelinsky (HVZ) reaction is a staple Book-Back MCQ in Chapter 12.",
+    "question_text_en": "Carboxylic acids having an $\\alpha$-hydrogen are halogenated at the $\\alpha$-position on treatment with chlorine or bromine in the presence of small amount of red phosphorus. This reaction is called:",
+    "question_text_ta": "$\\alpha$-ஹைட்ரஜன் கொண்ட கார்பாக்சிலிக் அமிலங்கள் சிறிதளவு சிவப்பு பாஸ்பரஸ் முன்னிலையில் குளோரின் அல்லது புரோமினுடன் வினைபுரிந்து $\\alpha$-ஹேலோ அமிலங்களைத் தரும் வினை :",
+    "options": [
+      { "key": "A", "text": "Kolbe's reaction (கோல்ப் வினை)" },
+      { "key": "B", "text": "Hell-Volhard-Zelinsky (HVZ) reaction (ஹெல்-வோல்ஹார்ட்-செலின்ஸ்கி வினை)" },
+      { "key": "C", "text": "Perkin's reaction (பெர்க்கின் வினை)" },
+      { "key": "D", "text": "Rosenmund reduction (ரோசன்முண்ட் ஒடுக்கம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The $\\alpha$-halogenation of aliphatic carboxylic acids containing $\\alpha$-hydrogens using $\\text{X}_2 / \\text{Red P}$ followed by hydrolysis is known as the Hell-Volhard-Zelinsky (HVZ) reaction.",
+    "explanation_ta": "சிவப்பு பாஸ்பரஸ் முன்னிலையில் $\\alpha$-ஹைட்ரஜன் கொண்ட கார்பாக்சிலிக் அமிலங்கள் ஹேலஜனேற்றம் அடையும் வினை 'ஹெல்-வோல்ஹார்ட்-செலின்ஸ்கி (HVZ) வினை' எனப்படும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Thorpe condensation, 2022 & 2026 tested nitrobenzene reduction/diazotisation, 2023 tested Schiff's base, 2024 tested acetanilide, and 2025 tested secondary amine + $\\text{HNO}_2$. Next prime target is basicity order of methyl/ethyl amines in aqueous phase or Carbylamine test.",
+    "question_text_en": "Which of the following amines gives a foul-smelling isocyanide on heating with chloroform and alcoholic $\\text{KOH}$ (Carbylamine test)?",
+    "question_text_ta": "பின்வரும் அமீன்களில் எது குளோரோஃபார்ம் மற்றும் ஆல்கஹால் கலந்த $\\text{KOH}$ உடன் வெப்பப்படுத்தும்போது அருவருக்கத்தக்க மணமுடைய ஐசோசயனைடைத் தருகிறது (கார்பைலமீன் சோதனை)?",
+    "options": [
+      { "key": "A", "text": "N-methylaniline (N-மெத்தில் அனிலீன்)" },
+      { "key": "B", "text": "Trimethylamine (டிரைமெத்திலமீன்)" },
+      { "key": "C", "text": "Aniline (அனிலீன்)" },
+      { "key": "D", "text": "Diethylamine (டைஎத்திலமீன்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Carbylamine test is given exclusively by primary ($1^\\circ$) aliphatic and aromatic amines. Among the options, only Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is a primary amine (producing phenyl isocyanide).",
+    "explanation_ta": "ஓரிணைய ($1^\\circ$) அமீன்கள் மட்டுமே கார்பைலமீன் சோதனையைத் தரும். கொடுக்கப்பட்டுள்ளவற்றில் 'அனிலீன்' ($\n\\text{C}_6\\text{H}_5\\text{NH}_2$) மட்டுமே ஓரிணைய அமீன் ஆகும்."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Basic strength of aliphatic amines in aqueous solution ($2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$ for methylamines) is one of the most tested Book-Back MCQs in Chapter 13.",
+    "question_text_en": "In aqueous solution, the correct decreasing order of basic strength among methyl-substituted amines is:",
+    "question_text_ta": "நீர்க்கரைசலில் மெத்தில் பதிலீடு செய்யப்பட்ட அமீன்களின் காரத்தன்மை இறங்கு வரிசை :",
+    "options": [
+      { "key": "A", "text": "$(\\text{CH}_3)_3\\text{N} > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$" },
+      { "key": "B", "text": "$(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$" },
+      { "key": "C", "text": "$\\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$" },
+      { "key": "D", "text": "$\\text{NH}_3 > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Due to the combined effects of $+I$ inductive effect, solvation (hydration) energy, and steric hindrance in water, the basic strength of methylamines follows the order: $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$ ($2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$).",
+    "explanation_ta": "நீர்க்கரைசலில் $+I$ விளைவு, நீரேற்ற ஆற்றல் மற்றும் கொள்ளிடத் தடை ஆகியவற்றின் கூட்டு விளைவால் மெத்தில் அமீன்களின் காரத்தன்மை வரிசை $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$ ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested Vitamin $\\text{B}_2$ (Cheilosis), 2021, 2023 & 2024 tested DNA/RNA bases, 2022 tested achiral Glycine, 2025 tested protein secondary structure, and 2026 tested Anomers. Next prime target is non-reducing sugar (Sucrose) or Vitamin deficiency diseases (Scurvy / Rickets / Pernicious anaemia).",
+    "question_text_en": "Which one of the following carbohydrates is a non-reducing sugar?",
+    "question_text_ta": "பின்வரும் கார்போஹைட்ரேட்டுகளில் ஒடுக்காச் சர்க்கரை (Non-reducing sugar) எது?",
+    "options": [
+      { "key": "A", "text": "Glucose (குளுக்கோஸ்)" },
+      { "key": "B", "text": "Maltose (மால்டோஸ்)" },
+      { "key": "C", "text": "Lactose (லாக்டோஸ்)" },
+      { "key": "D", "text": "Sucrose (சுக்ரோஸ்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In Sucrose, the glycosidic linkage is formed between $\\text{C}_1$ of $\\alpha\\text{-D-glucose}$ and $\\text{C}_2$ of $\\beta\\text{-D-fructose}$, leaving no free hemiacetal or hemiketal group; hence Sucrose is a non-reducing sugar.",
+    "explanation_ta": "சுக்ரோஸில் குளுக்கோஸின் $\\text{C}_1$ மற்றும் ஃபிரக்டோஸின் $\\text{C}_2$ ஆகிய இரு வினைத்திறன் கார்பன்களும் கிளைக்கோசைடிக் பிணைப்பில் ஈடுபட்டுள்ளதால் தனித்த ஆல்டிஹைடு/கீட்டோ தொகுதி இல்லை; எனவே சுக்ரோஸ் ஒரு 'ஒடுக்காச் சர்க்கரை' (non-reducing sugar) ஆகும்."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Deficiency of Vitamin $\\text{B}_{12}$ (Pernicious anaemia) and Vitamin $\\text{C}$ (Scurvy) are standard Samacheer Kalvi Book-Back MCQs.",
+    "question_text_en": "Deficiency of Vitamin $\\text{B}_{12}$ (Cobalamin) leads to:",
+    "question_text_ta": "வைட்டமின் $\\text{B}_{12}$ (கோபாலமின்) குறைபாட்டால் ஏற்படும் நோய் :",
+    "options": [
+      { "key": "A", "text": "Scurvy (ஸ்கர்வி)" },
+      { "key": "B", "text": "Rickets (ரிக்கெட்ஸ்)" },
+      { "key": "C", "text": "Pernicious anaemia (பெர்னிசியஸ் இரத்த சோகை)" },
+      { "key": "D", "text": "Beri-beri (பெரி-பெரி)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Vitamin $\\text{B}_{12}$ (cyanocobalamin) is essential for red blood cell formation; its deficiency causes Pernicious anaemia.",
+    "explanation_ta": "வைட்டமின் $\\text{B}_{12}$ குறைபாட்டால் இரத்த சிவப்பணுக்கள் உற்பத்தி பாதிக்கப்பட்டு 'பெர்னிசியஸ் இரத்த சோகை' (Pernicious anaemia) ஏற்படுகிறது."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "2020 tested tranquilizers/anaesthetics, 2023 tested Milk of Magnesia, 2024 tested Aspirin, 2025 tested Teflon monomer, and 2026 tested Antagonists. Next prime target is biodegradable polymers (PHBV / Nylon-2-nylon-6) or artificial sweeteners (Aspartame / Saccharin).",
+    "question_text_en": "Which of the following is a biodegradable polymer?",
+    "question_text_ta": "பின்வருவனவற்றுள் உயிரி சிதைவடையும் பலபடி (Biodegradable polymer) எது?",
+    "options": [
+      { "key": "A", "text": "PVC (பாலிவினைல் குளோரைடு)" },
+      { "key": "B", "text": "Nylon-6,6 (நைலான்-6,6)" },
+      { "key": "C", "text": "PHBV (பாலி-$\\beta$-ஹைட்ராக்சி பியூட்டிரேட்-கோ-$\\beta$-ஹைட்ராக்சி வேலரேட்)" },
+      { "key": "D", "text": "Bakelite (பேக்கலைட்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "PHBV (Poly-$\\beta$-hydroxybutyrate-co-$\\beta$-hydroxyvalerate) and Nylon-2-nylon-6 are biodegradable polymers that undergo bacterial degradation in the environment.",
+    "explanation_ta": "PHBV (Poly-$\\beta$-hydroxybutyrate-co-$\\beta$-hydroxyvalerate) என்பது நுண்ணுயிரிகளால் சிதைக்கப்படும் 'உயிரி சிதைவடையும் பலபடியாகும்' (Biodegradable polymer)."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PREDICTED",
+    "exam_year": "Predicted 2027",
+    "pattern_note": "Soaps vs detergents or food preservatives / artificial sweeteners (Alitame / Aspartame) are remaining high-yield Book-Back MCQs in Chapter 15.",
+    "question_text_en": "Which of the following artificial sweetening agents is unstable at cooking temperatures and therefore used only in cold foods and soft drinks?",
+    "question_text_ta": "பின்வரும் செயற்கை இனிப்பூட்டிகளில் சமையல் வெப்பநிலையில் நிலைப்புத்தன்மையற்றதால் குளிர்பானங்கள் மற்றும் குளிர்ந்த உணவுகளில் மட்டுமே பயன்படுத்தப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Saccharin (சாக்கரின்)" },
+      { "key": "B", "text": "Aspartame (அஸ்பார்டேம்)" },
+      { "key": "C", "text": "Sucralose (சுக்ரலோஸ்)" },
+      { "key": "D", "text": "Alitame (அலிடேம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Aspartame (methyl ester of dipeptide formed from aspartic acid and phenylalanine) decomposes at cooking temperatures, so its use is limited to cold foods and soft drinks.",
+    "explanation_ta": "அஸ்பார்டேம் (Aspartame) சமையல் வெப்பநிலையில் சிதைவடைந்து விடுவதால் குளிர்ந்த உணவுகள் மற்றும் குளிர்பானங்களில் மட்டுமே பயன்படுத்தப்படுகிறது."
+  }
+]

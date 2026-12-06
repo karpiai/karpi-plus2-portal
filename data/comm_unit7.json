@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Which is the oldest stock exchange in the world?",
+    "question_text_ta": "உலகின் மிகப்பழமையான பங்குச் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Amsterdam Stock Exchange (ஆம்ஸ்டர்டாம் பங்குச் சந்தை)" },
+      { "key": "B", "text": "London Stock Exchange" },
+      { "key": "C", "text": "Bombay Stock Exchange" },
+      { "key": "D", "text": "New York Stock Exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Amsterdam Stock Exchange (established in 1602 by the Dutch East India Company / VOC) is considered the oldest stock exchange in the world.",
+    "explanation_ta": "1602 ஆம் ஆண்டு டச்சு கிழக்கிந்திய நிறுவனத்தால் (VOC) தொடங்கப்பட்ட ஆம்ஸ்டர்டாம் பங்குச் சந்தையே உலகின் மிகப்பழமையான பங்குச் சந்தையாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "How many recognized stock exchanges are there in India according to the textbook?",
+    "question_text_ta": "பாடப்புத்தகத்தின்படி இந்தியாவில் உள்ள அங்கீகரிக்கப்பட்ட பங்குச் சந்தைகளின் எண்ணிக்கை எத்தனை?",
+    "options": [
+      { "key": "A", "text": "24 (24 பங்குச் சந்தைகள்)" },
+      { "key": "B", "text": "21" },
+      { "key": "C", "text": "20" },
+      { "key": "D", "text": "25" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to the Tamil Nadu State Board Class 12 textbook evaluation, there are 24 recognized stock exchanges in the country.",
+    "explanation_ta": "தமிழ்நாடு மேல்நிலை வணிகவியல் பாடப்புத்தக மதிப்பீட்டின்படி இந்தியாவில் 24 அங்கீகரிக்கப்பட்ட பங்குச் சந்தைகள் உள்ளன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Jobbers transact in a stock exchange exclusively for:",
+    "question_text_ta": "பங்குச் சந்தையில் தரகர்கள் (Jobbers) யாருக்காக பரிவர்த்தனை செய்கிறார்கள்?",
+    "options": [
+      { "key": "A", "text": "Their own transactions (தங்கள் சொந்தக் கணக்கில் வர்த்தகம் செய்ய)" },
+      { "key": "B", "text": "Their general clients" },
+      { "key": "C", "text": "Other non-member public" },
+      { "key": "D", "text": "Government departments" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Jobbers are independent professional dealers on the stock exchange who buy and sell securities on their own account and cannot deal directly with the general public.",
+    "explanation_ta": "ஜாப்பர்கள் (Jobbers) பங்குச் சந்தையின் வர்த்தகர்கள் ஆவர்; இவர்கள் பொதுமக்களுடன் நேரடியாகத் தொடர்பு கொள்ளாமல் தங்கள் சொந்தக் கணக்கில் மட்டுமே பத்திரங்களை வாங்கி விற்கின்றனர்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "A pessimistic speculator who expects prices of securities to fall in the future is called a:",
+    "question_text_ta": "எதிர்காலத்தில் பத்திரங்களின் விலை குறையும் என்று எதிர்பார்க்கும் அவநம்பிக்கை கொண்ட ஊக வணிகர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Bear / Mandiwala (கரடி / மண்டிவாலா)" },
+      { "key": "B", "text": "Bull / Tejiwala" },
+      { "key": "C", "text": "Stag" },
+      { "key": "D", "text": "Lame Duck" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Bear (or Mandiwala) is a pessimistic speculator who expects prices to decline and sells securities forward to buy them back later at a lower price.",
+    "explanation_ta": "விலை வீழ்ச்சியடையும் என எதிர்பார்த்து பத்திரங்களை விற்று, பின்னர் குறைந்த விலையில் வாங்கி இலாபம் ஈட்ட நினைக்கும் அவநம்பிக்கையாளர் கரடி (Bear) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "An optimistic speculator who expects prices of securities to rise in the future is called a:",
+    "question_text_ta": "எதிர்காலத்தில் பத்திரங்களின் விலை உயரும் என்று எதிர்பார்க்கும் நன்னம்பிக்கை கொண்ட ஊக வணிகர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Bull / Tejiwala (காளை / தேஜிவாலா)" },
+      { "key": "B", "text": "Bear" },
+      { "key": "C", "text": "Stag" },
+      { "key": "D", "text": "Lame Duck" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Bull (or Tejiwala) is an optimistic speculator who buys securities in anticipation of a future price rise to sell them at a handsome profit.",
+    "explanation_ta": "விலை உயரும் என்று எதிர்பார்த்து பத்திரங்களை வாங்கி குவித்து, பின்னர் அதிக விலைக்கு விற்று இலாபம் பார்க்க நினைக்கும் நன்னம்பிக்கையாளர் காளை (Bull) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "What was the original name of the first stock exchange established in India (Bombay)?",
+    "question_text_ta": "இந்தியாவில் (பம்பாய்) அமைக்கப்பட்ட முதல் பங்குச் சந்தையின் தொடக்கப் பெயர் என்ன?",
+    "options": [
+      { "key": "A", "text": "The Native Shares and Stock Brokers Association (தி நேட்டிவ் ஷேர்ஸ் அண்ட் ஸ்டாக் புரோக்கர்ஸ் அசோசியேஷன்)" },
+      { "key": "B", "text": "National Stock Exchange" },
+      { "key": "C", "text": "Royal Stock Exchange of Bombay" },
+      { "key": "D", "text": "East India Share Association" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The first stock exchange in India was established in 1875 under the name 'The Native Shares and Stock Brokers Association', which later became the Bombay Stock Exchange (BSE).",
+    "explanation_ta": "1875-ல் இந்தியாவில் அமைக்கப்பட்ட முதல் பங்குச் சந்தை 'தி நேட்டிவ் ஷேர்ஸ் அண்ட் ஸ்டாக் புரோக்கர்ஸ் அசோசியேஷன்' ஆகும்; இதுவே பின்னர் மும்பை பங்குச் சந்தையாக (BSE) மாறியது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "In which year did the Government of India grant recognized permanent status to the Bombay Stock Exchange under the SCRA 1956?",
+    "question_text_ta": "பத்திர ஒப்பந்தங்கள் (முறைப்படுத்துதல்) சட்டம் 1956-ன் கீழ் பம்பாய் பங்குச் சந்தைக்கு இந்திய அரசால் எந்த ஆண்டு நிரந்தர அங்கீகாரம் வழங்கப்பட்டது?",
+    "options": [
+      { "key": "A", "text": "1957 (31 ஆகஸ்ட் 1957)" },
+      { "key": "B", "text": "1956" },
+      { "key": "C", "text": "1992" },
+      { "key": "D", "text": "1947" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Government of India recognized the Bombay Stock Exchange on August 31, 1957 under the Securities Contracts (Regulation) Act, 1956.",
+    "explanation_ta": "பத்திர ஒப்பந்தங்கள் முறைப்படுத்துதல் சட்டம் 1956-ன் கீழ், ஆகஸ்ட் 31, 1957 அன்று பம்பாய் பங்குச் சந்தைக்கு இந்திய அரசால் சட்டபூர்வ அங்கீகாரம் வழங்கப்பட்டது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Who defined stock exchange as 'privately organized markets which are used to facilitate trading in securities'?",
+    "question_text_ta": "'பத்திரங்களின் வர்த்தகத்தை எளிதாக்க உதவும் வகையில் தனியாரால் ஒழுங்கமைக்கப்பட்ட சந்தைகளே பங்குச் சந்தைகள்' என வரையறுத்தவர்கள் யார்?",
+    "options": [
+      { "key": "A", "text": "Husband and Dockerary (ஹஸ்பண்ட் மற்றும் டாக்கரே)" },
+      { "key": "B", "text": "Arun K. Datta" },
+      { "key": "C", "text": "Eugene F. Brigham" },
+      { "key": "D", "text": "Henry Fayol" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "According to Husband and Dockerary, 'Stock exchanges are privately organized markets which are used to facilitate trading in securities.'",
+    "explanation_ta": "ஹஸ்பண்ட் மற்றும் டாக்கரே ஆகியோர் பங்குச் சந்தையை 'பத்திரங்களின் வர்த்தகத்தை எளிதாக்கப் பயன்படும் தனியாரால் ஒழுங்கமைக்கப்பட்ட சந்தைகள்' என வரையறுத்துள்ளனர்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Which of the following is an essential characteristic of a Stock Exchange?",
+    "question_text_ta": "பின்வருவனவற்றுள் ஒரு பங்குச் சந்தையின் அத்தியாவசிய அம்சம் எது?",
+    "options": [
+      { "key": "A", "text": "Dealings are restricted strictly to listed securities (பட்டியலிடப்பட்ட பத்திரங்கள் மட்டுமே வர்த்தகம் செய்யப்படுகின்றன)" },
+      { "key": "B", "text": "Transactions can be carried out directly by any member of the public without brokers" },
+      { "key": "C", "text": "Dealings are conducted exclusively for cash agricultural goods" },
+      { "key": "D", "text": "Securities cannot be resold once purchased" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A stock exchange does not buy or sell unlisted securities; transactions are restricted to securities that have been officially listed following exchange regulatory scrutiny.",
+    "explanation_ta": "பங்குச் சந்தையில் அதிகாரப்பூர்வமாகப் பட்டியலிடப்பட்ட (Listed) நிறுவனப் பத்திரங்கள் மட்டுமே அனுமதிக்கப்பட்ட விதிமுறைகளின்படி வர்த்தகம் செய்யப்படுகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "A middleman who acts as a commission agent between buyers and sellers of securities in a stock exchange is called a:",
+    "question_text_ta": "பங்குச் சந்தையில் பத்திரங்களை வாங்குபவர்களுக்கும் விற்பவர்களுக்கும் இடையே தரகு முகவராகச் செயல்படும் இடைநிலையாளர் யார்?",
+    "options": [
+      { "key": "A", "text": "Broker (தரகர் / புரோக்கர்)" },
+      { "key": "B", "text": "Jobber" },
+      { "key": "C", "text": "Underwriter" },
+      { "key": "D", "text": "Promoter" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A broker is a licensed commission agent who acts on behalf of the public/investors to buy and sell securities on the exchange floor, charging a brokerage fee.",
+    "explanation_ta": "பொது முதலீட்டாளர்களின் சார்பாக பங்குச் சந்தையில் பத்திரங்களை வாங்கி விற்றுத் தரும் இடைத்தரகர் தரகர் (Broker) எனப்படுகிறார்; இதற்காக அவர் தரகு பெறுகிறார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "An agent who is appointed by a member-broker to canvass and secure business from clients in return for a share of commission is called a:",
+    "question_text_ta": "பங்குத் தரகர்களுக்கு வணிகத்தைப் பெற்றுத் தந்து, தரகில் ஒரு பங்கைப் பெறும் துணை முகவர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Remisier / Half-commission man (ரெமிசியர் / பாதித் தரகர்)" },
+      { "key": "B", "text": "Jobber" },
+      { "key": "C", "text": "Stag" },
+      { "key": "D", "text": "Lame Duck" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Remisier (or sub-broker / half-commission man) is engaged by a broker to introduce clients and secure orders, receiving a shared portion of the commission.",
+    "explanation_ta": "ரெமிசியர் என்பவர் ஒரு பங்குத் தரகரிடம் வாடிக்கையாளர்களை அறிமுகப்படுத்தி வணிகத்தைப் பெற்றுத் தந்து, தரகுக் கட்டணத்தில் பாதியைப் பெற்றுக்கொள்ளும் துணைத்தரகர் ஆவார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "A cautious speculator who applies for shares in the primary market anticipating allotment to sell them at a premium on the listing date is called a:",
+    "question_text_ta": "முதன்மைச் சந்தையில் புதிய பங்கு வெளியீட்டிற்கு விண்ணப்பித்து, அவை பட்டியலிடப்படும் நாளில் கூடுதல் விலைக்கு விற்று இலாபம் பார்க்கும் ஊக வணிகர் யார்?",
+    "options": [
+      { "key": "A", "text": "Stag (கலைமான் / ஸ்டாக்)" },
+      { "key": "B", "text": "Bull" },
+      { "key": "C", "text": "Bear" },
+      { "key": "D", "text": "Lame Duck" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Stag is a premium-hunting speculator in the new issue market who applies for IPO shares with the intention of selling them as soon as trading commences at a premium.",
+    "explanation_ta": "ஸ்டாக் (Stag) என்பவர் புதிய வெளியீட்டுச் சந்தையில் பங்குகளுக்கு விண்ணப்பித்து, பங்குகள் ஒதுக்கப்பட்டு சந்தையில் பட்டியலிடப்பட்டவுடன் பிரீமிய விலைக்கு விற்று வெளியேறுபவர் ஆவார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "A bear speculator who is unable to deliver the promised securities at the settlement date and faces severe financial distress is called a:",
+    "question_text_ta": "ஒப்புக்கொண்டபடி முதிர்வு நாளில் பத்திரங்களை ஒப்படைக்க முடியாமல் பெரும் நிதி நெருக்கடியில் சிக்கும் கரடி ஊக வணிகர் எவ்வாறு அழைக்கப்படுகிறார்?",
+    "options": [
+      { "key": "A", "text": "Lame Duck (முடங்கு வாத்து)" },
+      { "key": "B", "text": "Bull" },
+      { "key": "C", "text": "Stag" },
+      { "key": "D", "text": "Jobber" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When a bear speculator cannot deliver securities sold short due to a price spike or market shortage, and struggles to meet contractual obligations, he is called a Lame Duck.",
+    "explanation_ta": "விலை குறையும் என நம்பி விற்றுவிட்டு, விலை உயர்ந்ததால் குறித்த நாளில் பத்திரங்களை வாங்கிக் கொடுக்க முடியாமல் திணறும் கரடி வணிகர் முடங்கு வாத்து (Lame Duck) எனப்படுகிறார்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "What is the primary operational difference between a Stock Exchange and a Commodity Exchange regarding the asset traded?",
+    "question_text_ta": "வர்த்தகம் செய்யப்படும் பொருளின் அடிப்படையில் பங்குச் சந்தைக்கும் சரக்குச் சந்தைக்கும் (Commodity Exchange) உள்ள முதன்மை வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Stock exchanges trade financial securities (shares/bonds); commodity exchanges trade physical commodities (metals, agricultural goods) (பங்குச் சந்தையில் நிதிப் பத்திரங்களும், சரக்குச் சந்தையில் நுகர்வுப் பொருட்களும் வர்த்தகமாகின்றன)" },
+      { "key": "B", "text": "Stock exchanges deal in physical rice and wheat" },
+      { "key": "C", "text": "Commodity exchanges trade corporate equity shares" },
+      { "key": "D", "text": "Both trade exclusively in foreign currencies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Stock exchanges deal in financial instruments (stocks, debentures, bonds), whereas commodity exchanges trade physical and standard goods (gold, silver, crude oil, agricultural crops).",
+    "explanation_ta": "பங்குச் சந்தையில் பங்குகள் மற்றும் கடனீட்டுப் பத்திரங்கள் போன்ற நிதி ஆவணங்கள் வர்த்தகம் செய்யப்படுகின்றன; சரக்குச் சந்தையில் தங்கம், பருத்தி போன்ற பொருட்கள் வர்த்தகமாகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Which of the following is considered an Economic Barometer reflecting the general financial health of a country?",
+    "question_text_ta": "ஒரு நாட்டின் பொதுப் பொருளாதார மற்றும் வணிக ஆரோக்கியத்தை வெளிப்படுத்தும் 'பொருளாதார காற்றழுத்தமானி' (Economic Barometer) என அழைக்கப்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Stock Exchange (பங்குச் சந்தை)" },
+      { "key": "B", "text": "Local Vegetable Market" },
+      { "key": "C", "text": "Postal Savings Counter" },
+      { "key": "D", "text": "Pawn Shop" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A stock exchange serves as an economic barometer because its index levels and price movements instantly mirror national industrial, economic, and political stability.",
+    "explanation_ta": "பங்குச் சந்தை ஒரு நாட்டின் தொழில்துறை, வர்த்தகம் மற்றும் நிதி நிலையைப் பிரதிபலிக்கும் 'பொருளாதார காற்றழுத்தமானி'யாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "BOLT is the automated online trading system established by which Indian stock exchange?",
+    "question_text_ta": "BOLT என்ற கணினி வழி தானியங்கி வர்த்தக முறையை அறிமுகப்படுத்திய இந்தியப் பங்குச் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "Bombay Stock Exchange (BSE On-Line Trading)" },
+      { "key": "B", "text": "National Stock Exchange" },
+      { "key": "C", "text": "Madras Stock Exchange" },
+      { "key": "D", "text": "Calcutta Stock Exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "BOLT stands for 'BSE On-Line Trading', the nationwide screen-based electronic trading platform introduced by the Bombay Stock Exchange in 1995.",
+    "explanation_ta": "BOLT என்பது மும்பை பங்குச் சந்தையால் (BSE) 1995-ல் அறிமுகப்படுத்தப்பட்ட 'BSE On-Line Trading' என்ற தானியங்கி வர்த்தக அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "NEAT is the nationwide electronic screen-based trading platform of which stock exchange?",
+    "question_text_ta": "NEAT என்ற கணினித் திரை வழி வர்த்தக அமைப்பைக் கொண்டு செயல்படும் பங்குச் சந்தை எது?",
+    "options": [
+      { "key": "A", "text": "National Stock Exchange (National Exchange for Automated Trading)" },
+      { "key": "B", "text": "Bombay Stock Exchange" },
+      { "key": "C", "text": "London Stock Exchange" },
+      { "key": "D", "text": "Ahmedabad Stock Exchange" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "NEAT stands for 'National Exchange for Automated Trading', the satellite-linked electronic screen trading system of the National Stock Exchange of India (NSE).",
+    "explanation_ta": "NEAT (National Exchange for Automated Trading) என்பது தேசிய பங்குச் சந்தையின் (NSE) நாடு தழுவிய கணினி வழி வர்த்தக அமைப்பாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "What is the primary function of clearing houses in modern stock exchanges?",
+    "question_text_ta": "நவீன பங்குச் சந்தைகளில் தீர்வாகங்களின் (Clearing Houses) முதன்மைப் பணி என்ன?",
+    "options": [
+      { "key": "A", "text": "Settlement of transactions and delivery of funds and securities (பரிவர்த்தனைகளைத் தீர்வு செய்து நிதி மற்றும் பத்திரங்களை ஒப்படைத்தல்)" },
+      { "key": "B", "text": "Fixing employee salaries of listed firms" },
+      { "key": "C", "text": "Writing company memorandums" },
+      { "key": "D", "text": "Printing paper share certificates" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A clearing house guarantees counterparty performance, calculates net settlement obligations, and ensures smooth transfer of funds and securities between trading members.",
+    "explanation_ta": "தீர்வாகங்கள் பங்கு வர்த்தகப் பரிவர்த்தனைகளைக் கணக்கிட்டு, உரியவர்களிடம் பத்திரங்களையும் நிதியையும் கொண்டு சேர்க்கும் தீர்வுப் பணியைச் செய்கின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Which of the following is a key limitation of stock exchanges?",
+    "question_text_ta": "பங்குச் சந்தையின் முக்கிய குறைபாடுகளில் ஒன்று எது?",
+    "options": [
+      { "key": "A", "text": "Excessive speculation and market manipulation risks (அளவுக்கு அதிகமான ஊக வணிகம் மற்றும் விலைச் செயற்கை ஏற்ற இறக்கங்கள்)" },
+      { "key": "B", "text": "Inability to provide liquidity" },
+      { "key": "C", "text": "Lack of evaluation of securities" },
+      { "key": "D", "text": "Ban on corporate bond listings" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Excessive and unhealthy speculation, price manipulation, insider trading, and rumors can distort market prices, causing panic and financial losses to genuine investors.",
+    "explanation_ta": "கட்டுப்பாடற்ற அதிகப்படியான ஊக வணிகம் மற்றும் தவறான தகவல் பரப்பல் போன்றவை அப்பாவிக் குடும்ப முதலீட்டாளர்களுக்குப் பெருத்த நஷ்டத்தை ஏற்படுத்தலாம்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Which Tamil classic couplet (Kural 753) introduces Chapter 7 to emphasize the power of wealth?",
+    "question_text_ta": "'பொருளென்னும் பொய்யா விளக்கம் இருளறுக்கும் எண்ணிய தேயத்துச் சென்று' (குறள் 753) உணர்த்தும் தத்துவம் எது?",
+    "options": [
+      { "key": "A", "text": "Wealth is an unfailing lamp that reaches desired regions and dispels the darkness of distress (செல்வம் எனும் அணையாத விளக்கு எங்கும் சென்று பகையையும் துயரையும் போக்கும்)" },
+      { "key": "B", "text": "Wealth should never be invested in businesses" },
+      { "key": "C", "text": "Money cannot be transferred across borders" },
+      { "key": "D", "text": "Only physical barter is virtuous" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Thirukkural 753 affirms that wealth serves as an infallible light that penetrates wherever desired, dispelling darkness and adversity, symbolizing the role of capital markets.",
+    "explanation_ta": "பொருள் என்னும் நந்தா விளக்கு நினைத்த இடத்திற்கெல்லாம் சென்று இருளைப் (பகையை) போக்கும் என்று இக்குறள் மூலதனத்தின் நன்மையை விளக்குகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "How does a stock exchange facilitate 'channelization of capital' for industrial development?",
+    "question_text_ta": "தொழில் வளர்ச்சிக்காக மூலதனத்தை சரியான வழியில் திருப்புவதை (Channelization) பங்குச் சந்தை எவ்வாறு சாத்தியமாக்குகிறது?",
+    "options": [
+      { "key": "A", "text": "Directs household savings into profitable, well-managed, and growing companies (மக்களின் சேமிப்பை நல்ல இலாபம் தரும் திறமையான நிறுவனங்களை நோக்கி வழிநடத்துகிறது)" },
+      { "key": "B", "text": "Forces all investors to buy loss-making public units" },
+      { "key": "C", "text": "Distributes company assets freely to all" },
+      { "key": "D", "text": "Collects statutory fines for municipal corporations" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Public share performance reports guide public savings away from inefficient firms and toward promising companies declaring regular dividends, ensuring efficient capital allocation.",
+    "explanation_ta": "நன்கு செயல்பட்டு இலாபம் தரும் நிறுவனங்களுக்கு முதலீடு செல்வதை உறுதி செய்து, வீணாக நலிவடைந்த நிறுவனங்களில் பணம் முடங்குவதைத் தடுக்கிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "Under the Securities Contracts (Regulation) Act of 1956, a stock exchange can be established as:",
+    "question_text_ta": "1956 ஆம் ஆண்டின் பத்திர ஒப்பந்தங்கள் (ஒழுங்குமுறை) சட்டத்தின்படி, ஒரு பங்குச் சந்தை எவ்வகையான அமைப்பாக நிறுவப்படலாம்?",
+    "options": [
+      { "key": "A", "text": "An association, organization, or body of individuals, whether incorporated or not (கூட்டுப் பொறுப்புடனோ அல்லது இன்றியோ செயல்படும் தனிநபர்களின் சங்கம் அல்லது அமைப்பு)" },
+      { "key": "B", "text": "Sole proprietorship business only" },
+      { "key": "C", "text": "Cooperative society of farmers" },
+      { "key": "D", "text": "Department of defense" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The SCRA 1956 defines a stock exchange as an association, organization, or body of individuals, whether incorporated or not, established to assist, regulate, and control dealings in securities.",
+    "explanation_ta": "பத்திரங்களில் வர்த்தகம் செய்வதை முறைப்படுத்தவும் ஒழுங்குபடுத்தவும் அமைக்கப்பட்ட நபர்களின் சங்கம் அல்லது அமைப்பே பங்குச் சந்தை எனச் சட்டம் கூறுகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "In a commodity exchange, contracts are traded on standard grades. Which regulatory authority oversees commodity derivatives in India today?",
+    "question_text_ta": "இந்தியாவில் தற்போது சரக்குச் சந்தை வழித்தோன்றல் வர்த்தகத்தை (Commodity Derivatives) ஒழுங்குபடுத்தும் அமைப்பு எது?",
+    "options": [
+      { "key": "A", "text": "SEBI (Securities and Exchange Board of India / செபி)" },
+      { "key": "B", "text": "Forward Markets Commission (independent)" },
+      { "key": "C", "text": "Food Corporation of India" },
+      { "key": "D", "text": "Ministry of Agriculture" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Following the merger of the Forward Markets Commission (FMC) with SEBI in 2015, SEBI serves as the unified regulatory body for both securities and commodity derivative markets in India.",
+    "explanation_ta": "முன்னாள் FMC ஆணையம் செபியுடன் இணைக்கப்பட்டதைத் தொடர்ந்து, இந்தியாவில் சரக்கு வர்த்தகத்தையும் பங்கு வர்த்தகத்தையும் செபி (SEBI) ஒழுங்குபடுத்துகிறது."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "What is the standard rolling settlement cycle predominantly used in Indian stock exchanges?",
+    "question_text_ta": "இந்திய பங்குச் சந்தைகளில் வழக்கமாகப் பின்பற்றப்படும் சுழற்சித் தீர்வு முறை (Rolling Settlement Cycle) எது?",
+    "options": [
+      { "key": "A", "text": "T + 2 / T + 1 settlement (வர்த்தகம் நடைபெற்ற நாளுடன் 1 அல்லது 2 வேலை நாட்கள்)" },
+      { "key": "B", "text": "T + 30 days" },
+      { "key": "C", "text": "T + 14 days" },
+      { "key": "D", "text": "Annual settlement" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Indian stock exchanges transitioned from account-period settlement to T+2 rolling settlement, and subsequently introduced T+1 rolling settlement to enhance liquidity and lower systemic risk.",
+    "explanation_ta": "இந்தியப் பங்குச் சந்தைகளில் வர்த்தகம் நடைபெற்ற நாள் (T) உடன் ஒன்று அல்லது இரண்டு வேலை நாட்களுக்குள் (T+1 / T+2) பத்திரங்களும் நிதியும் தீர்வு செய்யப்படுகின்றன."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Stock Exchange",
+    "question_text_en": "National Securities Depository Limited (NSDL) and Central Depository Services Limited (CDSL) assist stock exchanges by:",
+    "question_text_ta": "NSDL மற்றும் CDSL ஆகிய வைப்பக நிறுவனங்கள் பங்குச் சந்தைக்கு எவ்வாறு உதவுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Holding securities in electronic dematerialized form and enabling paperless transfer (பத்திரங்களை மின்னணு வடிவில் பராமரித்து காகிதமில்லா பரிமாற்றத்தை செயல்படுத்துதல்)" },
+      { "key": "B", "text": "Providing free bank loans to retail speculators" },
+      { "key": "C", "text": "Guaranteeing fixed annual dividend rates on shares" },
+      { "key": "D", "text": "Printing duplicate physical share certificates" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Depositories like NSDL and CDSL hold shares electronically in dematerialized (demat) format, enabling instant, secure, and paperless settlement across the stock market.",
+    "explanation_ta": "வைப்பகங்கள் (Depositories) பங்குகளை மின்னணு வடிவில் (டீமேட்) பாதுகாப்பாக வைத்துக்கொண்டு, காகிதப் பயன்பாடின்றி கணினி வழி பங்குப் பரிமாற்றத்தை சாத்தியமாக்குகின்றன."
+  }
+]

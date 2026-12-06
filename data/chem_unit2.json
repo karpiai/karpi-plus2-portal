@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "An aqueous solution of borax (Na₂B₄O₇ · 10H₂O) is:",
+    "question_text_ta": "போராக்ஸின் (Na₂B₄O₇ · 10H₂O) நீர்க்கரைசல் எத்தன்மையுடையது?",
+    "options": [
+      { "key": "A", "text": "Neutral" },
+      { "key": "B", "text": "Acidic" },
+      { "key": "C", "text": "Basic (காரத்தன்மை உடையது)" },
+      { "key": "D", "text": "Amphoteric" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Borax hydrolyzes in water to form a strong base (NaOH) and a weak acid (H₃BO₃), rendering the solution alkaline/basic: Na₂B₄O₇ + 7H₂O → 2NaOH + 4H₃BO₃.",
+    "explanation_ta": "போராக்ஸ் நீரில் நீராற்பகுப்படைந்து வலிமைமிகு காரமான NaOH மற்றும் வலிமைகுறை அமிலமான H₃BO₃-ஐத் தருவதால் இதன் நீர்க்கரைசல் காரத்தன்மை உடையது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Boric acid (H₃BO₃) behaves as an acid in aqueous solution because its molecule:",
+    "question_text_ta": "போரிக் அமிலம் (H₃BO₃) நீர்க்கரைசலில் ஓர் அமிலமாகச் செயல்படுவதற்கான காரணம், அதன் மூலக்கூறு:",
+    "options": [
+      { "key": "A", "text": "Contains replaceable H⁺ ions" },
+      { "key": "B", "text": "Gives up a proton directly" },
+      { "key": "C", "text": "Combines with proton to form water" },
+      { "key": "D", "text": "Accepts OH⁻ from water, releasing a proton (நீரிலிருந்து OH⁻ ஐ ஏற்று புரோட்டானை வெளிவிடுகிறது)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Boric acid is not a protonic acid but a monobasic Lewis acid; it accepts an electron pair from the OH⁻ of water: B(OH)₃ + 2H₂O ⇌ [B(OH)₄]⁻ + H₃O⁺.",
+    "explanation_ta": "போரிக் அமிலம் ஒரு புரோட்டான் வழங்கி அல்ல; இது லூயி அமிலமாகச் செயல்பட்டு நீரிலுள்ள OH⁻ அயனியை ஏற்றுக்கொண்டு H₃O⁺ அயனியை விடுவிக்கிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which of the following chemical formulas does NOT represent a stable borane?",
+    "question_text_ta": "பின்வருவனவற்றுள் எது நிலைப்புத்தன்மை கொண்ட போரேன் அல்ல?",
+    "options": [
+      { "key": "A", "text": "B₂H₆" },
+      { "key": "B", "text": "B₃H₆" },
+      { "key": "C", "text": "B₄H₁₀" },
+      { "key": "D", "text": "B₅H₉" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Boranes follow standard series B_n H_(n+4) or B_n H_(n+6). B₂H₆ (diborane) and B₄H₁₀ (tetraborane) are well-known, while B₃H₆ does not exist.",
+    "explanation_ta": "போரேன்கள் B_n H_(n+4) அல்லது B_n H_(n+6) அமைப்பில் உள்ளன; B₂H₆ மற்றும் B₄H₁₀ நிலைப்புத்தன்மை உடையவை, ஆனால் B₃H₆ என்ற சேர்மம் இல்லை."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which metal is the most abundant metal by mass in the Earth's crust?",
+    "question_text_ta": "பூமியின் மேலோட்டில் மிக அதிக அளவில் காணப்படும் உலோகம் எது?",
+    "options": [
+      { "key": "A", "text": "Aluminium (Al / அலுமினியம் ~8.3%)" },
+      { "key": "B", "text": "Calcium (Ca)" },
+      { "key": "C", "text": "Magnesium (Mg)" },
+      { "key": "D", "text": "Sodium (Na)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Aluminium is the most abundant metal (and third most abundant element overall after oxygen and silicon) in the Earth's crust.",
+    "explanation_ta": "பூமியின் மேலோட்டில் மிக அதிக அளவில் காணப்படும் உலோகம் அலுமினியம் ஆகும் (சுமார் 8.3%)."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "In a diborane (B₂H₆) molecule, how many electrons account for the two three-centre two-electron (3c-2e) banana bridge bonds?",
+    "question_text_ta": "டைபோரேன் (B₂H₆) மூலக்கூறில் உள்ள இரு 'வாழைப்பழ பிணைப்புகளில்' (3c-2e) பங்குபெறும் மொத்த எலக்ட்ரான்களின் எண்ணிக்கை:",
+    "options": [
+      { "key": "A", "text": "Six" },
+      { "key": "B", "text": "Two" },
+      { "key": "C", "text": "Four (நான்கு எலக்ட்ரான்கள்)" },
+      { "key": "D", "text": "Three" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Diborane contains two B-H-B bridge bonds. Each bridge bond is a three-centre two-electron (3c-2e) bond containing 2 electrons. Thus, the two banana bonds account for 2 × 2 = 4 electrons.",
+    "explanation_ta": "டைபோரேனில் இரு B-H-B பாலப் பிணைப்புகள் உள்ளன; ஒவ்வொரு பாலப் பிணைப்பும் 2 எலக்ட்ரான்களைக் கொண்டுள்ளதால் மொத்தமாக 4 எலக்ட்ரான்கள் இப்பினைப்பில் ஈடுபடுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which of the following Group 14 elements does NOT exhibit catenation?",
+    "question_text_ta": "14-ஆம் தொகுதி தனிமங்களில் சங்கிலித் தொடராக்கம் (Catenation) பண்பைப் பெற்றிராத தனிமம் எது?",
+    "options": [
+      { "key": "A", "text": "Carbon (C)" },
+      { "key": "B", "text": "Silicon (Si)" },
+      { "key": "C", "text": "Lead (Pb / காரீயம்)" },
+      { "key": "D", "text": "Germanium (Ge)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Catenation ability decreases rapidly down Group 14 (C >> Si > Ge ≈ Sn > Pb) due to decreasing M-M bond strength. Lead (Pb) does not show catenation.",
+    "explanation_ta": "தொகுதியில் கீழே செல்லும்போது பிணைப்பு ஆற்றல் குறைவதால் சங்கிலித் தொடராக்கம் குறைகிறது; காரீயம் (Pb) சங்கிலித் தொடராக்கப் பண்பை வெளிப்படுத்துவதில்லை."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "What is the hybridization of carbon atoms in Buckminsterfullerene (C₆₀)?",
+    "question_text_ta": "பக்மின்ஸ்டர் ஃபுல்லரீனில் (C₆₀) உள்ள கார்பன் அணுக்களின் இனக்கலப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "sp³ hybridized" },
+      { "key": "B", "text": "sp hybridized" },
+      { "key": "C", "text": "sp² hybridized (sp² இனக்கலப்பு)" },
+      { "key": "D", "text": "Partially sp² and partially sp³" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In C₆₀, each carbon atom forms three sigma bonds with neighbouring carbon atoms in pentagons and hexagons using sp² hybrid orbitals.",
+    "explanation_ta": "ஃபுல்லரீனில் (C₆₀) ஒவ்வொரு கார்பன் அணுவும் மற்ற மூன்று கார்பன் அணுக்களுடன் sp² இனக்கலப்பு மூலம் பிணைக்கப்பட்டுள்ளன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "The basic structural tetrahedral unit present in all silicates is:",
+    "question_text_ta": "அனைத்து சிலிகேட்டுகளிலும் காணப்படும் அடிப்படை கட்டமைப்பு அலகு எது?",
+    "options": [
+      { "key": "A", "text": "[SiO₃]²⁻" },
+      { "key": "B", "text": "[SiO₄]²⁻" },
+      { "key": "C", "text": "[SiO]⁻" },
+      { "key": "D", "text": "[SiO₄]⁴⁻ (நான்முகி [SiO₄]⁴⁻ அலகு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "The basic repeating building block of all silicates is the tetrahedral [SiO₄]⁴⁻ unit where each silicon atom is bonded to four oxygen atoms.",
+    "explanation_ta": "அனைத்து சிலிகேட் தாதுக்களின் அடிப்படை கட்டமைப்பு அலகு நான்முகி [SiO₄]⁴⁻ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "The repeating structural unit present in silicones (polysiloxanes) is:",
+    "question_text_ta": "சிலிகோன்களில் (பாலிசிலாக்சேன்கள்) காணப்படும் மீண்டும் மீண்டும் தோன்றும் கட்டமைப்பு அலகு:",
+    "options": [
+      { "key": "A", "text": "SiO₂" },
+      { "key": "B", "text": "-(R₂SiO)- (டைஅல்கைல் சிலாக்சேன் அலகு)" },
+      { "key": "C", "text": "-(RSiO₃)-" },
+      { "key": "D", "text": "-(R₃SiO)-" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Silicones are organosilicon polymers with the general empirical formula (R₂SiO)_n having repeating -[Si(R)₂-O]- units.",
+    "explanation_ta": "சிலிகோன்களின் பொதுவான கட்டமைப்பு அலகு -(R₂SiO)- ஆகும்; இவை உயர் வெப்பநிலையைத் தாங்கும் தன்மை கொண்டவை."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which of the following chlorosilanes cannot be used as a monomer to form high molecular mass cross-linked or linear silicone polymers?",
+    "question_text_ta": "உயர் மூலக்கூறு நிறை கொண்ட சிலிகோன் பலபடிகளை உருவாக்கப் பயன்படாத மோனோமர் எது?",
+    "options": [
+      { "key": "A", "text": "Me₃SiCl (டிரைமெத்தில்சிலைல் குளோரைடு - தொடர் முடிப்பான்)" },
+      { "key": "B", "text": "PhSiCl₃" },
+      { "key": "C", "text": "MeSiCl₃" },
+      { "key": "D", "text": "Me₂SiCl₂" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Me₃SiCl contains only one hydrolyzable -Cl atom, forming Me₃Si-OH which acts as a chain-stopper rather than propagating a polymer chain.",
+    "explanation_ta": "Me₃SiCl ஒரே ஒரு -Cl தொகுதியை மட்டும் கொண்டிருப்பதால், நீராற்பகுப்பில் உருவாகும் Me₃SiOH சங்கிலி வளர்ச்சியை நிறுத்தும் தொடர் முடிப்பானாக மட்டுமே செயல்படும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which of the following substances does NOT contain sp² hybridized carbon atoms?",
+    "question_text_ta": "பின்வருவனவற்றுள் sp² இனக்கலப்பு அடையாத கார்பனைக் கொண்ட பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Graphite" },
+      { "key": "B", "text": "Graphene" },
+      { "key": "C", "text": "Fullerene" },
+      { "key": "D", "text": "Dry ice (Solid CO₂ / உலர் பனிக்கட்டி - sp இனக்கலப்பு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In dry ice (solid CO₂), carbon is sp hybridized with linear O=C=O geometry, whereas graphite, graphene, and fullerene have sp² hybridized carbons.",
+    "explanation_ta": "உலர் பனிக்கட்டியில் (திண்ம CO₂) கார்பன் sp இனக்கலப்பு (நேர்கோட்டு வடிவம்) பெற்றுள்ளது; மற்றவற்றில் sp² இனக்கலப்பு காணப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "In diamond, each carbon atom is bonded to four other carbon atoms in which geometric arrangement?",
+    "question_text_ta": "வைரத்தில் ஒவ்வொரு கார்பன் அணுவும் மற்ற நான்கு கார்பன் அணுக்களுடன் எந்த வடிவமைப்பில் பிணைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "Tetrahedral geometry with sp³ hybridization (நான்முகி வடிவம், sp³)" },
+      { "key": "B", "text": "Hexagonal planar layers" },
+      { "key": "C", "text": "Octahedral geometry" },
+      { "key": "D", "text": "Square planar geometry" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In diamond, each carbon is sp³ hybridized and linked tetrahedrally to four other carbons with a C-C bond length of 1.54 Å.",
+    "explanation_ta": "வைரத்தில் கார்பன் அணுக்கள் sp³ இனக்கலப்பு அடைந்து நான்முகி அமைப்பில் வலிமையான சகப்பிணைப்புகளால் பிணைக்கப்பட்டுள்ளன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which of the following mineral classifications is NOT correct?",
+    "question_text_ta": "பின்வரும் சிலிகேட் கனிமங்களின் வகைப்பாட்டில் எது தவறானது?",
+    "options": [
+      { "key": "A", "text": "Beryl is a cyclic (ring) silicate" },
+      { "key": "B", "text": "Phenacite (Be₂SiO₄) and Olivine (Mg₂SiO₄) are orthosilicates" },
+      { "key": "C", "text": "[SiO₄]⁴⁻ is the basic structural unit of silicates" },
+      { "key": "D", "text": "Feldspar is not an aluminosilicate (ஃபெல்ட்ஸ்பார் அலுமினோசிலிகேட் அல்ல என்பது தவறு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Feldspar and zeolites ARE three-dimensional framework aluminosilicates where some Si⁴⁺ ions are replaced by Al³⁺.",
+    "explanation_ta": "ஃபெல்ட்ஸ்பார் மற்றும் சியோலைட்டுகள் அலுமினோசிலிகேட்டுகள் ஆகும்; எனவே 'அலுமினோசிலிகேட் அல்ல' என்பது தவறான கூற்றாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Borazole (Inorganic benzene) has which chemical formula and structure?",
+    "question_text_ta": "போரசோல் (கரிமமற்ற பென்சீன்) சேர்மத்தின் வேதி வாய்ப்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "B₃N₃H₆" },
+      { "key": "B", "text": "B(OH)₃" },
+      { "key": "C", "text": "Na₂B₄O₇" },
+      { "key": "D", "text": "B₂H₆" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Borazole has the molecular formula B₃N₃H₆; its cyclic alternating B-N structure resembles benzene, giving it the name inorganic benzene.",
+    "explanation_ta": "போரசோல் என்பது B₃N₃H₆ ஆகும்; பென்சீனைப் போன்ற வளைய அமைப்பைப் பெற்றுள்ளதால் இது கரிமமற்ற பென்சீன் எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Duralumin is a lightweight, high-strength alloy of aluminium composed of:",
+    "question_text_ta": "விமான பாகங்கள் செய்யப் பயன்படும் டியூராலுமின் (Duralumin) உலோகக் கலவையின் இயைபு என்ன?",
+    "options": [
+      { "key": "A", "text": "Al, Cu, Mn, Mg (அலுமினியம், தாமிரம், மாங்கனீசு, மெக்னீசியம்)" },
+      { "key": "B", "text": "Al, Zn, Sn" },
+      { "key": "C", "text": "Cu, Zn, Ni" },
+      { "key": "D", "text": "Al, Fe, Cr" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Duralumin contains approximately 95% Al, 4% Cu, 0.5% Mg, and 0.5% Mn.",
+    "explanation_ta": "டியூராலுமின் என்பது Al (95%), Cu (4%), Mg (0.5%) மற்றும் Mn (0.5%) ஆகியவற்றின் வலிமையான கலவையாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Which boron compound is used in nuclear reactors as protective shielding and control rods due to its high neutron-absorption capacity?",
+    "question_text_ta": "அணுக்கரு உலைகளில் நியூட்ரான்களை உறிஞ்சும் பாதுகாப்புக் கவசங்களாகவும் கட்டுப்பாட்டுத் தண்டுகளாகவும் பயன்படுவது எது?",
+    "options": [
+      { "key": "A", "text": "Metal borides / Boron-10 carbide (உலோக போரைடுகள் / போரான் கார்பைடு)" },
+      { "key": "B", "text": "Metal oxides" },
+      { "key": "C", "text": "Metal carbonates" },
+      { "key": "D", "text": "Boric acid crystals" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Boron-10 (¹⁰B) has a high cross-section for absorbing thermal neutrons; metal borides and B₄C are used in reactor control rods.",
+    "explanation_ta": "போரான்-10 அதிகளவு நியூட்ரான்களை உறிஞ்சும் திறன் கொண்டதால் உலோக போரைடுகள் மற்றும் போரான் கார்பைடு அணு உலைகளில் பயன்படுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Due to the inert pair effect, the stability of the +1 oxidation state in Group 13 elements increases in which sequence?",
+    "question_text_ta": "மந்த இணை விளைவின் காரணமாக 13-ஆம் தொகுதி தனிமங்களில் +1 ஆக்ஸிஜனேற்ற நிலையின் நிலைப்புத்தன்மை அதிகரிக்கும் சரியான வரிசை:",
+    "options": [
+      { "key": "A", "text": "Al < Ga < In < Tl" },
+      { "key": "B", "text": "Tl < In < Ga < Al" },
+      { "key": "C", "text": "In < Tl < Ga < Al" },
+      { "key": "D", "text": "Ga < In < Al < Tl" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Down Group 13, the reluctance of the valence ns² pair to participate in bonding increases (inert pair effect). Thus, +1 stability increases: Al < Ga < In < Tl (Tl⁺ is more stable than Tl³⁺).",
+    "explanation_ta": "மந்த இணை விளைவினால் கீழ்நோக்கிச் செல்லும்போது s-எலக்ட்ரான் இணையின் மந்தத்தன்மை அதிகரிப்பதால் +1 நிலையின் நிலைப்புத்தன்மை Al < Ga < In < Tl என அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "What is the chemical formula of Potash Alum?",
+    "question_text_ta": "பொட்டாஷ் படிகாரத்தின் வேதி வாய்ப்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "K₂SO₄ · Al₂(SO₄)₃ · 24H₂O" },
+      { "key": "B", "text": "K₂SO₄ · Fe₂(SO₄)₃ · 24H₂O" },
+      { "key": "C", "text": "Na₂SO₄ · Al₂(SO₄)₃ · 12H₂O" },
+      { "key": "D", "text": "KAlSO₄ · 6H₂O" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Potash alum is a double salt of potassium sulphate and aluminium sulphate with formula K₂SO₄ · Al₂(SO₄)₃ · 24H₂O.",
+    "explanation_ta": "பொட்டாஷ் படிகாரம் என்பது K₂SO₄ · Al₂(SO₄)₃ · 24H₂O என்ற வாய்ப்பாட்டைக் கொண்ட இரட்டை உப்பு ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "When potash alum is heated above 500 K, it loses all its water of crystallization and swells up into a porous mass known as:",
+    "question_text_ta": "பொட்டாஷ் படிகாரத்தை 500 K வெப்பநிலைக்கு மேல் வெப்பப்படுத்தும்போது அதன் படிக நீரை முழுமையாக இழந்து உப்பி மாறும் பொருள் எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Burnt alum (எரிந்த படிகாரம்)" },
+      { "key": "B", "text": "Alumina" },
+      { "key": "C", "text": "Cryolite" },
+      { "key": "D", "text": "Bauxite" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At 500 K, potash alum loses all 24 molecules of water of hydration and swells up into anhydrous 'burnt alum'.",
+    "explanation_ta": "500 K வெப்பநிலையில் படிக நீரை இழந்து உருவாகும் நீரற்ற படிகாரம் 'எரிந்த படிகாரம்' (Burnt alum) எனப்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "In qualitative analysis, how is the borate radical (BO₃³⁻) identified in the ethyl borate flame test?",
+    "question_text_ta": "பண்பறி பகுப்பாய்வில் போரேட் உப்பு, எத்தில் ஆல்கஹால் மற்றும் அடர் H₂SO₄ உடன் சூடுபடுத்தும்போது தோன்றும் சுடரின் நிறம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Green edged flame (பச்சை நிற விளிம்புடைய சுடர் - டிரைஎத்தில் போரேட் ஆவி)" },
+      { "key": "B", "text": "Crimson red flame" },
+      { "key": "C", "text": "Golden yellow flame" },
+      { "key": "D", "text": "Brick red flame" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Heating borate salts with ethyl alcohol and concentrated H₂SO₄ produces volatile triethyl borate, (C₂H₅)₃BO₃, which burns with a characteristic green-edged flame.",
+    "explanation_ta": "போரேட் உப்பு எத்தில் ஆல்கஹாலுடன் வினைபுரிந்து ஆவியாகும் டிரைஎத்தில் போரேட்டைத் தருவதால் அது பச்சை நிற விளிம்புடைய சுடருடன் எரிகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "The Fischer-Tropsch synthesis is an industrial chemical process used for:",
+    "question_text_ta": "பிஷர்-டிராப்ஷ் தொகுப்பு முறை எதனைத் தயாரிக்கப் பயன்படும் ஒரு தொழில்துறை முறையாகும்?",
+    "options": [
+      { "key": "A", "text": "Producing liquid synthetic hydrocarbons from carbon monoxide and hydrogen (நீர்ம ஹைட்ரோகார்பன்களைத் தயாரித்தல்)" },
+      { "key": "B", "text": "Manufacturing silicones from chlorosilanes" },
+      { "key": "C", "text": "Extracting aluminium from bauxite" },
+      { "key": "D", "text": "Preparing borazole from diborane" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Fischer-Tropsch process converts synthesis gas (CO + H₂) into liquid hydrocarbons and synthetic fuels in the presence of transition metal catalysts (Fe, Co, Ru).",
+    "explanation_ta": "CO மற்றும் H₂ வாயுக்களை நிக்கல் அல்லது இரும்பு வினையூக்கி முன்னிலையில் நீர்ம ஹைட்ரோகார்பன்களாக மாற்றும் முறை பிஷர்-டிராப்ஷ் முறையாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Zeolites are microporous, three-dimensional crystalline aluminosilicate framework solids widely utilized as:",
+    "question_text_ta": "நுண்துளை முப்பரிமாண படிக அமைப்பைக் கொண்ட சியோலைட்டுகள் (Zeolites) எதற்குப் பயன்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Ion-exchangers for removing permanent hardness of water (நீரின் நிரந்தரக் கடினத்தன்மையை நீக்க)" },
+      { "key": "B", "text": "Semiconductors in microchips" },
+      { "key": "C", "text": "Explosives in mining" },
+      { "key": "D", "text": "Reducing agents in metallurgy" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Zeolites have cage-like pores containing hydrated Na⁺/K⁺ ions. They act as molecular sieves and ion-exchangers to remove Ca²⁺ and Mg²⁺ ions causing permanent water hardness.",
+    "explanation_ta": "சியோலைட்டுகள் தங்களின் நுண்துளை அமைப்பில் Ca²⁺ மற்றும் Mg²⁺ அயனிகளை இடமாற்றம் செய்து நீரின் நிரந்தரக் கடினத்தன்மையை நீக்க உதவுகின்றன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "What is the hybrid state of the boron atom in boric acid, B(OH)₃?",
+    "question_text_ta": "போரிக் அமிலத்தில் [B(OH)₃] உள்ள போரான் அணுவின் இனக்கலப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "sp² (முக்கோண சமதள வடிவம்)" },
+      { "key": "B", "text": "sp³" },
+      { "key": "C", "text": "sp" },
+      { "key": "D", "text": "dsp²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Boric acid consists of planar triangular BO₃ units where the central boron atom is sp² hybridized, held together into two-dimensional sheets by hydrogen bonds.",
+    "explanation_ta": "போரிக் அமிலம் முக்கோண சமதள BO₃ அலகுகளைக் கொண்டுள்ளதால் போரான் அணு sp² இனக்கலப்பு அடைந்துள்ளது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "Hydroboration of alkenes is an organic reaction where diborane adds across carbon-carbon double bonds to form:",
+    "question_text_ta": "ஆல்கீன்களுடன் டைபோரேன் வினைபுரியும் ஹைட்ரோபோரேற்றம் வினையில் உருவாகும் முதன்மை விளைபொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Trialkylboranes (டிரைஅல்கைல் போரேன்கள்)" },
+      { "key": "B", "text": "Alkyl halides" },
+      { "key": "C", "text": "Alkanes directly" },
+      { "key": "D", "text": "Carboxylic acids" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Diborane reacts with alkenes in ether solvents to produce trialkylboranes: 6R-CH=CH₂ + B₂H₆ → 2B(CH₂CH₂R)₃, which on alkaline H₂O₂ oxidation yield anti-Markovnikov alcohols.",
+    "explanation_ta": "டைபோரேன் ஆல்கீன்களுடன் வினைபுரிந்து டிரைஅல்கைல் போரேன்களைத் தருகிறது; இது ஆல்கஹால்களைத் தயாரிக்கப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "question_text_en": "When heating boric acid to red heat, what is the final residue obtained?",
+    "question_text_ta": "போரிக் அமிலத்தை செஞ்சூட்டு நிலைக்கு வெப்பப்படுத்தும்போது கிடைக்கும் இறுதி விளைபொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Boron sesquioxide / Boric anhydride (B₂O₃ / போரான் டிரைஆக்சைடு)" },
+      { "key": "B", "text": "Metaboric acid (HBO₂)" },
+      { "key": "C", "text": "Tetraboric acid (H₂B₄O₇)" },
+      { "key": "D", "text": "Boron nitride (BN)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Heating H₃BO₃ at 373 K yields HBO₂, at 413 K gives H₂B₄O₇, and at red heat undergoes complete dehydration to glass-like B₂O₃.",
+    "explanation_ta": "போரிக் அமிலத்தை செஞ்சூட்டு நிலைக்கு வெப்பப்படுத்தும்போது நீர் மூலக்கூறுகள் முழுமையாக வெளியேறி B₂O₃ (போரிக் அன்ஹைட்ரைடு) கண்ணாடி போன்ற திண்மமாக மிஞ்சுகிறது."
+  }
+]

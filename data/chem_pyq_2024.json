@@ -1,0 +1,257 @@
+[
+  {
+    "chapter_no": 6,
+    "chapter_name": "Solid State",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Assertion: Monoclinic sulphur is an example of monoclinic crystal system.\nReason: For a monoclinic system, $a \\neq b \\neq c$ and $\\alpha = \\gamma = 90^\\circ$, $\\beta \\neq 90^\\circ$.",
+    "question_text_ta": "கூற்று : மோனோ கிளினிக் கந்தகம் என்பது மோனோகிளினிக் படிக வகைக்கு ஒரு உதாரணம்.\nகாரணம் : மோனோகிளினிக் படிக அமைப்பிற்கு $a \\neq b \\neq c$ மேலும் $\\alpha = \\gamma = 90^\\circ$, $\\beta \\neq 90^\\circ$.",
+    "options": [
+      { "key": "A", "text": "Assertion is true but Reason is false. (கூற்று சரி ஆனால் காரணம் தவறு.)" },
+      { "key": "B", "text": "Both Assertion and Reason are true and Reason is the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி, மேலும் காரணமானது கூற்றிற்கான சரியான விளக்கமாகும்.)" },
+      { "key": "C", "text": "Both Assertion and Reason are false. (கூற்று மற்றும் காரணம் இரண்டும் தவறு.)" },
+      { "key": "D", "text": "Both Assertion and Reason are true, but Reason is not the correct explanation of Assertion. (கூற்று மற்றும் காரணம் இரண்டும் சரி ஆனால் காரணமானது கூற்றிற்கான சரியான விளக்கமல்ல.)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Monoclinic sulphur crystallizes in the monoclinic crystal lattice, whose unit cell parameters are $a \\neq b \\neq c$ with interfacial angles $\\alpha = \\gamma = 90^\\circ$ and $\\beta \\neq 90^\\circ$. Thus both Assertion and Reason are true, and Reason correctly explains Assertion.",
+    "explanation_ta": "மோனோகிளினிக் கந்தகம் மோனோகிளினிக் படிக அமைப்பைக் கொண்டுள்ளது; இதன் அலகுக்கூடு அளவுகள் $a \\neq b \\neq c$ மற்றும் $\\alpha = \\gamma = 90^\\circ, \\beta \\neq 90^\\circ$ ஆகும். எனவே கூற்று மற்றும் காரணம் இரண்டும் சரி; காரணம் சரியான விளக்கமாகும்."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Coordination Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "IUPAC name of the complex $\\text{K}_3[\\text{Al}(\\text{C}_2\\text{O}_4)_3]$ is:",
+    "question_text_ta": "$\\text{K}_3[\\text{Al}(\\text{C}_2\\text{O}_4)_3]$ என்ற அணைவுச் சேர்மத்தின் IUPAC பெயர் :",
+    "options": [
+      { "key": "A", "text": "Potassium trisoxalato aluminate (III) (பொட்டாசியம் ட்ரிஸ் ஆக்சலேட்டோ அலுமினேட் (III))" },
+      { "key": "B", "text": "Potassium trioxalato aluminium (III) (பொட்டாசியம் ட்ரை ஆக்சலேட்டோ அலுமினியம் (III))" },
+      { "key": "C", "text": "Potassium trioxalato aluminate (III) (பொட்டாசியம் ட்ரை ஆக்சலேட்டோ அலுமினேட் (III))" },
+      { "key": "D", "text": "Potassium trioxalato aluminate (II) (பொட்டாசியம் ட்ரை ஆக்சலேட்டோ அலுமினேட் (II))" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In $\\text{K}_3[\\text{Al}(\\text{C}_2\\text{O}_4)_3]$, the cation is Potassium, the three bidentate oxalate ligands are named 'trioxalato', and the anionic complex ends in '-ate' with Aluminium in the $+3$ oxidation state ($3(+1) + x + 3(-2) = 0 \\Rightarrow x = +3$): Potassium trioxalato aluminate (III).",
+    "explanation_ta": "$\\text{K}_3[\\text{Al}(\\text{C}_2\\text{O}_4)_3]$ என்ற எதிர் அயனி அணைவுச் சேர்மத்தில் மூன்று ஆக்சலேட்டோ ஈனிகள் ('ட்ரை ஆக்சலேட்டோ') மற்றும் $+3$ ஆக்சிஜனேற்ற நிலையில் உள்ள அலுமினியம் ('அலுமினேட் (III)') உள்ளதால் இதன் IUPAC பெயர் 'பொட்டாசியம் ட்ரை ஆக்சலேட்டோ அலுமினேட் (III)' ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "p-Block Elements - II",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following is the strongest acid among all?",
+    "question_text_ta": "பின்வருவனவற்றுள் வலிமையான அமிலம் எது?",
+    "options": [
+      { "key": "A", "text": "$\\text{HBr}$" },
+      { "key": "B", "text": "$\\text{HI}$" },
+      { "key": "C", "text": "$\\text{HCl}$" },
+      { "key": "D", "text": "$\\text{HF}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Down Group 17, atomic size increases and the $\\text{H}-\\text{X}$ bond dissociation enthalpy decreases ($\n\\text{HF} > \\text{HCl} > \\text{HBr} > \\text{HI}$). Because the $\\text{H}-\\text{I}$ bond is the weakest and dissociates most readily to release $\\text{H}^+$ ions, $\\text{HI}$ is the strongest acid.",
+    "explanation_ta": "தொகுதியில் கீழே செல்லச் செல்ல $\\text{H}-\\text{X}$ பிணைப்பு நீளம் அதிகரித்து பிணைப்பு வலிமை குறைவதால் எளிதில் $\\text{H}^+$ அயனியைத் தரும் $\\text{HI}$ மிக வலிமையான அமிலமாகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "p-Block Elements - I",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Which of the following is not $sp^2$ hybridised?",
+    "question_text_ta": "பின்வருவனவற்றுள் $sp^2$ இனக்கலப்பு இல்லாதது எது?",
+    "options": [
+      { "key": "A", "text": "Fullerene (புல்லரீன்)" },
+      { "key": "B", "text": "Graphite (கிராஃபைட்)" },
+      { "key": "C", "text": "Dry ice (உலர் பனிக்கட்டி)" },
+      { "key": "D", "text": "Graphene (கிராஃபீன்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Dry ice is solid carbon dioxide ($\\text{CO}_2$), in which the central carbon atom is linear and $sp$ hybridised, whereas Fullerene, Graphite, and Graphene all have $sp^2$ hybridised carbon atoms.",
+    "explanation_ta": "உலர் பனிக்கட்டி என்பது திட கார்பன் டை ஆக்சைடு ($\\text{CO}_2$) ஆகும்; இதில் கார்பன் அணு நேர்க்கோட்டு வடிவத்துடன் $sp$ இனக்கலப்பில் உள்ளது (மற்ற மூன்றும் $sp^2$ இனக்கலப்பு கொண்டவை)."
+  },
+  {
+    "chapter_no": 14,
+    "chapter_name": "Biomolecules",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The pyrimidine bases present in RNA are:",
+    "question_text_ta": "RNA-வில் காணப்படும் பிரிமிடின் காரங்கள் :",
+    "options": [
+      { "key": "A", "text": "Cytosine and Thymine (சைட்டோசின் மற்றும் தையமின்)" },
+      { "key": "B", "text": "Cytosine and Adenine (சைட்டோசின் மற்றும் அடினைன்)" },
+      { "key": "C", "text": "Cytosine and Uracil (சைட்டோசின் மற்றும் யுராசில்)" },
+      { "key": "D", "text": "Cytosine and Guanine (சைட்டோசின் மற்றும் குவானைன்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "RNA contains two purine bases (Adenine and Guanine) and two pyrimidine bases: Cytosine (C) and Uracil (U).",
+    "explanation_ta": "RNA-வில் காணப்படும் பிரிமிடின் காரங்கள் 'சைட்டோசின் மற்றும் யுராசில்' (Cytosine and Uracil) ஆகும்."
+  },
+  {
+    "chapter_no": 15,
+    "chapter_name": "Chemistry in Everyday Life",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Aspirin is:",
+    "question_text_ta": "ஆஸ்பிரின் என்பது :",
+    "options": [
+      { "key": "A", "text": "chlorobenzoic acid (குளோரோ பென்சாயிக் அமிலம்)" },
+      { "key": "B", "text": "acetyl salicylic acid (அசிட்டைல் சாலிசிலிக் அமிலம்)" },
+      { "key": "C", "text": "anthranilic acid (ஆந்த்ரனிலிக் அமிலம்)" },
+      { "key": "D", "text": "benzoyl salicylic acid (பென்சாயில் சாலிசிலிக் அமிலம்)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Aspirin (a widely used analgesic and antipyretic) is chemically 2-acetoxybenzoic acid, commonly known as acetyl salicylic acid.",
+    "explanation_ta": "ஆஸ்பிரின் (Aspirin) என்பது வேதியியல் ரீதியாக 'அசிட்டைல் சாலிசிலிக் அமிலம்' (acetyl salicylic acid) ஆகும்."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Transition and Inner Transition Elements",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "In acid medium, potassium permanganate oxidizes oxalic acid to:",
+    "question_text_ta": "அமில ஊடகத்தில் பொட்டாசியம் பெர்மாங்கனேட் ஆனது ஆக்சாலிக் அமிலத்தை ________ ஆக ஆக்சிஜனேற்றம் அடையச் செய்கிறது.",
+    "options": [
+      { "key": "A", "text": "acetate (அசிட்டேட்)" },
+      { "key": "B", "text": "oxalate (ஆக்சலேட்)" },
+      { "key": "C", "text": "acetic acid (அசிட்டிக் அமிலம்)" },
+      { "key": "D", "text": "carbon dioxide (கார்பன் டை ஆக்ஸைடு)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In dilute $\\text{H}_2\\text{SO}_4$ medium, $\\text{KMnO}_4$ oxidizes oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$) to carbon dioxide ($\\text{CO}_2$): $2\\text{MnO}_4^- + 5\\text{C}_2\\text{O}_4^{2-} + 16\\text{H}^+ \\rightarrow 2\\text{Mn}^{2+} + 10\\text{CO}_2 + 8\\text{H}_2\\text{O}$.",
+    "explanation_ta": "அமில ஊடகத்தில் பொட்டாசியம் பெர்மாங்கனேட் ஆக்சாலிக் அமிலத்தை 'கார்பன் டை ஆக்ஸைடாக' ($\\text{CO}_2$) ஆக்சிஜனேற்றம் அடையச் செய்கிறது."
+  },
+  {
+    "chapter_no": 13,
+    "chapter_name": "Organic Nitrogen Compounds",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "When aniline reacts with acetic anhydride, the product formed is:",
+    "question_text_ta": "அனிலீனானது அசிட்டிக் அமில நீரிலியுடன் வினைப்பட்டு கொடுக்கும் விளைபொருள் :",
+    "options": [
+      { "key": "A", "text": "p-aminoacetophenone (p-அமினோ அசிட்டோபீனோன்)" },
+      { "key": "B", "text": "o-aminoacetophenone (o-அமினோ அசிட்டோபீனோன்)" },
+      { "key": "C", "text": "acetanilide (அசிட்டனிலைடு)" },
+      { "key": "D", "text": "m-aminoacetophenone (m-அமினோ அசிட்டோபீனோன்)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Aniline undergoes acetylation with acetic anhydride ($(\\text{CH}_3\\text{CO})_2\\text{O}$) in the presence of pyridine to form N-phenylethanamide, commonly known as acetanilide ($\\text{C}_6\\text{H}_5\\text{NHCOCH}_3$).",
+    "explanation_ta": "அனிலீன் அசிட்டிக் அமில நீரிலியுடன் அசிட்டைலேற்றம் அடைந்து 'அசிட்டனிலைடு' (acetanilide) என்ற விளைபொருளைத் தருகிறது."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Ionic Equilibrium",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Among the following which will not be hydrolysed?",
+    "question_text_ta": "கீழ்க்கண்டவற்றுள் எது நீராற் பகுப்படையாது?",
+    "options": [
+      { "key": "A", "text": "Sodium Chloride (சோடியம் குளோரைடு)" },
+      { "key": "B", "text": "Sodium Formate (சோடியம் பார்மேட்)" },
+      { "key": "C", "text": "Ammonium Formate (அம்மோனியம் பார்மேட்)" },
+      { "key": "D", "text": "Ammonium Nitrate (அம்மோனியம் நைட்ரேட்)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Sodium Chloride ($\\text{NaCl}$) is a salt of a strong acid ($\\text{HCl}$) and a strong base ($\\text{NaOH}$). Neither $\\text{Na}^+$ nor $\\text{Cl}^-$ reacts with water, so salts of strong acid and strong base do not undergo hydrolysis.",
+    "explanation_ta": "சோடியம் குளோரைடு ($\\text{NaCl}$) வலிமை மிகு அமிலம் ($\\text{HCl}$) மற்றும் வலிமை மிகு காரம் ($\\text{NaOH}$) ஆகியவற்றால் உருவான உப்பு என்பதால் இது நீராற்பகுப்படையாது."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Electrochemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Among the following cells primary cells are:\n(i) Leclanche cell\n(ii) Nickel-Cadmium cell\n(iii) Lead Storage Battery\n(iv) Mercury cell",
+    "question_text_ta": "பின்வரும் மின்கலங்களில் எவை முதன்மை மின்கலங்களாகும்?\n(i) லெக்லாஞ்சே மின்கலம்\n(ii) நிக்கல்-காட்மியம் மின்கலம்\n(iii) லெட் சேமிப்புக் கலம்\n(iv) மெர்குரி மின்கலம்",
+    "options": [
+      { "key": "A", "text": "(iii) and (iv) ((iii) மற்றும் (iv))" },
+      { "key": "B", "text": "(i) and (iv) ((i) மற்றும் (iv))" },
+      { "key": "C", "text": "(ii) and (iii) ((ii) மற்றும் (iii))" },
+      { "key": "D", "text": "(i) and (iii) ((i) மற்றும் (iii))" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Leclanche cell and Mercury cell are non-rechargeable primary cells (the redox reaction occurs only once), whereas Nickel-Cadmium cell and Lead Storage Battery are rechargeable secondary cells.",
+    "explanation_ta": "லெக்லாஞ்சே மின்கலம் (i) மற்றும் மெர்குரி மின்கலம் (iv) ஆகியவை மீண்டும் மின்னேற்றம் செய்ய முடியாத முதன்மை மின்கலங்களாகும் (நிக்கல்-காட்மியம் மற்றும் லெட் சேமிப்புக் கலம் ஆகியவை துணை மின்கலங்கள்)."
+  },
+  {
+    "chapter_no": 12,
+    "chapter_name": "Carbonyl Compounds and Carboxylic Acids",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The formation of cyanohydrin from acetone is an example of:",
+    "question_text_ta": "அசிட்டோனிலிருந்து சயனோஹைட்ரின் உருவாகும் வினை பின்வருவனவற்றுள் எதற்கு சான்றாக உள்ளது?",
+    "options": [
+      { "key": "A", "text": "electrophilic addition (எலக்ட்ரான் கவர் சேர்ப்பு வினை)" },
+      { "key": "B", "text": "nucleophilic substitution (கருகவர் பதிலீட்டு வினை)" },
+      { "key": "C", "text": "nucleophilic addition (கருகவர் சேர்ப்பு வினை)" },
+      { "key": "D", "text": "electrophilic substitution (எலக்ட்ரான் கவர் பதிலீட்டு வினை)" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Addition of $\\text{HCN}$ across the carbonyl group of acetone proceeds via attack of the nucleophile $\\text{CN}^-$ on the carbonyl carbon, making it a nucleophilic addition reaction. (Repeated from May 2022).",
+    "explanation_ta": "அசிட்டோனுடன் $\\text{HCN}$ வினைபுரிந்து சயனோஹைட்ரின் உருவாகும் வினை கருகவர் சேர்ப்பு வினைக்கு (nucleophilic addition) சான்றாகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Chemical Kinetics",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The rate constant of a reaction is $5.8 \\times 10^{-2}\\text{ s}^{-1}$. The order of the reaction is:",
+    "question_text_ta": "ஒரு வினையின் வினைவேக மாறிலியின் மதிப்பு $5.8 \\times 10^{-2}\\text{ s}^{-1}$ எனில் அவ்வினையின் வினைவகை :",
+    "options": [
+      { "key": "A", "text": "Second order (இரண்டாம் வகை)" },
+      { "key": "B", "text": "First order (முதல் வகை)" },
+      { "key": "C", "text": "Third order (மூன்றாம் வகை)" },
+      { "key": "D", "text": "Zero order (பூஜ்ஜிய வகை)" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Because the unit of the rate constant $k$ is $\\text{s}^{-1}$, the reaction follows first-order kinetics. (Repeated from September 2020).",
+    "explanation_ta": "வினைவேக மாறிலியின் அலகு $\\text{s}^{-1}$ என உள்ளதால் இவ்வினை முதல் வகை வினையாகும் (First order)."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Metallurgy",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "In the electrolytic refining of copper, which one of the following is used as anode?",
+    "question_text_ta": "மின்னாற்பகுத்தல் முறையில் காப்பரைத் தூய்மையாக்குவதில் பின்வருவனவற்றுள் எது நேர்மின்வாயாக செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Carbon rod (கார்பன் தண்டு)" },
+      { "key": "B", "text": "Pure copper (தூய காப்பர்)" },
+      { "key": "C", "text": "Platinum electrode (பிளாட்டினம் மின்வாய்)" },
+      { "key": "D", "text": "Impure copper (தூய்மையற்ற காப்பர்)" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "In electrolytic refining of copper, a block of crude (impure) copper serves as the anode, a thin strip of pure copper serves as the cathode, and acidified $\\text{CuSO}_4$ solution is the electrolyte.",
+    "explanation_ta": "மின்னாற்பகுத்தல் முறையில் காப்பரைத் தூய்மையாக்குவதில் 'தூய்மையற்ற காப்பர்' (Impure copper) நேர்மின்வாயாகவும், தூய காப்பர் எதிர்மின்வாயாகவும் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Surface Chemistry",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "Activity of iron catalyst is increased by the ________ compound.",
+    "question_text_ta": "இரும்பு வினைவேகமாற்றியின் செயல்திறனை அதிகரிக்கும் சேர்மம் :",
+    "options": [
+      { "key": "A", "text": "$\\text{CH}_3\\text{COOH}$" },
+      { "key": "B", "text": "$\\text{H}_2\\text{S}$" },
+      { "key": "C", "text": "$\\text{Al}_2\\text{O}_3$" },
+      { "key": "D", "text": "$\\text{As}_2\\text{O}_3$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "In Haber's process for ammonia synthesis, molybdenum ($\\text{Mo}$) or alumina ($\\text{Al}_2\\text{O}_3$) acts as a promoter that enhances the catalytic activity of the iron catalyst (whereas $\\text{H}_2\\text{S}$ and $\\text{As}_2\\text{O}_3$ act as catalytic poisons).",
+    "explanation_ta": "ஹேபர் முறையில் அமோனியா தயாரிக்கும்போது இரும்பு வினைவேகமாற்றியின் செயல்திறனை அதிகரிக்கும் வினைவேக ஊக்கியாக $\\text{Al}_2\\text{O}_3$ (அல்லது $\\text{Mo}$) செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Hydroxy Compounds and Ethers",
+    "source_type": "PYQ",
+    "exam_year": "March 2024",
+    "question_text_en": "The oxidising agent used to stop the oxidation of primary alcohol at the aldehyde stage is:",
+    "question_text_ta": "ஓரிணைய ஆல்கஹால்களின் ஆக்சிஜனேற்றத்தை ஆல்டிஹைடு உருவாகும் நிலையிலேயே நிறைவு செய்யப் பயன்படும் ஆக்சிஜனேற்றியானது :",
+    "options": [
+      { "key": "A", "text": "$\\text{Na}_2\\text{Cr}_2\\text{O}_7$" },
+      { "key": "B", "text": "$\\text{KMnO}_4$" },
+      { "key": "C", "text": "$\\text{K}_2\\text{Cr}_2\\text{O}_7$" },
+      { "key": "D", "text": "$\\text{PCC}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Pyridinium chlorochromate ($\\text{PCC}$) in anhydrous $\\text{CH}_2\\text{Cl}_2$ is a mild, selective oxidising agent that oxidises primary alcohols cleanly to aldehydes without further oxidation to carboxylic acids.",
+    "explanation_ta": "பிரிடினியம் குளோரோகுரோமேட் ($\\text{PCC}$) என்பது ஒரு மென்மையான ஆக்சிஜனேற்றியாகும்; இது ஓரிணைய ஆல்கஹால்களை கார்பாக்சிலிக் அமிலமாக மாற்றாமல் ஆல்டிஹைடு நிலையிலேயே நிறுத்துகிறது."
+  }
+]

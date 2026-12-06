@@ -1,0 +1,452 @@
+[
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the forbidden energy band gap (E_g) for Silicon (Si) and Germanium (Ge) at room temperature (300 K)?",
+    "question_text_ta": "அறை வெப்பநிலையில் (300 K) சிலிக்கான் (Si) மற்றும் ஜெர்மானியத்தின் (Ge) விலக்கப்பட்ட ஆற்றல் இடைவெளி (E_g) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1.1 eV for Si and 0.7 eV for Ge (Si-க்கு 1.1 eV மற்றும் Ge-க்கு 0.7 eV)" },
+      { "key": "B", "text": "0.7 eV for Si and 1.1 eV for Ge" },
+      { "key": "C", "text": "3.0 eV for Si and 0.2 eV for Ge" },
+      { "key": "D", "text": "Zero for both" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At 300 K, the forbidden energy gap is approximately 1.1 eV for Silicon and 0.7 eV for Germanium.",
+    "explanation_ta": "300 K வெப்பநிலையில் சிலிக்கானின் விலக்கப்பட்ட ஆற்றல் இடைவெளி 1.1 eV மற்றும் ஜெர்மானியத்திற்கு 0.7 eV ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "At absolute zero temperature (0 K), an intrinsic semiconductor behaves as a perfect:",
+    "question_text_ta": "தனிச்சுழி வெப்பநிலையில் (0 K) ஒரு தூய குறைக்கடத்தி எவ்வாறாகச் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Conductor" },
+      { "key": "B", "text": "Insulator (மின்காப்பான் / மின்கடத்தாப் பொருள்)" },
+      { "key": "C", "text": "Superconductor" },
+      { "key": "D", "text": "Semimetal" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "At 0 K, all valence electrons are locked tightly in covalent bonds. The conduction band is completely empty, so the intrinsic semiconductor behaves as an insulator.",
+    "explanation_ta": "0 K வெப்பநிலையில் இணைதிறன் பட்டையிலுள்ள அனைத்து எலக்ட்ரான்களும் சகப்பிணைப்பில் இருப்பதால் கடத்து பட்டை காலியாகி, அது ஒரு மின்காப்பானாகச் செயல்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "An n-type semiconductor is obtained by doping a pure tetravalent semiconductor (Si or Ge) with which type of impurity atoms?",
+    "question_text_ta": "ஒரு தூய குறைக்கடத்தியுடன் எந்த வகை மாசூட்டல் அணுக்களைச் சேர்ப்பதன் மூலம் n-வகை குறைக்கடத்தி பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Pentavalent impurities (e.g., Phosphorus, Arsenic, Antimony / ஐந்து இணைதிறன் அணுக்கள்)" },
+      { "key": "B", "text": "Trivalent impurities (e.g., Boron, Aluminium, Indium)" },
+      { "key": "C", "text": "Divalent impurities" },
+      { "key": "D", "text": "Monovalent impurities" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Doping with pentavalent donor impurities (Group 15 elements: P, As, Sb) contributes extra conduction electrons, creating an n-type semiconductor.",
+    "explanation_ta": "பாஸ்பரஸ், ஆர்சனிக் போன்ற ஐந்து இணைதிறன் (Pentavalent) கொண்ட கொடை அணுக்களை மாசூட்டுவதன் மூலம் n-வகை குறைக்கடத்தி உருவாகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "In a p-type semiconductor, the majority and minority charge carriers are respectively:",
+    "question_text_ta": "p-வகை குறைக்கடத்தியில் பெரும்பான்மை மற்றும் சிறுபான்மை மின்னூட்ட ஊர்திகள் முறையே எவை?",
+    "options": [
+      { "key": "A", "text": "Holes and Electrons (துளைகள் மற்றும் எலக்ட்ரான்கள்)" },
+      { "key": "B", "text": "Electrons and Holes" },
+      { "key": "C", "text": "Positive ions and negative ions" },
+      { "key": "D", "text": "Protons and electrons" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In p-type semiconductors, trivalent acceptor doping makes holes the majority carriers and thermally generated electrons the minority carriers.",
+    "explanation_ta": "p-வகை குறைக்கடத்தியில் துளைகள் (holes) பெரும்பான்மை ஊர்திகளாகவும் எலக்ட்ரான்கள் சிறுபான்மை ஊர்திகளாகவும் அமைகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "The barrier potential of an unbiased p-n junction at room temperature is approximately:",
+    "question_text_ta": "அறை வெப்பநிலையில் சார்பற்ற p-n சந்தி டையோடின் மின்னழுத்த அரண் (Barrier potential) தோராயமாக:",
+    "options": [
+      { "key": "A", "text": "0.7 V for Si and 0.3 V for Ge (Si-க்கு 0.7 V மற்றும் Ge-க்கு 0.3 V)" },
+      { "key": "B", "text": "1.1 V for Si and 0.7 V for Ge" },
+      { "key": "C", "text": "0.3 V for Si and 0.7 V for Ge" },
+      { "key": "D", "text": "2.0 V for both" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The built-in barrier potential formed across the depletion layer is approximately 0.7 V for Silicon and 0.3 V for Germanium.",
+    "explanation_ta": "அறை வெப்பநிலையில் சந்தி ஆற்றல் அரண் சிலிக்கானுக்கு சுமார் 0.7 V மற்றும் ஜெர்மானியத்திற்கு சுமார் 0.3 V ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "When a p-n junction diode is forward-biased, what happens to the width of the depletion layer and the barrier potential?",
+    "question_text_ta": "p-n சந்தி டையோடை நேர் திசைச் சார்பில் (Forward bias) இணைக்கும்போது அதன் இயக்கமில்லாப் பகுதியின் அகலமும் மின்னழுத்த அரணும் என்னவாகும்?",
+    "options": [
+      { "key": "A", "text": "Both decrease (இரண்டும் குறையும்)" },
+      { "key": "B", "text": "Both increase" },
+      { "key": "C", "text": "Depletion width increases while barrier potential decreases" },
+      { "key": "D", "text": "Both remain unchanged" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Forward bias opposes the internal barrier potential, reducing the net barrier height and shrinking the depletion region width.",
+    "explanation_ta": "நேர் திசைச் சார்பில் வெளி மின்னழுத்தம் அரண் மின்னழுத்தத்திற்கு எதிராகச் செயல்படுவதால், இயக்கமில்லாப் பகுதியின் அகலமும் மின்னழுத்த அரணும் குறைகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the maximum theoretical rectification efficiency (η) of a half-wave rectifier?",
+    "question_text_ta": "ஓர் அரை அலை திருத்தியின் (Half-wave rectifier) அதிகபட்ச தத்துவார்த்த திருத்தல் திறன் (η) என்ன?",
+    "options": [
+      { "key": "A", "text": "40.6%" },
+      { "key": "B", "text": "81.2%" },
+      { "key": "C", "text": "50.0%" },
+      { "key": "D", "text": "100%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The maximum rectification efficiency of a half-wave rectifier is η = 0.406 × (R_L / (r_f + R_L)) ≈ 40.6%.",
+    "explanation_ta": "அரை அலை திருத்தியின் அதிகபட்ச திருத்தல் திறன் 40.6% ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the maximum theoretical efficiency of a full-wave bridge rectifier?",
+    "question_text_ta": "ஒரு முழு அலை திருத்தியின் (Full-wave rectifier) அதிகபட்ச திருத்தல் திறன் என்ன?",
+    "options": [
+      { "key": "A", "text": "81.2%" },
+      { "key": "B", "text": "40.6%" },
+      { "key": "C", "text": "90.5%" },
+      { "key": "D", "text": "100%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A full-wave rectifier rectifies both alternating half cycles, achieving a maximum efficiency of 81.2% (twice that of a half-wave rectifier).",
+    "explanation_ta": "முழு அலை திருத்தியானது மாறுதிசை உள்ளீட்டின் இரு அரைச்சுற்றுகளையும் திருத்துவதால் அதன் அதிகபட்ச திறன் 81.2% ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "If the AC input power supply frequency is 50 Hz, the ripple frequencies of a half-wave rectifier and full-wave rectifier are respectively:",
+    "question_text_ta": "உள்ளீடு AC அதிர்வெண் 50 Hz எனில், அரை அலை திருத்தி மற்றும் முழு அலை திருத்தியின் சிற்றிற்றலை (Ripple) அதிர்வெண்கள் முறையே:",
+    "options": [
+      { "key": "A", "text": "50 Hz and 100 Hz (அரை அலைக்கு 50 Hz, முழு அலைக்கு 100 Hz)" },
+      { "key": "B", "text": "100 Hz and 50 Hz" },
+      { "key": "C", "text": "50 Hz and 50 Hz" },
+      { "key": "D", "text": "25 Hz and 50 Hz" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A half-wave output produces pulses at input frequency f (50 Hz), while a full-wave rectifier delivers pulses for both positive and negative half-cycles at 2f (100 Hz).",
+    "explanation_ta": "அரை அலை திருத்தியின் சிற்றிற்றலை அதிர்வெண் f (50 Hz) ஆகவும், முழு அலை திருத்தியில் 2f (100 Hz) ஆகவும் இருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "A Zener diode is specially fabricated with heavy doping and is designed to operate primarily in which region?",
+    "question_text_ta": "அதிகளவு மாசூட்டப்பட்ட ஜீனர் டையோடு (Zener diode) முதன்மையாக எந்த பகுதியில் செயல்படும் வகையில் வடிவமைக்கப்பட்டுள்ளது?",
+    "options": [
+      { "key": "A", "text": "Forward bias region" },
+      { "key": "B", "text": "Reverse breakdown region (எதிர்த்திசை முறிவுப் பகுதி)" },
+      { "key": "C", "text": "Unbiased condition" },
+      { "key": "D", "text": "Cut-off region" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "A Zener diode operates in the reverse breakdown region where voltage remains constant across its terminals over a wide current range, making it ideal as a voltage regulator.",
+    "explanation_ta": "ஜீனர் டையோடானது எதிர்த்திசை முறிவுப் பகுதியில் (Reverse breakdown) மாறாத மின்னழுத்தத்தைத் தருவதால் மின்னழுத்தச் சீரமைப்பியாகப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "In a Light Emitting Diode (LED), light emission occurs due to which microscopic process?",
+    "question_text_ta": "ஒளி உமிழ் டையோடில் (LED) ஒளி உமிழப்படுவதற்கு காரணமான நுண்ணிய செயல்முறை எது?",
+    "options": [
+      { "key": "A", "text": "Recombination of electrons and holes across forward-biased junction (எலக்ட்ரான்-துளை மீளிணைவு)" },
+      { "key": "B", "text": "Thermal vibrations of lattice ions" },
+      { "key": "C", "text": "Secondary emission of electrons" },
+      { "key": "D", "text": "Photoelectric absorption" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Under forward bias, minority carriers recombine with majority carriers across the junction, releasing energy as photons of band gap energy hν ≈ E_g.",
+    "explanation_ta": "நேர் திசைச் சார்பில் எலக்ட்ரான்களும் துளைகளும் சந்தியில் மீளிணைவு அடையும் போது அவற்றின் ஆற்றல் ஒளியாக (ஃபோட்டான்களாக) உமிழப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "A photodiode is always operated under which biasing condition to detect light signals effectively?",
+    "question_text_ta": "ஒளி சமிக்ஞைகளைக் கண்டறிய ஒளி உணர் டையோடு (Photodiode) எப்போதும் எந்த சார்பில் இணைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Forward bias" },
+      { "key": "B", "text": "Reverse bias (எதிர்த்திசைச் சார்பு)" },
+      { "key": "C", "text": "Zero bias" },
+      { "key": "D", "text": "Alternating AC bias" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "In reverse bias, fractional change in reverse minority saturation current upon light absorption is much larger and more readily measurable than forward currents.",
+    "explanation_ta": "எதிர்த்திசைச் சார்பில் ஒளி படும்போது சிறுபான்மை ஊர்திகளால் உருவாகும் எதிர்த்திசை மின்னோட்டத்தின் மாறுபாட்டை மிகத் துல்லியமாக அளவிட முடியும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "In a junction transistor, the doping levels of the Emitter, Base, and Collector regions satisfy which sequence?",
+    "question_text_ta": "சந்தி டிரான்சிஸ்டரில் உமிழ்ப்பான், அடிவாய் மற்றும் ஏற்பான் பகுதிகளின் மாசூட்டல் அளவுகளின் சரியான வரிசை எது?",
+    "options": [
+      { "key": "A", "text": "Emitter > Collector > Base (உமிழ்ப்பான் > ஏற்பான் > அடிவாய்)" },
+      { "key": "B", "text": "Base > Emitter > Collector" },
+      { "key": "C", "text": "Collector > Emitter > Base" },
+      { "key": "D", "text": "Emitter = Collector = Base" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The emitter is heavily doped to inject carriers, the collector is moderately doped, and the base is made very thin and lightly doped.",
+    "explanation_ta": "உமிழ்ப்பான் மிக அதிக மாசூட்டப்பட்டதாகவும், ஏற்பான் மிதமாகவும், அடிவாய் மிகக் குறைந்த மாசூட்டப்பட்டதாகவும் இருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "For normal operation of a transistor as an amplifier in the active region, the junctions must be biased such that:",
+    "question_text_ta": "செயல்பாட்டு முறையில் டிரான்சிஸ்டர் பெருக்கியாகச் செயல்பட சந்திச் சார்புகள் எவ்வாறு இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Emitter-base junction forward biased, Collector-base junction reverse biased (உமிழ்ப்பான்-அடிவாய் நேர் சார்பு, ஏற்பான்-அடிவாய் எதிர் சார்பு)" },
+      { "key": "B", "text": "Both junctions forward biased" },
+      { "key": "C", "text": "Both junctions reverse biased" },
+      { "key": "D", "text": "Emitter-base reverse biased, Collector-base forward biased" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In the active linear amplifying region, the input emitter-base junction must be forward biased and the output collector-base junction must be reverse biased.",
+    "explanation_ta": "பெருக்கிச் செயல்பாட்டிற்கு உமிழ்ப்பான் சந்தி நேர் சார்பிலும், ஏற்பான் சந்தி எதிர் சார்பிலும் இணைக்கப்பட வேண்டும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the relationship between the common-base current gain (α) and common-emitter current gain (β) of a transistor?",
+    "question_text_ta": "டிரான்சிஸ்டரின் பொது அடிவாய் மின்னோட்டப் பெருக்கம் (α) மற்றும் பொது உமிழ்ப்பான் மின்னோட்டப் பெருக்கம் (β) இடையே உள்ள தொடர்பு:",
+    "options": [
+      { "key": "A", "text": "β = α / (1 - α) and α = β / (1 + β)" },
+      { "key": "B", "text": "β = α / (1 + α)" },
+      { "key": "C", "text": "α · β = 1" },
+      { "key": "D", "text": "β = (1 - α) / α" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From I_E = I_B + I_C, dividing by I_C gives 1/α = 1/β + 1, leading to β = α / (1 - α) and α = β / (1 + β).",
+    "explanation_ta": "I_E = I_B + I_C சமன்பாட்டிலிருந்து பெறப்படும் பெருக்கத் தொடர்பு: β = α / (1 - α) மற்றும் α = β / (1 + β) ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "If a transistor has a common-base current gain α = 0.98, what is its common-emitter current gain β?",
+    "question_text_ta": "ஒரு டிரான்சிஸ்டரின் α = 0.98 எனில் அதன் β மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "49" },
+      { "key": "B", "text": "98" },
+      { "key": "C", "text": "0.02" },
+      { "key": "D", "text": "50" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "β = α / (1 - α) = 0.98 / (1 - 0.98) = 0.98 / 0.02 = 49.",
+    "explanation_ta": "β = α / (1 - α) = 0.98 / 0.02 = 49 ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "In a Common Emitter (CE) amplifier, what is the phase difference between the input AC signal voltage and output collector voltage?",
+    "question_text_ta": "பொது உமிழ்ப்பான் (CE) பெருக்கியில் உள்ளீடு சமிக்ஞைக்கும் வெளியீடு மின்னழுத்தத்திற்கும் இடையே உள்ள கட்ட வேறுபாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "180° (or π radians / கட்ட எதிர்த்திசை)" },
+      { "key": "B", "text": "0°" },
+      { "key": "C", "text": "90° (π/2 radians)" },
+      { "key": "D", "text": "360°" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "As input voltage rises, base current and collector current increase, increasing voltage drop across load resistor R_C and driving output V_CE down, producing a 180° phase inversion.",
+    "explanation_ta": "CE பெருக்கியில் உள்ளீடு அதிகரிக்கும் போது வெளியீடு குறைகிறது; எனவே உள்ளீட்டிற்கும் வெளியீட்டிற்கும் இடையே 180° (π ரேடியன்) கட்ட வேறுபாடு தோன்றும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "According to the Barkhausen criterion for sustained oscillations in a feedback oscillator, the total loop gain Aβ must equal:",
+    "question_text_ta": "பின்னூட்ட அலைவியானது தடையற்ற அலைவுகளைத் தொடர்ந்து உருவாக்க பார்கௌசன் நிபந்தனையின்படி மொத்த வளையப் பெருக்கம் Aβ எதற்குச் சமமாக இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "1 (and net phase shift around loop must be 0° or 360°)" },
+      { "key": "B", "text": "0" },
+      { "key": "C", "text": "Infinite" },
+      { "key": "D", "text": "-1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Barkhausen conditions state that loop gain magnitude |Aβ| = 1 and the total phase shift around the closed loop must be 0° or an integral multiple of 360° (2π radians).",
+    "explanation_ta": "தொடர் அலைவுகளுக்கு பார்கௌசன் விதிப்படி வளையப் பெருக்கம் |Aβ| = 1 ஆகவும், மொத்தக் கட்ட மாற்றம் 0° அல்லது 360° ஆகவும் இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "Which of the following logic gates is classified as a 'Universal Gate' capable of implementing all other basic boolean operations?",
+    "question_text_ta": "அனைத்து அடிப்படை தருக்கக் கதவுகளையும் உருவாக்கப் பயன்படும் 'பொதுவான கதவு' (Universal gate) எது?",
+    "options": [
+      { "key": "A", "text": "NAND gate (and NOR gate / NAND மற்றும் NOR கதவுகள்)" },
+      { "key": "B", "text": "AND gate" },
+      { "key": "C", "text": "OR gate" },
+      { "key": "D", "text": "NOT gate" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "NAND and NOR gates are universal gates because any combinational digital logic circuit can be designed using only NAND or only NOR gates.",
+    "explanation_ta": "NAND மற்றும் NOR வாயில்கள் மூலம் மற்ற அனைத்து அடிப்படை வாயில்களையும் கட்டமைக்க முடியும் என்பதால் அவை பொதுவான வாயில்கள் எனப்படுகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "According to De Morgan's first theorem, the complement of a sum equals the product of individual complements, expressed as:",
+    "question_text_ta": "டி மார்கனின் முதல் தேற்றத்தின்படி, கூட்டலின் நிரப்பு தனித்தனி நிரப்புகளின் பெருக்கலுக்குச் சமமாகும் என்பதன் குறியீடு:",
+    "options": [
+      { "key": "A", "text": "overline(A + B) = overline(A) · overline(B)" },
+      { "key": "B", "text": "overline(A · B) = overline(A) + overline(B)" },
+      { "key": "C", "text": "overline(A + B) = A · B" },
+      { "key": "D", "text": "A + overline(A) = 1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "De Morgan's first theorem states: overline(A + B) = overline(A) · overline(B). The second theorem is overline(A · B) = overline(A) + overline(B).",
+    "explanation_ta": "டி மார்கனின் முதல் தேற்றம் overline(A + B) = overline(A) · overline(B) ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the boolean expression for an Exclusive-OR (XOR) gate with inputs A and B?",
+    "question_text_ta": "A மற்றும் B உள்ளீடுகளைக் கொண்ட ஒரு விலக்கப்பட்ட-OR (XOR) வாயிலின் பூலியன் சமன்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Y = A ⊕ B = A overline(B) + overline(A) B" },
+      { "key": "B", "text": "Y = A · B + overline(A) · overline(B)" },
+      { "key": "C", "text": "Y = overline(A + B)" },
+      { "key": "D", "text": "Y = A + B" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The XOR gate produces high output only when inputs differ: Y = A ⊕ B = A overline(B) + overline(A) B.",
+    "explanation_ta": "உள்ளீடுகள் வெவ்வேறாக இருக்கும் போது மட்டும் உயர் வெளியீட்டைத் தரும் XOR வாயிலின் சமன்பாடு Y = A overline(B) + overline(A) B ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "An ideal operational amplifier (Op-Amp) possesses which input and output impedances?",
+    "question_text_ta": "ஒரு இலட்சிய செயல்பாட்டுப் பெருக்கியின் (Ideal Op-Amp) உள்ளீடு மற்றும் வெளியீடு மின்மின்னெதிர்ப்புகள் (Impedances) எவ்வாறு இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Infinite input impedance (R_in = ∞) and zero output impedance (R_out = 0)" },
+      { "key": "B", "text": "Zero input impedance and infinite output impedance" },
+      { "key": "C", "text": "Zero input and zero output impedance" },
+      { "key": "D", "text": "Infinite input and infinite output impedance" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An ideal Op-Amp has infinite open-loop voltage gain, infinite input impedance (drawing zero input current), and zero output impedance.",
+    "explanation_ta": "இலட்சிய செயல்பாட்டுப் பெருக்கி முடிவிலா உள்ளீட்டு மின்மின்னெதிர்ப்பையும் (R_in = ∞) சுழி வெளியீட்டு மின்மின்னெதிர்ப்பையும் (R_out = 0) கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "The voltage gain A_v of an inverting operational amplifier circuit with input resistor R_in and feedback resistor R_f is:",
+    "question_text_ta": "உள்ளீட்டு மின்தடை R_in மற்றும் பின்னூட்ட மின்தடை R_f கொண்ட தலைகீழ் செயல்பாட்டுப் பெருக்கியின் மின்னழுத்தப் பெருக்கம் A_v:",
+    "options": [
+      { "key": "A", "text": "A_v = -R_f / R_in" },
+      { "key": "B", "text": "A_v = 1 + R_f / R_in" },
+      { "key": "C", "text": "A_v = -R_in / R_f" },
+      { "key": "D", "text": "A_v = R_f / (R_in + R_f)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an inverting Op-Amp amplifier utilizing virtual ground, V_out = -(R_f / R_in) V_in, giving voltage gain A_v = -R_f / R_in.",
+    "explanation_ta": "தலைகீழ் செயல்பாட்டுப் பெருக்கியின் மின்னழுத்தப் பெருக்கம் A_v = -R_f / R_in ஆகும் (எதிர்க்குறி 180° கட்ட மாற்றத்தைக் குறிக்கிறது)."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "The process of superimposing a low-frequency baseband information signal onto a high-frequency carrier wave for efficient transmission is called:",
+    "question_text_ta": "குறைந்த அதிர்வெண் கொண்ட செய்தி சமிக்ஞையை உயர் அதிர்வெண் கொண்ட ஊர்தி அலையின் மீது மேற்பொருந்தச் செய்யும் செயல்முறை எது?",
+    "options": [
+      { "key": "A", "text": "Demodulation" },
+      { "key": "B", "text": "Modulation (பண்பேற்றம்)" },
+      { "key": "C", "text": "Attenuation" },
+      { "key": "D", "text": "Amplification" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Modulation is the process of altering a characteristic (amplitude, frequency, or phase) of a high-frequency carrier wave in accordance with the baseband message signal.",
+    "explanation_ta": "தகவல் சமிக்ஞைக்கு ஏற்ப உயர் அதிர்வெண் ஊர்தி அலையின் வீச்சு அல்லது அதிர்வெண்ணை மாற்றியமைக்கும் முறை பண்பேற்றம் (Modulation) எனப்படும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "In Amplitude Modulation (AM), what is the modulation index (μ) in terms of maximum and minimum voltages (V_max and V_min)?",
+    "question_text_ta": "வீச்சுப் பண்பேற்றத்தில் (AM) பண்பேற்றக் குறியீட்டு எண் (μ) பெரும மற்றும் சிறும மின்னழுத்தங்களின் மூலம் எவ்வாறு பெறப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "μ = (V_max - V_min) / (V_max + V_min)" },
+      { "key": "B", "text": "μ = (V_max + V_min) / (V_max - V_min)" },
+      { "key": "C", "text": "μ = V_max / V_min" },
+      { "key": "D", "text": "μ = (V_max - V_min) / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Modulation factor μ = A_m / A_c = (V_max - V_min) / (V_max + V_min). To avoid signal distortion, μ must be ≤ 1.",
+    "explanation_ta": "பண்பேற்றக் குறியீடு μ = (V_max - V_min) / (V_max + V_min) ஆகும்; சிதைவைத் தவிர்க்க μ ≤ 1 ஆக இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the total channel bandwidth (BW) required for transmitting an Amplitude Modulated (AM) signal with maximum modulating frequency f_m?",
+    "question_text_ta": "அதிகபட்ச செய்தி அதிர்வெண் f_m கொண்ட வீச்சுப் பண்பேற்றப்பட்ட (AM) அலையைக் கடத்தத் தேவைப்படும் அலைவரிசை அகலம் (Bandwidth):",
+    "options": [
+      { "key": "A", "text": "BW = 2 f_m (செய்தி அதிர்வெண்ணைப் போல இருமடங்கு)" },
+      { "key": "B", "text": "BW = f_m" },
+      { "key": "C", "text": "BW = 4 f_m" },
+      { "key": "D", "text": "BW = f_m / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An AM signal consists of USB (f_c + f_m) and LSB (f_c - f_m). The bandwidth is (f_c + f_m) - (f_c - f_m) = 2 f_m.",
+    "explanation_ta": "பண்பேற்றப்பட்ட AM அலை மேல் பக்கவரிசை மற்றும் கீழ் பக்கவரிசையைக் கொண்டிருப்பதால் அலைக்கற்றை அகலம் BW = 2 f_m ஆகும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "Sky wave radio propagation relies on reflection of electromagnetic waves from which layer of the Earth's atmosphere?",
+    "question_text_ta": "வானலை பரவுதல் (Sky wave propagation) வளிமண்டலத்தின் எந்த அடுக்கினால் மின்காந்த அலைகள் எதிரொளிக்கப்படுவதைச் சார்ந்துள்ளது?",
+    "options": [
+      { "key": "A", "text": "Troposphere" },
+      { "key": "B", "text": "Stratosphere" },
+      { "key": "C", "text": "Ionosphere (அயனி மண்டலம்)" },
+      { "key": "D", "text": "Mesosphere" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Radio waves between 3 MHz and 30 MHz (Short Waves) undergo total internal reflection in the ionized plasma layers of the ionosphere.",
+    "explanation_ta": "3 MHz முதல் 30 MHz வரையிலான குறுக்கலைகள் அயனி மண்டலத்தின் (Ionosphere) வழியே முழு அக எதிரொளிப்படைந்து பூமியை அடைகின்றன."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "The critical frequency f_c of an ionospheric layer with maximum electron density N_max per m³ is given by:",
+    "question_text_ta": "அயனி மண்டல அடுக்கின் பெரும எலக்ட்ரான் அடர்த்தி N_max எனில் அதன் மாறுநிலை அதிர்வெண் f_c சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "f_c = 9 √(N_max)" },
+      { "key": "B", "text": "f_c = 9 N_max" },
+      { "key": "C", "text": "f_c = √(N_max) / 9" },
+      { "key": "D", "text": "f_c = 81 √(N_max)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Critical frequency f_c = √(81 N_max) = 9 √(N_max). Radio waves above this critical frequency penetrate the layer and escape into outer space.",
+    "explanation_ta": "அயனி மண்டலத்தின் மாறுநிலை அதிர்வெண் f_c = 9 √(N_max) ஆகும்; இந்த அதிர்வெண்ணிற்கு மேற்பட்ட அலைகள் விண்வெளிக்கு ஊடுருவிச் சென்றுவிடும்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "What is the maximum line-of-sight distance d between a transmitting antenna of height h_t and the horizon on Earth of radius R?",
+    "question_text_ta": "R ஆரமுடைய பூமியில் h_t உயரமுள்ள கடத்து அலைவாங்கியிலிருந்து நேரடிப் பார்வைத் தொலைவு d சமன்பாடு:",
+    "options": [
+      { "key": "A", "text": "d = √(2 R h_t)" },
+      { "key": "B", "text": "d = 2 R h_t" },
+      { "key": "C", "text": "d = √(R h_t)" },
+      { "key": "D", "text": "d = R / (2 h_t)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From tangent geometry to spherical Earth of radius R, line-of-sight horizon distance is d = √(2 R h_t).",
+    "explanation_ta": "பூமியின் வளைவைக் கருத்தில் கொண்ட நேரடிப் பார்வைத் தொலைவு d = √(2 R h_t) சமன்பாட்டினால் தரப்படுகிறது."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Electronics and Communication",
+    "question_text_en": "A geostationary communication satellite has an orbital period of exactly 24 hours and orbits at an altitude of approximately:",
+    "question_text_ta": "24 மணி நேர சுற்றுக்காலம் கொண்ட புவிநிலை தகவல் தொடர்பு செயற்கைக்கோள் பூமியின் மேற்பரப்பிலிருந்து தோராயமாக எந்த உயரத்தில் சுற்றுகிறது?",
+    "options": [
+      { "key": "A", "text": "36,000 km (தோராயமாக 36,000 கி.மீ)" },
+      { "key": "B", "text": "6,400 km" },
+      { "key": "C", "text": "1,000 km" },
+      { "key": "D", "text": "100,000 km" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Geostationary satellites orbit in the equatorial plane at an altitude of approximately 35,786 km (~36,000 km) so their orbital period matches Earth's rotation (24 hours).",
+    "explanation_ta": "புவிநிலை செயற்கைக்கோள்கள் பூமியின் சுழற்சி காலத்திற்கு இணையான சுற்றுக்காலத்துடன் நிலநடுக்கோட்டுத் தளத்தில் சுமார் 36,000 கி.மீ உயரத்தில் இயங்குகின்றன."
+  }
+]

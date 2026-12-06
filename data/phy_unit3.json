@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the SI unit of magnetic dipole moment (p_m)?",
+    "question_text_ta": "காந்த இருமுனைத் திருப்புத்திறனின் (p_m) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "A m⁻¹" },
+      { "key": "B", "text": "A m² (ஆம்பியர் மீட்டர்²)" },
+      { "key": "C", "text": "T m A⁻¹" },
+      { "key": "D", "text": "J T" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Magnetic dipole moment is given by p_m = I · A (current × area) or p_m = q_m · 2d (pole strength × length), yielding the SI unit A m² (or J T⁻¹).",
+    "explanation_ta": "காந்த இருமுனைத் திருப்புத்திறன் p_m = I · A (மின்னோட்டம் × பரப்பு) என்பதால் அதன் SI அலகு A m² (அல்லது J T⁻¹) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the SI unit of magnetic pole strength (q_m)?",
+    "question_text_ta": "காந்த முனை வலிமையின் (q_m) SI அலகு என்ன?",
+    "options": [
+      { "key": "A", "text": "A m (ஆம்பியர் மீட்டர்)" },
+      { "key": "B", "text": "A m⁻¹" },
+      { "key": "C", "text": "N A⁻¹ m⁻¹" },
+      { "key": "D", "text": "Tesla" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Magnetic pole strength q_m = p_m / 2d = (A m²) / m = A m (or N T⁻¹).",
+    "explanation_ta": "காந்த முனை வலிமையின் SI அலகு ஆம்பியர் மீட்டர் (A m) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "A bar magnet of magnetic moment p_m is cut into two equal halves along its length. What is the magnetic moment of each piece?",
+    "question_text_ta": "p_m காந்தத் திருப்புத்திறன் கொண்ட ஒரு சட்டக் காந்தம் அதன் நீளவாக்கில் இரு சம துண்டுகளாக வெட்டப்பட்டால், ஒவ்வொரு துண்டின் திருப்புத்திறன் என்ன?",
+    "options": [
+      { "key": "A", "text": "p_m" },
+      { "key": "B", "text": "p_m / 2" },
+      { "key": "C", "text": "2 p_m" },
+      { "key": "D", "text": "p_m / 4" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Cutting along the length halves the pole strength (q_m' = q_m / 2) while keeping length 2d constant. Hence p_m' = (q_m / 2) · 2d = p_m / 2.",
+    "explanation_ta": "நீளவாக்கில் வெட்டும்போது முனை வலிமை பாதியாகக் குறைகிறது (q_m/2), ஆனால் நீளம் மாறாது; எனவே திருப்புத்திறன் p_m / 2 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "A bar magnet of magnetic moment p_m is cut into two equal halves perpendicular to its axis. What is the magnetic moment of each half?",
+    "question_text_ta": "p_m காந்தத் திருப்புத்திறன் கொண்ட ஒரு சட்டக் காந்தம் அதன் அச்சுக்குச் செங்குத்தாக இரு சம துண்டுகளாக வெட்டப்பட்டால், ஒவ்வொரு பகுதியின் திருப்புத்திறன் என்ன?",
+    "options": [
+      { "key": "A", "text": "p_m / 2" },
+      { "key": "B", "text": "p_m" },
+      { "key": "C", "text": "p_m / 4" },
+      { "key": "D", "text": "2 p_m" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cutting transverse to length halves the magnetic length (d' = d) while keeping pole strength q_m unchanged. Hence p_m' = q_m · d = p_m / 2.",
+    "explanation_ta": "அச்சுக்குச் செங்குத்தாக வெட்டும்போது நீளம் பாதியாகக் குறைகிறது (d), முனை வலிமை மாறாது; எனவே புதிய திருப்புத்திறன் p_m / 2 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the ratio of magnetic field at an axial point to that at an equatorial point for a short bar magnet at the same distance r?",
+    "question_text_ta": "சிறு காந்த இருமுனையிலிருந்து r தொலைவில் உள்ள அச்சுக்கோடு மற்றும் நடுவரைக் கோட்டுப் புள்ளிகளில் காந்தப்புலங்களின் விகிதம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1 : 2" },
+      { "key": "B", "text": "2 : 1" },
+      { "key": "C", "text": "1 : 4" },
+      { "key": "D", "text": "4 : 1" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For a short magnet, B_axial = (μ₀ / 4π)(2p_m / r³) and B_equatorial = (μ₀ / 4π)(p_m / r³). Thus B_axial / B_equatorial = 2 : 1.",
+    "explanation_ta": "அச்சுக்கோட்டுப் புலம் B_axial = 2 B_equatorial என்பதால், அவற்றின் விகிதம் 2 : 1 ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "At the magnetic poles of the Earth, what is the angle of dip (inclination, I)?",
+    "question_text_ta": "பூமியின் காந்த துருவங்களில் சரிவுக் கோணத்தின் (Angle of dip) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "0°" },
+      { "key": "B", "text": "45°" },
+      { "key": "C", "text": "90°" },
+      { "key": "D", "text": "180°" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "At the Earth's magnetic poles, the magnetic field is entirely vertical (B_H = 0), so the angle of dip is 90°. At the magnetic equator, it is 0°.",
+    "explanation_ta": "காந்தத் துருவங்களில் பூமியின் காந்தப்புலம் செங்குத்தாக அமைவதால் சரிவுக் கோணம் 90° ஆகும்; காந்த நிலநடுக்கோட்டில் இது 0° ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "According to Tangent law, a magnetic needle placed in two uniform, mutually perpendicular magnetic fields B and B_H aligns such that:",
+    "question_text_ta": "டேன்ஜென்ட் விதிப்படி, ஒன்றுக்கொன்று செங்குத்தான B மற்றும் B_H சீரான காந்தப்புலங்களில் தொங்கவிடப்பட்ட காந்த ஊசி எவ்வாறு சமநிலை அடையும்?",
+    "options": [
+      { "key": "A", "text": "B = B_H sin θ" },
+      { "key": "B", "text": "B = B_H tan θ" },
+      { "key": "C", "text": "B_H = B tan θ" },
+      { "key": "D", "text": "B = B_H cos θ" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Tangent law states that B = B_H tan θ, which forms the operational principle of the tangent galvanometer.",
+    "explanation_ta": "டேன்ஜென்ட் விதிப்படி B = B_H tan θ; இதுவே டேன்ஜென்ட் கால்வனோமீட்டரின் அடிப்படை தத்துவமாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "In a Tangent Galvanometer, the maximum measurement sensitivity is attained when the deflection angle θ is close to:",
+    "question_text_ta": "டேன்ஜென்ட் கால்வனோமீட்டரில் அதிகபட்ச உணர்திறனைப் பெற விலகுக் கோணம் θ தோராயமாக எவ்வளவு இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "0°" },
+      { "key": "B", "text": "30°" },
+      { "key": "C", "text": "45°" },
+      { "key": "D", "text": "90°" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The relative error in measuring current (dI / I = 2 dθ / sin 2θ) is minimum when sin 2θ = 1, meaning θ = 45°.",
+    "explanation_ta": "dI/I பிழை குறைவாக இருக்க sin 2θ = 1 ஆக இருக்க வேண்டும், அதாவது θ = 45° ஆக இருக்கும்போது அதிக துல்லியமும் உணர்திறனும் கிடைக்கும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "The magnetic susceptibility (χ_m) is negative for which class of magnetic substances?",
+    "question_text_ta": "எந்த வகை காந்தப் பொருட்களுக்குக் காந்த ஏற்புத்திறன் (χ_m) எதிர்க்குறி மதிப்பைப் பெற்றிருக்கும்?",
+    "options": [
+      { "key": "A", "text": "Paramagnetic substances" },
+      { "key": "B", "text": "Ferromagnetic substances" },
+      { "key": "C", "text": "Diamagnetic substances (டயா காந்தப் பொருட்கள்)" },
+      { "key": "D", "text": "Ferrimagnetic substances" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Diamagnetic materials develop weak magnetization opposite to the external applied field, giving a negative susceptibility χ_m < 0.",
+    "explanation_ta": "டயா காந்தப் பொருட்கள் செலுத்தப்பட்ட காந்தப்புலத்திற்கு எதிர்த்திசையில் காந்தமாவதால் அவற்றின் காந்த ஏற்புத்திறன் எதிர்க்குறி மதிப்பைப் பெறும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "The phenomenon of perfect diamagnetism with zero electrical resistance and expulsion of magnetic flux in superconductors is called:",
+    "question_text_ta": "மீக்கடத்திகளில் காந்தப்பாயத்தை முழுமையாக வெளியேற்றும் முழுமையான டயா காந்தத்தன்மை விளைவு எவ்வாறு அழைக்கப்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Curie effect" },
+      { "key": "B", "text": "Meissner effect (மெய்ஸ்னர் விளைவு)" },
+      { "key": "C", "text": "Peltier effect" },
+      { "key": "D", "text": "Hall effect" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "The expulsion of magnetic flux lines from the interior of a superconductor below its critical temperature is known as the Meissner effect.",
+    "explanation_ta": "மீக்கடத்தி நிலைக்கு மாறும்போது தன் உட்குடைவிலிருந்து காந்தப்பாயத்தை வெளியேற்றும் நிகழ்வு மெய்ஸ்னர் விளைவு (Meissner effect) எனப்படும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "Curie's law for a paramagnetic substance states that susceptibility χ_m is related to absolute temperature T by:",
+    "question_text_ta": "பாராகாந்தப் பொருட்களுக்கான கியூரி விதிப்படி காந்த ஏற்புத்திறன் χ_m தனி வெப்பநிலையுடன் (T) எவ்வாறு தொடர்புடையது?",
+    "options": [
+      { "key": "A", "text": "χ_m ∝ T" },
+      { "key": "B", "text": "χ_m ∝ 1 / T (வெப்பநிலைக்கு எதிர்த்தகவு)" },
+      { "key": "C", "text": "χ_m ∝ T²" },
+      { "key": "D", "text": "Independent of temperature" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Curie's law states that χ_m = C / T, where C is Curie's constant and T is absolute temperature.",
+    "explanation_ta": "கியூரி விதிப்படி பாராகாந்தப் பொருட்களின் ஏற்புத்திறன் தனி வெப்பநிலைக்கு எதிர்த்தகவில் அமையும்: χ_m = C / T."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "The temperature at which a ferromagnetic material transitions into a paramagnetic material is called:",
+    "question_text_ta": "ஃபெர்ரோ காந்தப்பொருள் பாரா காந்தப்பொருளாக மாறும் நிலைமாற்ற வெப்பநிலை எது?",
+    "options": [
+      { "key": "A", "text": "Critical temperature" },
+      { "key": "B", "text": "Inversion temperature" },
+      { "key": "C", "text": "Curie temperature (கியூரி வெப்பநிலை)" },
+      { "key": "D", "text": "Absolute zero" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The Curie temperature (T_C) is the critical temperature above which ferromagnetic substances lose spontaneous magnetization and become paramagnetic.",
+    "explanation_ta": "கியூரி வெப்பநிலைக்கு (T_C) மேல் ஃபெர்ரோ காந்தப்பொருட்கள் தங்கள் தன்னிச்சையான காந்தத்தன்மையை இழந்து பாரா காந்தப்பொருளாக மாறுகின்றன."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "According to the Biot-Savart law, the magnitude of magnetic field dB due to a current element I dl is directly proportional to:",
+    "question_text_ta": "பயோட்-சாவர்ட் விதிப்படி மின்னோட்டக் கூறு I dl-ஆல் உருவாகும் காந்தப்புலம் dB எதற்கு நேர்த்தகவில் இருக்கும்?",
+    "options": [
+      { "key": "A", "text": "I dl sin θ" },
+      { "key": "B", "text": "r²" },
+      { "key": "C", "text": "cos θ" },
+      { "key": "D", "text": "1 / (I dl)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Biot-Savart law states dB = (μ₀ / 4π) · (I dl sin θ / r²), directly proportional to current, element length, and sine of the angle.",
+    "explanation_ta": "dB = (μ₀ / 4π) · (I dl sin θ / r²) என்பதால் காந்தப்புலம் I dl sin θ மதிப்பிற்கு நேர்த்தகவில் இருக்கும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the magnetic field at the center of a circular loop of radius R carrying current I?",
+    "question_text_ta": "I மின்னோட்டம் பாயும் R ஆரமுடைய வட்டக் கம்பിച്ചുருளின் மையத்தில் உள்ள காந்தப்புலம் என்ன?",
+    "options": [
+      { "key": "A", "text": "B = μ₀ I / (2 R)" },
+      { "key": "B", "text": "B = μ₀ I / (4π R)" },
+      { "key": "C", "text": "B = μ₀ I / (2π R)" },
+      { "key": "D", "text": "B = μ₀ I R / 2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Integrating Biot-Savart law around a circular ring yields B = μ₀ I / (2R) at the center.",
+    "explanation_ta": "வட்டச் சுருளின் மையத்தில் உருவாகும் காந்தப்புலம் B = μ₀ I / (2R) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the magnetic field at perpendicular distance 'a' from an infinitely long straight wire carrying current I?",
+    "question_text_ta": "முடிவிலா நீளமுடைய நேர்க்கடத்தியில் I மின்னோட்டம் பாயும்போது அதிலிருந்து 'a' செங்குத்துத் தொலைவில் உள்ள காந்தப்புலம் யாது?",
+    "options": [
+      { "key": "A", "text": "B = μ₀ I / (2 a)" },
+      { "key": "B", "text": "B = μ₀ I / (2π a)" },
+      { "key": "C", "text": "B = μ₀ I / (4π a)" },
+      { "key": "D", "text": "B = 2 μ₀ I / a" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By Ampère's circuital law or Biot-Savart integration, the magnetic field of an infinite straight conductor is B = μ₀ I / (2π a).",
+    "explanation_ta": "ஆம்பியரின் சுற்று விதிப்படி முடிவிலா நீளக் கம்பியினால் உருவாகும் காந்தப்புலம் B = μ₀ I / (2π a) ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "Ampère's circuital law is mathematically expressed as:",
+    "question_text_ta": "ஆம்பியரின் சுற்று விதியின் கணித சமன்பாடு வடிவம் எது?",
+    "options": [
+      { "key": "A", "text": "∮ B · dl = μ₀ I_enclosed" },
+      { "key": "B", "text": "∮ E · dA = q / ε₀" },
+      { "key": "C", "text": "∮ B · dA = 0" },
+      { "key": "D", "text": "∮ B · dl = 0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Ampère's circuital law equates the line integral of B around any closed loop to μ₀ times the net enclosed current I_enclosed.",
+    "explanation_ta": "மூடிய சுற்றின் வழியே காந்தப்புலத்தின் கோட்டு வழித்தொகையீடானது μ₀ I_enclosed மதிப்பிற்குச் சமமாகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the magnetic field inside an ideal, infinitely long solenoid having n turns per unit length carrying current I?",
+    "question_text_ta": "ஓரலகு நீளத்திற்கு n சுற்றுகளும் I மின்னோட்டமும் கொண்ட நீண்ட வரிச்சுருளின் உட்புறமுள்ள காந்தப்புலம் என்ன?",
+    "options": [
+      { "key": "A", "text": "B = μ₀ n I" },
+      { "key": "B", "text": "B = (1/2) μ₀ n I" },
+      { "key": "C", "text": "B = μ₀ N I" },
+      { "key": "D", "text": "Zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Inside a tightly wound long solenoid, B = μ₀ n I, and the field is uniform along the axis.",
+    "explanation_ta": "நீண்ட வரிச்சுருளின் உட்புறத்தில் உருவாகும் சீரான காந்தப்புலம் B = μ₀ n I ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "A charged particle carrying charge q moves with velocity v in combined electric (E) and magnetic (B) fields. The total Lorentz force is:",
+    "question_text_ta": "மின்புலம் E மற்றும் காந்தப்புலம் B உள்ள பகுதியில் v திசைவேகத்தில் செல்லும் q மின்னூட்டம் உணரும் மொத்த லாரன்ஸ் விசை:",
+    "options": [
+      { "key": "A", "text": "F = q (E + v × B)" },
+      { "key": "B", "text": "F = q (E · B + v)" },
+      { "key": "C", "text": "F = q (E - v × B)" },
+      { "key": "D", "text": "F = q (v × E + B)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The total Lorentz force is the vector sum of electric force F_e = qE and magnetic force F_m = q(v × B), giving F = q(E + v × B).",
+    "explanation_ta": "மின் விசை மற்றும் காந்த விசை இரண்டின் கூட்டுத்தொகையான F = q (E + v × B) என்பது மொத்த லாரன்ஸ் விசை எனப்படும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "Under what condition does a charged particle pass through crossed electric and magnetic fields without any deflection (Velocity selector)?",
+    "question_text_ta": "ஒன்றையொன்று செங்குத்தாகக் கொண்ட மின் மற்றும் காந்தப்புலங்களில் ஒரு மின்துகள் விலகலின்றி நேர்கோட்டில் செல்ல நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "v = E / B" },
+      { "key": "B", "text": "v = B / E" },
+      { "key": "C", "text": "v = E · B" },
+      { "key": "D", "text": "v = √(E / B)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When electric force balances magnetic force: qE = qvB => v = E / B. Particles with this exact velocity pass undeflected.",
+    "explanation_ta": "மின்விசையும் காந்தவிசையும் சமமாகும்போது qE = qvB, அதாவது v = E / B என்ற திசைவேகத்தில் துகள்கள் விலகலின்றிச் செல்லும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the resonance cyclotron frequency (f) of an ion of charge q and mass m in a magnetic field B?",
+    "question_text_ta": "B காந்தப்புலத்தில் m நிறையும் q மின்னூட்டமும் கொண்ட அயனியின் சைக்ளோட்ரான் அதிர்வெண் (f) என்ன?",
+    "options": [
+      { "key": "A", "text": "f = q B / (2π m)" },
+      { "key": "B", "text": "f = 2π m / (q B)" },
+      { "key": "C", "text": "f = q m / (2π B)" },
+      { "key": "D", "text": "f = B / (2π q m)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Centripetal force equals magnetic force (m v² / r = q v B), giving ω = q B / m. Therefore cyclotron frequency f = ω / 2π = q B / (2π m).",
+    "explanation_ta": "சைக்ளோட்ரான் அதிர்வெண் f = q B / (2π m) ஆகும்; இது துகளின் திசைவேகம் மற்றும் பாதையின் ஆரத்தைச் சார்ந்திருக்காது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "Two straight, parallel conductors carrying currents in the same direction will:",
+    "question_text_ta": "ஒரே திசையில் மின்னோட்டம் பாயும் இரண்டு நீண்ட இணை கடத்திகள் தமக்கிடையே:",
+    "options": [
+      { "key": "A", "text": "Attract each other (ஒன்றையொன்று ஈர்க்கும்)" },
+      { "key": "B", "text": "Repel each other (ஒன்றையொன்று விலக்கும்)" },
+      { "key": "C", "text": "Experience no force" },
+      { "key": "D", "text": "Rotate perpendicular to each other" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Conductors with parallel currents flowing in the same direction attract each other, whereas anti-parallel currents repel.",
+    "explanation_ta": "ஒரே திசையில் பாயும் மின்னோட்டங்கள் ஈர்ப்பு விசையையும், எதிரெதிர் திசையில் பாயும் மின்னோட்டங்கள் விலக்கு விசையையும் உருவாக்குகின்றன."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "How is a moving coil galvanometer converted into an ammeter?",
+    "question_text_ta": "ஒரு நகரும் சுருள் கால்வனோமீட்டரை அம்மீட்டராக மாற்ற என்ன செய்ய வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Connecting a low resistance (shunt) in parallel (குறைந்த மின்தடையை பக்க இணைப்பில் இணைக்க வேண்டும்)" },
+      { "key": "B", "text": "Connecting a high resistance in series" },
+      { "key": "C", "text": "Connecting a low resistance in series" },
+      { "key": "D", "text": "Connecting a high resistance in parallel" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "An ammeter must have very low total resistance; this is achieved by connecting a small resistance (shunt S) in parallel with the galvanometer coil.",
+    "explanation_ta": "கால்வனோமீட்டருடன் குறைந்த மின்தடையுள்ள ஒரு ஷண்ட் மின்தடையை (Shunt) பக்க இணைப்பில் இணைப்பதன் மூலம் அது அம்மீட்டராக மாறுகிறது."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "How is a moving coil galvanometer converted into a voltmeter?",
+    "question_text_ta": "ஒரு நகரும் சுருள் கால்வனோமீட்டரை வோல்ட்மீட்டராக மாற்ற என்ன செய்ய வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "Connecting a high resistance in series (உயர் மின்தடையைத் தொடர் இணைப்பில் இணைக்க வேண்டும்)" },
+      { "key": "B", "text": "Connecting a low resistance in parallel" },
+      { "key": "C", "text": "Connecting a high resistance in parallel" },
+      { "key": "D", "text": "Connecting a low resistance in series" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A voltmeter requires high input impedance so that it draws negligible current; this is achieved by adding a high resistance R_h in series.",
+    "explanation_ta": "வோல்ட்மீட்டர் அதிக மின்தடை கொண்டதாக இருக்க வேண்டும் என்பதால் உயர் மதிப்புள்ள மின்தடையைத் தொடர் இணைப்பில் இணைக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "What is the value of Bohr Magneton (μ_B)?",
+    "question_text_ta": "போர் மேக்னட்டானின் (μ_B) மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "9.27 × 10⁻²⁴ A m² (J T⁻¹)" },
+      { "key": "B", "text": "1.6 × 10⁻¹⁹ A m²" },
+      { "key": "C", "text": "8.85 × 10⁻¹² A m²" },
+      { "key": "D", "text": "6.63 × 10⁻³⁴ A m²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Bohr magneton μ_B = e h / (4π m_e) = 9.27 × 10⁻²⁴ A m² represents the natural magnetic moment of an orbiting electron.",
+    "explanation_ta": "போர் மேக்னட்டான் மதிப்பு μ_B = e h / (4π m_e) = 9.27 × 10⁻²⁴ A m² ஆகும்."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Magnetism and Magnetic Effects of Electric Current",
+    "question_text_en": "The area enclosed by the magnetic hysteresis loop (B-H curve) is a measure of:",
+    "question_text_ta": "காந்தத் தயக்கக் கண்ணியின் (B-H curve) பரப்பு எதனை அளவிட உதவுகிறது?",
+    "options": [
+      { "key": "A", "text": "Permeability of specimen" },
+      { "key": "B", "text": "Susceptibility of specimen" },
+      { "key": "C", "text": "Hysteresis energy loss per cycle (ஒரு சுற்றில் ஏற்படும் ஆற்றல் இழப்பு)" },
+      { "key": "D", "text": "Retentivity of magnet" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The area inside the hysteresis loop represents thermal energy dissipated per unit volume during one complete magnetization-demagnetization cycle.",
+    "explanation_ta": "தயக்கக் கண்ணியின் பரப்பளவு ஒரு முழு சுழற்சியில் ஓரலகு பருமனில் ஏற்படும் வெப்ப ஆற்றல் இழப்பைக் குறிக்கிறது."
+  }
+]

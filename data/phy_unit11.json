@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Nanoscience is the study of structures and materials on an ultra-small scale spanning what dimensional range?",
+    "question_text_ta": "நானோ அறிவியல் (Nanoscience) என்பது எந்த பரிமாண எல்லைக்கு உட்பட்ட துகள்கள் மற்றும் அமைப்புகளைப் பற்றிப் படிக்கும் துறையாகும்?",
+    "options": [
+      { "key": "A", "text": "1 nm to 100 nm (1 நானோமீட்டர் முதல் 100 நானோமீட்டர்)" },
+      { "key": "B", "text": "1 μm to 100 μm" },
+      { "key": "C", "text": "100 nm to 1000 nm" },
+      { "key": "D", "text": "0.01 nm to 0.1 nm" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Nanoscience deals with materials having at least one dimension between 1 nanometer and 100 nanometers (1 nm = 10⁻⁹ m).",
+    "explanation_ta": "நானோ அறிவியல் என்பது 1 nm முதல் 100 nm வரையிலான பரிமாணம் கொண்ட நுண்துகள்களின் இயற்பியல் பண்புகளைப் பற்றிய படிப்பாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "When bulk matter is reduced down to the nanoscale dimension, what notable physical change occurs?",
+    "question_text_ta": "பருப்பொருட்கள் நானோ அளவிற்குச் சிறிதாக்கப்படும் போது அவற்றின் இயற்பியல் பண்புகளில் ஏற்படும் குறிப்பிடத்தக்க மாற்றம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Surface area to volume ratio increases dramatically (மேற்பரப்பு மற்றும் பருமன் விகிதம் பெருமளவில் அதிகரிக்கிறது)" },
+      { "key": "B", "text": "Surface area to volume ratio decreases" },
+      { "key": "C", "text": "Total density decreases to zero" },
+      { "key": "D", "text": "Specific heat drops to zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "At nanoscale dimensions, the surface area-to-volume ratio increases tremendously, causing surface atoms to dominate chemical reactivity and mechanical properties.",
+    "explanation_ta": "நானோ அளவில் பரப்பளவு-பருமன் விகிதம் மிக அதிகமாவதால் மேற்பரப்பு அணுக்களின் தாக்கம் மற்றும் வினைத்திறன் பெருமளவில் அதிகரிக்கிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which of the following is classified as a zero-dimensional (0D) nanomaterial where electrons are quantum-confined in all three spatial dimensions?",
+    "question_text_ta": "மூன்று திசைகளிலும் எலக்ட்ரான்கள் குவாண்டம் கட்டுப்படுத்தப்பட்ட பூஜ்ஜிய பரிமாண (0D) நானோ பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Quantum dots / Nanoparticles (குவாண்டம் புள்ளிகள்)" },
+      { "key": "B", "text": "Nanowires (1D)" },
+      { "key": "C", "text": "Graphene sheets (2D)" },
+      { "key": "D", "text": "Bulk graphite (3D)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "In Quantum dots (0D), all three physical dimensions are under 100 nm, confining electron motion in all directions.",
+    "explanation_ta": "குவாண்டம் புள்ளிகளில் (Quantum dots) மூன்று பரிமாணங்களும் 100 nm-க்கும் குறைவாக இருப்பதால் அவை பூஜ்ஜிய பரிமாண (0D) பொருட்களாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Carbon nanotubes (CNTs) and nanowires are examples of which dimensional category of nanomaterials?",
+    "question_text_ta": "கார்பன் நானோ குழாய்கள் (CNTs) மற்றும் நானோ கம்பிகள் எந்த பரிமாண வகை நானோ பொருட்களுக்கு எடுத்துக்காட்டுகளாகும்?",
+    "options": [
+      { "key": "A", "text": "One-dimensional nanomaterials (1D / ஒரு பரிமாண நானோ பொருட்கள்)" },
+      { "key": "B", "text": "Zero-dimensional nanomaterials (0D)" },
+      { "key": "C", "text": "Two-dimensional nanomaterials (2D)" },
+      { "key": "D", "text": "Three-dimensional nanomaterials (3D)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "One-dimensional nanomaterials (1D) have two dimensions in the nanoscale (diameter < 100 nm) while the length along one dimension can be macroscopic.",
+    "explanation_ta": "கார்பன் நானோ குழாய்களின் விட்டம் நானோ அளவிலும் நீளம் இயல்பான அளவிலும் இருப்பதால் அவை ஒரு பரிமாண (1D) நானோ பொருட்களாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which nanomaterial consists of a single atom-thick two-dimensional planar sheet of sp²-hybridized carbon atoms arranged in a honeycomb lattice?",
+    "question_text_ta": "தேன் கூடு வடிவில் அமைக்கப்பட்ட sp² கார்பன் அணுக்களின் ஒற்றை அடுக்கு கொண்ட இருபரிமாண (2D) நானோ பொருள் எது?",
+    "options": [
+      { "key": "A", "text": "Graphene (கிராபீன்)" },
+      { "key": "B", "text": "Diamond" },
+      { "key": "C", "text": "Fullerene" },
+      { "key": "D", "text": "Graphite oxide" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Graphene is a 2D allotrope of carbon consisting of a single planar layer of carbon atoms packed in a hexagonal honeycomb crystal lattice.",
+    "explanation_ta": "கிராபீன் (Graphene) என்பது தேன்கூடு அமைப்பில் கார்பன் அணுக்கள் பிணைக்கப்பட்ட ஒற்றை அடுக்கு இருபரிமாண நானோ படலமாகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "In synthesis of nanomaterials, the 'Top-down' approach involves:",
+    "question_text_ta": "நானோ பொருட்களை உருவாக்கும் 'மேலிருந்து கீழ்' (Top-down) அணுகுமுறை என்பது:",
+    "options": [
+      { "key": "A", "text": "Breaking down bulk macroscopic material into nanoscale fragments (பருப்பொருளை உடைத்து நானோ துகள்களாக மாற்றுதல்)" },
+      { "key": "B", "text": "Assembling atoms and molecules individually into nanostructures" },
+      { "key": "C", "text": "Chemical vapor condensation" },
+      { "key": "D", "text": "Sol-gel synthesis" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Top-down approach breaks bulk materials down into nanoscale particles using mechanical milling, etching, or lithography.",
+    "explanation_ta": "மேலிருந்து கீழ் (Top-down) முறையில் பெரிய பருப்பொருட்களை அரைத்தல் அல்லது அரித்தெடுத்தல் மூலம் நானோ அளவுக்குச் சிறிதாக்குகின்றனர்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which of the following fabrication methods is an example of the 'Bottom-up' synthesis approach?",
+    "question_text_ta": "பின்வருவனவற்றில் 'கீழிருந்து மேல்' (Bottom-up) நானோ உருவாக்க முறைக்கு எடுத்துக்காட்டு எது?",
+    "options": [
+      { "key": "A", "text": "Chemical Vapour Deposition / Sol-gel process (வேதியியல் ஆவிப் படிவு / சால்-ஜெல் முறை)" },
+      { "key": "B", "text": "Ball milling" },
+      { "key": "C", "text": "Chemical etching" },
+      { "key": "D", "text": "Mechanical grinding" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Bottom-up approach assembles materials atom-by-atom or molecule-by-molecule via chemical reactions like Sol-gel, CVD, or self-assembly.",
+    "explanation_ta": "அணுக்களையும் மூலக்கூறுகளையும் வேதிவினைகள் மூலம் ஒன்றாக இணைத்து நானோ அமைப்புகளை உருவாக்கும் முறை கீழிருந்து மேல் அணுகுமுறையாகும் (CVD, Sol-gel)."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What is the primary scientific reason for the change in color of gold nanoparticles from yellow to ruby red at sizes around 20 nm?",
+    "question_text_ta": "20 nm அளவிலான தங்க நானோ துகள்கள் மஞ்சள் நிறத்திலிருந்து ரூபி சிவப்பு நிறமாக மாறுவதற்குக் காரணம் என்ன?",
+    "options": [
+      { "key": "A", "text": "Surface Plasmon Resonance (மேற்பரப்பு பிளாஸ்மான் ஒத்ததிர்வு)" },
+      { "key": "B", "text": "Total internal reflection" },
+      { "key": "C", "text": "Chemical oxidation of gold" },
+      { "key": "D", "text": "Nuclear decay of gold atoms" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Localized Surface Plasmon Resonance (LSPR)—the collective oscillation of conduction electrons with incident light waves—shifts optical absorption into the green region, transmitting ruby red light.",
+    "explanation_ta": "மேற்பரப்பு பிளாஸ்மான் ஒத்ததிர்வு (LSPR) நிகழ்வினால் கடத்து எலக்ட்ரான்களின் கூட்டு அதிர்வு ஏற்பட்டு தங்க நானோ துகள்கள் சிவப்பு நிறமாகத் தோன்றுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "The word 'Robotics' originated from the Slavic word 'Robota', which literally means:",
+    "question_text_ta": "'ரோபோட்டிக்ஸ்' என்ற சொல் 'ரோபோட்டா' (Robota) என்ற ஸ்லாவிக் சொல்லிலிருந்து வந்தது; இதன் நேரடிப் பொருள் என்ன?",
+    "options": [
+      { "key": "A", "text": "Forced labor / Hard physical servitude (கட்டாய உழைப்பு / அடிமை வேலை)" },
+      { "key": "B", "text": "Electronic machine" },
+      { "key": "C", "text": "Intelligent computer" },
+      { "key": "D", "text": "Autonomous locomotion" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The term 'Robot' was introduced by Czech playwright Karel Čapek in 1920 from 'Robota', meaning forced work or servitude.",
+    "explanation_ta": "செக் நாட்டு எழுத்தாளர் காரெல் சாபெக் அறிமுகப்படுத்திய 'ரோபோட்டா' என்ற சொல்லுக்குக் கட்டாய உழைப்பு அல்லது அடிமை வேலை என்று பொருள்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "In robotics, which component acts as the 'muscles' responsible for creating mechanical movement of limbs and joints?",
+    "question_text_ta": "ரோபோக்களில் கைகால்கள் மற்றும் மூட்டுகளை இயக்க உதவும் 'தசைகளாகச்' செயல்படும் பாகம் எது?",
+    "options": [
+      { "key": "A", "text": "Actuators (மின் மோட்டார்கள் மற்றும் இயக்கிகள்)" },
+      { "key": "B", "text": "Sensors" },
+      { "key": "C", "text": "Microcontroller" },
+      { "key": "D", "text": "Power supply" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Actuators (electric motors, pneumatic cylinders, hydraulic pistons) convert stored electrical or fluid energy into mechanical motion.",
+    "explanation_ta": "இயக்கிகள் (Actuators - மின்மோட்டார்கள் மற்றும் ஹைட்ராலிக் அமைப்புகள்) மின்னாற்றலை இயந்திர இயக்கமாக மாற்றி ரோபோவின் தசைகளாகச் செயல்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What do the 'Degrees of Freedom' (DoF) of a robotic manipulator arm represent?",
+    "question_text_ta": "ஒரு ரோபோ கையின் 'சுதந்திர இயக்கக் கூறுகள்' (Degrees of Freedom) எதனைக் குறிக்கின்றன?",
+    "options": [
+      { "key": "A", "text": "The number of independent movable directions or joint motions (சுயாதீன இயக்க திசைகளின் எண்ணிக்கை)" },
+      { "key": "B", "text": "The battery capacity in ampere-hours" },
+      { "key": "C", "text": "The weight of the robot payload" },
+      { "key": "D", "text": "The clock frequency of the processor" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Degrees of freedom refer to the number of independent variables or rotational/translational directions a manipulator joint can execute in 3D space.",
+    "explanation_ta": "ஒரு ரோபோவின் மூட்டுகள் முப்பரிமாண வெளியில் சுயாதீனமாக இயங்கக்கூடிய திசைகளின் எண்ணிக்கை சுதந்திர இயக்கக் கூறுகள் (DoF) எனப்படும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which robotic sensor functions analogous to the biological human eye to capture spatial depth, image, and color data?",
+    "question_text_ta": "மனிதக் கண்களைப் போன்று விம்பங்களையும் ஆழத்தையும் பதிவு செய்ய ரோபோக்களில் பயன்படும் உணரி எது?",
+    "options": [
+      { "key": "A", "text": "Vision sensors / CCD cameras (பார்வை உணரிகள்)" },
+      { "key": "B", "text": "Piezoelectric touch sensors" },
+      { "key": "C", "text": "Thermocouples" },
+      { "key": "D", "text": "Strain gauges" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Robotic vision sensors (cameras, LiDAR, stereoscopic image sensors) gather optical images to process depth and recognize objects.",
+    "explanation_ta": "கேமராக்கள் மற்றும் பார்வை உணரிகள் (Vision sensors) ஒளி சமிக்ஞைகளைப் பெற்று மனிதக் கண்களைப் போலச் செயல்படுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Albert Einstein predicted the existence of Gravitational Waves in 1916 based on which foundational physical theory?",
+    "question_text_ta": "ஆல்பர்ட் ஐன்ஸ்டீன் 1916-இல் எந்தக் கோட்பாட்டின் அடிப்படையில் ஈர்ப்பு அலைகளின் (Gravitational Waves) இருப்பைக் கணித்தார்?",
+    "options": [
+      { "key": "A", "text": "General Theory of Relativity (பொதுச் சார்பியல் கோட்பாடு)" },
+      { "key": "B", "text": "Special Theory of Relativity" },
+      { "key": "C", "text": "Quantum Electrodynamics" },
+      { "key": "D", "text": "Newton's law of gravitation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Einstein's General Theory of Relativity predicted that accelerating massive bodies warp spacetime, generating ripples called gravitational waves.",
+    "explanation_ta": "ஐன்ஸ்டீனின் பொதுச் சார்பியல் கோட்பாட்டின்படி கால-வெளிப் பின்னலில் ஏற்படும் சிற்றலைகளே ஈர்ப்பு அலைகள் ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "At what velocity do gravitational waves travel through the vacuum of space?",
+    "question_text_ta": "வெற்றிடத்தில் ஈர்ப்பு அலைகள் எந்த திசைவேகத்தில் பரவுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Speed of light (c ≈ 3 × 10⁸ m s⁻¹ / ஒளியின் வேகம்)" },
+      { "key": "B", "text": "Speed of sound" },
+      { "key": "C", "text": "Infinite speed" },
+      { "key": "D", "text": "Variable velocity depending on mass" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "General relativity demonstrates that gravitational waves propagate through spacetime precisely at the speed of light c.",
+    "explanation_ta": "ஈர்ப்பு அலைகள் வெற்றிடத்தின் வழியே ஒளியின் திசைவேகத்தில் (c = 3 × 10⁸ m s⁻¹) பரவுகின்றன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which major scientific observatory first directly detected gravitational waves on September 14, 2015, resulting from a binary black hole merger?",
+    "question_text_ta": "செப்டம்பர் 14, 2015 அன்று இரண்டு கருந்துளைகளின் மோதலினால் உருவான ஈர்ப்பு அலைகளை முதன்முதலில் பதிவு செய்த ஆய்வகம் எது?",
+    "options": [
+      { "key": "A", "text": "LIGO (Laser Interferometer Gravitational-Wave Observatory)" },
+      { "key": "B", "text": "CERN Large Hadron Collider" },
+      { "key": "C", "text": "Hubble Space Telescope" },
+      { "key": "D", "text": "James Webb Space Telescope" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Laser Interferometer Gravitational-Wave Observatory (LIGO) in the USA detected gravitational waves from a binary black hole merger (GW150914).",
+    "explanation_ta": "அமெரிக்காவில் உள்ள லிகோ (LIGO) ஆய்வகம் லேசர் குறுக்கீட்டுமானி மூலம் ஈர்ப்பு அலைகளை முதன்முதலில் பதிவு செய்தது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What is the operating principle behind the Laser Interferometer Gravitational-Wave Observatory (LIGO)?",
+    "question_text_ta": "லிகோ (LIGO) ஈர்ப்பு அலை ஆய்வகம் எந்த இயற்பியல் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Michelson laser interferometry (மைக்கேல்சன் லேசர் குறுக்கீட்டு விளைவு)" },
+      { "key": "B", "text": "Photoelectric detection" },
+      { "key": "C", "text": "Nuclear resonance" },
+      { "key": "D", "text": "Diffraction grating analysis" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "LIGO splits a laser beam down two 4-km perpendicular arms. Passing gravitational waves alter arm lengths slightly, causing interference fringe shifts.",
+    "explanation_ta": "லிகோ ஆய்வகம் 4 கி.மீ நீளமுள்ள இரு செங்குத்தான பாதைகளில் லேசர் கற்றைகளைச் செலுத்தி மைக்கல்சன் குறுக்கீட்டு விளைவு மூலம் மிக நுண்ணிய தொலைவு மாற்றங்களை அளவிடுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "According to modern astronomical observations, approximately what percentage of the total energy-matter content of the Universe is constituted by Dark Energy?",
+    "question_text_ta": "நவீன வானியல் அவதானிப்புகளின்படி அண்டத்தின் மொத்த ஆற்றல்-பருப்பொருள் உள்ளடக்கத்தில் 'இருண்ட ஆற்றல்' (Dark Energy) தோராயமாக எத்தனை சதவீதம்?",
+    "options": [
+      { "key": "A", "text": "68% (தோராயமாக 68% முதல் 70%)" },
+      { "key": "B", "text": "27%" },
+      { "key": "C", "text": "5%" },
+      { "key": "D", "text": "95%" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Universe consists of ~68% Dark Energy, ~27% Dark Matter, and only ~5% ordinary baryonic matter.",
+    "explanation_ta": "அண்டத்தின் மொத்த உள்ளடக்கத்தில் சுமார் 68% இருண்ட ஆற்றலாகவும், 27% இருண்ட பொருளாகவும், 5% மட்டுமே நாம் காணும் சாதாரண பருப்பொருளாகவும் உள்ளது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What is the primary cosmological role attributed to mysterious 'Dark Energy' in the Universe?",
+    "question_text_ta": "அண்டத்தில் 'இருண்ட ஆற்றல்' (Dark Energy) ஆற்றும் முதன்மையான செயல்பாடு என்ன?",
+    "options": [
+      { "key": "A", "text": "Driving the accelerating expansion of the universe (அண்டத்தின் முடுக்கமடைந்த விரிவடைதலைத் தூண்டுகிறது)" },
+      { "key": "B", "text": "Pulling galaxies together gravitationally" },
+      { "key": "C", "text": "Powering nuclear fusion inside stars" },
+      { "key": "D", "text": "Absorbing cosmic microwave background radiation" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dark energy exerts negative pressure that counteracts gravity on a cosmological scale, causing cosmic expansion to accelerate.",
+    "explanation_ta": "இருண்ட ஆற்றல் ஒரு விலக்கு விசையாகச் செயல்பட்டு அண்டம் தொடர்ந்து முடுக்கமடைந்து விரிவடைவதற்குக் காரணமாக உள்ளது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "How is the existence of invisible 'Dark Matter' detected by astrophysicists?",
+    "question_text_ta": "கண்ணுக்குத் தெரியாத 'இருண்ட பொருளின்' (Dark Matter) இருப்பை வானியற்பியலாளர்கள் எதன் மூலம் கண்டறிகின்றனர்?",
+    "options": [
+      { "key": "A", "text": "Through its gravitational pull on visible galaxies and gravitational lensing (ஈர்ப்பு விசை மற்றும் ஈர்ப்பு வில்லை விளைவு)" },
+      { "key": "B", "text": "By detecting emitted bright gamma-ray bursts" },
+      { "key": "C", "text": "Through microwave radio wave reflections" },
+      { "key": "D", "text": "Using visual optical telescopes" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Dark matter does not interact with light, but its gravitational influence is revealed through galaxy rotation curves and gravitational lensing.",
+    "explanation_ta": "இருண்ட பொருள் ஒளியை உமிழ்வதோ உறிஞ்சுவதோ இல்லை; ஆனால் விண்மீன் திரள்களின் சுழற்சி வேகம் மற்றும் ஈர்ப்பு வில்லை விளைவு மூலம் இதன் நிறை உணரப்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Satyendra Nath Bose collaborated with Albert Einstein to formulate the quantum statistics of particles with integral spin, known as:",
+    "question_text_ta": "முழு எண் சுழற்சி (Integral spin) கொண்ட துகள்களின் குவாண்டம் புள்ளியியல் விதிகளை ஆல்பர்ட் ஐன்ஸ்டீனுடன் இணைந்து உருவாக்கிய இந்திய இயற்பியலாளர் சத்யேந்திர நாத் போஸின் புள்ளியியல் முறை எது?",
+    "options": [
+      { "key": "A", "text": "Bose-Einstein Statistics (போஸ்-ஐன்ஸ்டீன் புள்ளியியல்)" },
+      { "key": "B", "text": "Fermi-Dirac Statistics" },
+      { "key": "C", "text": "Maxwell-Boltzmann Statistics" },
+      { "key": "D", "text": "Planck-Einstein Law" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "S.N. Bose formulated the statistical mechanics of photons, extended by Einstein to atoms as Bose-Einstein statistics governing integer-spin particles.",
+    "explanation_ta": "முழு எண் சுழற்சி கொண்ட துகள்களின் அணு நிலைகளை விவரிக்கும் முறையை சத்யேந்திர நாத் போஸ் மற்றும் ஐன்ஸ்டீன் இணைந்து போஸ்-ஐன்ஸ்டீன் புள்ளியியலாக உருவாக்கினர்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Subatomic particles that have integer spin (0, 1, 2...) and obey Bose-Einstein statistics are named in honor of S.N. Bose as:",
+    "question_text_ta": "முழு எண் சுழற்சி கொண்டு போஸ்-ஐன்ஸ்டீன் புள்ளியியலுக்கு உட்படும் அணுக்கரு துகள்கள் சத்யேந்திர நாத் போஸின் நினைவாக எவ்வாறு அழைக்கப்படுகின்றன?",
+    "options": [
+      { "key": "A", "text": "Bosons (போசான்கள்)" },
+      { "key": "B", "text": "Fermions" },
+      { "key": "C", "text": "Leptons" },
+      { "key": "D", "text": "Quarks" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Paul Dirac coined the name 'Bosons' for integer-spin particles (photons, gluons, Higgs boson) governed by Bose-Einstein statistics.",
+    "explanation_ta": "போஸ்-ஐன்ஸ்டீன் விதிகளுக்கு உட்படும் துகள்கள் (ஃபோட்டான், மீசான் போன்றவை) சத்யேந்திர நாத் போஸின் நினைவாக 'போசான்கள்' (Bosons) எனப் பெயரிடப்பட்டன."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What is the 'Bose-Einstein Condensate' (BEC), often termed the fifth state of matter?",
+    "question_text_ta": "பருப்பொருளின் ஐந்தாம் நிலை எனப்படும் 'போஸ்-ஐன்ஸ்டீன் ஒடுக்கம்' (BEC) என்பது எப்போது உருவாகிறது?",
+    "options": [
+      { "key": "A", "text": "When a dilute gas of bosons is cooled to temperatures close to absolute zero (0 K / தனிச்சுழி வெப்பநிலைக்கு அருகில் குளிர்விக்கும் போது)" },
+      { "key": "B", "text": "When gases are heated to millions of degrees" },
+      { "key": "C", "text": "When fermions undergo nuclear fission" },
+      { "key": "D", "text": "During high-voltage electrical discharge" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A Bose-Einstein Condensate forms when a dilute gas of bosons is cooled near absolute zero (0 K), causing particles to drop into the lowest quantum state and act as a macroscopic wave.",
+    "explanation_ta": "போசான் வாயுக்களை தனிச்சுழி வெப்பநிலைக்கு (0 K) மிக அருகில் குளிர்விக்கும் போது அவை அனைத்தும் மிகக் குறைந்த ஆற்றல் நிலைக்குச் சென்று ஒற்றை குவாண்டம் அமைப்பாக மாறுவதே போஸ்-ஐன்ஸ்டீன் ஒடுக்கம் ஆகும்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Renowned Indian biophysicist G.N. Ramachandran is world-famous for proposing which biomolecular structure in 1954?",
+    "question_text_ta": "புகழ்பெற்ற இந்திய உயிரியற்பியலாளர் ஜி.என். ராமச்சந்திரன் 1954-இல் எந்த மூலக்கூறின் முப்பரிமாண சுருள் அமைப்பைக் கண்டறிந்தார்?",
+    "options": [
+      { "key": "A", "text": "Triple-helical structure of Collagen (கொலாஜனின் மும்மைச் சுருள் கட்டமைப்பு)" },
+      { "key": "B", "text": "Double-helix model of DNA" },
+      { "key": "C", "text": "Structure of Insulin" },
+      { "key": "D", "text": "Alpha-keratin sheet" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "G.N. Ramachandran and Gopinath Kartha at the University of Madras proposed the triple-helical structure of the fibrous protein collagen.",
+    "explanation_ta": "சென்னை பல்கலைக்கழகத்தில் ஜி.என். ராமச்சந்திரன் மற்றும் கோபிநாத் கர்த்தா இணைந்து கொலாஜன் புரதத்தின் மும்மைச் சுருள் அமைப்பை (Triple-helical structure of collagen) நிறுவினர்."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "What is the primary scientific utility of the historical 'Ramachandran Plot' introduced in 1963?",
+    "question_text_ta": "1963-இல் உருவாக்கப்பட்ட 'ராமச்சந்திரன் வரைபடம்' (Ramachandran Plot) எதனை ஆய்வு செய்ய உலகளவில் பயன்படுகிறது?",
+    "options": [
+      { "key": "A", "text": "Validating and confirming stereochemically allowed conformations of protein structures (புரதக் கட்டமைப்புகளின் சாத்தியமான அமைப்புகளை உறுதி செய்ய)" },
+      { "key": "B", "text": "Calculating semiconductor band gaps" },
+      { "key": "C", "text": "Determining stellar radioactive half-lives" },
+      { "key": "D", "text": "Plotting gravitational wave frequencies" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Ramachandran Plot plots polypeptide backbone torsional angles (phi φ vs psi ψ) to validate sterically allowed protein conformations.",
+    "explanation_ta": "ராமச்சந்திரன் வரைபடம் புரதச் சங்கிலிகளில் உள்ள அமைப்புக் கோணங்களை (φ மற்றும் ψ) வரைபடமாக்கி, புரதக் கட்டமைப்புகளின் நிலைப்புத்தன்மையை உறுதி செய்யப் பயன்படுகிறது."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Recent Developments in Physics",
+    "question_text_en": "Which subatomic particle discovered in 2012 at CERN's Large Hadron Collider gives elementary particles their mass in the Standard Model?",
+    "question_text_ta": "2012-இல் செர்ன் (CERN) ஆய்வகத்தில் கண்டறியப்பட்டதும், அடிப்படை துகள்களுக்கு நிறையை வழங்கும் துகளுமான போசான் எது?",
+    "options": [
+      { "key": "A", "text": "Higgs Boson (ஹிக்ஸ் போசான் / 'கடவுள் துகள்')" },
+      { "key": "B", "text": "Photon" },
+      { "key": "C", "text": "Gluon" },
+      { "key": "D", "text": "Graviton" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The Higgs Boson, predicted by the Brout-Englert-Higgs mechanism, interacts with particles through the Higgs field to impart inertial mass.",
+    "explanation_ta": "ஹிக்ஸ் போசான் துகளானது ஹிக்ஸ் புலத்தின் வழியே பிற அடிப்படைத் துகள்களுடன் இடைவினை புரிந்து அவற்றுக்கு நிறையை வழங்குகிறது."
+  }
+]

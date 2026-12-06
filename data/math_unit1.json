@@ -1,0 +1,377 @@
+[
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a non-singular square matrix of order n, then the determinant of its adjoint matrix, |adj A|, is equal to:",
+    "question_text_ta": "A என்பது n வரிசையுடைய பூச்சியமற்ற அணிக்கோவை உடைய சதுர அணி எனில், அதன் சேர்ப்பு அணியின் அணிக்கோவை மதிப்பு |adj A| எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "|A|^(n - 1)" },
+      { "key": "B", "text": "|A|^n" },
+      { "key": "C", "text": "|A|^(n - 2)" },
+      { "key": "D", "text": "|A|" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From the fundamental property A(adj A) = |A| I_n, taking determinants on both sides gives |A| |adj A| = |A|^n. Since |A| ≠ 0, |adj A| = |A|^(n - 1).",
+    "explanation_ta": "A(adj A) = |A| I_n என்ற பண்பிலிருந்து இருபுறமும் அணிக்கோவை எடுக்க |A| |adj A| = |A|^n கிடைக்கும். எனவே |adj A| = |A|^(n - 1) ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a 3 × 3 non-singular matrix such that |A| = 4, what is the value of |adj A|?",
+    "question_text_ta": "A என்பது 3 × 3 வரிசையுடைய பூச்சியமற்ற சதுர அணி மற்றும் |A| = 4 எனில், |adj A|-ன் மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "16" },
+      { "key": "B", "text": "64" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "8" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a matrix of order n = 3, |adj A| = |A|^(3 - 1) = |A|² = 4² = 16.",
+    "explanation_ta": "n = 3 வரிசைக்கு |adj A| = |A|^(n - 1) = |A|² = 4² = 16 ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a non-singular matrix of order n, then adj(adj A) is equal to:",
+    "question_text_ta": "A என்பது n வரிசையுடைய பூச்சியமற்ற சதுர அணி எனில், adj(adj A) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "|A|^(n - 2) A" },
+      { "key": "B", "text": "|A|^(n - 1) A" },
+      { "key": "C", "text": "|A|^n A" },
+      { "key": "D", "text": "|A| A" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Using the relation (adj B) B = |B| I with B = adj A yields the standard matrix property adj(adj A) = |A|^(n - 2) A.",
+    "explanation_ta": "சேர்ப்பு அணிகளின் அடிப்படைத் தேற்றத்தின்படி adj(adj A) = |A|^(n - 2) A ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If adj A is given for a non-singular matrix A of order 3, which formula is used to recover the original matrix A?",
+    "question_text_ta": "3 வரிசையுடைய பூச்சியமற்ற சதுர அணி A-ன் சேர்ப்பு அணி adj A கொடுக்கப்பட்டால், மூல அணி A-ஐக் கண்டறியும் சூத்திரம் எது?",
+    "options": [
+      { "key": "A", "text": "A = ± (1 / √|adj A|) adj(adj A)" },
+      { "key": "B", "text": "A = ± (1 / |adj A|) adj(adj A)" },
+      { "key": "C", "text": "A = ± √|adj A| adj(adj A)" },
+      { "key": "D", "text": "A = (1 / |A|) adj A" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since adj(adj A) = |A| A for n = 3, and |adj A| = |A|² => |A| = ±√|adj A|, substituting |A| gives A = ± (1 / √|adj A|) adj(adj A).",
+    "explanation_ta": "n = 3 எனில் |adj A| = |A|² மற்றும் adj(adj A) = |A| A என்பதால், A = ± (1 / √|adj A|) adj(adj A) எனப் பெறப்படுகிறது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If a square matrix A is orthogonal, which of the following conditions is satisfied?",
+    "question_text_ta": "ஒரு சதுர அணி A செங்குத்து அணி (Orthogonal matrix) எனில், பின்வருவனவற்றுள் எது மெய்யானது?",
+    "options": [
+      { "key": "A", "text": "A A^T = A^T A = I (or A^(-1) = A^T / A-ன் நேர்மாறு அதன் இடமாற்று அணிக்குச் சமம்)" },
+      { "key": "B", "text": "A = A^T" },
+      { "key": "C", "text": "A = -A^T" },
+      { "key": "D", "text": "A² = I" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "A square matrix A is called orthogonal if its product with its transpose yields the identity matrix: A A^T = A^T A = I, which implies A^(-1) = A^T.",
+    "explanation_ta": "ஒரு சதுர அணியின் இடமாற்று அணியும் அதன் நேர்மாறு அணியும் சமமாக அமைந்தால் (A A^T = I அல்லது A^(-1) = A^T) அது செங்குத்து அணி எனப்படும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "What are the possible values of the determinant of an orthogonal matrix?",
+    "question_text_ta": "ஒரு செங்குத்து அணியின் (Orthogonal matrix) அணிக்கோவை மதிப்புகள் எவையாக மட்டுமே இருக்க முடியும்?",
+    "options": [
+      { "key": "A", "text": "±1 (+1 அல்லது -1)" },
+      { "key": "B", "text": "0 only" },
+      { "key": "C", "text": "Any positive real number" },
+      { "key": "D", "text": "±2" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an orthogonal matrix, A A^T = I => |A A^T| = |A| |A^T| = |A|² = |I| = 1. Therefore, |A| = ±1.",
+    "explanation_ta": "A A^T = I என்பதால் |A|² = 1, எனவே அதன் அணிக்கோவை மதிப்பு |A| = ±1 மட்டுமே இருக்க முடியும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "For an invertible matrix A, which of the following reversal laws of inversion is TRUE?",
+    "question_text_ta": "நேர்மாறு காணத்தக்க அணிகள் A மற்றும் B-க்கு நேர்மாறுகளின் வரிசை மாற்று விதி எது?",
+    "options": [
+      { "key": "A", "text": "(AB)^(-1) = B^(-1) A^(-1)" },
+      { "key": "B", "text": "(AB)^(-1) = A^(-1) B^(-1)" },
+      { "key": "C", "text": "(AB)^(-1) = (B^T A^T)^(-1)" },
+      { "key": "D", "text": "(A + B)^(-1) = A^(-1) + B^(-1)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The reversal law of inverse states that the inverse of a matrix product is the product of their inverses in reverse order: (AB)^(-1) = B^(-1) A^(-1).",
+    "explanation_ta": "நேர்மாறுகளின் வரிசை மாற்று விதியின்படி (AB)^(-1) = B^(-1) A^(-1) ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A = [[cos θ, -sin θ], [sin θ, cos θ]], then A^(-1) is equal to:",
+    "question_text_ta": "A = [[cos θ, -sin θ], [sin θ, cos θ]] எனில், அதன் நேர்மாறு அணி A^(-1):",
+    "options": [
+      { "key": "A", "text": "[[cos θ, sin θ], [-sin θ, cos θ]] (A^T)" },
+      { "key": "B", "text": "[[-cos θ, sin θ], [-sin θ, -cos θ]]" },
+      { "key": "C", "text": "[[cos θ, -sin θ], [sin θ, cos θ]]" },
+      { "key": "D", "text": "[[-sin θ, cos θ], [cos θ, -sin θ]]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The matrix A is orthogonal (|A| = cos²θ + sin²θ = 1). Hence A^(-1) = A^T = [[cos θ, sin θ], [-sin θ, cos θ]].",
+    "explanation_ta": "|A| = cos²θ + sin²θ = 1 மற்றும் A ஒரு செங்குத்து அணி என்பதால் A^(-1) = A^T = [[cos θ, sin θ], [-sin θ, cos θ]] ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If a matrix A has order 3 × 4, what is the maximum possible rank ρ(A)?",
+    "question_text_ta": "A என்ற அணியின் வரிசை 3 × 4 எனில், அதன் தரம் ρ(A)-ன் அதிகபட்ச சாத்திய மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "3" },
+      { "key": "B", "text": "4" },
+      { "key": "C", "text": "12" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For an m × n matrix, the rank cannot exceed the minimum of its rows and columns: ρ(A) ≤ min(m, n) = min(3, 4) = 3.",
+    "explanation_ta": "m × n வரிசையுடைய அணியின் தரம் ρ(A) ≤ min(m, n) ஆகும்; எனவே ρ(A) ≤ min(3, 4) = 3."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "In a row-echelon form matrix, the rank of the matrix is equal to:",
+    "question_text_ta": "நிரை ஏறுபடி வடிவில் உள்ள ஒரு அணியின் தரம் எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "The number of non-zero rows (பூச்சியமற்ற நிரைகளின் எண்ணிக்கை)" },
+      { "key": "B", "text": "The total number of rows" },
+      { "key": "C", "text": "The number of zero rows" },
+      { "key": "D", "text": "The number of columns" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When a matrix is reduced to row-echelon form by elementary row operations, its rank is simply the count of non-zero rows.",
+    "explanation_ta": "தொடக்கநிலை உருமாற்றங்கள் மூலம் ஏறுபடி வடிவிற்கு மாற்றப்பட்ட அணியின் தரம் அதில் உள்ள பூச்சியமற்ற நிரைகளின் எண்ணிக்கைக்குச் சமமாகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "What is the rank of the 3 × 3 matrix A = [[1, 2, 3], [2, 4, 6], [3, 6, 9]]?",
+    "question_text_ta": "A = [[1, 2, 3], [2, 4, 6], [3, 6, 9]] என்ற 3 × 3 அணியின் தரம் என்ன?",
+    "options": [
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "2" },
+      { "key": "C", "text": "3" },
+      { "key": "D", "text": "0" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Rows R₂ and R₃ are scalar multiples of R₁ (R₂ = 2R₁, R₃ = 3R₁). Applying R₂ → R₂ - 2R₁ and R₃ → R₃ - 3R₁ reduces the matrix to a single non-zero row [[1, 2, 3], [0, 0, 0], [0, 0, 0]]. Hence, rank is 1.",
+    "explanation_ta": "R₂ மற்றும் R₃ ஆகிய நிரைகள் R₁-ன் மடங்குகளாக உள்ளன; உருமாற்றம் செய்யும்போது இரண்டு பூச்சிய நிரைகள் தோன்றி ஒரே ஒரு பூச்சியமற்ற நிரை மட்டும் எஞ்சுவதால் தரம் 1 ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "Under what condition is Cramer's rule applicable to solve a system of n linear equations in n unknowns AX = B?",
+    "question_text_ta": "AX = B என்ற நேரியல் சமன்பாட்டுத் தொகுப்பை கிராமரின் விதியைப் (Cramer's rule) பயன்படுத்தித் தீர்க்க தேவையான நிபந்தனை என்ன?",
+    "options": [
+      { "key": "A", "text": "The coefficient determinant Δ must be non-zero (Δ = |A| ≠ 0)" },
+      { "key": "B", "text": "Δ = 0 and Δ_x = 0" },
+      { "key": "C", "text": "Number of equations must be greater than number of variables" },
+      { "key": "D", "text": "The system must be homogeneous" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Cramer's rule requires a unique solution given by x_i = Δ_i / Δ, which is strictly valid only when the coefficient determinant Δ = |A| ≠ 0.",
+    "explanation_ta": "கிராமரின் விதிப்படி மாறிகளின் மதிப்பு x_i = Δ_i / Δ எனப் பெறப்படுவதால், கெழுக்களின் அணிக்கோவை மதிப்பு Δ ≠ 0 ஆக இருக்க வேண்டும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "In solving a non-homogeneous system of linear equations AX = B with n variables, if ρ(A) = ρ([A|B]) = n, the system is:",
+    "question_text_ta": "n மாறிகளைக் கொண்ட நேரியல் சமன்பாட்டுத் தொகுப்பில் ρ(A) = ρ([A|B]) = n எனில், அத்தொகுப்பு:",
+    "options": [
+      { "key": "A", "text": "Consistent with a unique solution (ஒருங்கமைவுடையது மற்றும் ஒரே ஒரு தீர்வு உண்டு)" },
+      { "key": "B", "text": "Consistent with infinitely many solutions" },
+      { "key": "C", "text": "Inconsistent with no solution" },
+      { "key": "D", "text": "Trivially zero" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the Rouché-Capelli theorem, when the rank of the coefficient matrix equals the rank of the augmented matrix and equals the number of unknowns n, the system has a unique solution.",
+    "explanation_ta": "ரூஷே-கபெல்லி தேற்றத்தின்படி ρ(A) = ρ([A|B]) = n எனில் சமன்பாட்டுத் தொகுப்பு ஒருங்கமைவு உடையது மற்றும் ஒரே ஒரு தீர்வைப் பெற்றிருக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If for a system of 3 linear equations in 3 unknowns AX = B, ρ(A) = ρ([A|B]) = 2 < 3, how many solutions exist?",
+    "question_text_ta": "3 மாறிகளைக் கொண்ட நேரியல் சமன்பாட்டுத் தொகுப்பில் ρ(A) = ρ([A|B]) = 2 < 3 எனில், அத்தொகுப்பிற்கு எத்தனை தீர்வுகள் உண்டு?",
+    "options": [
+      { "key": "A", "text": "Infinitely many solutions (ஒருங்கமைவுடையது மற்றும் எண்ணற்ற தீர்வுகள் உண்டு)" },
+      { "key": "B", "text": "A unique solution" },
+      { "key": "C", "text": "No solution" },
+      { "key": "D", "text": "Exactly two solutions" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "When ρ(A) = ρ([A|B]) = r < n, the system is consistent and admits infinitely many solutions depending on (n - r) = 3 - 2 = 1 arbitrary parameter.",
+    "explanation_ta": "அணிகளின் தரம் சமமாகவும், மாறிகளின் எண்ணிக்கையை விட குறைவாகவும் (2 < 3) உள்ளதால் அத்தொகுப்பு எண்ணற்ற தீர்வுகளைக் கொண்டிருக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If for a system of linear equations AX = B, ρ(A) ≠ ρ([A|B]), then the system is:",
+    "question_text_ta": "AX = B என்ற நேரியல் சமன்பாட்டுத் தொகுப்பில் ρ(A) ≠ ρ([A|B]) எனில், அத்தொகுப்பு:",
+    "options": [
+      { "key": "A", "text": "Inconsistent and has no solution (ஒருங்கமைவற்றது மற்றும் தீர்வு இல்லை)" },
+      { "key": "B", "text": "Consistent with unique solution" },
+      { "key": "C", "text": "Consistent with infinite solutions" },
+      { "key": "D", "text": "Has trivial solution only" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "By the Rouché-Capelli theorem, if the rank of coefficient matrix A is not equal to the rank of augmented matrix [A|B], the system is inconsistent and has no solution.",
+    "explanation_ta": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்கள் சமமற்றதாக இருப்பின் (ρ(A) ≠ ρ([A|B])) சமன்பாட்டுத் தொகுப்பு ஒருங்கமைவற்றது மற்றும் தீர்வு அற்றது."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "A system of homogeneous linear equations AX = 0 in n unknowns possesses a non-trivial (non-zero) solution if and only if:",
+    "question_text_ta": "AX = 0 என்ற சமபடித்தான நேரியல் சமன்பாட்டுத் தொகுப்பு வெளிப்படையற்ற (பூச்சியமற்ற) தீர்வைப் பெற தேவையான மற்றும் போதுமான நிபந்தனை:",
+    "options": [
+      { "key": "A", "text": "|A| = 0 (or ρ(A) < n / கெழு அணிக்கோவை பூச்சியமாக இருத்தல்)" },
+      { "key": "B", "text": "|A| ≠ 0" },
+      { "key": "C", "text": "ρ(A) = n" },
+      { "key": "D", "text": "A is an identity matrix" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The homogeneous system AX = 0 always has the trivial solution X = 0. It admits additional non-trivial solutions if and only if the coefficient matrix is singular, i.e., |A| = 0 (rank ρ(A) < n).",
+    "explanation_ta": "AX = 0 சமபடித்தான தொகுப்பில் |A| = 0 (அதாவது ρ(A) < n) எனும்போது மட்டுமே வெளிப்படையற்ற (பூச்சியமற்ற) தீர்வுகள் கிடைக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a square matrix of order n and k is a scalar, then adj(k A) is equal to:",
+    "question_text_ta": "A என்பது n வரிசையுடைய சதுர அணி மற்றும் k என்பது திசையிலி எனில், adj(k A) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "k^(n - 1) adj A" },
+      { "key": "B", "text": "k^n adj A" },
+      { "key": "C", "text": "k adj A" },
+      { "key": "D", "text": "k^(n - 2) adj A" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "From the definition of adjoint, each cofactor involves minors of order (n - 1). Multiplying A by k multiplies each element of the minor by k, yielding a factor of k^(n - 1) in each cofactor. Hence adj(kA) = k^(n - 1) adj A.",
+    "explanation_ta": "இணைக்காரணி அணிகளின் பண்பின்படி n வரிசையுடைய அணிக்கு adj(k A) = k^(n - 1) adj A ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A = [[2, 3], [1, 4]], what is the adjoint matrix adj A?",
+    "question_text_ta": "A = [[2, 3], [1, 4]] எனில், அதன் சேர்ப்பு அணி adj A என்ன?",
+    "options": [
+      { "key": "A", "text": "[[4, -3], [-1, 2]]" },
+      { "key": "B", "text": "[[-4, 3], [1, -2]]" },
+      { "key": "C", "text": "[[4, 3], [1, 2]]" },
+      { "key": "D", "text": "[[2, -3], [-1, 4]]" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For a 2 × 2 matrix [[a, b], [c, d]], the adjoint is obtained by interchanging principal diagonal elements and changing signs of off-diagonal elements: adj A = [[d, -b], [-c, a]] = [[4, -3], [-1, 2]].",
+    "explanation_ta": "2 × 2 அணியின் முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி, மற்ற உறுப்புகளின் குறிகளை மாற்றினால் adj A = [[4, -3], [-1, 2]] கிடைக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "For what value of λ does the system of equations x + y + z = 1, x + 2y + 4z = λ, x + 4y + 10z = λ² have a solution?",
+    "question_text_ta": "x + y + z = 1, x + 2y + 4z = λ, x + 4y + 10z = λ² என்ற சமன்பாட்டுத் தொகுப்பு தீர்வு பெற்றிருக்க λ-ன் மதிப்பு என்னவாக இருக்க வேண்டும்?",
+    "options": [
+      { "key": "A", "text": "λ = 1 or λ = 2 (λ = 1 அல்லது 2)" },
+      { "key": "B", "text": "λ = -1 only" },
+      { "key": "C", "text": "λ = 0 only" },
+      { "key": "D", "text": "λ = 3" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Reducing the augmented matrix to row echelon form yields a third row: [0, 0, 0 | λ² - 3λ + 2]. For consistency, the last entry must be zero: λ² - 3λ + 2 = 0 => (λ - 1)(λ - 2) = 0 => λ = 1 or λ = 2.",
+    "explanation_ta": "விரிவுபடுத்தப்பட்ட அணியை ஏறுபடி வடிவிற்கு மாற்ற கடைசி உறுப்பு λ² - 3λ + 2 = 0 என அமைய வேண்டும்; எனவே (λ - 1)(λ - 2) = 0 => λ = 1 அல்லது 2."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a non-singular symmetric matrix (A^T = A), then its inverse A^(-1) is:",
+    "question_text_ta": "A என்பது பூச்சியமற்ற அணிக்கோவை உடைய சமச்சீர் அணி (A^T = A) எனில், அதன் நேர்மாறு A^(-1):",
+    "options": [
+      { "key": "A", "text": "Symmetric (சமச்சீர் அணி)" },
+      { "key": "B", "text": "Skew-symmetric" },
+      { "key": "C", "text": "Diagonal matrix" },
+      { "key": "D", "text": "Zero matrix" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Taking transpose of inverse: (A^(-1))^T = (A^T)^(-1) = A^(-1). Because (A^(-1))^T = A^(-1), the inverse matrix is also symmetric.",
+    "explanation_ta": "(A^(-1))^T = (A^T)^(-1) = A^(-1) என்பதால் சமச்சீர் அணியின் நேர்மாறு அணியும் ஒரு சமச்சீர் அணியாகவே இருக்கும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is a 3 × 3 non-singular matrix, what is the determinant value of adj(adj A)?",
+    "question_text_ta": "3 × 3 வரிசையுடைய பூச்சியமற்ற சதுர அணி A எனில், |adj(adj A)|-ன் அணிக்கோவை மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "|A|^4" },
+      { "key": "B", "text": "|A|^2" },
+      { "key": "C", "text": "|A|^6" },
+      { "key": "D", "text": "|A|^8" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The general property is |adj(adj A)| = |A|^((n - 1)²). For n = 3, (3 - 1)² = 2² = 4. Hence |adj(adj A)| = |A|⁴.",
+    "explanation_ta": "|adj(adj A)| = |A|^((n - 1)²) என்ற பொது விதியின்படி, n = 3 எனில் (3 - 1)² = 4; எனவே மதிப்பு |A|⁴ ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A is an invertible square matrix of order n, then det(A^(-1)) is equal to:",
+    "question_text_ta": "A என்பது n வரிசையுடைய பூச்சியமற்ற சதுர அணி எனில், det(A^(-1)) எதற்குச் சமம்?",
+    "options": [
+      { "key": "A", "text": "1 / det(A)" },
+      { "key": "B", "text": "det(A)" },
+      { "key": "C", "text": "[det(A)]^n" },
+      { "key": "D", "text": "-det(A)" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Since A A^(-1) = I, taking determinants gives |A| |A^(-1)| = |I| = 1 => |A^(-1)| = 1 / |A| = 1 / det(A).",
+    "explanation_ta": "A A^(-1) = I என்பதால் |A| |A^(-1)| = 1 => |A^(-1)| = 1 / |A| ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A = [[3, 1], [-1, 2]], what is the determinant value of A^(-1)?",
+    "question_text_ta": "A = [[3, 1], [-1, 2]] எனில், A^(-1)-ன் அணிக்கோவை மதிப்பு என்ன?",
+    "options": [
+      { "key": "A", "text": "1 / 7" },
+      { "key": "B", "text": "7" },
+      { "key": "C", "text": "-1 / 7" },
+      { "key": "D", "text": "5" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "|A| = (3)(2) - (1)(-1) = 6 + 1 = 7. Thus, |A^(-1)| = 1 / |A| = 1 / 7.",
+    "explanation_ta": "|A| = 6 - (-1) = 7; எனவே |A^(-1)| = 1 / |A| = 1 / 7 ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "In cryptography using matrix encryption, if A is an invertible encoding matrix of order n, the authorized receiver decodes the secret message using:",
+    "question_text_ta": "அணிகளைப் பயன்படுத்தி தகவல் மறைகுறியாக்கத்தில் (Cryptography) A என்பது குறியீட்டு அணி எனில், செய்தியை மறுவாக்கம் செய்யப் பயன்படும் அணி எது?",
+    "options": [
+      { "key": "A", "text": "The inverse matrix A^(-1) (A-ன் நேர்மாறு அணி)" },
+      { "key": "B", "text": "The transpose matrix A^T" },
+      { "key": "C", "text": "The adjoint matrix adj A" },
+      { "key": "D", "text": "The square matrix A²" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "If message vector P is encoded into ciphertext C by C = P A, multiplying both sides by A^(-1) gives P = C A^(-1), recovering the original plaintext.",
+    "explanation_ta": "C = P A என்றவாறு மறைகுறியாக்கப்பட்ட செய்தியை மீட்க A^(-1) கொண்டு பெருக்கப்பட்டு அசல் செய்தி பெறப்படுகிறது: P = C A^(-1)."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "question_text_en": "If A = [[0, c, -b], [-c, 0, a], [b, -a, 0]] is a 3 × 3 skew-symmetric matrix, what is the value of its determinant |A|?",
+    "question_text_ta": "A = [[0, c, -b], [-c, 0, a], [b, -a, 0]] என்ற 3 வரிசையுடைய எதிர் சமச்சீர் அணியின் அணிக்கோவை மதிப்பு |A| என்ன?",
+    "options": [
+      { "key": "A", "text": "0 (பூஜ்ஜியம்)" },
+      { "key": "B", "text": "a² + b² + c²" },
+      { "key": "C", "text": "abc" },
+      { "key": "D", "text": "1" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "The determinant of any skew-symmetric matrix of odd order (here order 3) is identically zero: |A| = 0.",
+    "explanation_ta": "ஒற்றைப்படை வரிசையுடைய (இங்கு 3) அனைத்து எதிர் சமச்சீர் அணிகளின் அணிக்கோவை மதிப்பு எப்போதும் பூஜ்ஜியமாகும்: |A| = 0."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "chapter_no": 12,
+    "chapter_name": "Discrete Mathematics",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Subtraction is not a binary operation in:",
+    "question_text_ta": "கழித்தலின் கீழ் பின்வரும் கணம் அடைவு பெறவில்லை :",
+    "options": [
+      { "key": "A", "text": "$ℕ$" },
+      { "key": "B", "text": "$ℝ$" },
+      { "key": "C", "text": "$ℚ$" },
+      { "key": "D", "text": "$ℤ$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "For two natural numbers $a, b ∈ ℕ$, if $a ≤ b$ (for example, $3 - 5 = -2$), the difference is not a natural number ($-2 ∉ ℕ$). Hence subtraction is not closed on $ℕ$ (whereas $ℝ$, $ℚ$, and $ℤ$ are closed under subtraction).",
+    "explanation_ta": "இயல் எண்களின் கணம் $ℕ$-இல் $3, 5 ∈ ℕ$, ஆனால் $3 - 5 = -2 ∉ ℕ$ என்பதால் $ℕ$ கழித்தலின் கீழ் அடைவு பெறவில்லை."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "Suppose that $X$ takes on one of the values $0, 1$ and $2$. If for some constant $k$, $P(X = i) = k\\, P(X = i - 1)$ for $i = 1, 2$ and $P(X = 0) = \\frac{1}{7}$, then the value of $k$ is:",
+    "question_text_ta": "$0, 1$ மற்றும் $2$ ஆகிய மதிப்புகளில் ஒன்றை $X$ கொள்கிறது என்க. ஏதோ ஒரு மாறிலி $k$-க்கு, $P(X = i) = k\\, P(X = i - 1)$, $i = 1, 2$ மற்றும் $P(X = 0) = \\frac{1}{7}$ எனில் $k$-இன் மதிப்பு காண்க :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$1$" },
+      { "key": "C", "text": "$4$" },
+      { "key": "D", "text": "$2$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Using total probability $\\frac{1}{7} + \\frac{k}{7} + \\frac{k^2}{7} = 1 ⇒ k^2 + k - 6 = 0 ⇒ (k + 3)(k - 2) = 0$. Since $k ≥ 0$, $k = 2$. (Repeated from April 2023).",
+    "explanation_ta": "மொத்த நிகழ்தகவு $1$ என்பதால் $\\frac{1 + k + k^2}{7} = 1 ⇒ k^2 + k - 6 = 0 ⇒ k = 2$."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If $A$ is a non-singular matrix of order $3 × 3$ and $|A| = 5$ then $|A^{-1}|$ is:",
+    "question_text_ta": "$A$ என்பது $3 × 3$ வரிசையுடைய பூச்சியமற்றக் கோவை அணி மேலும் $|A| = 5$ எனில் $|A^{-1}| =$",
+    "options": [
+      { "key": "A", "text": "$5^2$" },
+      { "key": "B", "text": "$5$" },
+      { "key": "C", "text": "$\\frac{1}{5^2}$" },
+      { "key": "D", "text": "$\\frac{1}{5}$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "By determinant property of inverse matrices, $|A^{-1}| = \\frac{1}{|A|} = \\frac{1}{5}$.",
+    "explanation_ta": "நேர்மாறு அணியின் அணிக்கோவை பண்பின்படி $|A^{-1}| = \\frac{1}{|A|} = \\frac{1}{5}$."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "A stone is thrown up vertically. The height it reaches at time $t$ seconds is given by $x = 80t - 16t^2$. The stone reaches the maximum height in time $t$ seconds is given by:",
+    "question_text_ta": "ஒரு கல்லானது செங்குத்தாக மேல்நோக்கி எறியப்படுகின்றது. $t$ நேரத்தில் அது அடைந்த உயரம் $x = 80t - 16t^2$. கல் அதிகபட்ச உயரத்தை $t$ வினாடி நேரத்தில் அடைந்தால் $t$ ஆனது :",
+    "options": [
+      { "key": "A", "text": "$3$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$3.5$" },
+      { "key": "D", "text": "$2.5$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "At maximum height, instantaneous velocity $v = \\frac{dx}{dt} = 0 ⇒ 80 - 32t = 0 ⇒ t = \\frac{80}{32} = 2.5\\text{ seconds}$.",
+    "explanation_ta": "பெரும உயரத்தில் திசைவேகம் $v = \\frac{dx}{dt} = 80 - 32t = 0 ⇒ t = \\frac{80}{32} = 2.5$ வினாடிகள்."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The order and degree of the differential equation $\\sqrt{\\frac{dy}{dx}} - 4\\frac{dy}{dx} - 7x = 0$ are respectively:",
+    "question_text_ta": "$\\sqrt{\\frac{dy}{dx}} - 4\\frac{dy}{dx} - 7x = 0$ என்ற வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி முறையே :",
+    "options": [
+      { "key": "A", "text": "$1, 2$" },
+      { "key": "B", "text": "$2, 1$" },
+      { "key": "C", "text": "$2, 2$" },
+      { "key": "D", "text": "$1, 1$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Isolating the radical and squaring both sides gives $\\frac{dy}{dx} = \\left(4\\frac{dy}{dx} + 7x\\right)^2$. The highest-order derivative is $\\frac{dy}{dx}$ (order $= 1$) and its highest power is $2$ (degree $= 2$).",
+    "explanation_ta": "வர்க்கமூலத்தை நீக்க இருபுறமும் வர்க்கப்படுத்த $\\frac{dy}{dx} = \\left(4\\frac{dy}{dx} + 7x\\right)^2$ கிடைக்கும். இதன் வரிசை $1$ மற்றும் படி $2$ ஆகும்."
+  },
+  {
+    "chapter_no": 1,
+    "chapter_name": "Applications of Matrices and Determinants",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If $A = [2\\; 3 ;\\; 5\\; -2]$ be such that $λ A^{-1} = A$, then $λ$ is:",
+    "question_text_ta": "$A = [2\\; 3 ;\\; 5\\; -2]$ மற்றும் $λ A^{-1} = A$ எனில், $λ$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$19$" },
+      { "key": "B", "text": "$17$" },
+      { "key": "C", "text": "$21$" },
+      { "key": "D", "text": "$14$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$λ A^{-1} = A ⇒ A^2 = λ I$. Since $A^2 = [19\\; 0 ;\\; 0\\; 19] = 19 I$, we obtain $λ = 19$. (Repeated from May 2022).",
+    "explanation_ta": "$λ A^{-1} = A ⇒ A^2 = λ I$. இங்கு $A^2 = [19\\; 0 ;\\; 0\\; 19] = 19 I$ என்பதால் $λ = 19$."
+  },
+  {
+    "chapter_no": 10,
+    "chapter_name": "Ordinary Differential Equations",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The slope at any point of a curve $y = f(x)$ is given by $\\frac{dy}{dx} = 3x^2$ and it passes through $(-1, 1)$. Then the equation of the curve is:",
+    "question_text_ta": "$y = f(x)$ எனும் வளைவரையின் ஏதேனும் ஒரு புள்ளியிடத்து சாய்வு $\\frac{dy}{dx} = 3x^2$ எனக் கொடுக்கப்பட்டுள்ளது. மேலும் வளைவரையானது $(-1, 1)$ புள்ளி வழியாகச் செல்கிறது எனில், வளைவரையின் சமன்பாடு :",
+    "options": [
+      { "key": "A", "text": "$y = 3x^3 + 4$" },
+      { "key": "B", "text": "$y = x^3 + 2$" },
+      { "key": "C", "text": "$y = x^3 + 5$" },
+      { "key": "D", "text": "$y = 3x^2 + 4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Integrating $\\frac{dy}{dx} = 3x^2$ gives $y = ∫ 3x^2\\,dx = x^3 + c$. Since it passes through $(-1, 1)$, $1 = (-1)^3 + c ⇒ c = 2$, so the curve is $y = x^3 + 2$.",
+    "explanation_ta": "தொகையிட $y = ∫ 3x^2\\,dx = x^3 + c$. $(-1, 1)$ புள்ளியைப் பிரதியிட $1 = (-1)^3 + c ⇒ c = 2$; எனவே வளைவரையின் சமன்பாடு $y = x^3 + 2$."
+  },
+  {
+    "chapter_no": 4,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The domain of the function defined by $f(x) = \\sin^{-1}\\sqrt{x - 1}$ is:",
+    "question_text_ta": "$f(x) = \\sin^{-1}\\sqrt{x - 1}$ என வரையறுக்கப்படும் சார்பின் சார்பகம் :",
+    "options": [
+      { "key": "A", "text": "$[0, 1]$" },
+      { "key": "B", "text": "$[1, 2]$" },
+      { "key": "C", "text": "$[-1, 0]$" },
+      { "key": "D", "text": "$[-1, 1]$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "For $\\sqrt{x - 1}$ to be real and within the domain $[-1, 1]$ of $\\sin^{-1}$, we require $0 ≤ \\sqrt{x - 1} ≤ 1 ⇒ 0 ≤ x - 1 ≤ 1 ⇒ 1 ≤ x ≤ 2$, i.e., $[1, 2]$.",
+    "explanation_ta": "$0 ≤ \\sqrt{x - 1} ≤ 1 ⇒ 0 ≤ x - 1 ≤ 1 ⇒ 1 ≤ x ≤ 2$, அதாவது சார்பகம் $[1, 2]$ ஆகும்."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If $u(x, y) = e^{x^2 + y^2}$, then $\\frac{∂u}{∂x}$ is equal to:",
+    "question_text_ta": "$u(x, y) = e^{x^2 + y^2}$ எனில் $\\frac{∂u}{∂x}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$x^2 u$" },
+      { "key": "B", "text": "$e^{x^2 + y^2}$" },
+      { "key": "C", "text": "$y^2 u$" },
+      { "key": "D", "text": "$2xu$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "Differentiating partially with respect to $x$ while keeping $y$ constant: $\\frac{∂u}{∂x} = e^{x^2 + y^2} · \\frac{∂}{∂x}(x^2 + y^2) = e^{x^2 + y^2}(2x) = 2xu$.",
+    "explanation_ta": "$x$-ஐப் பொறுத்து பகுதி வகைக்கெழு காண $\\frac{∂u}{∂x} = e^{x^2 + y^2}(2x) = 2xu$."
+  },
+  {
+    "chapter_no": 3,
+    "chapter_name": "Theory of Equations",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The number of real numbers in $[0, 2π]$ satisfying $\\sin^4 x - 2\\sin^2 x + 1 = 0$ is:",
+    "question_text_ta": "$[0, 2π]$-ல் $\\sin^4 x - 2\\sin^2 x + 1 = 0$-ஐ நிறைவு செய்யும் மெய்யெண்களின் எண்ணிக்கை :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$2$" },
+      { "key": "C", "text": "$∞$" },
+      { "key": "D", "text": "$4$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$(\\sin^2 x - 1)^2 = 0 ⇒ \\sin x = ±1$, which holds at $x = \\frac{π}{2}$ and $x = \\frac{3π}{2}$ in $[0, 2π]$ ($2$ solutions). (Repeated from April 2023).",
+    "explanation_ta": "$(\\sin^2 x - 1)^2 = 0 ⇒ \\sin x = ±1$. $[0, 2π]$ இடைவெளியில் $x = \\frac{π}{2}, \\frac{3π}{2}$ என $2$ மெய்யெண் தீர்வுகள் உள்ளன."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The square roots of $i$ are:",
+    "question_text_ta": "$i$-ன் வர்க்க மூலங்கள் :",
+    "options": [
+      { "key": "A", "text": "$±\\frac{1}{2}(1 + i)$" },
+      { "key": "B", "text": "$±\\frac{1}{\\sqrt{2}}(1 + i)$" },
+      { "key": "C", "text": "$±\\frac{1}{2}(1 - i)$" },
+      { "key": "D", "text": "$±\\frac{1}{\\sqrt{2}}(1 - i)$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Since $\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^2 = \\frac{1 + 2i + i^2}{2} = \\frac{2i}{2} = i$, the two square roots of $i$ are $±\\frac{1}{\\sqrt{2}}(1 + i)$.",
+    "explanation_ta": "$\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^2 = \\frac{1 + 2i - 1}{2} = i$ என்பதால் $i$-ன் வர்க்க மூலங்கள் $±\\frac{1}{\\sqrt{2}}(1 + i)$ ஆகும்."
+  },
+  {
+    "chapter_no": 2,
+    "chapter_name": "Complex Numbers",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The value of $∑_{n=1}^{13} (i^n + i^{n-1})$ is:",
+    "question_text_ta": "$∑_{n=1}^{13} (i^n + i^{n-1})$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$1$" },
+      { "key": "B", "text": "$1 + i$" },
+      { "key": "C", "text": "$0$" },
+      { "key": "D", "text": "$i$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$∑_{n=1}^{13} (i^n + i^{n-1}) = ∑_{n=1}^{13} i^n + ∑_{n=1}^{13} i^{n-1}$. Since any $12$ consecutive powers of $i$ sum to $0$, the first sum leaves $i^{13} = i$ and the second sum leaves $i^0 = 1$, giving $1 + i$.",
+    "explanation_ta": "$∑_{n=1}^{13} i^n + ∑_{n=1}^{13} i^{n-1} = i^{13} + i^0 = i + 1 = 1 + i$."
+  },
+  {
+    "chapter_no": 11,
+    "chapter_name": "Probability Distributions",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If in $6$ trials, $X$ is a binomial variable which follows the relation $9 P(X = 4) = P(X = 2)$, then the probability of success is:",
+    "question_text_ta": "ஈருறுப்பு மாறி $X$ ஆறு முயற்சிகளில் $9 P(X = 4) = P(X = 2)$ எனும் தொடர்பினை அனுசரிக்கிறது எனில் வெற்றியின் நிகழ்தகவு :",
+    "options": [
+      { "key": "A", "text": "$0.375$" },
+      { "key": "B", "text": "$0.125$" },
+      { "key": "C", "text": "$0.75$" },
+      { "key": "D", "text": "$0.25$" }
+    ],
+    "correct_option": "D",
+    "explanation_en": "With $n = 6$, $9 · {}^6 C_4 p^4 q^2 = {}^6 C_2 p^2 q^4$. Since ${}^6 C_4 = {}^6 C_2 = 15$, this simplifies to $9p^2 = q^2 ⇒ 3p = q = 1 - p ⇒ 4p = 1 ⇒ p = \\frac{1}{4} = 0.25$.",
+    "explanation_ta": "$n = 6$-க்கு $9 · {}^6 C_4 p^4 q^2 = {}^6 C_2 p^2 q^4 ⇒ 9p^2 = q^2 ⇒ 3p = 1 - p ⇒ 4p = 1 ⇒ p = 0.25$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The angle between the lines $\\frac{x - 2}{3} = \\frac{y + 1}{-2}$, $z = 2$ and $\\frac{x - 1}{1} = \\frac{2y + 3}{3} = \\frac{z + 5}{2}$ is:",
+    "question_text_ta": "$\\frac{x - 2}{3} = \\frac{y + 1}{-2}$, $z = 2$ மற்றும் $\\frac{x - 1}{1} = \\frac{2y + 3}{3} = \\frac{z + 5}{2}$ என்ற கோடுகளுக்கு இடைப்பட்ட கோணம் :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{3}$" },
+      { "key": "B", "text": "$\\frac{π}{6}$" },
+      { "key": "C", "text": "$\\frac{π}{2}$" },
+      { "key": "D", "text": "$\\frac{π}{4}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "Rewriting the lines in symmetric form: $\\frac{x - 2}{3} = \\frac{y + 1}{-2} = \\frac{z - 2}{0}$ (direction ratios $3, -2, 0$) and $\\frac{x - 1}{1} = \\frac{y + 3/2}{3/2} = \\frac{z + 5}{2}$ (direction ratios $1, \\frac{3}{2}, 2$). Their dot product is $(3)(1) + (-2)(\\frac{3}{2}) + (0)(2) = 3 - 3 + 0 = 0$, so the lines are perpendicular ($\\frac{π}{2}$).",
+    "explanation_ta": "கோடுகளின் திசை விகிதங்கள் $(3, -2, 0)$ மற்றும் $(1, \\frac{3}{2}, 2)$. இவற்றின் புள்ளிப் பெருக்கல் $3(1) - 2(\\frac{3}{2}) + 0(2) = 0$ என்பதால் கோடுகளுக்கு இடைப்பட்ட கோணம் $\\frac{π}{2}$ ஆகும்."
+  },
+  {
+    "chapter_no": 7,
+    "chapter_name": "Applications of Differential Calculus",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The point of inflection of the curve $y = (x - 1)^3$ is:",
+    "question_text_ta": "$y = (x - 1)^3$ என்ற வளைவரையின் வளைவு மாற்றப் புள்ளி :",
+    "options": [
+      { "key": "A", "text": "$(1, 0)$" },
+      { "key": "B", "text": "$(0, 0)$" },
+      { "key": "C", "text": "$(1, 1)$" },
+      { "key": "D", "text": "$(0, 1)$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "$\\frac{d^2 y}{dx^2} = 6(x - 1) = 0 ⇒ x = 1$, where $y = 0$ and concavity changes sign. Thus $(1, 0)$ is the point of inflection. (Repeated from May 2022).",
+    "explanation_ta": "$\\frac{d^2 y}{dx^2} = 6(x - 1) = 0 ⇒ x = 1, y = 0$. எனவே வளைவு மாற்றப் புள்ளி $(1, 0)$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The value of $∫_{0}^{2/3} \\frac{dx}{\\sqrt{4 - 9x^2}}$ is:",
+    "question_text_ta": "$∫_{0}^{2/3} \\frac{dx}{\\sqrt{4 - 9x^2}}$-ன் மதிப்பு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π}{4}$" },
+      { "key": "B", "text": "$\\frac{π}{6}$" },
+      { "key": "C", "text": "$π$" },
+      { "key": "D", "text": "$\\frac{π}{2}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "$∫_{0}^{2/3} \\frac{dx}{\\sqrt{2^2 - (3x)^2}} = \\left[\\frac{1}{3}\\sin^{-1}\\left(\\frac{3x}{2}\\right)\\right]_{0}^{2/3} = \\frac{1}{3}(\\sin^{-1}(1) - \\sin^{-1}(0)) = \\frac{1}{3}\\left(\\frac{π}{2}\\right) = \\frac{π}{6}$.",
+    "explanation_ta": "$\\left[\\frac{1}{3}\\sin^{-1}\\left(\\frac{3x}{2}\\right)\\right]_{0}^{2/3} = \\frac{1}{3}\\left(\\frac{π}{2}\\right) = \\frac{π}{6}$."
+  },
+  {
+    "chapter_no": 9,
+    "chapter_name": "Applications of Integration",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The volume of solid of revolution of the region bounded by $y^2 = x(a - x)$ about x-axis is:",
+    "question_text_ta": "$y^2 = x(a - x)$ என்ற வளைவரையில் அடைபடும் அரங்கத்தின் பரப்பை $x$-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவு :",
+    "options": [
+      { "key": "A", "text": "$\\frac{π a^3}{5}$" },
+      { "key": "B", "text": "$π a^3$" },
+      { "key": "C", "text": "$\\frac{π a^3}{6}$" },
+      { "key": "D", "text": "$\\frac{π a^3}{4}$" }
+    ],
+    "correct_option": "C",
+    "explanation_en": "The curve meets the x-axis ($y = 0$) at $x = 0$ and $x = a$. Volume $V = π ∫_{0}^{a} y^2\\,dx = π ∫_{0}^{a} (ax - x^2)\\,dx = π \\left[\\frac{a x^2}{2} - \\frac{x^3}{3}\\right]_{0}^{a} = π \\left(\\frac{a^3}{2} - \\frac{a^3}{3}\\right) = \\frac{π a^3}{6}$.",
+    "explanation_ta": "கனஅளவு $V = π ∫_{0}^{a} (ax - x^2)\\,dx = π \\left[\\frac{a x^2}{2} - \\frac{x^3}{3}\\right]_{0}^{a} = \\frac{π a^3}{6}$."
+  },
+  {
+    "chapter_no": 5,
+    "chapter_name": "Two Dimensional Analytical Geometry - II",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "An ellipse has $OB$ as semi minor axis, $F$ and $F'$ its foci and the angle $FBF'$ is a right angle. Then the eccentricity of the ellipse is:",
+    "question_text_ta": "நீள்வட்டத்தின் அரைக்குற்றச்சு $OB$, $F$ மற்றும் $F'$ குவியங்கள் மற்றும் $∠FBF'$ ஒரு செங்கோணம் எனில் அந்த நீள்வட்டத்தின் மையத்தொலைத் தகவு காண்க :",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{4}$" },
+      { "key": "B", "text": "$\\frac{1}{\\sqrt{2}}$" },
+      { "key": "C", "text": "$\\frac{1}{\\sqrt{3}}$" },
+      { "key": "D", "text": "$\\frac{1}{2}$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "Here $O = (0, 0)$, $B = (0, b)$, $F = (ae, 0)$, and $F' = (-ae, 0)$. Since $∠FBF' = 90^\\circ$, $(\\text{slope of } BF) × (\\text{slope of } BF') = -1 ⇒ \\left(\\frac{-b}{ae}\\right)\\left(\\frac{b}{ae}\\right) = -1 ⇒ b^2 = a^2 e^2$. Using $b^2 = a^2(1 - e^2)$ gives $1 - e^2 = e^2 ⇒ 2e^2 = 1 ⇒ e = \\frac{1}{\\sqrt{2}}$.",
+    "explanation_ta": "$∠FBF' = 90^\\circ$ என்பதால் சாய்வுகளின் பெருக்கற்பலன் $-1 ⇒ b^2 = a^2 e^2$. மேலும் $b^2 = a^2(1 - e^2) ⇒ 2e^2 = 1 ⇒ e = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "chapter_no": 6,
+    "chapter_name": "Applications of Vector Algebra",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "The volume of the parallelepiped with its edges represented by the vectors $î + ĵ$, $î + 2ĵ$, $î + ĵ + πk̂$ is:",
+    "question_text_ta": "$î + ĵ$, $î + 2ĵ$, $î + ĵ + πk̂$ என்ற வெக்டர்களை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கனஅளவு :",
+    "options": [
+      { "key": "A", "text": "$π$" },
+      { "key": "B", "text": "$\\frac{π}{2}$" },
+      { "key": "C", "text": "$\\frac{π}{4}$" },
+      { "key": "D", "text": "$\\frac{π}{3}$" }
+    ],
+    "correct_option": "A",
+    "explanation_en": "Scalar triple product $[a⃗\\; b⃗\\; c⃗] = π(2 - 1) = π$. (Repeated from May 2021).",
+    "explanation_ta": "திசையிலி முப்பெருக்கல் $[a⃗\\; b⃗\\; c⃗] = π(2 - 1) = π$."
+  },
+  {
+    "chapter_no": 8,
+    "chapter_name": "Differentials and Partial Derivatives",
+    "source_type": "PYQ",
+    "exam_year": "March 2025",
+    "question_text_en": "If $f(x) > 0$ for all $x$ and $g(x) = \\log(f(x))$, then $dg$ is:",
+    "question_text_ta": "$x$-ன் அனைத்து மதிப்பிற்கும் $f(x) > 0$ என்க, மேலும் $g(x) = \\log(f(x))$ எனில் $dg =$",
+    "options": [
+      { "key": "A", "text": "$\\frac{1}{f(x)}\\,dx$" },
+      { "key": "B", "text": "$\\frac{1}{f(x)} f'(x)\\,dx$" },
+      { "key": "C", "text": "$\\frac{1}{x}\\,dx$" },
+      { "key": "D", "text": "$\\frac{1}{x} f(x)\\,dx$" }
+    ],
+    "correct_option": "B",
+    "explanation_en": "By the chain rule, $g'(x) = \\frac{1}{f(x)} f'(x)$, so the differential is $dg = g'(x)\\,dx = \\frac{1}{f(x)} f'(x)\\,dx$.",
+    "explanation_ta": "சங்கிலி விதிப்படி $g'(x) = \\frac{1}{f(x)} f'(x)$, எனவே வகையீடு $dg = \\frac{1}{f(x)} f'(x)\\,dx$."
+  }
+]
