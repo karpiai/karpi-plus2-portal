@@ -26,7 +26,8 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
   const [fullName, setFullName] = useState("");
   const [whatsapp, setWhatsapp] = useState("");
   const [schoolName, setSchoolName] = useState("");
-  const [town, setTown] = useState("");
+  const [fullAddress, setFullAddress] = useState("");
+  const [adhaarNumber, setAdhaarNumber] = useState("");
   const [stream, setStream] = useState<StudentStream>("SCIENCE_MATHS");
   const [preferredCourse, setPreferredCourse] = useState(COURSES[0]);
   const [questionCount, setQuestionCount] = useState<number>(
@@ -42,8 +43,8 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
     const cleanName = fullName.trim();
     const cleanWhatsapp = whatsapp.trim();
     const cleanSchool = schoolName.trim();
-    const cleanTown = town.trim();
-
+    const cleanFullAddress = fullAddress.trim();
+    const cleanAdhaarNumber = adhaarNumber.trim();
     if (!cleanName) {
       setError("Please enter your full name.");
       return;
@@ -60,10 +61,11 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
         full_name: cleanName,
         whatsapp_number: cleanWhatsapp,
         school_name: cleanSchool,
-        district_or_town: cleanTown,
+        district_or_town: cleanFullAddress,
         stream,
         preferred_course: preferredCourse,
         test_mode: defaultMode,
+        adhaar_number: cleanAdhaarNumber,
       };
 
       let schoolId: string | null = null;
@@ -80,7 +82,7 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
         } else {
           const { data: createdSchool, error: schoolErr } = await supabase
             .from("schools")
-            .insert([{ name: cleanSchool, district: cleanTown }])
+            .insert([{ name: cleanSchool, district: cleanFullAddress }])
             .select("id")
             .single();
 
@@ -100,6 +102,7 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
             district: payload.district_or_town,
             stream: payload.stream,
             target_degree: payload.preferred_course,
+            adhaar_number: payload.adhaar_number,
           },
         ])
         .select("id")
@@ -206,14 +209,27 @@ export const RegistrationForm: React.FC<Props> = ({ onStartQuiz }) => {
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase mb-1">
-              Town / Village *
+              Full Address *
             </label>
             <input
               type="text"
               required
               placeholder="e.g. Thiruthuraipoondi"
-              value={town}
-              onChange={(e) => setTown(e.target.value)}
+              value={fullAddress}
+              onChange={(e) => setFullAddress(e.target.value)}
+              className="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#0F2537] outline-none"
+            />
+          </div>
+          <div>
+            <label className="block text-xs font-bold text-slate-700 uppercase mb-1">
+              Adhaar Number *
+            </label>
+            <input
+              type="text"
+              required
+              placeholder="e.g. 1234 5678 9012"
+              value={adhaarNumber}
+              onChange={(e) => setAdhaarNumber(e.target.value)}
               className="w-full px-3.5 py-2.5 border border-slate-300 rounded-lg text-sm focus:ring-2 focus:ring-[#0F2537] outline-none"
             />
           </div>

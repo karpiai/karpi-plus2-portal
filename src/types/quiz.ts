@@ -11,6 +11,7 @@ export interface StudentLead {
   stream: StudentStream;
   preferred_course: string;
   test_mode: TestMode;
+  adhaar_number?: string;
 }
 
 export interface QuestionOption {

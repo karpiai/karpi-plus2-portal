@@ -204,6 +204,7 @@ export const ScoreCard: React.FC<Props> = ({ lead, result, onRetake }) => {
                   (!item.subject_code || item.subject_code === unit.subjectCode)
               );
 
+              const subjectLabel = SUBJECT_LABELS[unit.subjectCode] || unit.subjectCode;
               const isStrong = unit.accuracy >= 80;
               const isWeak = unit.accuracy < 50;
 
@@ -221,7 +222,7 @@ export const ScoreCard: React.FC<Props> = ({ lead, result, onRetake }) => {
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <div className="text-[11px] font-semibold text-slate-500">
-                        {SUBJECT_LABELS[unit.subjectCode] || unit.subjectCode}
+                        {subjectLabel}
                       </div>
                       <div className="text-sm font-bold text-[#0F2537]">
                         Unit {unit.chapterNo}: {unit.chapterName}
@@ -250,8 +251,8 @@ export const ScoreCard: React.FC<Props> = ({ lead, result, onRetake }) => {
                   <p className="text-xs text-slate-800 leading-relaxed">
                     {matchedEval?.feedback_en ||
                       (unit.accuracy === 100
-                        ? `Scored full marks (${unit.correct}/${unit.total}) in Unit ${unit.chapterNo}. Maintain speed and accuracy for board exam 1-marks.`
-                        : `Scored ${unit.correct}/${unit.total} in Unit ${unit.chapterNo}. Focus on revising core concepts, definitions, and missed questions in this unit.`)}
+                        ? `Scored full marks (${unit.correct}/${unit.total}) in ${subjectLabel} Unit ${unit.chapterNo}: ${unit.chapterName}. Maintain speed and accuracy for board exam 1-marks.`
+                        : `Scored ${unit.correct}/${unit.total} in ${subjectLabel} Unit ${unit.chapterNo}: ${unit.chapterName}. Focus on revising core concepts, definitions, and missed questions in this unit.`)}
                   </p>
 
                   {matchedEval?.feedback_ta && (
